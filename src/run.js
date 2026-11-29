@@ -48,6 +48,16 @@ export function publicData(db, settings, results) {
 
 async function main() {
   const settings = loadSettings();
+  // Backfill: one-time look back many days (Actions → Daily collect → Run workflow → backfill days).
+  const backfill = Number(process.env.BACKFILL_DAYS || 0);
+  if (backfill > 0) {
+    const b = settings.backfill || {};
+    log(`BACKFILL: looking back ${backfill} days`);
+    settings.lookbackDays = backfill;
+    settings.sources.hackernews.minPoints = b.hnMinPoints ?? 50;
+    settings.sources.ycombinator.maxCompanies = b.ycMax ?? 200;
+    settings.ai.maxItemsPerRun = b.aiMaxItems ?? 800;
+  }
   const db = loadJson(DATA_FILE, { items: {} });
   const health = loadJson(HEALTH_FILE, {});
 

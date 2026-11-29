@@ -20,7 +20,7 @@ const TEXT = {
 export function pickTop(db, settings) {
   const since = new Date(daysAgo(settings.lookbackDays || 7)).toISOString();
   return Object.values(db.items)
-    .filter((it) => rankable(it) && !it.sentAt && (it.published >= since || it.firstSeen >= since))
+    .filter((it) => rankable(it) && !it.sentAt && it.published >= since)
     .sort((a, b) => b.score.total - a.score.total)
     .slice(0, settings.digestSize || 10);
 }

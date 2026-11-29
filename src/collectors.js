@@ -39,14 +39,14 @@ export function parseHackerNews(json) {
 async function hackernews(cfg, lookbackDays) {
   const since = Math.floor(daysAgo(lookbackDays) / 1000);
   const url =
-    "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=200" +
+    "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=1000" +
     `&numericFilters=created_at_i>${since},points>=${cfg.minPoints ?? 15}`;
   return parseHackerNews(await fetchJson(url));
 }
 
 // ---------- Y Combinator — free open dataset (yc-oss) ----------
-export function parseYC(list, cfg, now = Date.now()) {
-  const cutoff = now / 1000 - 45 * 86400;
+export function parseYC(list, cfg, now = Date.now(), lookbackDays = 7) {
+  const cutoff = now / 1000 - Math.max(45, lookbackDays) * 86400;
   return list
     .filter((c) => c.launched_at && c.launched_at > cutoff && c.status !== "Inactive")
     .sort((a, b) => b.launched_at - a.launched_at)
@@ -65,8 +65,8 @@ export function parseYC(list, cfg, now = Date.now()) {
     );
 }
 
-async function ycombinator(cfg) {
-  return parseYC(await fetchJson("https://yc-oss.github.io/api/companies/all.json"), cfg);
+async function ycombinator(cfg, lookbackDays) {
+  return parseYC(await fetchJson("https://yc-oss.github.io/api/companies/all.json"), cfg, Date.now(), lookbackDays);
 }
 
 // ---------- TechCrunch — free RSS feeds (funding news) ----------
@@ -95,7 +95,37 @@ export function parseRss(xml) {
   return items;
 }
 
+// For going back months: TechCrunch's free WordPress API, "Fundraising" category.
+async function techcrunchHistory(lookbackDays) {
+  const after = new Date(daysAgo(lookbackDays)).toISOString().slice(0, 19);
+  const out = [];
+  for (let page = 1; page <= 10; page++) {
+    const posts = await fetchJson(
+      `https://techcrunch.com/wp-json/wp/v2/posts?categories=577234943&after=${after}&per_page=100&page=${page}&_fields=date_gmt,link,title,excerpt`
+    );
+    for (const p of posts) {
+      const title = stripHtml(p.title?.rendered || "");
+      const description = stripHtml(p.excerpt?.rendered || "");
+      out.push(
+        item({
+          source: "techcrunch",
+          key: p.link.replace(/^https?:\/\/[^/]+/, "").replace(/\/$/, ""),
+          name: title,
+          url: p.link,
+          description,
+          published: p.date_gmt + "Z",
+          signals: { fundingUsd: parseFunding(title + " " + description) },
+          tags: ["Fundraising"],
+        })
+      );
+    }
+    if (posts.length < 100) break;
+  }
+  return out;
+}
+
 async function techcrunch(cfg, lookbackDays) {
+  if (lookbackDays > 14) return techcrunchHistory(lookbackDays);
   const feeds = ["https://techcrunch.com/category/startups/feed/", "https://techcrunch.com/category/venture/feed/"];
   const seen = new Set();
   const out = [];
