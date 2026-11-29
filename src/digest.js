@@ -13,8 +13,8 @@ const SOURCE_NAMES = {
 };
 
 const TEXT = {
-  en: { title: "Top startup ideas this week", why: "For Uzbekistan", none: "No new ideas this week.", dash: "All ideas" },
-  uz: { title: "Haftaning eng yaxshi startap g'oyalari", why: "O'zbekiston uchun", none: "Bu hafta yangi g'oya yo'q.", dash: "Barcha g'oyalar" },
+  en: { title: "Top startup ideas this week", why: "For Uzbekistan", none: "No new ideas this week.", dash: "Open dashboard" },
+  uz: { title: "Haftaning eng yaxshi startap g'oyalari", why: "O'zbekiston uchun", none: "Bu hafta yangi g'oya yo'q.", dash: "Dashboardni ochish" },
 };
 
 export function pickTop(db, settings) {
@@ -38,16 +38,16 @@ export function formatDigest(top, settings) {
       `<i>${esc(it.ai.category)} · ${esc(src)}</i> · <a href="${esc(it.url)}">link</a>`,
     ].join("\n");
   });
-  let text = `<b>${t.title}</b> (${date})\n\n` + blocks.join("\n\n");
-  if (settings.dashboardUrl) text += `\n\n<a href="${esc(settings.dashboardUrl)}">${t.dash}</a>`;
-  return text;
+  return `<b>${t.title}</b> (${date})\n\n` + blocks.join("\n\n");
 }
 
 async function main() {
   const settings = loadSettings();
   const db = loadJson(DATA_FILE, { items: {} });
   const top = pickTop(db, settings);
-  await sendTelegram(formatDigest(top, settings));
+  const t = TEXT[settings.language] || TEXT.en;
+  const button = settings.dashboardUrl ? { text: t.dash, url: settings.dashboardUrl } : undefined;
+  await sendTelegram(formatDigest(top, settings), button);
   if (!process.env.DRY_RUN) {
     const now = new Date().toISOString();
     for (const it of top) it.sentAt = now;
