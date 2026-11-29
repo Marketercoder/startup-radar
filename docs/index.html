@@ -2,94 +2,146 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Startup Radar</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
   :root {
-    --bg: #f7f7f5; --card: #fff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e5e4df;
-    --accent: #2f6fde; --good: #1f8a4c; --mid: #b7791f; --low: #b33a3a;
+    --bg: #f5f5f3; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e4e3de;
+    --accent: #2f6fde; --accent-ink: #ffffff; --good: #1f8a4c; --mid: #b7791f; --low: #b33a3a;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #161615; --card: #1f1f1d; --ink: #ececea; --muted: #9a9a94; --line: #33332f; --accent: #6e9cf0; }
+    :root { --bg: #121212; --card: #1e1e1e; --ink: #ececea; --muted: #9a9a94; --line: #2e2e2b; --accent: #6e9cf0; }
   }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
-  header { padding: 20px 24px 8px; max-width: 1200px; margin: 0 auto; }
-  h1 { margin: 0; font-size: 22px; }
-  .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
-  .layout { display: grid; grid-template-columns: 260px 1fr; gap: 20px; max-width: 1200px; margin: 0 auto; padding: 12px 24px 40px; }
-  @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } }
-  aside { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; align-self: start; position: sticky; top: 12px; }
-  aside h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 16px 0 8px; }
-  aside h3:first-child { margin-top: 0; }
-  input[type=search], select { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); font: inherit; }
-  label.row { display: flex; align-items: center; gap: 8px; font-size: 14px; margin: 6px 0; cursor: pointer; }
-  .w { display: grid; grid-template-columns: 1fr 40px; align-items: center; font-size: 13px; gap: 2px 8px; margin-bottom: 6px; }
-  .w input { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  button, input, select { font: inherit; color: inherit; }
+
+  .bar { position: sticky; top: 0; z-index: 10; background: var(--bg); padding: 10px 12px 8px; border-bottom: 1px solid var(--line); }
+  .row1 { display: flex; gap: 8px; align-items: center; }
+  .search { flex: 1; min-width: 0; height: 40px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); }
+  .fbtn { height: 40px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); white-space: nowrap; cursor: pointer; }
+  .fbtn.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .seg { display: flex; gap: 6px; margin-top: 8px; }
+  .seg button { flex: 1; height: 34px; border-radius: 9px; border: 1px solid var(--line); background: var(--card); cursor: pointer; font-size: 14px; }
+  .seg button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; margin-top: 6px; }
+
+  .panel { display: none; padding: 12px; border-bottom: 1px solid var(--line); background: var(--card); }
+  .panel.open { display: block; }
+  .panel h4 { margin: 12px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .panel h4:first-child { margin-top: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; font-size: 14px; }
+  .chip.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .panel select { width: 100%; height: 40px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); }
+  .w { display: grid; grid-template-columns: 1fr 44px; align-items: center; font-size: 14px; margin: 4px 0; }
+  .w input { grid-column: 1 / -1; width: 100%; height: 28px; accent-color: var(--accent); }
   .w span:last-child { text-align: right; color: var(--muted); }
-  button.link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; font: inherit; font-size: 13px; }
-  .count { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
-  .top { display: flex; gap: 14px; align-items: flex-start; }
-  .score { min-width: 52px; text-align: center; font-weight: 700; font-size: 20px; border-radius: 8px; padding: 6px 0; color: #fff; }
-  .score small { display: block; font-size: 10px; font-weight: 500; opacity: .85; }
-  .main { flex: 1; min-width: 0; }
-  .name { font-weight: 650; font-size: 16px; }
-  .name a { color: inherit; text-decoration: none; }
-  .name a:hover { text-decoration: underline; }
-  .summary { margin: 2px 0 6px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted); }
-  .tag { border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; }
-  .star { background: none; border: 0; font-size: 20px; cursor: pointer; color: var(--muted); line-height: 1; }
+  .link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; font-size: 13px; text-transform: none; letter-spacing: 0; }
+  .done { width: 100%; height: 42px; margin-top: 12px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-weight: 600; cursor: pointer; }
+
+  main { padding: 10px 12px 40px; max-width: 760px; margin: 0 auto; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; overflow: hidden; }
+  .head { display: flex; gap: 12px; padding: 12px; cursor: pointer; align-items: flex-start; }
+  .score { flex: none; width: 46px; height: 46px; border-radius: 10px; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; line-height: 1; }
+  .score small { font-size: 9px; font-weight: 500; opacity: .85; margin-top: 2px; }
+  .body { flex: 1; min-width: 0; }
+  .name { font-weight: 650; font-size: 16px; line-height: 1.25; }
+  .sum { margin: 3px 0 6px; color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px 6px; font-size: 12px; color: var(--muted); }
+  .tag { border: 1px solid var(--line); border-radius: 99px; padding: 0 8px; }
+  .star { flex: none; width: 40px; height: 40px; margin: -6px -6px 0 0; border: 0; background: none; font-size: 22px; color: var(--muted); cursor: pointer; }
   .star.on { color: #e0a800; }
-  details { margin-top: 8px; }
-  summary { cursor: pointer; color: var(--accent); font-size: 13px; }
-  .local { margin: 8px 0; padding: 8px 10px; background: var(--bg); border-radius: 7px; }
-  .bars { display: grid; grid-template-columns: 110px 1fr 34px; gap: 4px 10px; align-items: center; font-size: 13px; margin-top: 8px; }
-  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
-  .bar i { display: block; height: 100%; background: var(--accent); }
-  .reason { grid-column: 2 / -1; color: var(--muted); font-size: 12px; margin: -2px 0 4px; }
-  .meta { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .more { display: none; padding: 0 12px 12px; border-top: 1px solid var(--line); }
+  .card.open .more { display: block; }
+  .local { margin: 10px 0; padding: 10px; background: var(--bg); border-radius: 9px; }
+  .kv { font-size: 14px; color: var(--muted); margin: 4px 0; }
+  .kv b { color: var(--ink); font-weight: 600; }
+  .bars { margin-top: 10px; }
+  .b { display: grid; grid-template-columns: 1fr 36px; gap: 2px 10px; font-size: 13px; margin-bottom: 8px; }
+  .bar2 { grid-column: 1 / -1; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar2 i { display: block; height: 100%; background: var(--accent); }
+  .b .r { grid-column: 1 / -1; color: var(--muted); font-size: 12px; }
+  .b span:nth-child(2) { text-align: right; color: var(--muted); }
+  .open-btn { display: block; width: 100%; height: 42px; margin-top: 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); cursor: pointer; font-weight: 600; }
   .empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+  .moreload { display: block; width: 100%; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); cursor: pointer; }
+
+  @media (min-width: 900px) {
+    .wrap { display: grid; grid-template-columns: 280px 1fr; max-width: 1200px; margin: 0 auto; gap: 16px; padding: 0 16px; }
+    .panel { display: block; border: 1px solid var(--line); border-radius: 12px; margin-top: 12px; align-self: start; position: sticky; top: 110px; }
+    .fbtn, .done { display: none; }
+    main { padding-top: 12px; max-width: none; margin: 0; }
+    .bar-inner { max-width: 1200px; margin: 0 auto; }
+  }
 </style>
 </head>
 <body>
-<header>
-  <h1>Startup Radar</h1>
-  <div class="sub" id="updated">Loading...</div>
-</header>
-<div class="layout">
-  <aside>
-    <h3>Search</h3>
-    <input type="search" id="q" placeholder="Name, category, idea...">
-    <h3>Filters</h3>
-    <select id="source"><option value="">All sources</option></select>
-    <div style="height:8px"></div>
+<div class="bar">
+  <div class="bar-inner">
+    <div class="row1">
+      <input class="search" id="q" type="search" placeholder="Search ideas..." autocomplete="off">
+      <button class="fbtn" id="fbtn">Filters</button>
+    </div>
+    <div class="seg" id="period">
+      <button data-d="7">7 days</button>
+      <button data-d="30" class="on">30 days</button>
+      <button data-d="90">3 months</button>
+      <button data-d="99999">All</button>
+    </div>
+    <div class="meta"><span id="count"></span><span id="updated"></span></div>
+  </div>
+</div>
+<div class="wrap">
+  <div class="panel" id="panel">
+    <h4>Source</h4>
+    <div class="chips" id="sources"></div>
+    <h4>Category</h4>
     <select id="category"><option value="">All categories</option></select>
-    <div style="height:8px"></div>
-    <select id="period">
-      <option value="7">Last 7 days</option>
-      <option value="30" selected>Last 30 days</option>
-      <option value="90">Last 3 months</option>
-      <option value="9999">All time</option>
-    </select>
-    <label class="row"><input type="checkbox" id="starred"> Saved ideas only</label>
-    <label class="row"><input type="checkbox" id="pain"> Include Reddit problems</label>
-    <h3>Weights <button class="link" id="reset">reset</button></h3>
+    <h4>Show</h4>
+    <div class="chips">
+      <button class="chip" id="starred">★ Saved only</button>
+      <button class="chip" id="pain">Reddit problems</button>
+    </div>
+    <h4>Weights <button class="link" id="reset">reset</button></h4>
     <div id="weights"></div>
-  </aside>
-  <main>
-    <div class="count" id="count"></div>
-    <div id="list"></div>
-  </main>
+    <button class="done" id="done">Show ideas</button>
+  </div>
+  <main><div id="list"></div></main>
 </div>
 <script>
 const LABELS = { momentum: "Momentum", market: "Market size", competition: "Low competition", buildability: "Easy to build", local: "Fits Uzbekistan", monetization: "Clear money" };
 const SOURCES = { hackernews: "Hacker News", ycombinator: "Y Combinator", techcrunch: "TechCrunch", appstore: "App Store", producthunt: "Product Hunt", reddit: "Reddit" };
+const PAGE = 40;
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-// Small saved settings in this browser only (weights + saved ideas). Safe if storage is blocked.
+// Telegram Mini App: full height, no swipe-to-close while scrolling, Telegram colors.
+const tg = window.Telegram && window.Telegram.WebApp;
+if (tg && tg.initData !== undefined) {
+  try {
+    tg.ready();
+    tg.expand();
+    if (tg.disableVerticalSwipes) tg.disableVerticalSwipes();
+    const t = tg.themeParams || {};
+    const set = (k, v) => v && document.documentElement.style.setProperty(k, v);
+    set("--bg", t.secondary_bg_color || t.bg_color);
+    set("--card", t.bg_color);
+    set("--ink", t.text_color);
+    set("--muted", t.hint_color);
+    set("--accent", t.button_color);
+    set("--accent-ink", t.button_text_color);
+    if (t.hint_color) set("--line", t.hint_color + "33");
+  } catch {}
+}
+function openLink(url) {
+  if (tg && tg.openLink && tg.initData) tg.openLink(url);
+  else window.open(url, "_blank", "noopener");
+}
+
+// Saved in this phone/browser only.
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
@@ -98,13 +150,77 @@ const store = {
 let DATA = { items: [], weights: {} };
 let weights = {};
 let stars = new Set(store.get("sr-stars", []));
+const state = { days: 30, src: "", cat: "", starred: false, pain: false, q: "", shown: PAGE, open: null };
 
-function color(t) { return t >= 7 ? "var(--good)" : t >= 5.5 ? "var(--mid)" : "var(--low)"; }
-
+const color = (t) => (t >= 7 ? "var(--good)" : t >= 5.5 ? "var(--mid)" : "var(--low)");
 function total(it) {
   let s = 0, w = 0;
-  for (const [k, v] of Object.entries(weights)) { if (it.parts[k] != null) { s += it.parts[k] * v; w += v; } }
+  for (const [k, v] of Object.entries(weights)) if (it.parts[k] != null) { s += it.parts[k] * v; w += v; }
   return w ? Math.round((s / w) * 10) / 10 : 0;
+}
+
+function filtered() {
+  const since = Date.now() - state.days * 86400000;
+  const q = state.q.trim().toLowerCase();
+  return DATA.items
+    .filter((it) => state.pain || it.kind !== "pain_point")
+    .filter((it) => !state.src || (it.seenIn || [it.source]).includes(state.src))
+    .filter((it) => !state.cat || it.category === state.cat)
+    .filter((it) => new Date(it.published).getTime() >= since)
+    .filter((it) => !state.starred || stars.has(it.id))
+    .filter((it) => !q || [it.name, it.title, it.summary, it.category, it.localIdea, it.customer].join(" ").toLowerCase().includes(q))
+    .map((it) => ({ ...it, t: total(it) }))
+    .sort((a, b) => b.t - a.t);
+}
+
+function card(it) {
+  const src = (it.seenIn || [it.source]).map((s) => `<span class="tag">${esc(SOURCES[s] || s)}</span>`).join("");
+  const bars = Object.keys(DATA.weights).map((k) => `
+    <div class="b"><span>${LABELS[k] || k}</span><span>${it.parts[k] ?? "-"}</span>
+      <div class="bar2"><i style="width:${(it.parts[k] || 0) * 10}%"></i></div>
+      ${it.reasons?.[k] ? `<span class="r">${esc(it.reasons[k])}</span>` : ""}</div>`).join("");
+  return `
+  <div class="card ${state.open === it.id ? "open" : ""}" data-id="${esc(it.id)}">
+    <div class="head">
+      <div class="score" style="background:${color(it.t)}">${it.t.toFixed(1)}<small>/10</small></div>
+      <div class="body">
+        <div class="name">${esc(it.name || it.title)}</div>
+        <div class="sum">${esc(it.summary)}</div>
+        <div class="tags"><span class="tag">${esc(it.category)}</span>${src}<span>${new Date(it.published).toLocaleDateString()}</span></div>
+      </div>
+      <button class="star ${stars.has(it.id) ? "on" : ""}" data-star="${esc(it.id)}" aria-label="Save">${stars.has(it.id) ? "★" : "☆"}</button>
+    </div>
+    <div class="more">
+      <div class="local"><b>For Uzbekistan:</b> ${esc(it.localIdea)}</div>
+      <div class="kv"><b>Customer:</b> ${esc(it.customer)}</div>
+      <div class="kv"><b>Money:</b> ${esc(it.businessModel)}</div>
+      <div class="kv"><b>Where:</b> ${esc(it.geography)}</div>
+      ${it.title && it.title !== it.name ? `<div class="kv"><b>Source:</b> ${esc(it.title)}</div>` : ""}
+      <div class="bars">${bars}</div>
+      <button class="open-btn" data-url="${esc(it.url)}">Open source ↗</button>
+    </div>
+  </div>`;
+}
+
+function render() {
+  const items = filtered();
+  $("count").textContent = `${items.length} ideas`;
+  const active = (state.src ? 1 : 0) + (state.cat ? 1 : 0) + (state.starred ? 1 : 0) + (state.pain ? 1 : 0);
+  $("fbtn").textContent = active ? `Filters (${active})` : "Filters";
+  if (!items.length) {
+    $("list").innerHTML = `<div class="empty">No ideas match.<br>${DATA.items.length ? "Try a longer period or fewer filters." : "The first daily run has not finished yet."}</div>`;
+    return;
+  }
+  $("list").innerHTML = items.slice(0, state.shown).map(card).join("") +
+    (items.length > state.shown ? `<button class="moreload" id="loadmore">Show more (${items.length - state.shown} left)</button>` : "");
+}
+
+function renderFilters() {
+  const srcs = [...new Set(DATA.items.flatMap((i) => i.seenIn || [i.source]))];
+  $("sources").innerHTML = [`<button class="chip ${!state.src ? "on" : ""}" data-src="">All</button>`]
+    .concat(srcs.map((s) => `<button class="chip ${state.src === s ? "on" : ""}" data-src="${s}">${SOURCES[s] || s}</button>`)).join("");
+  $("starred").classList.toggle("on", state.starred);
+  $("pain").classList.toggle("on", state.pain);
 }
 
 function renderWeights() {
@@ -119,74 +235,57 @@ function renderWeights() {
   }));
 }
 
-function render() {
-  const q = $("q").value.trim().toLowerCase();
-  const src = $("source").value, cat = $("category").value;
-  const since = Date.now() - +$("period").value * 86400000;
-  const items = DATA.items
-    .filter((it) => $("pain").checked || it.kind !== "pain_point")
-    .filter((it) => !src || (it.seenIn || [it.source]).includes(src))
-    .filter((it) => !cat || it.category === cat)
-    .filter((it) => new Date(it.published).getTime() >= since)
-    .filter((it) => !$("starred").checked || stars.has(it.id))
-    .filter((it) => !q || [it.name, it.title, it.summary, it.category, it.localIdea, it.customer].join(" ").toLowerCase().includes(q))
-    .map((it) => ({ ...it, t: total(it) }))
-    .sort((a, b) => b.t - a.t);
-
-  $("count").textContent = `${items.length} ideas`;
-  if (!items.length) { $("list").innerHTML = `<div class="empty">No ideas match. ${DATA.items.length ? "Try other filters." : "The first daily run has not finished yet."}</div>`; return; }
-
-  $("list").innerHTML = items.slice(0, 300).map((it) => `
-    <div class="card">
-      <div class="top">
-        <div class="score" style="background:${color(it.t)}">${it.t.toFixed(1)}<small>/10</small></div>
-        <div class="main">
-          <div class="name"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name || it.title)}</a></div>
-          <div class="summary">${esc(it.summary)}</div>
-          <div class="tags">
-            <span class="tag">${esc(it.category)}</span>
-            ${(it.seenIn || [it.source]).map((s) => `<span class="tag">${esc(SOURCES[s] || s)}</span>`).join("")}
-            ${it.kind === "pain_point" ? '<span class="tag">Problem people have</span>' : ""}
-            <span>${new Date(it.published).toLocaleDateString()}</span>
-          </div>
-          <details>
-            <summary>Details and reasons</summary>
-            <div class="local"><b>For Uzbekistan:</b> ${esc(it.localIdea)}</div>
-            <div class="meta"><b>Customer:</b> ${esc(it.customer)} · <b>Money:</b> ${esc(it.businessModel)} · <b>Where:</b> ${esc(it.geography)}</div>
-            ${it.kind !== "pain_point" && it.title !== it.name ? `<div class="meta"><b>Source title:</b> ${esc(it.title)}</div>` : ""}
-            <div class="bars">
-              ${Object.keys(DATA.weights).map((k) => `
-                <span>${LABELS[k] || k}</span><div class="bar"><i style="width:${(it.parts[k] || 0) * 10}%"></i></div><span>${it.parts[k] ?? "-"}</span>
-                ${it.reasons?.[k] ? `<div class="reason">${esc(it.reasons[k])}</div>` : ""}`).join("")}
-            </div>
-          </details>
-        </div>
-        <button class="star ${stars.has(it.id) ? "on" : ""}" data-id="${esc(it.id)}" title="Save idea">${stars.has(it.id) ? "★" : "☆"}</button>
-      </div>
-    </div>`).join("");
-
-  $("list").querySelectorAll(".star").forEach((b) => b.addEventListener("click", () => {
-    stars.has(b.dataset.id) ? stars.delete(b.dataset.id) : stars.add(b.dataset.id);
-    store.set("sr-stars", [...stars]);
-    render();
-  }));
+function bind() {
+  $("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+  $("period").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    state.days = +b.dataset.d; state.shown = PAGE;
+    $("period").querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+    render(); window.scrollTo(0, 0);
+  });
+  $("fbtn").addEventListener("click", () => { $("panel").classList.toggle("open"); $("fbtn").classList.toggle("on"); });
+  $("done").addEventListener("click", () => { $("panel").classList.remove("open"); $("fbtn").classList.remove("on"); window.scrollTo(0, 0); });
+  $("sources").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-src]"); if (!b) return;
+    state.src = b.dataset.src; state.shown = PAGE; renderFilters(); render();
+  });
+  $("category").addEventListener("change", (e) => { state.cat = e.target.value; state.shown = PAGE; render(); });
+  $("starred").addEventListener("click", () => { state.starred = !state.starred; renderFilters(); render(); });
+  $("pain").addEventListener("click", () => { state.pain = !state.pain; renderFilters(); render(); });
+  $("reset").addEventListener("click", () => { weights = { ...DATA.weights }; store.set("sr-weights", weights); renderWeights(); render(); });
+  $("list").addEventListener("click", (e) => {
+    const star = e.target.closest("[data-star]");
+    if (star) {
+      const id = star.dataset.star;
+      stars.has(id) ? stars.delete(id) : stars.add(id);
+      store.set("sr-stars", [...stars]);
+      render(); return;
+    }
+    const link = e.target.closest("[data-url]");
+    if (link) { openLink(link.dataset.url); return; }
+    if (e.target.id === "loadmore") { state.shown += PAGE; render(); return; }
+    const head = e.target.closest(".head");
+    if (head) {
+      const id = head.parentElement.dataset.id;
+      state.open = state.open === id ? null : id;
+      render();
+    }
+  });
 }
 
 async function init() {
+  bind();
   try {
     DATA = await (await fetch("data.json", { cache: "no-store" })).json();
   } catch {
-    $("updated").textContent = "Could not load data.json";
+    $("list").innerHTML = '<div class="empty">Could not load the ideas. Pull down to refresh.</div>';
     return;
   }
   weights = { ...DATA.weights, ...store.get("sr-weights", {}) };
-  $("updated").textContent = DATA.updated ? `Updated ${new Date(DATA.updated).toLocaleString()} · ${DATA.items.length} ideas` : "No data yet";
-  const srcs = [...new Set(DATA.items.flatMap((i) => i.seenIn || [i.source]))];
-  $("source").innerHTML += srcs.map((s) => `<option value="${s}">${SOURCES[s] || s}</option>`).join("");
+  $("updated").textContent = DATA.updated ? "Updated " + new Date(DATA.updated).toLocaleDateString() : "";
   const cats = [...new Set(DATA.items.map((i) => i.category))].sort();
   $("category").innerHTML += cats.map((c) => `<option>${esc(c)}</option>`).join("");
-  ["q", "source", "category", "period", "starred", "pain"].forEach((id) => $(id).addEventListener("input", render));
-  $("reset").addEventListener("click", () => { weights = { ...DATA.weights }; store.set("sr-weights", weights); renderWeights(); render(); });
+  renderFilters();
   renderWeights();
   render();
 }
