@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup Radar</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #fff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e5e4df;
+    --accent: #2f6fde; --good: #1f8a4c; --mid: #b7791f; --low: #b33a3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --card: #1f1f1d; --ink: #ececea; --muted: #9a9a94; --line: #33332f; --accent: #6e9cf0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+  header { padding: 20px 24px 8px; max-width: 1200px; margin: 0 auto; }
+  h1 { margin: 0; font-size: 22px; }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .layout { display: grid; grid-template-columns: 260px 1fr; gap: 20px; max-width: 1200px; margin: 0 auto; padding: 12px 24px 40px; }
+  @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } }
+  aside { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; align-self: start; position: sticky; top: 12px; }
+  aside h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 16px 0 8px; }
+  aside h3:first-child { margin-top: 0; }
+  input[type=search], select { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); font: inherit; }
+  label.row { display: flex; align-items: center; gap: 8px; font-size: 14px; margin: 6px 0; cursor: pointer; }
+  .w { display: grid; grid-template-columns: 1fr 40px; align-items: center; font-size: 13px; gap: 2px 8px; margin-bottom: 6px; }
+  .w input { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+  .w span:last-child { text-align: right; color: var(--muted); }
+  button.link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; font: inherit; font-size: 13px; }
+  .count { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+  .top { display: flex; gap: 14px; align-items: flex-start; }
+  .score { min-width: 52px; text-align: center; font-weight: 700; font-size: 20px; border-radius: 8px; padding: 6px 0; color: #fff; }
+  .score small { display: block; font-size: 10px; font-weight: 500; opacity: .85; }
+  .main { flex: 1; min-width: 0; }
+  .name { font-weight: 650; font-size: 16px; }
+  .name a { color: inherit; text-decoration: none; }
+  .name a:hover { text-decoration: underline; }
+  .summary { margin: 2px 0 6px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted); }
+  .tag { border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; }
+  .star { background: none; border: 0; font-size: 20px; cursor: pointer; color: var(--muted); line-height: 1; }
+  .star.on { color: #e0a800; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+  .local { margin: 8px 0; padding: 8px 10px; background: var(--bg); border-radius: 7px; }
+  .bars { display: grid; grid-template-columns: 110px 1fr 34px; gap: 4px 10px; align-items: center; font-size: 13px; margin-top: 8px; }
+  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .reason { grid-column: 2 / -1; color: var(--muted); font-size: 12px; margin: -2px 0 4px; }
+  .meta { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Startup Radar</h1>
+  <div class="sub" id="updated">Loading...</div>
+</header>
+<div class="layout">
+  <aside>
+    <h3>Search</h3>
+    <input type="search" id="q" placeholder="Name, category, idea...">
+    <h3>Filters</h3>
+    <select id="source"><option value="">All sources</option></select>
+    <div style="height:8px"></div>
+    <select id="category"><option value="">All categories</option></select>
+    <div style="height:8px"></div>
+    <select id="period">
+      <option value="7">Last 7 days</option>
+      <option value="30" selected>Last 30 days</option>
+      <option value="9999">All time</option>
+    </select>
+    <label class="row"><input type="checkbox" id="starred"> Saved ideas only</label>
+    <label class="row"><input type="checkbox" id="pain"> Include Reddit problems</label>
+    <h3>Weights <button class="link" id="reset">reset</button></h3>
+    <div id="weights"></div>
+  </aside>
+  <main>
+    <div class="count" id="count"></div>
+    <div id="list"></div>
+  </main>
+</div>
+<script>
+const LABELS = { momentum: "Momentum", market: "Market size", competition: "Low competition", buildability: "Easy to build", local: "Fits Uzbekistan", monetization: "Clear money" };
+const SOURCES = { hackernews: "Hacker News", ycombinator: "Y Combinator", techcrunch: "TechCrunch", appstore: "App Store", producthunt: "Product Hunt", reddit: "Reddit" };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// Small saved settings in this browser only (weights + saved ideas). Safe if storage is blocked.
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+let DATA = { items: [], weights: {} };
+let weights = {};
+let stars = new Set(store.get("sr-stars", []));
+
+function color(t) { return t >= 7 ? "var(--good)" : t >= 5.5 ? "var(--mid)" : "var(--low)"; }
+
+function total(it) {
+  let s = 0, w = 0;
+  for (const [k, v] of Object.entries(weights)) { if (it.parts[k] != null) { s += it.parts[k] * v; w += v; } }
+  return w ? Math.round((s / w) * 10) / 10 : 0;
+}
+
+function renderWeights() {
+  $("weights").innerHTML = Object.keys(DATA.weights).map((k) => `
+    <div class="w"><span>${LABELS[k] || k}</span><span id="wv-${k}">${weights[k]}%</span>
+    <input type="range" min="0" max="50" step="5" value="${weights[k]}" data-k="${k}"></div>`).join("");
+  $("weights").querySelectorAll("input").forEach((el) => el.addEventListener("input", () => {
+    weights[el.dataset.k] = +el.value;
+    $("wv-" + el.dataset.k).textContent = el.value + "%";
+    store.set("sr-weights", weights);
+    render();
+  }));
+}
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  const src = $("source").value, cat = $("category").value;
+  const since = Date.now() - +$("period").value * 86400000;
+  const items = DATA.items
+    .filter((it) => $("pain").checked || it.kind !== "pain_point")
+    .filter((it) => !src || (it.seenIn || [it.source]).includes(src))
+    .filter((it) => !cat || it.category === cat)
+    .filter((it) => new Date(it.published).getTime() >= since)
+    .filter((it) => !$("starred").checked || stars.has(it.id))
+    .filter((it) => !q || [it.name, it.title, it.summary, it.category, it.localIdea, it.customer].join(" ").toLowerCase().includes(q))
+    .map((it) => ({ ...it, t: total(it) }))
+    .sort((a, b) => b.t - a.t);
+
+  $("count").textContent = `${items.length} ideas`;
+  if (!items.length) { $("list").innerHTML = `<div class="empty">No ideas match. ${DATA.items.length ? "Try other filters." : "The first daily run has not finished yet."}</div>`; return; }
+
+  $("list").innerHTML = items.slice(0, 300).map((it) => `
+    <div class="card">
+      <div class="top">
+        <div class="score" style="background:${color(it.t)}">${it.t.toFixed(1)}<small>/10</small></div>
+        <div class="main">
+          <div class="name"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name || it.title)}</a></div>
+          <div class="summary">${esc(it.summary)}</div>
+          <div class="tags">
+            <span class="tag">${esc(it.category)}</span>
+            ${(it.seenIn || [it.source]).map((s) => `<span class="tag">${esc(SOURCES[s] || s)}</span>`).join("")}
+            ${it.kind === "pain_point" ? '<span class="tag">Problem people have</span>' : ""}
+            <span>${new Date(it.published).toLocaleDateString()}</span>
+          </div>
+          <details>
+            <summary>Details and reasons</summary>
+            <div class="local"><b>For Uzbekistan:</b> ${esc(it.localIdea)}</div>
+            <div class="meta"><b>Customer:</b> ${esc(it.customer)} · <b>Money:</b> ${esc(it.businessModel)} · <b>Where:</b> ${esc(it.geography)}</div>
+            ${it.kind !== "pain_point" && it.title !== it.name ? `<div class="meta"><b>Source title:</b> ${esc(it.title)}</div>` : ""}
+            <div class="bars">
+              ${Object.keys(DATA.weights).map((k) => `
+                <span>${LABELS[k] || k}</span><div class="bar"><i style="width:${(it.parts[k] || 0) * 10}%"></i></div><span>${it.parts[k] ?? "-"}</span>
+                ${it.reasons?.[k] ? `<div class="reason">${esc(it.reasons[k])}</div>` : ""}`).join("")}
+            </div>
+          </details>
+        </div>
+        <button class="star ${stars.has(it.id) ? "on" : ""}" data-id="${esc(it.id)}" title="Save idea">${stars.has(it.id) ? "★" : "☆"}</button>
+      </div>
+    </div>`).join("");
+
+  $("list").querySelectorAll(".star").forEach((b) => b.addEventListener("click", () => {
+    stars.has(b.dataset.id) ? stars.delete(b.dataset.id) : stars.add(b.dataset.id);
+    store.set("sr-stars", [...stars]);
+    render();
+  }));
+}
+
+async function init() {
+  try {
+    DATA = await (await fetch("data.json", { cache: "no-store" })).json();
+  } catch {
+    $("updated").textContent = "Could not load data.json";
+    return;
+  }
+  weights = { ...DATA.weights, ...store.get("sr-weights", {}) };
+  $("updated").textContent = DATA.updated ? `Updated ${new Date(DATA.updated).toLocaleString()} · ${DATA.items.length} ideas` : "No data yet";
+  const srcs = [...new Set(DATA.items.flatMap((i) => i.seenIn || [i.source]))];
+  $("source").innerHTML += srcs.map((s) => `<option value="${s}">${SOURCES[s] || s}</option>`).join("");
+  const cats = [...new Set(DATA.items.map((i) => i.category))].sort();
+  $("category").innerHTML += cats.map((c) => `<option>${esc(c)}</option>`).join("");
+  ["q", "source", "category", "period", "starred", "pain"].forEach((id) => $(id).addEventListener("input", render));
+  $("reset").addEventListener("click", () => { weights = { ...DATA.weights }; store.set("sr-weights", weights); renderWeights(); render(); });
+  renderWeights();
+  render();
+}
+init();
+</script>
+</body>
+</html>
