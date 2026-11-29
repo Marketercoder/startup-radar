@@ -1,7 +1,7 @@
 {
   "language": "en",
   "lookbackDays": 7,
-  "keepDays": 60,
+  "keepDays": 120,
   "digestSize": 10,
   "dashboardUrl": "https://marketercoder.github.io/startup-radar/",
 
@@ -12,6 +12,8 @@
     "delayMs": 6000,
     "maxItemsPerRun": 150
   },
+
+  "backfill": { "hnMinPoints": 50, "ycMax": 200, "aiMaxItems": 800 },
 
   "sources": {
     "hackernews": { "enabled": true, "minPoints": 15 },
