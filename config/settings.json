@@ -1,0 +1,33 @@
+{
+  "language": "en",
+  "lookbackDays": 7,
+  "keepDays": 60,
+  "digestSize": 10,
+  "dashboardUrl": "https://marketercoder.github.io/startup-radar/",
+
+  "ai": {
+    "geminiModel": "gemini-3.5-flash-lite",
+    "groqModel": "llama-3.3-70b-versatile",
+    "batchSize": 10,
+    "delayMs": 6000,
+    "maxItemsPerRun": 150
+  },
+
+  "sources": {
+    "hackernews": { "enabled": true, "minPoints": 15 },
+    "ycombinator": { "enabled": true, "maxCompanies": 60 },
+    "techcrunch": { "enabled": true },
+    "appstore": { "enabled": true, "country": "us" },
+    "producthunt": { "enabled": true, "minVotes": 50 },
+    "reddit": { "enabled": true, "subreddits": ["startups", "SaaS", "Entrepreneur"], "minScore": 20 }
+  },
+
+  "weights": {
+    "momentum": 25,
+    "market": 20,
+    "competition": 15,
+    "buildability": 15,
+    "local": 15,
+    "monetization": 10
+  }
+}
