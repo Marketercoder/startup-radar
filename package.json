@@ -1,0 +1,13 @@
+{
+  "name": "startup-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds new startup ideas every day, scores them, and sends a weekly Top 10 to Telegram. Free to run.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "daily": "node src/run.js",
+    "digest": "node src/digest.js",
+    "chat-id": "node src/get-chat-id.js"
+  }
+}
