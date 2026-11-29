@@ -1,1 +1,2613 @@
-{"updated":null,"weights":{},"sources":{},"items":[]}
+{
+ "updated": "2026-11-29T20:24:36.211Z",
+ "weights": {
+  "momentum": 25,
+  "market": 20,
+  "competition": 15,
+  "buildability": 15,
+  "local": 15,
+  "monetization": 10
+ },
+ "sources": {
+  "hackernews": {
+   "ok": true,
+   "count": 45
+  },
+  "ycombinator": {
+   "ok": true,
+   "count": 60
+  },
+  "techcrunch": {
+   "ok": true,
+   "count": 12
+  },
+  "appstore": {
+   "ok": true,
+   "count": 1
+  },
+  "producthunt": {
+   "ok": true,
+   "skipped": "no PRODUCTHUNT_TOKEN secret",
+   "count": 0
+  },
+  "reddit": {
+   "ok": false,
+   "error": "HTTP 403 from www.reddit.com: <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5re"
+  }
+ },
+ "items": [
+  {
+   "id": "hackernews:50669673",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "DragDropMath",
+   "url": "https://dragdropmath.com/",
+   "published": "2026-11-27T17:56:28.000Z",
+   "signals": {
+    "points": 175,
+    "comments": 49
+   },
+   "isOpportunity": true,
+   "name": "DragDropMath",
+   "summary": "Learn math by dragging symbols",
+   "customer": "Students",
+   "businessModel": "Subscription",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large student population in Uzbekistan",
+    "competition": "Few interactive math apps",
+    "buildability": "Easy to build MVP",
+    "local": "Easy to translate into Uzbek",
+    "monetization": "Freemium school model"
+   },
+   "localIdea": "Translate into Uzbek and align with the local school math curriculum for grades 5-11.",
+   "parts": {
+    "momentum": 9.5,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 8
+  },
+  {
+   "id": "hackernews:50611593",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "An agent skill that optimizes code with falsifiable hypotheses",
+   "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+   "published": "2026-11-23T14:02:15.000Z",
+   "signals": {
+    "points": 136,
+    "comments": 15
+   },
+   "isOpportunity": true,
+   "name": "Agentic Code Optimizer",
+   "summary": "AI agent that optimizes code using falsifiable hypothesis testing",
+   "customer": "Software development teams",
+   "businessModel": "SaaS subscription per developer",
+   "category": "Developer Tools / AI",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge global market of software engineers.",
+    "competition": "Few tools automate deep algorithmic optimization this way.",
+    "buildability": "Requires advanced agent orchestration and testing frameworks.",
+    "local": "Growing IT outsourcing sector in Uzbekistan can use this to improve code quality.",
+    "monetization": "Easy to charge monthly SaaS fees to tech companies."
+   },
+   "localIdea": "Sell this tool directly to top IT outsourcing companies in Tashkent to help them deliver cleaner code faster to foreign clients.",
+   "parts": {
+    "momentum": 8.7,
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 7.6
+  },
+  {
+   "id": "hackernews:50688015",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A free online PDF editor that runs in the browser",
+   "url": "https://pdfbop.com/",
+   "published": "2026-11-29T14:06:26.000Z",
+   "signals": {
+    "points": 31,
+    "comments": 25
+   },
+   "isOpportunity": true,
+   "name": "Browser PDF Editor",
+   "summary": "A free online PDF editor that runs entirely in the browser.",
+   "customer": "Students and office workers",
+   "businessModel": "Ad-supported or freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Everyone needs to edit PDFs.",
+    "competition": "Existing tools have heavy paywalls.",
+    "buildability": "Can be built quickly with client-side libraries.",
+    "local": "Extremely useful for local offices and universities in Uzbekistan.",
+    "monetization": "Freemium for advanced features."
+   },
+   "localIdea": "Create a fast PDF editor in Uzbek and Russian with local payment integration for premium tools.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "total": 7.3
+  },
+  {
+   "id": "hackernews:50651099",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Olumino, a Markdown notes and spaced repetition app",
+   "url": "https://olumino.app",
+   "published": "2026-11-26T03:33:06.000Z",
+   "signals": {
+    "points": 126,
+    "comments": 69
+   },
+   "isOpportunity": true,
+   "name": "Olumino",
+   "summary": "A Markdown-based notes and spaced repetition flashcard app.",
+   "customer": "Students and language learners",
+   "businessModel": "Freemium subscription for cloud sync",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Many students learn foreign languages like English and Korean.",
+    "competition": "Anki is old, but popular; room for better UI.",
+    "buildability": "Can be built quickly by a small dev team.",
+    "local": "Great for local students learning English or IT terms.",
+    "monetization": "Monthly subscription via local payment systems."
+   },
+   "localIdea": "Adapt the app for Uzbek students learning English or IT terminology, integrating local payment systems like Click and Payme.",
+   "parts": {
+    "momentum": 9.1,
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 7.3
+  },
+  {
+   "id": "hackernews:50690687",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Flat fee inference limited by speed, not tokens",
+   "url": "https://wideband.dev/app?promo=HACKERNEWS",
+   "published": "2026-11-29T18:35:17.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "Flat-rate AI wrapper",
+   "summary": "Providing AI text generation with flat-fee pricing instead of per-token costs.",
+   "customer": "Writers and students",
+   "businessModel": "Monthly subscription",
+   "category": "AI tools",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large demand for AI writing tools.",
+    "competition": "Many AI wrappers exist, but flat fee is rare.",
+    "buildability": "Easy to build using existing LLM APIs.",
+    "local": "Works well if localized for Uzbek and Russian languages.",
+    "monetization": "Predictable monthly subscription."
+   },
+   "localIdea": "Build an affordable Uzbek-language AI assistant with a flat monthly fee paid via Click or Payme.",
+   "parts": {
+    "momentum": 5,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
+   "id": "hackernews:50667726",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "bouncemarket",
+   "url": "https://bouncemarket.minhanhday.com/",
+   "published": "2026-11-27T15:01:50.000Z",
+   "signals": {
+    "points": 426,
+    "comments": 147
+   },
+   "isOpportunity": true,
+   "name": "Bouncemarket",
+   "summary": "Live prediction game on physics simulations",
+   "customer": "Gamers",
+   "businessModel": "In-app purchases",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche gaming audience",
+    "competition": "Unique game mechanics",
+    "buildability": "Simple physics simulation",
+    "local": "Requires local marketing",
+    "monetization": "In-game currency"
+   },
+   "localIdea": "Add local payment systems like Click and Payme for buying game tokens.",
+   "parts": {
+    "momentum": 10,
+    "market": 5,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 4
+   },
+   "total": 6.9
+  },
+  {
+   "id": "ycombinator:rezora-io",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Rezora IO",
+   "url": "https://rezora.io/",
+   "published": "2026-11-07T00:05:38.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 5
+   },
+   "isOpportunity": true,
+   "name": "Rezora IO",
+   "summary": "AI voice receptionists for home service businesses.",
+   "customer": "HVAC, plumbing, and home repair companies",
+   "businessModel": "Monthly subscription plus call volume fees",
+   "category": "Customer Service",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Many small service businesses exist",
+    "competition": "Almost no AI voice bots locally",
+    "buildability": "Voice AI APIs are easily available",
+    "local": "Requires Uzbek and Russian voice models",
+    "monetization": "SaaS model fits service businesses well"
+   },
+   "localIdea": "Create AI phone receptionists for local delivery, cleaning, and repair services in Uzbek and Russian.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "ycombinator:render",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Render",
+   "url": "https://tryrender.ai/",
+   "published": "2026-11-12T20:55:28.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 3
+   },
+   "isOpportunity": true,
+   "name": "Render",
+   "summary": "AI CMO that puts multi-channel marketing on autopilot",
+   "customer": "Small and medium businesses",
+   "businessModel": "Monthly subscription or percentage of ad spend",
+   "category": "Marketing",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive market of SMBs needing affordable marketing.",
+    "competition": "Many AI marketing tools, but few full-stack CMOs.",
+    "buildability": "Can be built using existing LLM APIs and ad network integrations.",
+    "local": "Highly relevant for growing Uzbek e-commerce and local brands.",
+    "monetization": "Recurring SaaS revenue."
+   },
+   "localIdea": "Build an AI marketing agent tailored for local platforms like Telegram, Instagram, and local payment-integrated ads.",
+   "parts": {
+    "momentum": 6,
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
+   "id": "ycombinator:constor",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Constor",
+   "url": "https://constor.ai",
+   "published": "2026-11-08T01:55:02.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 3
+   },
+   "isOpportunity": true,
+   "name": "Constor",
+   "summary": "AI operating system for the construction industry.",
+   "customer": "Construction companies",
+   "businessModel": "Monthly SaaS fee per project",
+   "category": "Construction",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Booming construction sector in Tashkent",
+    "competition": "Low tech adoption in local construction",
+    "buildability": "Requires computer vision and industry workflows",
+    "local": "Construction is a massive growing local market",
+    "monetization": "B2B software budgets are increasing"
+   },
+   "localIdea": "Build a project management app for Uzbek construction firms to track materials and workers using mobile photos.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
+   "id": "ycombinator:taanai",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Taan.ai",
+   "url": "https://taan.ai/",
+   "published": "2026-10-31T06:15:52.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 0
+   },
+   "isOpportunity": true,
+   "name": "Taan.ai",
+   "summary": "AI-powered music composition synced to video content.",
+   "customer": "Video editors and marketing agencies",
+   "businessModel": "API calls and subscription",
+   "category": "Generative AI",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge global creator economy.",
+    "competition": "AI music generation is growing fast.",
+    "buildability": "Complex audio machine learning models.",
+    "local": "High demand among local content creators and ad agencies.",
+    "monetization": "Easy credit-based or monthly subscription."
+   },
+   "localIdea": "Market to Uzbek social media influencers and advertising agencies needing quick, copyright-free background music for video ads.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
+   "id": "hackernews:50682432",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Venndetta, daily Venn diagram puzzles about real-world data",
+   "url": "https://trost.co/venndetta/",
+   "published": "2026-11-28T21:47:13.000Z",
+   "signals": {
+    "points": 59,
+    "comments": 23
+   },
+   "isOpportunity": true,
+   "name": "Venndetta data puzzles",
+   "summary": "Daily Venn diagram puzzles based on real-world data.",
+   "customer": "Puzzle enthusiasts",
+   "businessModel": "Ads or premium levels",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 9,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche puzzle game market.",
+    "competition": "Few direct Venn diagram data games.",
+    "buildability": "Can be built in a few weeks.",
+    "local": "Needs complete localization of data into Uzbek.",
+    "monetization": "Hard to monetize games directly in Uzbekistan."
+   },
+   "localIdea": "Create an educational trivia and puzzle game about Uzbekistan history and geography.",
+   "parts": {
+    "momentum": 7.3,
+    "market": 6,
+    "competition": 8,
+    "buildability": 9,
+    "local": 5,
+    "monetization": 4
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50680411",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Pippin",
+   "url": "https://pippin.chat",
+   "published": "2026-11-28T18:17:58.000Z",
+   "signals": {
+    "points": 47,
+    "comments": 32
+   },
+   "isOpportunity": true,
+   "name": "Pippin Agent Messenger",
+   "summary": "End-to-end encrypted messaging tool to communicate with AI agents from mobile devices.",
+   "customer": "Developers and AI users",
+   "businessModel": "Freemium with paid enterprise features",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing market of AI developers.",
+    "competition": "Few dedicated mobile-to-agent chat tools.",
+    "buildability": "Simple MVP can be built in weeks.",
+    "local": "Useful for local tech hubs in Tashkent.",
+    "monetization": "Subscription for advanced routing and history."
+   },
+   "localIdea": "Create a Telegram bot interface to monitor and prompt local AI automation agents instead of a separate web app.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:50609708",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Hermit CRM",
+   "url": "https://hermitcrm.io/",
+   "published": "2026-11-23T10:09:02.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 16
+   },
+   "isOpportunity": true,
+   "name": "Hermit CRM",
+   "summary": "Open-source minimalist CRM stored in local Markdown files for solopreneurs",
+   "customer": "Freelancers and solopreneurs",
+   "businessModel": "Open-source with paid cloud sync or consulting",
+   "category": "Productivity / CRM",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Large and growing global freelance economy.",
+    "competition": "Competes with Notion templates and lightweight CRMs.",
+    "buildability": "Simple architecture using local files and web UI.",
+    "local": "Great for local freelancers who manage clients via Telegram instead of complex CRMs.",
+    "monetization": "Open-source makes direct software monetization harder."
+   },
+   "localIdea": "Build a simple CRM tailored for Uzbek freelancers that automatically syncs and logs customer chats directly from Telegram.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 6.6
+  },
+  {
+   "id": "ycombinator:luminary",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Luminary",
+   "url": "https://meetluminary.ai/",
+   "published": "2026-11-18T16:08:19.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Luminary",
+   "summary": "AI CEO agent that leads company missions and teams.",
+   "customer": "SMBs and startups",
+   "businessModel": "Monthly SaaS subscription",
+   "category": "AI Assistant",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive potential market of companies wanting automation.",
+    "competition": "Many general AI agents, few autonomous managers.",
+    "buildability": "Requires complex agentic workflows and multi-step reasoning.",
+    "local": "Easily usable by Uzbek tech companies via web apps.",
+    "monetization": "Tiered SaaS pricing per company size."
+   },
+   "localIdea": "Launch an AI operations manager in Russian and Uzbek to help local trading companies automate task tracking.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.6
+  },
+  {
+   "id": "ycombinator:championeffect-inc",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "ChampionEffect Inc.",
+   "url": "https://championeffect.com",
+   "published": "2026-11-05T23:12:46.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "ChampionEffect Inc.",
+   "summary": "AI coach integrated into Slack and Teams for employee training.",
+   "customer": "Corporate enterprises",
+   "businessModel": "Per-user monthly SaaS subscription",
+   "category": "eLearning",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every company wants to adopt AI",
+    "competition": "Global tools lack local language support",
+    "buildability": "Requires LLM integration and chat bots",
+    "local": "Growing IT sector uses corporate chat tools",
+    "monetization": "Standard B2B per-seat pricing"
+   },
+   "localIdea": "Launch an AI training bot in Telegram for local corporate employees to learn business tools.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:50681616",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "published": "2026-11-28T20:19:37.000Z",
+   "signals": {
+    "points": 566,
+    "comments": 173
+   },
+   "isOpportunity": true,
+   "name": "SFO Browser Replica",
+   "summary": "A tiny live browser replica of San Francisco Airport with real ATC and planes.",
+   "customer": "Aviation fans and gamers",
+   "businessModel": "Ad-supported or donations",
+   "category": "Simulation Game",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Niche audience of aviation enthusiasts.",
+    "competition": "Very few direct similar web toys.",
+    "buildability": "Can be built quickly with web tech.",
+    "local": "Can be localized to Tashkent airport.",
+    "monetization": "Hard to monetize a simple simulation toy."
+   },
+   "localIdea": "Build a live 2D/3D browser simulation of Tashkent International Airport with real flight schedules to attract local aviation fans.",
+   "parts": {
+    "momentum": 10,
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 3
+   },
+   "total": 6.5
+  },
+  {
+   "id": "hackernews:50675831",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Fleetlayer",
+   "url": "https://fleetlayer.ai/",
+   "published": "2026-11-28T08:37:09.000Z",
+   "signals": {
+    "points": 34,
+    "comments": 21
+   },
+   "isOpportunity": true,
+   "name": "Fleetlayer AI Manager",
+   "summary": "Framework for running and orchestrating multiple AI agent sessions across machines.",
+   "customer": "AI engineers and power users",
+   "businessModel": "SaaS subscription per seat",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand among heavy AI developers.",
+    "competition": "Early stage space with few established leaders.",
+    "buildability": "Requires deep systems engineering knowledge.",
+    "local": "Can target outsourcing software developers in Central Asia.",
+    "monetization": "Monthly SaaS subscription for teams."
+   },
+   "localIdea": "Build a localized management panel for IT outsourcing agencies in Uzbekistan to coordinate multiple AI coding assistants.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 8
+   },
+   "total": 6.5
+  },
+  {
+   "id": "hackernews:50630294",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Mason",
+   "url": "https://masondata.ai/",
+   "published": "2026-11-24T16:11:52.000Z",
+   "signals": {
+    "points": 111,
+    "comments": 22
+   },
+   "isOpportunity": true,
+   "name": "Mason Postgres Replica",
+   "summary": "Open-source lightweight Postgres read-replica powered by columnar storage.",
+   "customer": "Database administrators and backend devs",
+   "businessModel": "Open-source with enterprise support",
+   "category": "Database Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Massive developer database market.",
+    "competition": "Competing with Clickhouse and cloud replicas.",
+    "buildability": "Requires deep database engineering.",
+    "local": "Used by local tech companies scaling up.",
+    "monetization": "Enterprise support and managed hosting."
+   },
+   "localIdea": "Offer local managed database support for fast-growing Uzbek e-commerce apps.",
+   "parts": {
+    "momentum": 8.4,
+    "market": 7,
+    "competition": 6,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
+   "id": "hackernews:50624684",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Rchive",
+   "url": "https://www.rchive.computer/",
+   "published": "2026-11-24T07:03:33.000Z",
+   "signals": {
+    "points": 57,
+    "comments": 27
+   },
+   "isOpportunity": true,
+   "name": "Rchive Desktop",
+   "summary": "Cross-platform desktop app for searching across all historical drives and backups.",
+   "customer": "Power users and archivists",
+   "businessModel": "One-time software purchase",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Useful for anyone with old storage drives.",
+    "competition": "Competing with OS default search tools.",
+    "buildability": "Standard desktop file system app.",
+    "local": "Niche utility for local tech users.",
+    "monetization": "Paid desktop application download."
+   },
+   "localIdea": "Translate to Russian and market to tech communities on Telegram.",
+   "parts": {
+    "momentum": 7.3,
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 6.5
+  },
+  {
+   "id": "ycombinator:opsis",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Opsis",
+   "url": "https://opsis.app",
+   "published": "2026-11-21T07:27:57.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Opsis",
+   "summary": "Universal AI autocomplete that understands your work context",
+   "customer": "Knowledge workers and professionals",
+   "businessModel": "Monthly SaaS subscription",
+   "category": "Productivity / AI",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive market of computer-based knowledge workers.",
+    "competition": "Crowded field of AI writing assistants and copilots.",
+    "buildability": "Requires deep OS-level integrations across apps.",
+    "local": "High demand among Uzbek professionals working in Russian and English.",
+    "monetization": "Standard high-margin SaaS subscription model."
+   },
+   "localIdea": "Build a desktop autocomplete tool optimized for bilingual professionals in Uzbekistan typing in both Russian and Uzbek Cyrillic/Latin.",
+   "parts": {
+    "momentum": 6,
+    "market": 9,
+    "competition": 5,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.5
+  },
+  {
+   "id": "ycombinator:versine",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Versine",
+   "url": "https://versine.com?utm_source=ycombinator",
+   "published": "2026-11-05T21:21:19.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 3
+   },
+   "isOpportunity": true,
+   "name": "Versine",
+   "summary": "Consumer banking and payment tools for AI agents.",
+   "customer": "AI developers and tech users",
+   "businessModel": "Transaction fees and subscriptions",
+   "category": "Fintech",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Agentic workflows are emerging",
+    "competition": "Very early market globally",
+    "buildability": "Requires banking licenses and API integration",
+    "local": "Local fintech is fast-growing via Click and Payme",
+    "monetization": "Transaction take-rate model"
+   },
+   "localIdea": "Integrate AI agent payments with local payment gateways like Click and Payme for automated shopping.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
+   "id": "hackernews:50673018",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+   "url": "https://tesseracted.com/experiments-llm-os/",
+   "published": "2026-11-28T00:16:59.000Z",
+   "signals": {
+    "points": 39,
+    "comments": 13
+   },
+   "isOpportunity": true,
+   "name": "Browser WebAssembly LLM",
+   "summary": "A tiny WebAssembly engine that runs small language models directly inside a browser tab.",
+   "customer": "Web developers and enterprises",
+   "businessModel": "API licensing or consulting",
+   "category": "AI Infrastructure",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Huge demand for client-side private AI.",
+    "competition": "Emerging tech with few direct packaged tools.",
+    "buildability": "Requires advanced WebAssembly and C/C++ skills.",
+    "local": "Runs offline, perfect for areas with unstable internet.",
+    "monetization": "Enterprise licensing for offline enterprise tools."
+   },
+   "localIdea": "Package lightweight Uzbek language models to run entirely in browser tabs for secure government or banking applications.",
+   "parts": {
+    "momentum": 6.5,
+    "market": 8,
+    "competition": 6,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.4
+  },
+  {
+   "id": "ycombinator:anywhere",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Anywhere",
+   "url": "http://anywhere.fenn.chat",
+   "published": "2026-11-04T21:13:01.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Anywhere",
+   "summary": "Personal social map for places, plans, and memories with AI.",
+   "customer": "Consumers",
+   "businessModel": "Free app with premium features or ads",
+   "category": "Social",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Mass consumer appeal for travel and friends",
+    "competition": "Competes with Google Maps and Instagram",
+    "buildability": "Requires mobile app development",
+    "local": "Local youth love discovering new cafes and spots",
+    "monetization": "Harder to monetize consumer apps locally"
+   },
+   "localIdea": "Build a social map app for Tashkent youth to share favorite cafes, spots, and plan hangouts.",
+   "parts": {
+    "momentum": 6,
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 6.4
+  },
+  {
+   "id": "ycombinator:axiomat",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Axiomat",
+   "url": "https://www.axiomat.com",
+   "published": "2026-11-04T20:57:51.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 3
+   },
+   "isOpportunity": true,
+   "name": "Axiomat",
+   "summary": "Formal verification for enterprise AI data queries to prevent hallucinations.",
+   "customer": "Enterprise data teams",
+   "businessModel": "Annual enterprise software license",
+   "category": "SaaS",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 9,
+    "buildability": 2,
+    "local": 5,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Every enterprise adopting AI needs accuracy",
+    "competition": "Cutting-edge niche technology",
+    "buildability": "Requires PhD-level mathematics and logic",
+    "local": "Enterprise AI adoption is just starting",
+    "monetization": "Very high willingness to pay from banks"
+   },
+   "localIdea": "Sell data verification tools to major Uzbek banks and telcos implementing internal AI chatbots.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 9,
+    "buildability": 2,
+    "local": 5,
+    "monetization": 9
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:50637995",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Carry",
+   "url": "https://carry.md/",
+   "published": "2026-11-25T03:19:02.000Z",
+   "signals": {
+    "points": 31,
+    "comments": 30
+   },
+   "isOpportunity": true,
+   "name": "Carry",
+   "summary": "Tool to save AI chats as Markdown in a local folder.",
+   "customer": "AI users and developers",
+   "businessModel": "One-time purchase or freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing number of professionals use AI daily.",
+    "competition": "Few tools focus on local Markdown chat backups.",
+    "buildability": "Simple desktop utility software, fast to build.",
+    "local": "Useful for local developers using ChatGPT and Claude.",
+    "monetization": "Paid desktop app license."
+   },
+   "localIdea": "Build a simple desktop utility for local remote workers to backup their AI chat histories, monetizing via Uzcard/Humo transfers.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 6,
+    "competition": 6,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 5
+   },
+   "total": 6.3
+  },
+  {
+   "id": "ycombinator:index-law",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Index Law",
+   "url": "https://indexlaw.com",
+   "published": "2026-11-12T03:40:27.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 5
+   },
+   "isOpportunity": true,
+   "name": "Index Law",
+   "summary": "Superhuman AI legal agent for contract review and corporate matters",
+   "customer": "Startups and growing businesses",
+   "businessModel": "Subscription SaaS per legal matter",
+   "category": "LegalTech",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 4,
+    "local": 4,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Every business needs legal help.",
+    "competition": "Legal AI tools exist, but autonomous agents are new.",
+    "buildability": "Requires deep legal fine-tuning and strict accuracy.",
+    "local": "Uzbek legal system has unique laws, requiring custom training.",
+    "monetization": "High monthly SaaS fees or per-contract pricing."
+   },
+   "localIdea": "Build an Uzbek law AI agent trained on local civil and tax codes to help Tashkent startups draft contracts quickly.",
+   "parts": {
+    "momentum": 6,
+    "market": 9,
+    "competition": 6,
+    "buildability": 4,
+    "local": 4,
+    "monetization": 9
+   },
+   "total": 6.3
+  },
+  {
+   "id": "ycombinator:plover-labs",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Plover Labs",
+   "url": "https://ploverlabs.ai/",
+   "published": "2026-11-05T07:01:05.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Plover Labs",
+   "summary": "AI agent code review and merge gates for enterprises.",
+   "customer": "Software development companies",
+   "businessModel": "Monthly enterprise software contract",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "All tech companies want faster coding",
+    "competition": "Niche developer tool space",
+    "buildability": "Requires deep code analysis tools",
+    "local": "Growing outsourcing hub in Tashkent",
+    "monetization": "High contract values for enterprises"
+   },
+   "localIdea": "Target IT outsourcing companies in Tashkent with AI code quality and security review tools.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.3
+  },
+  {
+   "id": "ycombinator:organizely",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Organizely",
+   "url": "https://organizely.io/",
+   "published": "2026-11-04T18:42:33.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 0
+   },
+   "isOpportunity": true,
+   "name": "Organizely",
+   "summary": "AI-native ERP for manufacturing production optimization.",
+   "customer": "Factory owners and managers",
+   "businessModel": "SaaS subscription per factory",
+   "category": "Manufacturing AI",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing manufacturing sector in Uzbekistan.",
+    "competition": "Few modern AI ERPs locally.",
+    "buildability": "Building an ERP takes years of work.",
+    "local": "Local factories need cost optimization.",
+    "monetization": "High willingness to pay for efficiency."
+   },
+   "localIdea": "Build a simplified AI ERP tailored for Uzbek textile and food processing factories, integrating local accounting standards.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50684551",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "WebBrain",
+   "url": "https://github.com/webbrain-one/webbrain",
+   "published": "2026-11-29T02:52:45.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 13
+   },
+   "isOpportunity": true,
+   "name": "WebBrain local LLM agent",
+   "summary": "Open-source browser agent for local LLMs.",
+   "customer": "Tech-savvy users",
+   "businessModel": "Open source / consulting",
+   "category": "AI Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing interest in local AI agents.",
+    "competition": "Early stage open-source space.",
+    "buildability": "Requires good engineering skills.",
+    "local": "Can be adapted for local enterprise automation.",
+    "monetization": "Hard to monetize direct open source code."
+   },
+   "localIdea": "Offer custom local AI automation agents for banks and government agencies in Tashkent.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
+   },
+   "total": 6.2
+  },
+  {
+   "id": "hackernews:50629936",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Brickie",
+   "url": "https://github.com/hatchet-dev/brickie",
+   "published": "2026-11-24T15:48:34.000Z",
+   "signals": {
+    "points": 35,
+    "comments": 13
+   },
+   "isOpportunity": true,
+   "name": "Brickie Sandboxes",
+   "summary": "Deploy secure code execution sandboxes in your own AWS account.",
+   "customer": "DevOps and AI application developers",
+   "businessModel": "Open-source core with paid enterprise features",
+   "category": "Cloud Infrastructure",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing demand for AI agent infrastructure.",
+    "competition": "Competing with E2B and Modal.",
+    "buildability": "Requires complex cloud and Kubernetes knowledge.",
+    "local": "Low local adoption of advanced AWS setups.",
+    "monetization": "Enterprise licensing."
+   },
+   "localIdea": "Build a simplified local cloud sandbox service using domestic cloud providers.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 6.2
+  },
+  {
+   "id": "ycombinator:dualizer",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Dualizer",
+   "url": "https://dualizer.com",
+   "published": "2026-11-13T11:39:53.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 3
+   },
+   "isOpportunity": true,
+   "name": "Dualizer",
+   "summary": "Agentic physics simulation to debottleneck manufacturing",
+   "customer": "Manufacturing and industrial enterprises",
+   "businessModel": "SaaS subscription for digital twin platform",
+   "category": "SaaS",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 2,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large manufacturing sector globally.",
+    "competition": "Complex domain with few specialized startups.",
+    "buildability": "Extremely difficult to build accurate physics engines.",
+    "local": "Uzbekistan has a growing industrial and manufacturing sector.",
+    "monetization": "High-ticket enterprise software subscriptions."
+   },
+   "localIdea": "Adapt the simulation tool for local textile and chemical manufacturing plants in Uzbekistan to optimize energy use.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 2,
+    "local": 5,
+    "monetization": 8
+   },
+   "total": 6.2
+  },
+  {
+   "id": "ycombinator:adalat-ai",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Adalat AI",
+   "url": "https://adalat.ai/",
+   "published": "2026-11-06T02:29:12.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 80
+   },
+   "isOpportunity": true,
+   "name": "Adalat AI",
+   "summary": "AI platform transforming court systems and legal processes.",
+   "customer": "Lawyers and government courts",
+   "businessModel": "B2B SaaS and government contracts",
+   "category": "GovTech",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Legal documentation needs automation",
+    "competition": "Few local legal tech startups",
+    "buildability": "Requires strict security and legal data",
+    "local": "Government regulations can be complex",
+    "monetization": "Government or large firm contracts"
+   },
+   "localIdea": "Build a legal assistant for Uzbek lawyers to search local laws and draft court documents in Uzbek.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.2
+  },
+  {
+   "id": "ycombinator:openlake-technologies",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "OpenLake Technologies",
+   "url": "https://openlakehq.com",
+   "published": "2026-11-04T18:36:03.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "OpenLake Technologies",
+   "summary": "Applied AI lab deploying models that improve in real time.",
+   "customer": "Enterprise software companies",
+   "businessModel": "API usage fees",
+   "category": "Enterprise AI",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for custom enterprise AI.",
+    "competition": "Many global AI infrastructure startups.",
+    "buildability": "Requires deep machine learning expertise.",
+    "local": "Limited enterprise AI adoption in Uzbekistan currently.",
+    "monetization": "Pay-per-token usage model is proven."
+   },
+   "localIdea": "Offer custom fine-tuned LLMs for Uzbek banks and telecom companies to automate customer support in Uzbek and Russian.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 8
+   },
+   "total": 6.2
+  },
+  {
+   "id": "techcrunch:/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+   "published": "2026-11-23T22:02:05.000Z",
+   "signals": {
+    "fundingUsd": 20000000
+   },
+   "isOpportunity": true,
+   "name": "Supertake",
+   "summary": "AI agents turn market predictions into automated stock portfolios",
+   "customer": "Retail investors",
+   "businessModel": "Management fees on invested capital",
+   "category": "Fintech / AI",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 3,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global retail investing audience.",
+    "competition": "Emerging space of AI financial agents.",
+    "buildability": "Requires complex financial integrations and AI logic.",
+    "local": "Strict financial regulations and underdeveloped local stock market in Uzbekistan.",
+    "monetization": "Clear fee structure on assets under management."
+   },
+   "localIdea": "Adapt for the Tashkent Stock Exchange, allowing users to invest in local companies using simple AI prompts via Telegram and Click/Payme.",
+   "parts": {
+    "momentum": 6.9,
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 3,
+    "monetization": 8
+   },
+   "total": 6.2
+  },
+  {
+   "id": "hackernews:50633531",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Analysis of Hacker News predictions since 2008",
+   "url": "https://hnpredictions.com/",
+   "published": "2026-11-24T19:46:54.000Z",
+   "signals": {
+    "points": 122,
+    "comments": 104
+   },
+   "isOpportunity": true,
+   "name": "HN Predictions Analyzer",
+   "summary": "AI-powered platform analyzing and tracking historical tech predictions.",
+   "customer": "Tech enthusiasts and researchers",
+   "businessModel": "Ad-supported or freemium",
+   "category": "AI Content",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 6,
+    "buildability": 9,
+    "local": 3,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Very niche audience.",
+    "competition": "Low direct competition.",
+    "buildability": "Can be built quickly using LLM APIs.",
+    "local": "Irrelevant for the local Uzbek market.",
+    "monetization": "Hard to monetize directly."
+   },
+   "localIdea": "Adapt to analyze local Telegram channels and local startup forecasts in Uzbekistan.",
+   "parts": {
+    "momentum": 9.4,
+    "market": 4,
+    "competition": 6,
+    "buildability": 9,
+    "local": 3,
+    "monetization": 3
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:50631791",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Keeping faces and features consistent across 24 AI-driven comic pages",
+   "url": "https://joonoo.art/create-comic",
+   "published": "2026-11-24T17:53:53.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 29
+   },
+   "isOpportunity": true,
+   "name": "Joonoo AI Comics",
+   "summary": "AI tool for creating consistent multi-character picture books and comics.",
+   "customer": "Parents and educators",
+   "businessModel": "Subscription per book",
+   "category": "AI Content",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large global consumer market.",
+    "competition": "Growing generative AI art tools.",
+    "buildability": "Requires prompt engineering and image APIs.",
+    "local": "Popular with young families in Uzbekistan.",
+    "monetization": "Pay-per-book or monthly subscription."
+   },
+   "localIdea": "Create Uzbek folk tale generators with local characters and Uzbek language support.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 7,
+    "competition": 5,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:50623232",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Synth Patch Hero",
+   "url": "https://swarkentin.github.io/synth-patch-hero/",
+   "published": "2026-11-24T03:24:22.000Z",
+   "signals": {
+    "points": 151,
+    "comments": 31
+   },
+   "isOpportunity": true,
+   "name": "Synth Patch Hero",
+   "summary": "Interactive game to learn and master synthesizer sound design",
+   "customer": "Music producers and hobbyists",
+   "businessModel": "Freemium with paid advanced lesson packs",
+   "category": "EdTech / Music",
+   "geography": "Global",
+   "scores": {
+    "market": 3,
+    "competition": 8,
+    "buildability": 8,
+    "local": 2,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Very niche market of electronic music producers.",
+    "competition": "Few direct gamified competitors in sound design.",
+    "buildability": "Can be built quickly as a web app.",
+    "local": "Electronic music production is a very small niche in Uzbekistan.",
+    "monetization": "Hard to charge local users for music learning games."
+   },
+   "localIdea": "Adapt into a gamified platform for learning traditional Uzbek musical instruments like the doira or rubab using browser audio recognition.",
+   "parts": {
+    "momentum": 9,
+    "market": 3,
+    "competition": 8,
+    "buildability": 8,
+    "local": 2,
+    "monetization": 5
+   },
+   "total": 6.1
+  },
+  {
+   "id": "ycombinator:gatherhq",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "GatherHQ",
+   "url": "https://www.gatherhq.com",
+   "published": "2026-11-11T23:21:16.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 9
+   },
+   "isOpportunity": true,
+   "name": "GatherHQ",
+   "summary": "AI agent for enterprise GTM that interviews buyers and creates content",
+   "customer": "Enterprise marketing teams",
+   "businessModel": "Enterprise SaaS subscription",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 3,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Large enterprise budgets for market research and marketing.",
+    "competition": "Few direct autonomous buyer-interview agents.",
+    "buildability": "Requires combining voice AI, LLMs, and analytics.",
+    "local": "Enterprise GTM market is small in Central Asia.",
+    "monetization": "High-value enterprise contracts."
+   },
+   "localIdea": "Adapt for regional B2B companies looking to analyze customer feedback in Russian and Uzbek markets.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 3,
+    "monetization": 9
+   },
+   "total": 6.1
+  },
+  {
+   "id": "ycombinator:elithia",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Elithia",
+   "url": "https://elithia.com",
+   "published": "2026-11-08T21:53:54.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 1
+   },
+   "isOpportunity": true,
+   "name": "Elithia",
+   "summary": "AI medical record review for legal and insurance claims.",
+   "customer": "Insurance firms and law offices",
+   "businessModel": "SaaS subscription per document review",
+   "category": "Health Tech",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing insurance and legal sector",
+    "competition": "Few direct AI competitors in region",
+    "buildability": "Complex medical AI requires deep engineering",
+    "local": "Local insurance and medical laws differ",
+    "monetization": "High value service for legal professionals"
+   },
+   "localIdea": "Adapt for local insurance companies to automate medical claims processing in Uzbek and Russian languages.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:50627625",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Ribbon Architect",
+   "url": "https://ribbonarchitect.com",
+   "published": "2026-11-24T13:06:17.000Z",
+   "signals": {
+    "points": 26,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "Ribbon Architect",
+   "summary": "App providing step-by-step instructions for creative gift wrapping.",
+   "customer": "Retail shoppers",
+   "businessModel": "Free app with ads or affiliate links",
+   "category": "Lifestyle App",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche utility app.",
+    "competition": "Very few dedicated gift-wrapping apps.",
+    "buildability": "Easy geometric calculations and UI.",
+    "local": "Gift wrapping is popular during holidays in Uzbekistan.",
+    "monetization": "Ad-supported or affiliate gift sales."
+   },
+   "localIdea": "Partner with local flower and gift delivery shops in Tashkent for in-app orders.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 4
+   },
+   "total": 6
+  },
+  {
+   "id": "hackernews:50623038",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "FireVoice, free open-source voice studio on your own GPU",
+   "url": "https://firevoice.fabwaseem.com",
+   "published": "2026-11-24T02:58:20.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "FireVoice",
+   "summary": "Open-source voice studio running locally on GPU",
+   "customer": "Content creators and developers",
+   "businessModel": "Open-source with paid enterprise support and cloud hosting",
+   "category": "AI / Audio",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing demand for AI voice generation tools.",
+    "competition": "Competes with major cloud voice APIs like ElevenLabs.",
+    "buildability": "Wraps existing open-source models into a UI.",
+    "local": "Useful for local creators wanting Uzbek language voiceovers without expensive cloud APIs.",
+    "monetization": "Difficult to monetize pure open-source software directly."
+   },
+   "localIdea": "Package it with pre-trained Uzbek text-to-speech models and sell it as a ready-made desktop app for local video creators and call centers.",
+   "parts": {
+    "momentum": 4.8,
+    "market": 7,
+    "competition": 6,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
+   },
+   "total": 6
+  },
+  {
+   "id": "ycombinator:vibe-robotics",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Vibe Robotics",
+   "url": "https://viberobotics.co",
+   "published": "2026-11-11T23:05:46.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "isOpportunity": true,
+   "name": "Vibe Robotics",
+   "summary": "Robotics workforce for routine physical hotel tasks",
+   "customer": "Hotels and hospitality chains",
+   "businessModel": "Hardware-as-a-Service (HaaS)",
+   "category": "Robotics",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Global hospitality labor shortage.",
+    "competition": "Few commercialized robots for laundry and linen handling.",
+    "buildability": "Extremely difficult physical manipulation and hardware build.",
+    "local": "Low labor costs in Uzbekistan make hotel automation less urgent.",
+    "monetization": "Monthly robot rental fees."
+   },
+   "localIdea": "Target luxury international hotels in Tashkent and Samarkand that struggle with high service standards and staff turnover.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 6
+  },
+  {
+   "id": "hackernews:50675517",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "unLAB.run",
+   "url": "https://unlab.run",
+   "published": "2026-11-28T07:26:18.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "unLAB.run Browser Homelab",
+   "summary": "Run an entire network of Linux machines in a browser tab using virtualized networking.",
+   "customer": "DevOps engineers and students",
+   "businessModel": "Freemium cloud resource usage",
+   "category": "Cloud Infrastructure",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large market of developers and IT students.",
+    "competition": "Few browser-based virtual lab solutions.",
+    "buildability": "Complex browser virtualization architecture needed.",
+    "local": "Great for local IT universities and coding bootcamps.",
+    "monetization": "Paid tiers for persistent storage and resources."
+   },
+   "localIdea": "Partner with Uzbek coding schools (Najot Ta'lim, PDP) to provide browser-based Linux labs for students without powerful PCs.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 5.9
+  },
+  {
+   "id": "hackernews:50642300",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Turned a $5 AliExpress clock into a desk Clawd pet(+usage)",
+   "url": "https://github.com/click6067-ship-it/token-tv",
+   "published": "2026-11-25T13:51:44.000Z",
+   "signals": {
+    "points": 58,
+    "comments": 8
+   },
+   "isOpportunity": true,
+   "name": "Desk Pet Gadget",
+   "summary": "A DIY desk pet made from cheap hardware.",
+   "customer": "Tech enthusiasts and geeks",
+   "businessModel": "Direct-to-consumer sales",
+   "category": "Hardware / Toys",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche market for gadget lovers.",
+    "competition": "Low direct competition for quirky local desk toys.",
+    "buildability": "Relatively easy to assemble using cheap imported parts.",
+    "local": "Can be sold via Telegram channels and local marketplaces.",
+    "monetization": "Direct product sales."
+   },
+   "localIdea": "Source cheap electronic parts from China, assemble cute desktop robots, and sell them via Telegram channels with click delivery.",
+   "parts": {
+    "momentum": 7.2,
+    "market": 4,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 5
+   },
+   "total": 5.9
+  },
+  {
+   "id": "hackernews:50611026",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "News Blocklist",
+   "url": "https://github.com/ruairidhflint/news-blocklist",
+   "published": "2026-11-23T13:02:52.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "News Blocklist",
+   "summary": "DNS blocklist to filter out news and current affairs websites",
+   "customer": "Individuals seeking digital detox",
+   "businessModel": "One-time purchase or small subscription",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 9,
+    "buildability": 9,
+    "local": 4,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche audience interested in extreme digital minimalism.",
+    "competition": "Very little direct competition in news blocking.",
+    "buildability": "Extremely easy to build as a hosts file or app.",
+    "local": "Low awareness of digital detox concepts in Central Asia.",
+    "monetization": "Hard to charge for simple text blocklists."
+   },
+   "localIdea": "Create a local productivity app that blocks social media and news during work hours, integrated with popular local payment wallets.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 4,
+    "competition": 9,
+    "buildability": 9,
+    "local": 4,
+    "monetization": 4
+   },
+   "total": 5.9
+  },
+  {
+   "id": "ycombinator:mnemonic-labs",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Mnemonic Labs",
+   "url": "https://mnemoniclabs.ai/",
+   "published": "2026-11-11T21:33:35.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Mnemonic Labs",
+   "summary": "World models and AI for financial markets and quantitative trading",
+   "customer": "Prop trading firms and hedge funds",
+   "businessModel": "Performance fees and quant platform access",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 2,
+    "local": 3,
+    "monetization": 10
+   },
+   "reasons": {
+    "market": "Trillions traded daily in global financial markets.",
+    "competition": "Extremely elite competition from top quants.",
+    "buildability": "Requires world-class mathematical and machine learning talent.",
+    "local": "Local financial markets in Uzbekistan are nascent.",
+    "monetization": "Direct trading profits or high software licensing fees."
+   },
+   "localIdea": "Build automated algorithmic trading tools for the Republican Stock Exchange Tashkent tailored for retail investors.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 2,
+    "local": 3,
+    "monetization": 10
+   },
+   "total": 5.9
+  },
+  {
+   "id": "techcrunch:/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+   "published": "2026-11-24T21:19:52.000Z",
+   "signals": {
+    "fundingUsd": 5300000
+   },
+   "isOpportunity": true,
+   "name": "Maple Privacy AI",
+   "summary": "Encrypted AI architecture protecting user data from internal access.",
+   "customer": "Enterprises and regulated industries",
+   "businessModel": "SaaS subscription",
+   "category": "AI Security",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 3,
+    "local": 4,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "High demand for data security.",
+    "competition": "Emerging privacy-first AI sector.",
+    "buildability": "Very complex cryptography and AI integration.",
+    "local": "Low local enterprise budget for advanced AI privacy.",
+    "monetization": "High-tier enterprise subscription."
+   },
+   "localIdea": "Focus on local banks and fintechs in Uzbekistan needing strict data compliance.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 7,
+    "buildability": 3,
+    "local": 4,
+    "monetization": 9
+   },
+   "total": 5.9
+  },
+  {
+   "id": "ycombinator:asterline",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Asterline",
+   "url": "https://asterlinetrading.com",
+   "published": "2026-11-15T19:38:17.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Asterline",
+   "summary": "Quantitative trading and liquidity on prediction markets.",
+   "customer": "Traders and prediction platforms",
+   "businessModel": "Trading spreads and arbitrage",
+   "category": "FinTech",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing popularity of prediction markets globally.",
+    "competition": "Moderate competition from algorithmic trading funds.",
+    "buildability": "Requires strong math, data feeds, and trading bots.",
+    "local": "Crypto and prediction markets face strict regulation in Uzbekistan.",
+    "monetization": "Profits from accurate market predictions and spreads."
+   },
+   "localIdea": "Build an automated trading bot for global prediction markets, operated from Uzbekistan via offshore entities.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 5,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 5.8
+  },
+  {
+   "id": "ycombinator:fluxcap",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "FluxCap",
+   "url": "https://www.fluxcap.com/",
+   "published": "2026-11-19T19:54:48.000Z",
+   "signals": {
+    "ycBatch": "Spring 2026",
+    "teamSize": 13
+   },
+   "isOpportunity": true,
+   "name": "FluxCap",
+   "summary": "AI legal tech platform for complex litigation.",
+   "customer": "Law firms and corporate legal teams",
+   "businessModel": "SaaS subscription",
+   "category": "LegalTech",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 3,
+    "local": 3,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing legal tech market globally.",
+    "competition": "Early stage in AI legal reasoning.",
+    "buildability": "Requires advanced NLP and fine-tuned legal LLMs.",
+    "local": "Legal systems in Uzbekistan differ significantly from US law.",
+    "monetization": "High-margin monthly SaaS fees from law firms."
+   },
+   "localIdea": "Build an AI legal assistant trained on Uzbek civil and tax codes to help local lawyers draft documents.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 3,
+    "local": 3,
+    "monetization": 8
+   },
+   "total": 5.5
+  },
+  {
+   "id": "ycombinator:repovive",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Repovive",
+   "url": "https://research.repovive.com",
+   "published": "2026-11-13T20:05:43.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 5
+   },
+   "isOpportunity": true,
+   "name": "Repovive",
+   "summary": "Scaling AI formal verification for chips and critical software",
+   "customer": "AI labs and software companies",
+   "businessModel": "B2B contracts and data licensing",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 3,
+    "local": 2,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing market for AI safety and verification.",
+    "competition": "High technical barriers reduce direct competition.",
+    "buildability": "Requires PhD-level talent and complex AI research.",
+    "local": "Niche market in Uzbekistan with few local AI labs.",
+    "monetization": "High-value enterprise contracts."
+   },
+   "localIdea": "Partner with Tashkent universities and IT Park to train local AI engineering talent for global verification tasks.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 7,
+    "buildability": 3,
+    "local": 2,
+    "monetization": 8
+   },
+   "total": 5.5
+  },
+  {
+   "id": "ycombinator:outworld-labs",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Outworld Labs",
+   "url": "https://outworldlabs.com",
+   "published": "2026-11-12T09:02:04.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 0
+   },
+   "isOpportunity": true,
+   "name": "Outworld Labs",
+   "summary": "Robotics simulation platform for training robot foundation models",
+   "customer": "Robotics researchers and hardware developers",
+   "businessModel": "Platform subscription and compute fees",
+   "category": "Robotics",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 2,
+    "local": 2,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Rapidly expanding robotics and automation market.",
+    "competition": "Early stage market with few dominant players.",
+    "buildability": "Requires advanced 3D physics engine development.",
+    "local": "Almost no robotics R&D market in Uzbekistan.",
+    "monetization": "Usage-based and enterprise licensing."
+   },
+   "localIdea": "Focus on software outsourcing for global robotics simulation companies using Uzbekistan's growing IT talent pool.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 2,
+    "local": 2,
+    "monetization": 8
+   },
+   "total": 5.5
+  },
+  {
+   "id": "ycombinator:orikata-bio-pbc",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Orikata Bio PBC",
+   "url": "https://orikata.ai",
+   "published": "2026-11-12T19:49:10.000Z",
+   "signals": {
+    "ycBatch": "Summer 2026",
+    "teamSize": 1
+   },
+   "isOpportunity": true,
+   "name": "Orikata Bio PBC",
+   "summary": "Multiplayer discovery workspace for human and agentic scientists",
+   "customer": "Research labs and biotech companies",
+   "businessModel": "SaaS subscription for shared workspaces",
+   "category": "SaaS",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 4,
+    "local": 2,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche but high-budget research market.",
+    "competition": "Fragmented scientific tool landscape.",
+    "buildability": "Requires integrating diverse AI models and data pipelines.",
+    "local": "Very low demand in Uzbekistan due to limited R&D spending.",
+    "monetization": "Per-user or team SaaS subscriptions."
+   },
+   "localIdea": "Target university research labs in Central Asia, offering discounted access for academic scientific discovery.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 4,
+    "local": 2,
+    "monetization": 7
+   },
+   "total": 5.4
+  },
+  {
+   "id": "hackernews:50637887",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Mergeon",
+   "url": "https://github.com/Spilveru/mergeon",
+   "published": "2026-11-25T03:03:53.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "Mergeon",
+   "summary": "A fast native desktop Git client written in Rust.",
+   "customer": "Software developers",
+   "businessModel": "Paid desktop license",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche market of developers.",
+    "competition": "Many existing Git clients.",
+    "buildability": "Requires deep systems programming.",
+    "local": "Useful for local software agencies.",
+    "monetization": "Standard software license model."
+   },
+   "localIdea": "Translate UI to Uzbek and Russian, target local outsourcing software development companies.",
+   "parts": {
+    "momentum": 5,
+    "market": 5,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 5.3
+  },
+  {
+   "id": "techcrunch:/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "This new sports app is designed specifically for women’s sports",
+   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "published": "2026-11-28T16:43:39.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "isOpportunity": true,
+   "name": "Women's Sports App",
+   "summary": "A dedicated mobile application for fan engagement in women's sports without gambling.",
+   "customer": "Sports fans",
+   "businessModel": "Subscriptions and merchandise sales",
+   "category": "Sports Media",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 3,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Underserved niche in global sports media.",
+    "competition": "Low competition in women's sports apps.",
+    "buildability": "Standard mobile app build time.",
+    "local": "Women sports are growing, but local market is small.",
+    "monetization": "In-app ads and premium content subscriptions."
+   },
+   "localIdea": "Launch a mobile app focused on women's football and gymnastics in Uzbekistan with local league updates and fan communities.",
+   "parts": {
+    "momentum": 4,
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 3,
+    "monetization": 5
+   },
+   "total": 5.3
+  },
+  {
+   "id": "hackernews:50608604",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "KradleBench",
+   "url": "https://www.kradle.ai?1",
+   "published": "2026-11-23T07:39:04.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "KradleBench",
+   "summary": "Multi-agent AI evaluation benchmark in Minecraft worlds",
+   "customer": "AI research labs and developers",
+   "businessModel": "Enterprise licensing and benchmarking services",
+   "category": "AI / Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 3,
+    "local": 2,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche market of AI researchers and enterprise labs.",
+    "competition": "Specialized benchmark with few direct peers.",
+    "buildability": "Requires advanced simulation and game environment setup.",
+    "local": "Almost no local demand for foundational AI agent benchmarking.",
+    "monetization": "Enterprise contracts with AI companies."
+   },
+   "localIdea": "Not suitable for Uzbekistan due to the lack of foundational AI research labs.",
+   "parts": {
+    "momentum": 5,
+    "market": 5,
+    "competition": 8,
+    "buildability": 3,
+    "local": 2,
+    "monetization": 6
+   },
+   "total": 4.8
+  },
+  {
+   "id": "hackernews:50624596",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Ant",
+   "url": "https://ant-lang.org/",
+   "published": "2026-11-24T06:49:00.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "Ant Language",
+   "summary": "A new scripting language with goroutines and static types.",
+   "customer": "Programming language enthusiasts",
+   "businessModel": "Open source / donation",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 3,
+    "competition": 3,
+    "buildability": 2,
+    "local": 2,
+    "monetization": 1
+   },
+   "reasons": {
+    "market": "Extremely niche developer audience.",
+    "competition": "Competing with Go, Rust, and Python.",
+    "buildability": "Requires compiler design expertise.",
+    "local": "Almost no local market demand.",
+    "monetization": "Very hard to monetize directly."
+   },
+   "localIdea": "Not recommended for the Uzbekistan market due to lack of commercial viability.",
+   "parts": {
+    "momentum": 5,
+    "market": 3,
+    "competition": 3,
+    "buildability": 2,
+    "local": 2,
+    "monetization": 1
+   },
+   "total": 3
+  }
+ ]
+}
