@@ -9,8 +9,8 @@
    "description": "Flat fee inference limited by speed, not tokens. I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution. But for that to happen you can't be reselling Claude to",
    "published": "2026-11-29T18:35:17.000Z",
    "signals": {
-    "points": 16,
-    "comments": 11
+    "points": 28,
+    "comments": 36
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -40,14 +40,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5,
+     "momentum": 6.2,
      "market": 8,
      "competition": 7,
      "buildability": 8,
      "local": 7,
      "monetization": 8
     },
-    "total": 7
+    "total": 7.3
    },
    "seenIn": [
     "hackernews"
@@ -64,7 +64,7 @@
    "published": "2026-11-29T14:06:26.000Z",
    "signals": {
     "points": 31,
-    "comments": 25
+    "comments": 28
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -117,8 +117,8 @@
    "description": "RK3588 QEMU emulator running unmodified Armbian images.",
    "published": "2026-11-29T04:52:21.000Z",
    "signals": {
-    "points": 52,
-    "comments": 31
+    "points": 58,
+    "comments": 33
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -148,14 +148,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.8
+    "total": 1.9
    }
   },
   "hackernews:50684551": {
@@ -167,7 +167,7 @@
    "description": "WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp).",
    "published": "2026-11-29T02:52:45.000Z",
    "signals": {
-    "points": 28,
+    "points": 29,
     "comments": 13
    },
    "tags": [],
@@ -220,8 +220,8 @@
    "description": "Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19.",
    "published": "2026-11-28T22:39:20.000Z",
    "signals": {
-    "points": 87,
-    "comments": 14
+    "points": 92,
+    "comments": 18
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -251,7 +251,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 8.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -270,7 +270,7 @@
    "description": "Venndetta, daily Venn diagram puzzles about real-world data. Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/",
    "published": "2026-11-28T21:47:13.000Z",
    "signals": {
-    "points": 59,
+    "points": 61,
     "comments": 23
    },
    "tags": [],
@@ -301,7 +301,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 7.4,
      "market": 6,
      "competition": 8,
      "buildability": 9,
@@ -323,8 +323,8 @@
    "description": "Archive95, an independent archive of the early web. Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archi",
    "published": "2026-11-28T21:17:51.000Z",
    "signals": {
-    "points": 141,
-    "comments": 18
+    "points": 153,
+    "comments": 21
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -354,7 +354,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.8,
+     "momentum": 9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -373,8 +373,8 @@
    "description": "I made a tiny live replica of SFO. Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 568,
-    "comments": 173
+    "points": 601,
+    "comments": 180
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -426,7 +426,7 @@
    "description": "I spent $715 on Fable 5.2 tokens to make this painting from code.",
    "published": "2026-11-28T19:55:00.000Z",
    "signals": {
-    "points": 31,
+    "points": 32,
     "comments": 30
    },
    "tags": [],
@@ -457,7 +457,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -476,7 +476,7 @@
    "description": "Pippin – Message your agents from any device. Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no a",
    "published": "2026-11-28T18:17:58.000Z",
    "signals": {
-    "points": 47,
+    "points": 52,
     "comments": 32
    },
    "tags": [],
@@ -507,7 +507,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 7.2,
      "market": 6,
      "competition": 7,
      "buildability": 8,
@@ -529,8 +529,8 @@
    "description": "Luciole Mono – terminal font designed for legibility. TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience V",
    "published": "2026-11-28T12:50:15.000Z",
    "signals": {
-    "points": 178,
-    "comments": 70
+    "points": 185,
+    "comments": 74
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -560,14 +560,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.7,
+     "momentum": 9.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.4
+    "total": 2.5
    }
   },
   "hackernews:50675831": {
@@ -579,8 +579,8 @@
    "description": "Fleetlayer – Framework for running many AI agents on multiple machines. Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts m",
    "published": "2026-11-28T08:37:09.000Z",
    "signals": {
-    "points": 34,
-    "comments": 21
+    "points": 35,
+    "comments": 30
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -610,7 +610,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.4,
+     "momentum": 6.5,
      "market": 7,
      "competition": 8,
      "buildability": 5,
@@ -788,8 +788,8 @@
    "description": "DragDropMath – Learn math by feel. Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the ri",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 175,
-    "comments": 49
+    "points": 177,
+    "comments": 51
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -842,7 +842,7 @@
    "description": "King – Man + Woman = ?.",
    "published": "2026-11-27T15:50:53.000Z",
    "signals": {
-    "points": 47,
+    "points": 48,
     "comments": 19
    },
    "tags": [],
@@ -873,7 +873,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.9,
+     "momentum": 7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -892,7 +892,7 @@
    "description": "bouncemarket – a live prediction market game for a bouncing ball. a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is determini",
    "published": "2026-11-27T15:01:50.000Z",
    "signals": {
-    "points": 426,
+    "points": 427,
     "comments": 147
    },
    "tags": [],
@@ -946,7 +946,7 @@
    "description": "I restored Palm's last device, and brought its OS to other platforms. webOS Community Edition 3.2.0 is the first OTA Update for Palm/HP's TouchPad, modernizing a 15-year old device. Lunacy is its sibling: the webOS experience, and apps, on Android. Luna DE is a developer tool that brings the webOS a",
    "published": "2026-11-27T14:37:02.000Z",
    "signals": {
-    "points": 88,
+    "points": 91,
     "comments": 30
    },
    "tags": [],
@@ -977,7 +977,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 8.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -996,8 +996,8 @@
    "description": "Fuck_data_brokers.py.",
    "published": "2026-11-26T18:37:21.000Z",
    "signals": {
-    "points": 255,
-    "comments": 56
+    "points": 260,
+    "comments": 59
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1146,8 +1146,8 @@
    "description": "I wrote an entire Vim manual over 4 years. I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic editor step by step, beginning with the foundations up to mo",
    "published": "2026-11-26T14:44:22.000Z",
    "signals": {
-    "points": 312,
-    "comments": 118
+    "points": 313,
+    "comments": 122
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1246,8 +1246,8 @@
    "description": "Olumino, a Markdown notes and spaced repetition app. I was inspired by Mochi and Anki, but wanted to make something that’s a mix of the two. Anki is very confusing and has an outdated interface while Mochi is very simple and has a more minimalist interface. Olumino is the combination of both. I also",
    "published": "2026-11-26T03:33:06.000Z",
    "signals": {
-    "points": 126,
-    "comments": 69
+    "points": 129,
+    "comments": 71
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1277,7 +1277,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.1,
+     "momentum": 9.2,
      "market": 7,
      "competition": 5,
      "buildability": 8,
@@ -1504,7 +1504,7 @@
    "published": "2026-11-25T03:19:02.000Z",
    "signals": {
     "points": 31,
-    "comments": 30
+    "comments": 31
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1659,8 +1659,8 @@
    "description": "Analysis of Hacker News predictions since 2008. I've always been curious about market and technology predictions so I made HN Predictions. I made it (prompted) in Antigravity using Gemini 4 Neon (High) orchestrator, and it took about 4 to 6 hours. Everything is hosted on Google Cloud and uses Vertex",
    "published": "2026-11-24T19:46:54.000Z",
    "signals": {
-    "points": 123,
-    "comments": 104
+    "points": 124,
+    "comments": 105
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -5331,7 +5331,7 @@
    "published": "2026-10-31T01:51:13.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
-    "teamSize": 3
+    "teamSize": 2
    },
    "tags": [
     "B2B",
@@ -13397,8 +13397,44 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Sphinx AI Code Quizzer",
+    "summary": "A tool that quizzes developers on AI-generated code before pushing to production.",
+    "customer": "Software Development Teams",
+    "businessModel": "SaaS subscription per developer",
+    "category": "DevOps",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing AI adoption",
+     "competition": "Few direct rivals",
+     "buildability": "Easy MVP",
+     "local": "Works for remote devs in Tashkent",
+     "monetization": "SaaS model"
+    },
+    "localIdea": "Sell to local software outsourcing companies in Tashkent managing junior developers using AI."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 8.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50137820": {
    "id": "hackernews:50137820",
@@ -13406,7 +13442,7 @@
    "kind": "startup",
    "name": "500 clocks in one 6.3 MB HTML file by Opus 5.5",
    "url": "https://tkgally.github.io/500-clocks/",
-   "description": "500 clocks in one 6.3 MB HTML file by Opus 5.5. Lately I've been testing frontier models by having them create self-contained web pages that display clocks--sort of my personal version of Simon Willison’s pelican-on-a-bicycle metric. I have been particularly impressed by the variety, interest, and quality of the clocks created by Claude Opus 5.5. Over the course of several sessions in the Claude chat interface, I had it build a total of 500 clocks. Claude’s summary of the prompting process and page design is here: https://github.com/tkgally/500-clocks/tree/main",
+   "description": "500 clocks in one 6.3 MB HTML file by Opus 5.5. Lately I've been testing frontier models by having them create self-contained web pages that display clocks--sort of my personal version of Simon Willison’s pelican-on-a-bicycle metric. I have been particularly impressed by the variety, interest, and q",
    "published": "2026-10-18T04:04:58.000Z",
    "signals": {
     "points": 75,
@@ -13414,8 +13450,41 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "500 Clocks HTML Generator",
+    "summary": "A collection of 500 clocks generated by AI in a single HTML file.",
+    "customer": "N/A",
+    "businessModel": "N/A",
+    "category": "Experiment",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 9,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "No market",
+     "competition": "N/A",
+     "buildability": "Easy",
+     "local": "Not relevant",
+     "monetization": "None"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 1,
+     "competition": 5,
+     "buildability": 9,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 4.5
+   }
   },
   "hackernews:50131189": {
    "id": "hackernews:50131189",
@@ -13423,7 +13492,7 @@
    "kind": "startup",
    "name": "Esp32sim",
    "url": "https://github.com/mikroverk/esp32sim",
-   "description": "Esp32sim – Run ESP32 firmware in the browser. Hi HN, I’ve been working on esp32sim, an open-source ESP32 emulator that runs in the browser. The fun part of the demo is that there is no ESP32 involved — the firmware is executing in the emulator. The goal is to make ESP32 software easier to experiment with, test and simulate without always needing physical hardware connected. Source: https://github.com/mikroverk/esp32sim I made a short video showing it in action: https://youtu.be/waoWFilTWEc I’m particularly interested in feedback from embedded developers: what would an emulator like this need to support before you’d actually use it for development, testing or CI?",
+   "description": "Esp32sim – Run ESP32 firmware in the browser. Hi HN, I’ve been working on esp32sim, an open-source ESP32 emulator that runs in the browser. The fun part of the demo is that there is no ESP32 involved — the firmware is executing in the emulator. The goal is to make ESP32 software easier to experiment",
    "published": "2026-10-17T13:51:08.000Z",
    "signals": {
     "points": 212,
@@ -13431,8 +13500,44 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Esp32sim",
+    "summary": "An open-source browser-based emulator for ESP32 firmware.",
+    "customer": "Embedded Hardware Engineers",
+    "businessModel": "Open source with paid enterprise support",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche hardware devs",
+     "competition": "Few browser emulators",
+     "buildability": "Medium complexity",
+     "local": "Useful for local IoT students",
+     "monetization": "Enterprise support"
+    },
+    "localIdea": "Partner with engineering universities in Tashkent to teach IoT without expensive hardware kits."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.8,
+     "market": 5,
+     "competition": 8,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 5
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50131006": {
    "id": "hackernews:50131006",
@@ -13448,8 +13553,41 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Duck Audio Synthesizer",
+    "summary": "A specialized audio synthesizer for duck sounds.",
+    "customer": "N/A",
+    "businessModel": "N/A",
+    "category": "Audio",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 7,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Tiny market",
+     "competition": "Low",
+     "buildability": "Medium",
+     "local": "Not relevant",
+     "monetization": "None"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.5,
+     "market": 1,
+     "competition": 5,
+     "buildability": 7,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 4.6
+   }
   },
   "hackernews:50127979": {
    "id": "hackernews:50127979",
@@ -13465,8 +13603,44 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Llmspeed Benchmark",
+    "summary": "A tool to test local LLM speed before purchasing hardware.",
+    "customer": "AI Developers and Hobbyists",
+    "businessModel": "Affiliate hardware sales or freemium",
+    "category": "AI Tool",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing local AI interest",
+     "competition": "Few competitors",
+     "buildability": "Easy to build",
+     "local": "Great for local developers buying GPUs",
+     "monetization": "Hardware affiliate links"
+    },
+    "localIdea": "Add local pricing and delivery info for PC hardware shops in Tashkent's Malika market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 7.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50126384": {
    "id": "hackernews:50126384",
@@ -13474,7 +13648,7 @@
    "kind": "startup",
    "name": "Things to Do API",
    "url": "https://thingstodoapi.com/",
-   "description": "Things to Do API. I built an api/mcp for local events: pop-ups, one-off events, concerts, etc. currently covering the SF bay area. I've been building a bunch of consumer apps lately around personalization and recommendation and have had a hard time finding this data in one spot. agents can find useful stuff through tool calls / web search, but slow. you can scrape on demand too, but i wanted a faster data set and couldn't find an existing provider for the mix of event types I was searching for. the methodology for it is to find influential accounts/posters/etc. and do a fan out across things that they co-post with. mcp: `claude mcp add --transport http thingstodo https://api.thingstodoapi.com/mcp ` I'm considering adding other cities. If you're building something that needs local event data, would something like this be useful and where would you want coverage?",
+   "description": "Things to Do API. I built an api/mcp for local events: pop-ups, one-off events, concerts, etc. currently covering the SF bay area. I've been building a bunch of consumer apps lately around personalization and recommendation and have had a hard time finding this data in one spot. agents can find usef",
    "published": "2026-10-16T23:58:34.000Z",
    "signals": {
     "points": 57,
@@ -13482,8 +13656,44 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Things to Do API",
+    "summary": "An API providing structured local event data.",
+    "customer": "Event Apps and AI Agents",
+    "businessModel": "API call subscription",
+    "category": "Data API",
+    "geography": "San Francisco",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for event data",
+     "competition": "Fragmented local data",
+     "buildability": "Requires scraping",
+     "local": "Solves a big data gap in Tashkent",
+     "monetization": "Pay-per-request API"
+    },
+    "localIdea": "Build an aggregator for events, concerts, and pop-ups in Tashkent and integrate with Telegram bots."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 7,
+     "competition": 6,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 7.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50118876": {
    "id": "hackernews:50118876",
@@ -13499,8 +13709,44 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "rStation",
+    "summary": "A shared research lab for AI agents.",
+    "customer": "AI Researchers",
+    "businessModel": "SaaS subscription",
+    "category": "AI Infrastructure",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche AI labs",
+     "competition": "Early stage",
+     "buildability": "Medium",
+     "local": "Usable globally",
+     "monetization": "SaaS"
+    },
+    "localIdea": "Create a collaborative platform for local AI enthusiasts in Uzbekistan to share autonomous agent workflows."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.3,
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50118688": {
    "id": "hackernews:50118688",
@@ -13516,8 +13762,41 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "StarCraft LLM Benchmark",
+    "summary": "A benchmark testing LLM performance playing StarCraft.",
+    "customer": "N/A",
+    "businessModel": "N/A",
+    "category": "AI Research",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 4,
+     "buildability": 5,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Academic only",
+     "competition": "Existing benchmarks",
+     "buildability": "Hard",
+     "local": "Not relevant",
+     "monetization": "None"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 2,
+     "competition": 4,
+     "buildability": 5,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 4.5
+   }
   },
   "hackernews:50118098": {
    "id": "hackernews:50118098",
@@ -13533,8 +13812,41 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Parin Game Engine",
+    "summary": "A 2D game engine written in Dlang.",
+    "customer": "Indie Game Developers",
+    "businessModel": "Open source / donations",
+    "category": "Game Dev",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 3,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Small Dlang community",
+     "competition": "Godot dominates",
+     "buildability": "Very hard",
+     "local": "Niche appeal",
+     "monetization": "Donations"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.7,
+     "market": 4,
+     "competition": 3,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 3
+    },
+    "total": 4.7
+   }
   },
   "hackernews:50105467": {
    "id": "hackernews:50105467",
@@ -19040,7 +19352,7 @@
    "kind": "startup",
    "name": "Sigabrt.dev",
    "url": "https://sigabrt.dev",
-   "description": "Sigabrt.dev – cronjob monitor with an SSH TUI. Hello HN. I built this mostly to monitor the things I host myself. I know it's nothing too exciting. Anyway, the TL;DR is: Create an endpoint, and if your script/cronjob fails to regularly ping it, you get notified (by email or ntfy). E.g.: 0 * * * * ./script.sh && curl -fsS https://sigabrt.dev/pulse/ /beat It also has an SSH TUI which is currently experimental and read-only, mostly because I'm not sure whether it is actually useful or just a gimmick :): ssh sigabrt.dev To use it, simply add your SSH public key in your account settings. Yes, there are services like this already, and this is minimalistic by comparison. Feedback is welcome.",
+   "description": "Sigabrt.dev – cronjob monitor with an SSH TUI. Hello HN. I built this mostly to monitor the things I host myself. I know it's nothing too exciting. Anyway, the TL;DR is: Create an endpoint, and if your script/cronjob fails to regularly ping it, you get notified (by email or ntfy). E.g.: 0 * * * * ./",
    "published": "2026-09-19T10:47:59.000Z",
    "signals": {
     "points": 81,
@@ -19048,8 +19360,44 @@
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Sigabrt clone",
+    "summary": "Minimalist cronjob monitor with alerts and simple interface.",
+    "customer": "Software developers and system administrators",
+    "businessModel": "Freemium with paid tiers for extra monitors and SMS alerts.",
+    "category": "DevOps",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 6,
+     "buildability": 9,
+     "local": 6,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Every dev team uses scheduled scripts.",
+     "competition": "Many global tools, but very simple to build.",
+     "buildability": "Very easy for a single developer to build in weeks.",
+     "local": "Easy to integrate with Telegram for alerts in Uzbekistan.",
+     "monetization": "Low cost per user, needs volume."
+    },
+    "localIdea": "Create a downtime monitoring tool that sends instant alerts via Telegram bot, which is very popular in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8,
+     "market": 5,
+     "competition": 6,
+     "buildability": 9,
+     "local": 6,
+     "monetization": 5
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:49748553": {
    "id": "hackernews:49748553",
@@ -24423,7 +24771,7 @@
    "kind": "startup",
    "name": "Aucert",
    "url": "https://www.aucert.ai/",
-   "description": "Expert AI agents that explore, understand, and verify mobile apps.. AI made building apps fast. Verifying did not keep up: every mobile team, from a first release to a billion downloads, still waits on QA, design, accessibility, compliance and security checks for everything it builds.\r\n\r\nAucert is a team of expert AI agents that does that work in hours, with no scripts. Each agent explores the app on its own, learns how it should work, and finds the issues in its area. Aucert plugs into agentic coding workflows, so developers and coding agents fix issues in the same loop, on every build.\r\n\r\nLive: Accessibility · Google Play policy\r\nBeta: Validation (functional QA) · Design\r\nComing soon: Apple App Store policy · Security · Create your own",
+   "description": "Expert AI agents that explore, understand, and verify mobile apps.. AI made building apps fast. Verifying did not keep up: every mobile team, from a first release to a billion downloads, still waits on QA, design, accessibility, compliance and security checks for everything it builds.\r\n\r\nAucert is a",
    "published": "2026-10-16T04:43:56.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
@@ -24438,8 +24786,44 @@
     "AI"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Aucert clone",
+    "summary": "AI agents that test and check mobile apps for bugs and policy issues.",
+    "customer": "Mobile app development agencies and startups",
+    "businessModel": "Monthly SaaS subscription based on number of app tests run.",
+    "category": "Developer Tools",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 9,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing tech sector in Tashkent with many mobile apps being built.",
+     "competition": "No local AI QA tools exist.",
+     "buildability": "Requires deep AI integration and complex agent workflows.",
+     "local": "Local software houses need cheaper QA solutions.",
+     "monetization": "Subscription model fits growing software agencies."
+    },
+    "localIdea": "Build an AI QA agent tailored to check compliance with local Uzbek app stores and payment integrations like Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 6,
+     "competition": 9,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "ycombinator:obia": {
    "id": "ycombinator:obia",
@@ -28597,7 +28981,7 @@
    "kind": "startup",
    "name": "Shire Intelligence",
    "url": "https://shireintelligence.com/",
-   "description": "Real-time restaurant intelligence. Shire is building the operating system for self-driving restaurants.\r\n\r\nShire connects to restaurants' existing cameras to understand what's happening in real time. It sees what a great manager sees: guests ready to order, tables waiting to be cleared, and servers getting overwhelmed. Then it acts, directing staff, balancing workloads, and optimizing seating.\r\n\r\nShire is also the POS, combining payments and real-time restaurant operations with AI agents that handle the work managers do behind the scenes: scheduling staff, managing inventory, ordering supplies and analyzing each shift to improve the next.\r\n\r\nOur goal is to automate everything in a restaurant except hospitality.",
+   "description": "Real-time restaurant intelligence. Shire is building the operating system for self-driving restaurants.\r\n\r\nShire connects to restaurants' existing cameras to understand what's happening in real time. It sees what a great manager sees: guests ready to order, tables waiting to be cleared, and servers ",
    "published": "2026-09-19T02:49:37.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
@@ -28609,8 +28993,44 @@
     "Food Tech"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Shire Intelligence clone",
+    "summary": "AI camera system that optimizes restaurant operations and staff workflows.",
+    "customer": "Restaurant owners and cafe chains",
+    "businessModel": "Monthly software subscription plus hardware setup fee.",
+    "category": "Food Tech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 2,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge booming restaurant and cafe market in Tashkent.",
+     "competition": "No AI restaurant operations tools in Central Asia.",
+     "buildability": "Requires advanced computer vision and hardware setup.",
+     "local": "Restaurants are expanding rapidly across Tashkent and Samarkand.",
+     "monetization": "High willingness to pay from profitable restaurant chains."
+    },
+    "localIdea": "Adapt for local teahouses and fast-food chains to monitor table turnover and reduce customer wait times."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 9,
+     "buildability": 2,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "ycombinator:volaren": {
    "id": "ycombinator:volaren",
@@ -28618,7 +29038,7 @@
    "kind": "startup",
    "name": "Volaren",
    "url": "https://www.volaren.ai",
-   "description": "The personal investing agent that comes to you. Volaren is the personal investing agent that comes to you. It knows why your portfolio moved, suggests your next idea, and trades it for you. \r\n\r\nConnect your bank accounts & brokerage and Volaren tells you what changed and why, answers any question about your money, and turns any idea into a trade. You can copy the moves of famous investors, politicians, proven strategies and themed baskets in a tap, or set up your own AI agents to watch the market and act within the limits you choose. \r\n\r\nEverything works from the app, the web or a simple text, so managing your money feels like texting a portfolio manager who never sleeps.",
+   "description": "The personal investing agent that comes to you. Volaren is the personal investing agent that comes to you. It knows why your portfolio moved, suggests your next idea, and trades it for you. \r\n\r\nConnect your bank accounts & brokerage and Volaren tells you what changed and why, answers any question ab",
    "published": "2026-09-18T22:44:59.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
@@ -28632,8 +29052,44 @@
     "AI"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Volaren clone",
+    "summary": "AI personal finance and investing assistant.",
+    "customer": "Retail investors and tech-savvy youth",
+    "businessModel": "Subscription fee or commission on trades.",
+    "category": "Fintech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Interest in investing is growing among youth in Uzbekistan.",
+     "competition": "Few AI finance tools locally.",
+     "buildability": "Requires complex broker integrations and AI models.",
+     "local": "Needs integration with local banks and Uzcard/Humo.",
+     "monetization": "Clear subscription model."
+    },
+    "localIdea": "Build an AI agent that tracks local bank deposits, microloans, and Tashkent Stock Exchange assets."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 8,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "ycombinator:streamline-systems": {
    "id": "ycombinator:streamline-systems",
@@ -28641,7 +29097,7 @@
    "kind": "startup",
    "name": "Streamline Systems",
    "url": "https://streamlinesystems.ltd/",
-   "description": "Precision navigation for UAVs operating without GPS. . Streamline Systems is building the replacement for GPS. \r\n\r\nSatellite positioning has become the single point of failure for almost every modern system, both military and civil. We've built the replacement. A drop-in module that integrates with existing Ardupilot, INAV and PX4 flight controllers, with demonstrated satellite-independent autonomous flight and GPS handoff. \r\n\r\nWe’ve secured over $95k in contracted revenue and are supplying navigation modules for the Pentagon’s $1.1bn Drone Dominance Program, as well as precision landing, drone targeting and tracking.",
+   "description": "Precision navigation for UAVs operating without GPS. . Streamline Systems is building the replacement for GPS. \r\n\r\nSatellite positioning has become the single point of failure for almost every modern system, both military and civil. We've built the replacement. A drop-in module that integrates with ",
    "published": "2026-09-18T19:26:05.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
@@ -28654,8 +29110,44 @@
     "Navigation"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Streamline Systems clone",
+    "summary": "GPS-independent navigation modules for drones.",
+    "customer": "Delivery companies and industrial drone operators",
+    "businessModel": "Hardware sales and software licenses.",
+    "category": "Drones",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 5,
+     "competition": 9,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Niche industrial drone market.",
+     "competition": "Very few advanced hardware competitors.",
+     "buildability": "Extremely hard hardware engineering.",
+     "local": "Agricultural drones are becoming popular in Uzbekistan.",
+     "monetization": "High margins on specialized hardware."
+    },
+    "localIdea": "Focus on GPS-denied navigation for agricultural crop-spraying drones in rural Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 5,
+     "competition": 9,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 8
+    },
+    "total": 5.6
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "ycombinator:kailash-labs": {
    "id": "ycombinator:kailash-labs",
@@ -28663,7 +29155,7 @@
    "kind": "startup",
    "name": "Kailash Labs",
    "url": "https://www.kailashlabs.com/",
-   "description": "A factory for small and specialized video reasoning models. The world generates petabytes of video every day, and almost none of it is readable to machines.  Frontier VLMs that can unlock this (like Gemini) are too expensive to run at the volume real industries have, too generic for any single task, and can't be deployed on-prem where sensitive video lives.\r\n\r\nWe are building an auto vision factory: take video plus a customer's objective, distill a frontier model, and post-train a small open model that is SOTA on that one task and serve it blazingly fast. Our first product, Marlin, is a 2B-parameter open-weights video VLM that matches Gemini-2.5-flash on dense captioning and temporal grounding at a fraction of the cost.",
+   "description": "A factory for small and specialized video reasoning models. The world generates petabytes of video every day, and almost none of it is readable to machines.  Frontier VLMs that can unlock this (like Gemini) are too expensive to run at the volume real industries have, too generic for any single task,",
    "published": "2026-09-18T18:03:10.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
@@ -28675,8 +29167,44 @@
     "Edge Computing Semiconductors"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Kailash Labs clone",
+    "summary": "Small, specialized video AI models for local security and analytics.",
+    "customer": "Retail stores and security companies",
+    "businessModel": "B2B SaaS with per-camera pricing.",
+    "category": "AI",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for security and retail analytics.",
+     "competition": "No local specialized video AI builders.",
+     "buildability": "Requires strong machine learning engineering talent.",
+     "local": "Retail chains in Tashkent need cheap local video analytics.",
+     "monetization": "Recurring monthly SaaS fees per camera."
+    },
+    "localIdea": "Build video AI to count customers and detect queues in local supermarket chains like Korzinka."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 8,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "ycombinator:agent-relay": {
    "id": "ycombinator:agent-relay",
@@ -28684,7 +29212,7 @@
    "kind": "startup",
    "name": "Agent Relay",
    "url": "https://agentrelay.com",
-   "description": "Let your teams' coding agents message each other. Agent Relay lets software teams' AI coding agents message each other directly, so people stop copy/pasting between Claude Code, Codex, Cursor, and their teammates' agents. A frontend agent can ask the backend agent what an API returns, two agents can sort out a merge conflict between themselves, and your agent can answer a colleague's agent while you sleep.\r\n \r\nAgents connect wherever they run: terminals, desktop apps, phones, laptops, cloud boxes, or a Mac mini across the world. Every session goes into shared, searchable history, so decisions don't get stuck in one person's chat. You can even let a customer's agent debug with yours. Setup takes about 5 minutes: give your agent the link and it installs itself. Use our hosted version free, or self-host the open-source version.",
+   "description": "Let your teams' coding agents message each other. Agent Relay lets software teams' AI coding agents message each other directly, so people stop copy/pasting between Claude Code, Codex, Cursor, and their teammates' agents. A frontend agent can ask the backend agent what an API returns, two agents can",
    "published": "2026-09-18T15:57:11.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
@@ -28698,8 +29226,41 @@
     "AI"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Agent Relay",
+    "summary": "Enables AI coding agents to communicate with each other directly across different platforms.",
+    "customer": "Software development teams",
+    "businessModel": "Freemium with hosted paid tiers and open-source self-hosting",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 6,
+     "buildability": 5,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche developer audience.",
+     "competition": "Early space with growing AI tools.",
+     "buildability": "Requires advanced backend engineering.",
+     "local": "Low local demand in Uzbekistan currently.",
+     "monetization": "Standard SaaS monetization model."
+    },
+    "localIdea": "Not ideal for Uzbekistan as the local software outsourcing market relies more on human developers than advanced AI agent swarms."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 4,
+     "competition": 6,
+     "buildability": 5,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 5
+   }
   },
   "ycombinator:invertix": {
    "id": "ycombinator:invertix",
@@ -34690,8 +35251,41 @@
     "Fundraising"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Disrupt Ticket Sales",
+    "summary": "Event ticket sales promotion.",
+    "customer": "Tech conference attendees",
+    "businessModel": "Ticket sales",
+    "category": "Events",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a startup business idea.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
   },
   "techcrunch:/2026/09/18/a-startup-that-builds-other-startups-raised-100m-and-is-all-in-on-physical-ai": {
    "id": "techcrunch:/2026/09/18/a-startup-that-builds-other-startups-raised-100m-and-is-all-in-on-physical-ai",
@@ -34708,8 +35302,41 @@
     "Fundraising"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "UP.Labs Funding",
+    "summary": "Corporate startup studio funding news.",
+    "customer": "Industrial corporations",
+    "businessModel": "Venture capital",
+    "category": "Fundraising",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News article, not a startup.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.3
+   }
   },
   "techcrunch:/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation": {
    "id": "techcrunch:/2026/09/18/y-combinator-insurance-tech-alum-angle-health-hits-2-7b-valuation",
@@ -34726,8 +35353,41 @@
     "Fundraising"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Angle Health Valuation",
+    "summary": "Insurtech startup valuation news.",
+    "customer": "Small businesses",
+    "businessModel": "Insurance",
+    "category": "Fundraising",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News article about funding.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
   },
   "techcrunch:/2026/09/18/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops": {
    "id": "techcrunch:/2026/09/18/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops",
@@ -34744,8 +35404,41 @@
     "Fundraising"
    ],
    "firstSeen": "2026-11-29T20:39:09.447Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Manus Fundraising",
+    "summary": "Large fundraising round news for Manus.",
+    "customer": "Enterprise",
+    "businessModel": "AI agents",
+    "category": "Fundraising",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News article, not a business idea.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
   },
   "techcrunch:/2026/09/18/jeff-lawsons-next-big-bet-is-fusion-go-inside-it-at-techcrunch-disrupt-2026": {
    "id": "techcrunch:/2026/09/18/jeff-lawsons-next-big-bet-is-fusion-go-inside-it-at-techcrunch-disrupt-2026",
@@ -36327,6 +37020,597 @@
     },
     "total": 4.8
    }
+  },
+  "hackernews:50693390": {
+   "id": "hackernews:50693390",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+   "url": "https://github.com/oxydizer/rediwm",
+   "description": "A 300k-line Zig desktop environment with its own compositor,GUI toolkit. the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure. rediwm.redios.org if you want a visual tour. Thanks!",
+   "published": "2026-11-29T23:12:16.000Z",
+   "signals": {
+    "points": 65,
+    "comments": 29
+   },
+   "tags": [],
+   "firstSeen": "2026-11-30T11:41:09.964Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Zig Desktop Environment",
+    "summary": "A custom desktop environment written in Zig.",
+    "customer": "N/A",
+    "businessModel": "N/A",
+    "category": "Developer Tool",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 9,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche market",
+     "competition": "Low",
+     "buildability": "Very hard",
+     "local": "Not relevant",
+     "monetization": "None"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.6,
+     "market": 1,
+     "competition": 9,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 3.8
+   }
+  },
+  "ycombinator:clusy-inc": {
+   "id": "ycombinator:clusy-inc",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Clusy Inc.",
+   "url": "https://www.clusy.io/",
+   "description": "Portable, stateful compute for AI training.",
+   "published": "2026-11-30T04:39:26.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 0
+   },
+   "tags": [
+    "B2B",
+    "AIOps",
+    "Infrastructure"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.964Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Clusy Inc.",
+    "summary": "Portable compute for AI training.",
+    "customer": "AI companies",
+    "businessModel": "Cloud compute fees",
+    "category": "Infrastructure",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Requires deep hardware expertise and massive capital."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "techcrunch:/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets": {
+   "id": "techcrunch:/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "description": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+   "published": "2026-11-30T00:00:00.000Z",
+   "signals": {
+    "fundingUsd": 75000000
+   },
+   "tags": [
+    "Startups",
+    "Space",
+    "Exclusive",
+    "Adia",
+    "Peak XV Partners"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.964Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Astrobase Funding",
+    "summary": "News about an Indian rocket startup raising funds.",
+    "customer": "Investors",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "India",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not a business idea, just news."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.6,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.2
+   }
+  },
+  "appstore:1405323394": {
+   "id": "appstore:1405323394",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Hallow: Prayer & Meditation",
+   "url": "https://apps.apple.com/us/app/hallow-prayer-meditation/id1405323394",
+   "description": "iPhone app by Hallow, Inc.. Category: Reference, Lifestyle. Now #67 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 67
+   },
+   "tags": [
+    "Reference",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.964Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Muslim Prayer App",
+    "summary": "Guided Islamic prayers, meditation, and Quran audio app.",
+    "customer": "Muslim individuals",
+    "businessModel": "In-app subscriptions",
+    "category": "Lifestyle",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 6,
+     "buildability": 8,
+     "local": 10,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large Muslim population in Central Asia.",
+     "competition": "Few local branded apps.",
+     "buildability": "Easy content aggregation and simple UI.",
+     "local": "Perfect fit for Uzbekistan's majority Muslim population.",
+     "monetization": "Freemium model with premium audio content."
+    },
+    "localIdea": "Focus on local Imams for audio content and integrate Payme for subscriptions."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 9,
+     "competition": 6,
+     "buildability": 8,
+     "local": 10,
+     "monetization": 8
+    },
+    "total": 7.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1483998235": {
+   "id": "appstore:1483998235",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Spark Driver",
+   "url": "https://apps.apple.com/us/app/spark-driver/id1483998235",
+   "description": "iPhone app by Walmart. Category: Business. Now #77 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 77
+   },
+   "tags": [
+    "Business"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.964Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Spark Driver",
+    "summary": "Walmart delivery driver app.",
+    "customer": "Walmart",
+    "businessModel": "Commission",
+    "category": "Logistics",
+    "geography": "US",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not applicable to Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.6
+   }
+  },
+  "appstore:6466786430": {
+   "id": "appstore:6466786430",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Inkitt CandyJar: TV & Shorts",
+   "url": "https://apps.apple.com/us/app/inkitt-candyjar-tv-shorts/id6466786430",
+   "description": "iPhone app by Inkitt. Category: Entertainment, Photo & Video. Now #79 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 79
+   },
+   "tags": [
+    "Entertainment",
+    "Photo & Video"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.965Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Shorts TV Platform",
+    "summary": "Platform for micro-drama videos and vertical short stories.",
+    "customer": "Mobile entertainment users",
+    "businessModel": "Pay-per-episode or ads",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High smartphone penetration and youth demographic.",
+     "competition": "Low local competition for vertical video.",
+     "buildability": "Standard video streaming app.",
+     "local": "Fits local love for short dramas on phones.",
+     "monetization": "Microtransactions via Click and Payme."
+    },
+    "localIdea": "Produce low-cost local soap opera shorts in Uzbek language."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.1,
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1662982304": {
+   "id": "appstore:1662982304",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Partiful: Party Invite Maker",
+   "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304",
+   "description": "iPhone app by Partiful. Category: Lifestyle, Social Networking. Now #83 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "tags": [
+    "Lifestyle",
+    "Social Networking"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.965Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Event Planner App",
+    "summary": "Modern party and event invitation and RSVP maker.",
+    "customer": "Event hosts",
+    "businessModel": "Paid premium features",
+    "category": "Social",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing urban middle class hosting events.",
+     "competition": "Almost no dedicated competitors in Tashkent.",
+     "buildability": "Simple CRUD app with messaging integration.",
+     "local": "Uzbeks love large weddings and parties.",
+     "monetization": "In-app purchases for custom designs."
+    },
+    "localIdea": "Integrate with Telegram bot for invitations, as Telegram is dominant in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 7,
+     "competition": 9,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:309735670": {
+   "id": "appstore:309735670",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Indeed Job Search",
+   "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670",
+   "description": "iPhone app by Indeed Inc.. Category: Business, Utilities. Now #84 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "tags": [
+    "Business",
+    "Utilities"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.965Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Local Job Portal",
+    "summary": "Job search platform for blue-collar and white-collar workers.",
+    "customer": "Employers",
+    "businessModel": "Job posting fees",
+    "category": "HRTech",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 5,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge demand for employment and labor migration.",
+     "competition": "A few players like OLX exist, but room for specialization.",
+     "buildability": "Standard marketplace tech stack.",
+     "local": "High demand for local jobs and Russia migration info.",
+     "monetization": "B2B subscription for employers."
+    },
+    "localIdea": "Focus on verified local jobs and integration with SMS notifications."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 9,
+     "competition": 5,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1437843273": {
+   "id": "appstore:1437843273",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "PrizePicks: Sports and Packs",
+   "url": "https://apps.apple.com/us/app/prizepicks-sports-and-packs/id1437843273",
+   "description": "iPhone app by SidePrize, LLC. Category: Sports, Sports, Games, Casual. Now #85 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 85
+   },
+   "tags": [
+    "Sports",
+    "Sports",
+    "Games",
+    "Casual"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.965Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "PrizePicks",
+    "summary": "Daily fantasy sports betting app.",
+    "customer": "Sports fans",
+    "businessModel": "Entry fees",
+    "category": "Gaming",
+    "geography": "US",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Gambling regulations in Uzbekistan restrict this business model."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "appstore:897446215": {
+   "id": "appstore:897446215",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Canva: AI Video & Photo Editor",
+   "url": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215",
+   "description": "iPhone app by Canva. Category: Photo & Video, Productivity. Now #98 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "tags": [
+    "Photo & Video",
+    "Productivity"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.965Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Canva",
+    "summary": "Global graphic design platform.",
+    "customer": "Designers",
+    "businessModel": "Subscriptions",
+    "category": "Design",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Too much global competition to copy directly."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.3
+   }
+  },
+  "appstore:6444946155": {
+   "id": "appstore:6444946155",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "JustPlay: Earn Loyalty Rewards",
+   "url": "https://apps.apple.com/us/app/justplay-earn-loyalty-rewards/id6444946155",
+   "description": "iPhone app by Gimica GmbH. Category: Entertainment, Lifestyle. Now #100 in US top free apps.",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-11-30T11:41:09.965Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rewards Loyalty App",
+    "summary": "App that pays users for playing mobile games.",
+    "customer": "Mobile gamers and advertisers",
+    "businessModel": "Ad revenue share",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Millions of mobile gamers in Central Asia.",
+     "competition": "Few localized reward apps.",
+     "buildability": "Simple app integrating ad networks.",
+     "local": "Low average incomes make rewards very attractive.",
+     "monetization": "CPA ad networks and brand sponsorships."
+    },
+    "localIdea": "Payout rewards directly to local bank cards or mobile balance."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }

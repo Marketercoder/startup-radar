@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:49:30.506Z",
+ "updated": "2026-11-30T11:41:47.350Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 327
+   "count": 44
   },
   "ycombinator": {
    "ok": true,
-   "count": 200
+   "count": 60
   },
   "techcrunch": {
    "ok": true,
-   "count": 132
+   "count": 12
   },
   "appstore": {
    "ok": true,
-   "count": 1
+   "count": 9
   },
   "producthunt": {
    "ok": true,
@@ -37,6 +37,52 @@
  },
  "items": [
   {
+   "id": "hackernews:50137950",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Sphinx",
+   "url": "https://sphinx-six-theta.vercel.app/",
+   "published": "2026-10-18T04:33:49.000Z",
+   "signals": {
+    "points": 253,
+    "comments": 89
+   },
+   "isOpportunity": true,
+   "name": "Sphinx AI Code Quizzer",
+   "summary": "A tool that quizzes developers on AI-generated code before pushing to production.",
+   "customer": "Software Development Teams",
+   "businessModel": "SaaS subscription per developer",
+   "category": "DevOps",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing AI adoption",
+    "competition": "Few direct rivals",
+    "buildability": "Easy MVP",
+    "local": "Works for remote devs in Tashkent",
+    "monetization": "SaaS model"
+   },
+   "localIdea": "Sell to local software outsourcing companies in Tashkent managing junior developers using AI.",
+   "parts": {
+    "momentum": 10,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 8.1
+  },
+  {
    "id": "hackernews:50669673",
    "source": "hackernews",
    "seenIn": [
@@ -47,8 +93,8 @@
    "url": "https://dragdropmath.com/",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 175,
-    "comments": 49
+    "points": 177,
+    "comments": 51
    },
    "isOpportunity": true,
    "name": "DragDropMath",
@@ -309,6 +355,51 @@
     "buildability": 8,
     "local": 8,
     "monetization": 6
+   },
+   "total": 7.9
+  },
+  {
+   "id": "appstore:1405323394",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Hallow: Prayer & Meditation",
+   "url": "https://apps.apple.com/us/app/hallow-prayer-meditation/id1405323394",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 67
+   },
+   "isOpportunity": true,
+   "name": "Muslim Prayer App",
+   "summary": "Guided Islamic prayers, meditation, and Quran audio app.",
+   "customer": "Muslim individuals",
+   "businessModel": "In-app subscriptions",
+   "category": "Lifestyle",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 8,
+    "local": 10,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large Muslim population in Central Asia.",
+    "competition": "Few local branded apps.",
+    "buildability": "Easy content aggregation and simple UI.",
+    "local": "Perfect fit for Uzbekistan's majority Muslim population.",
+    "monetization": "Freemium model with premium audio content."
+   },
+   "localIdea": "Focus on local Imams for audio content and integrate Payme for subscriptions.",
+   "parts": {
+    "momentum": 6.7,
+    "market": 9,
+    "competition": 6,
+    "buildability": 8,
+    "local": 10,
+    "monetization": 8
    },
    "total": 7.9
   },
@@ -676,6 +767,52 @@
     "buildability": 6,
     "local": 8,
     "monetization": 8
+   },
+   "total": 7.6
+  },
+  {
+   "id": "hackernews:50127979",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Llmspeed",
+   "url": "https://llmspeed.dev/",
+   "published": "2026-10-17T04:36:53.000Z",
+   "signals": {
+    "points": 331,
+    "comments": 86
+   },
+   "isOpportunity": true,
+   "name": "Llmspeed Benchmark",
+   "summary": "A tool to test local LLM speed before purchasing hardware.",
+   "customer": "AI Developers and Hobbyists",
+   "businessModel": "Affiliate hardware sales or freemium",
+   "category": "AI Tool",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing local AI interest",
+    "competition": "Few competitors",
+    "buildability": "Easy to build",
+    "local": "Great for local developers buying GPUs",
+    "monetization": "Hardware affiliate links"
+   },
+   "localIdea": "Add local pricing and delivery info for PC hardware shops in Tashkent's Malika market.",
+   "parts": {
+    "momentum": 10,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 7.6
   },
@@ -1370,6 +1507,187 @@
    "total": 7.4
   },
   {
+   "id": "appstore:6466786430",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Inkitt CandyJar: TV & Shorts",
+   "url": "https://apps.apple.com/us/app/inkitt-candyjar-tv-shorts/id6466786430",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 79
+   },
+   "isOpportunity": true,
+   "name": "Shorts TV Platform",
+   "summary": "Platform for micro-drama videos and vertical short stories.",
+   "customer": "Mobile entertainment users",
+   "businessModel": "Pay-per-episode or ads",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High smartphone penetration and youth demographic.",
+    "competition": "Low local competition for vertical video.",
+    "buildability": "Standard video streaming app.",
+    "local": "Fits local love for short dramas on phones.",
+    "monetization": "Microtransactions via Click and Payme."
+   },
+   "localIdea": "Produce low-cost local soap opera shorts in Uzbek language.",
+   "parts": {
+    "momentum": 6.1,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:1662982304",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Partiful: Party Invite Maker",
+   "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "isOpportunity": true,
+   "name": "Event Planner App",
+   "summary": "Modern party and event invitation and RSVP maker.",
+   "customer": "Event hosts",
+   "businessModel": "Paid premium features",
+   "category": "Social",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing urban middle class hosting events.",
+    "competition": "Almost no dedicated competitors in Tashkent.",
+    "buildability": "Simple CRUD app with messaging integration.",
+    "local": "Uzbeks love large weddings and parties.",
+    "monetization": "In-app purchases for custom designs."
+   },
+   "localIdea": "Integrate with Telegram bot for invitations, as Telegram is dominant in Uzbekistan.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 7,
+    "competition": 9,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:309735670",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Indeed Job Search",
+   "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "Local Job Portal",
+   "summary": "Job search platform for blue-collar and white-collar workers.",
+   "customer": "Employers",
+   "businessModel": "Job posting fees",
+   "category": "HRTech",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for employment and labor migration.",
+    "competition": "A few players like OLX exist, but room for specialization.",
+    "buildability": "Standard marketplace tech stack.",
+    "local": "High demand for local jobs and Russia migration info.",
+    "monetization": "B2B subscription for employers."
+   },
+   "localIdea": "Focus on verified local jobs and integration with SMS notifications.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 9,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
+   "id": "hackernews:50690687",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Flat fee inference limited by speed, not tokens",
+   "url": "https://wideband.dev/app?promo=HACKERNEWS",
+   "published": "2026-11-29T18:35:17.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 36
+   },
+   "isOpportunity": true,
+   "name": "Flat-rate AI wrapper",
+   "summary": "Providing AI text generation with flat-fee pricing instead of per-token costs.",
+   "customer": "Writers and students",
+   "businessModel": "Monthly subscription",
+   "category": "AI tools",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large demand for AI writing tools.",
+    "competition": "Many AI wrappers exist, but flat fee is rare.",
+    "buildability": "Easy to build using existing LLM APIs.",
+    "local": "Works well if localized for Uzbek and Russian languages.",
+    "monetization": "Predictable monthly subscription."
+   },
+   "localIdea": "Build an affordable Uzbek-language AI assistant with a flat monthly fee paid via Click or Payme.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50688015",
    "source": "hackernews",
    "seenIn": [
@@ -1381,7 +1699,7 @@
    "published": "2026-11-29T14:06:26.000Z",
    "signals": {
     "points": 31,
-    "comments": 25
+    "comments": 28
    },
    "isOpportunity": true,
    "name": "Browser PDF Editor",
@@ -1426,8 +1744,8 @@
    "url": "https://olumino.app",
    "published": "2026-11-26T03:33:06.000Z",
    "signals": {
-    "points": 126,
-    "comments": 69
+    "points": 129,
+    "comments": 71
    },
    "isOpportunity": true,
    "name": "Olumino",
@@ -1452,7 +1770,7 @@
    },
    "localIdea": "Adapt the app for Uzbek students learning English or IT terminology, integrating local payment systems like Click and Payme.",
    "parts": {
-    "momentum": 9.1,
+    "momentum": 9.2,
     "market": 7,
     "competition": 5,
     "buildability": 8,
@@ -2100,6 +2418,52 @@
     "buildability": 8,
     "local": 6,
     "monetization": 5
+   },
+   "total": 7.2
+  },
+  {
+   "id": "hackernews:50126384",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Things to Do API",
+   "url": "https://thingstodoapi.com/",
+   "published": "2026-10-16T23:58:34.000Z",
+   "signals": {
+    "points": 57,
+    "comments": 32
+   },
+   "isOpportunity": true,
+   "name": "Things to Do API",
+   "summary": "An API providing structured local event data.",
+   "customer": "Event Apps and AI Agents",
+   "businessModel": "API call subscription",
+   "category": "Data API",
+   "geography": "San Francisco",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for event data",
+    "competition": "Fragmented local data",
+    "buildability": "Requires scraping",
+    "local": "Solves a big data gap in Tashkent",
+    "monetization": "Pay-per-request API"
+   },
+   "localIdea": "Build an aggregator for events, concerts, and pop-ups in Tashkent and integrate with Telegram bots.",
+   "parts": {
+    "momentum": 7.4,
+    "market": 7,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
    },
    "total": 7.2
   },
@@ -3069,52 +3433,6 @@
    "total": 7.1
   },
   {
-   "id": "hackernews:50690687",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Flat fee inference limited by speed, not tokens",
-   "url": "https://wideband.dev/app?promo=HACKERNEWS",
-   "published": "2026-11-29T18:35:17.000Z",
-   "signals": {
-    "points": 16,
-    "comments": 11
-   },
-   "isOpportunity": true,
-   "name": "Flat-rate AI wrapper",
-   "summary": "Providing AI text generation with flat-fee pricing instead of per-token costs.",
-   "customer": "Writers and students",
-   "businessModel": "Monthly subscription",
-   "category": "AI tools",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Large demand for AI writing tools.",
-    "competition": "Many AI wrappers exist, but flat fee is rare.",
-    "buildability": "Easy to build using existing LLM APIs.",
-    "local": "Works well if localized for Uzbek and Russian languages.",
-    "monetization": "Predictable monthly subscription."
-   },
-   "localIdea": "Build an affordable Uzbek-language AI assistant with a flat monthly fee paid via Click or Payme.",
-   "parts": {
-    "momentum": 5,
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 8
-   },
-   "total": 7
-  },
-  {
    "id": "hackernews:50581403",
    "source": "hackernews",
    "seenIn": [
@@ -3432,6 +3750,52 @@
     "competition": 5,
     "buildability": 6,
     "local": 7,
+    "monetization": 5
+   },
+   "total": 7
+  },
+  {
+   "id": "hackernews:50131189",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Esp32sim",
+   "url": "https://github.com/mikroverk/esp32sim",
+   "published": "2026-10-17T13:51:08.000Z",
+   "signals": {
+    "points": 212,
+    "comments": 50
+   },
+   "isOpportunity": true,
+   "name": "Esp32sim",
+   "summary": "An open-source browser-based emulator for ESP32 firmware.",
+   "customer": "Embedded Hardware Engineers",
+   "businessModel": "Open source with paid enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche hardware devs",
+    "competition": "Few browser emulators",
+    "buildability": "Medium complexity",
+    "local": "Useful for local IoT students",
+    "monetization": "Enterprise support"
+   },
+   "localIdea": "Partner with engineering universities in Tashkent to teach IoT without expensive hardware kits.",
+   "parts": {
+    "momentum": 9.8,
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
     "monetization": 5
    },
    "total": 7
@@ -3906,7 +4270,7 @@
    "url": "https://bouncemarket.minhanhday.com/",
    "published": "2026-11-27T15:01:50.000Z",
    "signals": {
-    "points": 426,
+    "points": 427,
     "comments": 147
    },
    "isOpportunity": true,
@@ -4582,6 +4946,51 @@
     "buildability": 3,
     "local": 7,
     "monetization": 9
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6444946155",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "JustPlay: Earn Loyalty Rewards",
+   "url": "https://apps.apple.com/us/app/justplay-earn-loyalty-rewards/id6444946155",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Rewards Loyalty App",
+   "summary": "App that pays users for playing mobile games.",
+   "customer": "Mobile gamers and advertisers",
+   "businessModel": "Ad revenue share",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of mobile gamers in Central Asia.",
+    "competition": "Few localized reward apps.",
+    "buildability": "Simple app integrating ad networks.",
+    "local": "Low average incomes make rewards very attractive.",
+    "monetization": "CPA ad networks and brand sponsorships."
+   },
+   "localIdea": "Payout rewards directly to local bank cards or mobile balance.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
    },
    "total": 6.9
   },
@@ -5644,6 +6053,52 @@
    "total": 6.8
   },
   {
+   "id": "ycombinator:kailash-labs",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Kailash Labs",
+   "url": "https://www.kailashlabs.com/",
+   "published": "2026-09-18T18:03:10.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Kailash Labs clone",
+   "summary": "Small, specialized video AI models for local security and analytics.",
+   "customer": "Retail stores and security companies",
+   "businessModel": "B2B SaaS with per-camera pricing.",
+   "category": "AI",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for security and retail analytics.",
+    "competition": "No local specialized video AI builders.",
+    "buildability": "Requires strong machine learning engineering talent.",
+    "local": "Retail chains in Tashkent need cheap local video analytics.",
+    "monetization": "Recurring monthly SaaS fees per camera."
+   },
+   "localIdea": "Build video AI to count customers and detect queues in local supermarket chains like Korzinka.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
    "id": "hackernews:50682432",
    "source": "hackernews",
    "seenIn": [
@@ -5654,7 +6109,7 @@
    "url": "https://trost.co/venndetta/",
    "published": "2026-11-28T21:47:13.000Z",
    "signals": {
-    "points": 59,
+    "points": 61,
     "comments": 23
    },
    "isOpportunity": true,
@@ -5680,7 +6135,7 @@
    },
    "localIdea": "Create an educational trivia and puzzle game about Uzbekistan history and geography.",
    "parts": {
-    "momentum": 7.3,
+    "momentum": 7.4,
     "market": 6,
     "competition": 8,
     "buildability": 9,
@@ -5824,6 +6279,52 @@
     "buildability": 6,
     "local": 8,
     "monetization": 4
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50118876",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "rStation",
+   "url": "https://rstation.ai/",
+   "published": "2026-10-16T14:35:43.000Z",
+   "signals": {
+    "points": 60,
+    "comments": 19
+   },
+   "isOpportunity": true,
+   "name": "rStation",
+   "summary": "A shared research lab for AI agents.",
+   "customer": "AI Researchers",
+   "businessModel": "SaaS subscription",
+   "category": "AI Infrastructure",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche AI labs",
+    "competition": "Early stage",
+    "buildability": "Medium",
+    "local": "Usable globally",
+    "monetization": "SaaS"
+   },
+   "localIdea": "Create a collaborative platform for local AI enthusiasts in Uzbekistan to share autonomous agent workflows.",
+   "parts": {
+    "momentum": 7.3,
+    "market": 6,
+    "competition": 8,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
    },
    "total": 6.7
   },
@@ -6008,6 +6509,52 @@
     "buildability": 8,
     "local": 5,
     "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:49765354",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Sigabrt.dev",
+   "url": "https://sigabrt.dev",
+   "published": "2026-09-19T10:47:59.000Z",
+   "signals": {
+    "points": 81,
+    "comments": 35
+   },
+   "isOpportunity": true,
+   "name": "Sigabrt clone",
+   "summary": "Minimalist cronjob monitor with alerts and simple interface.",
+   "customer": "Software developers and system administrators",
+   "businessModel": "Freemium with paid tiers for extra monitors and SMS alerts.",
+   "category": "DevOps",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Every dev team uses scheduled scripts.",
+    "competition": "Many global tools, but very simple to build.",
+    "buildability": "Very easy for a single developer to build in weeks.",
+    "local": "Easy to integrate with Telegram for alerts in Uzbekistan.",
+    "monetization": "Low cost per user, needs volume."
+   },
+   "localIdea": "Create a downtime monitoring tool that sends instant alerts via Telegram bot, which is very popular in Uzbekistan.",
+   "parts": {
+    "momentum": 8,
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 6,
+    "monetization": 5
    },
    "total": 6.7
   },
@@ -6388,7 +6935,7 @@
    "url": "https://pippin.chat",
    "published": "2026-11-28T18:17:58.000Z",
    "signals": {
-    "points": 47,
+    "points": 52,
     "comments": 32
    },
    "isOpportunity": true,
@@ -6414,7 +6961,7 @@
    },
    "localIdea": "Create a Telegram bot interface to monitor and prompt local AI automation agents instead of a separate web app.",
    "parts": {
-    "momentum": 7,
+    "momentum": 7.2,
     "market": 6,
     "competition": 7,
     "buildability": 8,
@@ -6573,7 +7120,7 @@
    "published": "2026-10-31T01:51:13.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
-    "teamSize": 3
+    "teamSize": 2
    },
    "isOpportunity": true,
    "name": "Proto for Designers",
@@ -7344,6 +7891,52 @@
    "total": 6.6
   },
   {
+   "id": "ycombinator:shire-intelligence",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Shire Intelligence",
+   "url": "https://shireintelligence.com/",
+   "published": "2026-09-19T02:49:37.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 5
+   },
+   "isOpportunity": true,
+   "name": "Shire Intelligence clone",
+   "summary": "AI camera system that optimizes restaurant operations and staff workflows.",
+   "customer": "Restaurant owners and cafe chains",
+   "businessModel": "Monthly software subscription plus hardware setup fee.",
+   "category": "Food Tech",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge booming restaurant and cafe market in Tashkent.",
+    "competition": "No AI restaurant operations tools in Central Asia.",
+    "buildability": "Requires advanced computer vision and hardware setup.",
+    "local": "Restaurants are expanding rapidly across Tashkent and Samarkand.",
+    "monetization": "High willingness to pay from profitable restaurant chains."
+   },
+   "localIdea": "Adapt for local teahouses and fast-food chains to monitor table turnover and reduce customer wait times.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.6
+  },
+  {
    "id": "ycombinator:lark-2",
    "source": "ycombinator",
    "seenIn": [
@@ -7492,8 +8085,8 @@
    "url": "https://tinysfo.com/",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 568,
-    "comments": 173
+    "points": 601,
+    "comments": 180
    },
    "isOpportunity": true,
    "name": "SFO Browser Replica",
@@ -7538,8 +8131,8 @@
    "url": "https://fleetlayer.ai/",
    "published": "2026-11-28T08:37:09.000Z",
    "signals": {
-    "points": 34,
-    "comments": 21
+    "points": 35,
+    "comments": 30
    },
    "isOpportunity": true,
    "name": "Fleetlayer AI Manager",
@@ -7564,7 +8157,7 @@
    },
    "localIdea": "Build a localized management panel for IT outsourcing agencies in Uzbekistan to coordinate multiple AI coding assistants.",
    "parts": {
-    "momentum": 6.4,
+    "momentum": 6.5,
     "market": 7,
     "competition": 8,
     "buildability": 5,
@@ -8632,6 +9225,52 @@
    "total": 6.5
   },
   {
+   "id": "ycombinator:volaren",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Volaren",
+   "url": "https://www.volaren.ai",
+   "published": "2026-09-18T22:44:59.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 4
+   },
+   "isOpportunity": true,
+   "name": "Volaren clone",
+   "summary": "AI personal finance and investing assistant.",
+   "customer": "Retail investors and tech-savvy youth",
+   "businessModel": "Subscription fee or commission on trades.",
+   "category": "Fintech",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Interest in investing is growing among youth in Uzbekistan.",
+    "competition": "Few AI finance tools locally.",
+    "buildability": "Requires complex broker integrations and AI models.",
+    "local": "Needs integration with local banks and Uzcard/Humo.",
+    "monetization": "Clear subscription model."
+   },
+   "localIdea": "Build an AI agent that tracks local bank deposits, microloans, and Tashkent Stock Exchange assets.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
    "id": "ycombinator:papaya",
    "source": "ycombinator",
    "seenIn": [
@@ -9276,6 +9915,52 @@
    "total": 6.4
   },
   {
+   "id": "ycombinator:aucert",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Aucert",
+   "url": "https://www.aucert.ai/",
+   "published": "2026-10-16T04:43:56.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Aucert clone",
+   "summary": "AI agents that test and check mobile apps for bugs and policy issues.",
+   "customer": "Mobile app development agencies and startups",
+   "businessModel": "Monthly SaaS subscription based on number of app tests run.",
+   "category": "Developer Tools",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 9,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing tech sector in Tashkent with many mobile apps being built.",
+    "competition": "No local AI QA tools exist.",
+    "buildability": "Requires deep AI integration and complex agent workflows.",
+    "local": "Local software houses need cheaper QA solutions.",
+    "monetization": "Subscription model fits growing software agencies."
+   },
+   "localIdea": "Build an AI QA agent tailored to check compliance with local Uzbek app stores and payment integrations like Click and Payme.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 9,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.4
+  },
+  {
    "id": "ycombinator:pomerado",
    "source": "ycombinator",
    "seenIn": [
@@ -9516,7 +10201,7 @@
    "published": "2026-11-25T03:19:02.000Z",
    "signals": {
     "points": 31,
-    "comments": 30
+    "comments": 31
    },
    "isOpportunity": true,
    "name": "Carry",
@@ -10205,7 +10890,7 @@
    "url": "https://github.com/webbrain-one/webbrain",
    "published": "2026-11-29T02:52:45.000Z",
    "signals": {
-    "points": 28,
+    "points": 29,
     "comments": 13
    },
    "isOpportunity": true,
@@ -10894,8 +11579,8 @@
    "url": "https://hnpredictions.com/",
    "published": "2026-11-24T19:46:54.000Z",
    "signals": {
-    "points": 123,
-    "comments": 104
+    "points": 124,
+    "comments": 105
    },
    "isOpportunity": true,
    "name": "HN Predictions Analyzer",
@@ -14419,6 +15104,52 @@
     "buildability": 3,
     "local": 4,
     "monetization": 9
+   },
+   "total": 5.6
+  },
+  {
+   "id": "ycombinator:streamline-systems",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Streamline Systems",
+   "url": "https://streamlinesystems.ltd/",
+   "published": "2026-09-18T19:26:05.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Streamline Systems clone",
+   "summary": "GPS-independent navigation modules for drones.",
+   "customer": "Delivery companies and industrial drone operators",
+   "businessModel": "Hardware sales and software licenses.",
+   "category": "Drones",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 5,
+    "competition": 9,
+    "buildability": 1,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Niche industrial drone market.",
+    "competition": "Very few advanced hardware competitors.",
+    "buildability": "Extremely hard hardware engineering.",
+    "local": "Agricultural drones are becoming popular in Uzbekistan.",
+    "monetization": "High margins on specialized hardware."
+   },
+   "localIdea": "Focus on GPS-denied navigation for agricultural crop-spraying drones in rural Uzbekistan.",
+   "parts": {
+    "momentum": 6,
+    "market": 5,
+    "competition": 9,
+    "buildability": 1,
+    "local": 5,
+    "monetization": 8
    },
    "total": 5.6
   },
