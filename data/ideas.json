@@ -312,7 +312,8 @@
    },
    "seenIn": [
     "hackernews"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "hackernews:50682132": {
    "id": "hackernews:50682132",
@@ -415,7 +416,8 @@
    },
    "seenIn": [
     "hackernews"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "hackernews:50681407": {
    "id": "hackernews:50681407",
@@ -518,7 +520,8 @@
    },
    "seenIn": [
     "hackernews"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "hackernews:50677091": {
    "id": "hackernews:50677091",
@@ -621,7 +624,8 @@
    },
    "seenIn": [
     "hackernews"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "hackernews:50675517": {
    "id": "hackernews:50675517",
@@ -30359,7 +30363,8 @@
    },
    "seenIn": [
     "techcrunch"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "techcrunch:/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials": {
    "id": "techcrunch:/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials",
@@ -37233,7 +37238,8 @@
    },
    "seenIn": [
     "appstore"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "appstore:1483998235": {
    "id": "appstore:1483998235",
@@ -37339,7 +37345,8 @@
    },
    "seenIn": [
     "appstore"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "appstore:1662982304": {
    "id": "appstore:1662982304",
@@ -37394,7 +37401,8 @@
    },
    "seenIn": [
     "appstore"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "appstore:309735670": {
    "id": "appstore:309735670",
@@ -37449,7 +37457,8 @@
    },
    "seenIn": [
     "appstore"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   },
   "appstore:1437843273": {
    "id": "appstore:1437843273",
@@ -37610,7 +37619,8 @@
    },
    "seenIn": [
     "appstore"
-   ]
+   ],
+   "sentAt": "2026-11-30T14:30:42.879Z"
   }
  }
 }
