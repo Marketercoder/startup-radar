@@ -9,8 +9,8 @@
    "description": "Flat fee inference limited by speed, not tokens. I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution. But for that to happen you can't be reselling Claude to",
    "published": "2026-11-29T18:35:17.000Z",
    "signals": {
-    "points": 28,
-    "comments": 36
+    "points": 29,
+    "comments": 42
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -40,7 +40,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 6.3,
      "market": 8,
      "competition": 7,
      "buildability": 8,
@@ -64,7 +64,7 @@
    "published": "2026-11-29T14:06:26.000Z",
    "signals": {
     "points": 31,
-    "comments": 28
+    "comments": 29
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -117,8 +117,8 @@
    "description": "RK3588 QEMU emulator running unmodified Armbian images.",
    "published": "2026-11-29T04:52:21.000Z",
    "signals": {
-    "points": 58,
-    "comments": 33
+    "points": 60,
+    "comments": 35
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -148,7 +148,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.4,
+     "momentum": 7.5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -167,7 +167,7 @@
    "description": "WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp).",
    "published": "2026-11-29T02:52:45.000Z",
    "signals": {
-    "points": 29,
+    "points": 32,
     "comments": 13
    },
    "tags": [],
@@ -198,14 +198,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 6.2,
      "market": 6,
      "competition": 7,
      "buildability": 7,
      "local": 6,
      "monetization": 5
     },
-    "total": 6.2
+    "total": 6.3
    },
    "seenIn": [
     "hackernews"
@@ -221,7 +221,7 @@
    "published": "2026-11-28T22:39:20.000Z",
    "signals": {
     "points": 92,
-    "comments": 18
+    "comments": 19
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -270,8 +270,8 @@
    "description": "Venndetta, daily Venn diagram puzzles about real-world data. Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/",
    "published": "2026-11-28T21:47:13.000Z",
    "signals": {
-    "points": 61,
-    "comments": 23
+    "points": 62,
+    "comments": 24
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -308,7 +308,7 @@
      "local": 5,
      "monetization": 4
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "hackernews"
@@ -324,8 +324,8 @@
    "description": "Archive95, an independent archive of the early web. Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archi",
    "published": "2026-11-28T21:17:51.000Z",
    "signals": {
-    "points": 153,
-    "comments": 21
+    "points": 158,
+    "comments": 23
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -362,7 +362,7 @@
      "local": 0,
      "monetization": 0
     },
-    "total": 2.2
+    "total": 2.3
    }
   },
   "hackernews:50681616": {
@@ -374,8 +374,8 @@
    "description": "I made a tiny live replica of SFO. Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 601,
-    "comments": 180
+    "points": 623,
+    "comments": 186
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -478,8 +478,8 @@
    "description": "Pippin – Message your agents from any device. Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no a",
    "published": "2026-11-28T18:17:58.000Z",
    "signals": {
-    "points": 52,
-    "comments": 32
+    "points": 53,
+    "comments": 33
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -509,7 +509,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.3,
      "market": 6,
      "competition": 7,
      "buildability": 8,
@@ -532,8 +532,8 @@
    "description": "Luciole Mono – terminal font designed for legibility. TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience V",
    "published": "2026-11-28T12:50:15.000Z",
    "signals": {
-    "points": 185,
-    "comments": 74
+    "points": 190,
+    "comments": 76
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -563,7 +563,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.8,
+     "momentum": 9.9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -583,7 +583,7 @@
    "published": "2026-11-28T08:37:09.000Z",
    "signals": {
     "points": 35,
-    "comments": 30
+    "comments": 31
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -636,7 +636,7 @@
    "description": "unLAB.run – homelab in a tab using unkernel. To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open sour",
    "published": "2026-11-28T07:26:18.000Z",
    "signals": {
-    "points": 17,
+    "points": 19,
     "comments": 3
    },
    "tags": [],
@@ -667,14 +667,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 7,
      "competition": 7,
      "buildability": 4,
      "local": 6,
      "monetization": 7
     },
-    "total": 5.9
+    "total": 6
    },
    "seenIn": [
     "hackernews"
@@ -792,7 +792,7 @@
    "description": "DragDropMath – Learn math by feel. Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the ri",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 177,
+    "points": 180,
     "comments": 51
    },
    "tags": [],
@@ -846,7 +846,7 @@
    "description": "King – Man + Woman = ?.",
    "published": "2026-11-27T15:50:53.000Z",
    "signals": {
-    "points": 48,
+    "points": 49,
     "comments": 19
    },
    "tags": [],
@@ -896,8 +896,8 @@
    "description": "bouncemarket – a live prediction market game for a bouncing ball. a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is determini",
    "published": "2026-11-27T15:01:50.000Z",
    "signals": {
-    "points": 427,
-    "comments": 147
+    "points": 430,
+    "comments": 149
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -950,7 +950,7 @@
    "description": "I restored Palm's last device, and brought its OS to other platforms. webOS Community Edition 3.2.0 is the first OTA Update for Palm/HP's TouchPad, modernizing a 15-year old device. Lunacy is its sibling: the webOS experience, and apps, on Android. Luna DE is a developer tool that brings the webOS a",
    "published": "2026-11-27T14:37:02.000Z",
    "signals": {
-    "points": 91,
+    "points": 93,
     "comments": 30
    },
    "tags": [],
@@ -1000,7 +1000,7 @@
    "description": "Fuck_data_brokers.py.",
    "published": "2026-11-26T18:37:21.000Z",
    "signals": {
-    "points": 260,
+    "points": 262,
     "comments": 59
    },
    "tags": [],
@@ -1151,7 +1151,7 @@
    "published": "2026-11-26T14:44:22.000Z",
    "signals": {
     "points": 313,
-    "comments": 122
+    "comments": 123
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1251,7 +1251,7 @@
    "published": "2026-11-26T03:33:06.000Z",
    "signals": {
     "points": 129,
-    "comments": 71
+    "comments": 73
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1507,8 +1507,8 @@
    "description": "Carry – Save every AI conversations as Markdown, in a folder you Own. Carry let's you automatically save your chats from Gemini, ChatGPT, Claude and Grok as Markdown in a local folder on you computer. You can easily search across all apps and handoff to other if needed with one click.",
    "published": "2026-11-25T03:19:02.000Z",
    "signals": {
-    "points": 31,
-    "comments": 31
+    "points": 32,
+    "comments": 32
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1538,7 +1538,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.4,
      "market": 6,
      "competition": 6,
      "buildability": 8,
@@ -1663,8 +1663,8 @@
    "description": "Analysis of Hacker News predictions since 2008. I've always been curious about market and technology predictions so I made HN Predictions. I made it (prompted) in Antigravity using Gemini 4 Neon (High) orchestrator, and it took about 4 to 6 hours. Everything is hosted on Google Cloud and uses Vertex",
    "published": "2026-11-24T19:46:54.000Z",
    "signals": {
-    "points": 124,
-    "comments": 105
+    "points": 126,
+    "comments": 108
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1701,7 +1701,7 @@
      "local": 3,
      "monetization": 3
     },
-    "total": 6.1
+    "total": 6.2
    },
    "seenIn": [
     "hackernews"
@@ -37621,6 +37621,1938 @@
     "appstore"
    ],
    "sentAt": "2026-11-30T14:30:42.879Z"
+  },
+  "hackernews:50715415": {
+   "id": "hackernews:50715415",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "GoModel",
+   "url": "https://gomodel.enterpilot.io/",
+   "description": "GoModel – an open-source AI gateway – LiteLLM alternative. In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decid",
+   "published": "2026-12-01T14:24:52.000Z",
+   "signals": {
+    "points": 36,
+    "comments": 8
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Central Asia AI Gateway",
+    "summary": "Open-source AI gateway to manage LLM traffic and costs.",
+    "customer": "Software development companies",
+    "businessModel": "Enterprise support and cloud hosting",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Every company is adopting AI.",
+     "competition": "LiteLLM is a strong rival.",
+     "buildability": "Can be built quickly by skilled devs.",
+     "local": "Local tech firms adopt AI tools.",
+     "monetization": "Enterprise licenses."
+    },
+    "localIdea": "Offer managed AI gateway hosting for Central Asian banks and fintechs needing data privacy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50713581": {
+   "id": "hackernews:50713581",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A GUI for polishing the text your coding agent writes",
+   "url": "https://draftmux.raine.dev/",
+   "description": "A GUI for polishing the text your coding agent writes.",
+   "published": "2026-12-01T11:29:50.000Z",
+   "signals": {
+    "points": 172,
+    "comments": 78
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "CodeAgent GUI",
+    "summary": "A tool to edit and polish text written by coding agents.",
+    "customer": "Software developers",
+    "businessModel": "Subscription fee",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing developer base globally.",
+     "competition": "Few direct GUI wrappers for coding text.",
+     "buildability": "Can build MVP quickly using web tech.",
+     "local": "Remote devs in Uzbekistan work globally.",
+     "monetization": "SaaS subscription paid via Stripe or local cards."
+    },
+    "localIdea": "Target local software outsourcing agencies in Tashkent whose developers use AI coding tools."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.7,
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 7.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50704595": {
+   "id": "hackernews:50704595",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Device, a free open-source DAW for Mac, Windows and Linux",
+   "url": "https://devicedaw.github.io/",
+   "description": "Device, a free open-source DAW for Mac, Windows and Linux.",
+   "published": "2026-11-30T19:18:14.000Z",
+   "signals": {
+    "points": 191,
+    "comments": 88
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "OpenDAW",
+    "summary": "Free open-source digital audio workstation for all major operating systems.",
+    "customer": "Musicians and producers",
+    "businessModel": "Donations and paid plugins",
+    "category": "Audio Software",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Many amateur and professional musicians.",
+     "competition": "Competing with established DAWs like Ableton.",
+     "buildability": "Complex audio engine takes time.",
+     "local": "High demand for free music tools in Uzbekistan.",
+     "monetization": "Hard to monetize free open-source software."
+    },
+    "localIdea": "Build a localized music production app with preset Uzbek folk instrument sounds and integrate Click/Payme for premium assets."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 7,
+     "competition": 5,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50701857": {
+   "id": "hackernews:50701857",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "ZAR",
+   "url": "https://github.com/brmmm3/zar-rs",
+   "description": "ZAR – A new archive format with history, deduplication, encryption.",
+   "published": "2026-11-30T16:23:12.000Z",
+   "signals": {
+    "points": 43,
+    "comments": 23
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "ZAR Archive",
+    "summary": "A new archive format with history, deduplication, and encryption.",
+    "customer": "IT admins and developers",
+    "businessModel": "Enterprise licensing",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Every IT system needs backups.",
+     "competition": "Competing with ZIP, TAR, and 7z.",
+     "buildability": "Requires low-level programming skills.",
+     "local": "IT infrastructure is growing in Uzbekistan.",
+     "monetization": "Charge enterprise support and backup tools."
+    },
+    "localIdea": "Offer secure local backup solutions to Uzbek banks and government agencies needing data encryption."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.8,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50701582": {
+   "id": "hackernews:50701582",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Dictate, an iPhone dictation keyboard that cleans up text on-device",
+   "url": "https://github.com/satviksinha/dictate",
+   "description": "Dictate, an iPhone dictation keyboard that cleans up text on-device.",
+   "published": "2026-11-30T16:04:30.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 16
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Dictate Mobile",
+    "summary": "An iPhone keyboard app that cleans up text using on-device dictation.",
+    "customer": "Mobile users",
+    "businessModel": "In-app purchase",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge smartphone user base.",
+     "competition": "Standard keyboards have voice typing.",
+     "buildability": "Can build mobile MVP in a few months.",
+     "local": "Uzbek voice-to-text is weak; huge local need.",
+     "monetization": "Freemium with weekly subscriptions."
+    },
+    "localIdea": "Build an Uzbek voice-to-text keyboard that automatically formats spoken Uzbek into proper business grammar."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50701055": {
+   "id": "hackernews:50701055",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Local Bakery",
+   "url": "https://localbakery.co",
+   "description": "Local Bakery: Local AI video generator for open and cloud AI models.",
+   "published": "2026-11-30T15:30:36.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Local Bakery AI",
+    "summary": "Local AI video generator supporting open and cloud models.",
+    "customer": "Content creators",
+    "businessModel": "Subscription",
+    "category": "AI Video",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Booming demand for AI video generation.",
+     "competition": "Many open-source and proprietary tools.",
+     "buildability": "Needs AI infra and video rendering.",
+     "local": "Local marketers need affordable video tools.",
+     "monetization": "Credit-based usage fees."
+    },
+    "localIdea": "Create a localized video generator with pre-made templates for local Uzbek brands and Instagram influencers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 8,
+     "competition": 5,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50699367": {
+   "id": "hackernews:50699367",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Symphony",
+   "url": "https://symphony.stavros.io",
+   "description": "Symphony – sandboxed coding agents you manage like tickets.",
+   "published": "2026-11-30T13:12:59.000Z",
+   "signals": {
+    "points": 43,
+    "comments": 19
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Symphony",
+    "summary": "Sandboxed coding agents managed like tasks.",
+    "customer": "Software development agencies",
+    "businessModel": "SaaS subscription per developer seat",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing global dev market",
+     "competition": "Few direct agent-ticket hybrids",
+     "buildability": "Requires advanced AI integration",
+     "local": "Remote work is rising in Uzbekistan",
+     "monetization": "Clear B2B SaaS pricing"
+    },
+    "localIdea": "Sell this workflow automation tool to top IT outstaffing companies in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.8,
+     "market": 7,
+     "competition": 6,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50699285": {
+   "id": "hackernews:50699285",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "gh-stats",
+   "url": "https://gh-stats.com/",
+   "description": "gh-stats – one self-hostable SVG card for a GitHub profile README.",
+   "published": "2026-11-30T13:05:36.000Z",
+   "signals": {
+    "points": 25,
+    "comments": 8
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "gh-stats",
+    "summary": "Self-hostable SVG stats card for GitHub profiles.",
+    "customer": "Software developers",
+    "businessModel": "Freemium with paid themes",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche developer audience",
+     "competition": "Many profile badge tools exist",
+     "buildability": "Very easy MVP for a single dev",
+     "local": "Popular among local junior developers",
+     "monetization": "Hard to monetize open-source devs"
+    },
+    "localIdea": "Add local tech community badges or integration with UZCAMP/Uzbekistan tech platforms."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 5,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50699148": {
+   "id": "hackernews:50699148",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "15,000 HN-recommended books, 100 AI insights per book",
+   "url": "https://books.opendb.app/",
+   "description": "15,000 HN-recommended books, 100 AI insights per book.",
+   "published": "2026-11-30T12:53:12.000Z",
+   "signals": {
+    "points": 22,
+    "comments": 7
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "BookAI Insights",
+    "summary": "AI insights generated from recommended books.",
+    "customer": "Avid readers and students",
+    "businessModel": "Subscription per book or monthly fee",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge demand for quick learning",
+     "competition": "Many AI summary apps exist",
+     "buildability": "Easy to build using LLM APIs",
+     "local": "Low demand in Uzbek language yet",
+     "monetization": "In-app purchases and subscriptions"
+    },
+    "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 8,
+     "competition": 7,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50699112": {
+   "id": "hackernews:50699112",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Web app to practice piano from a MIDI file",
+   "url": "https://piano.alexitc.com",
+   "description": "Web app to practice piano from a MIDI file. While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but ",
+   "published": "2026-11-30T12:49:23.000Z",
+   "signals": {
+    "points": 45,
+    "comments": 33
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Web MIDI Piano Practice",
+    "summary": "Web app to practice piano using MIDI files with loop controls.",
+    "customer": "Piano learners and hobbyists",
+    "businessModel": "Monthly subscription or one-time purchase",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche music learning audience",
+     "competition": "Several desktop and web apps",
+     "buildability": "Moderate frontend and Web MIDI work",
+     "local": "Music schools in Tashkent are growing",
+     "monetization": "Standard subscription model"
+    },
+    "localIdea": "Partner with private music academies in Tashkent to offer it as a practice tool."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7,
+     "market": 6,
+     "competition": 6,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50678938": {
+   "id": "hackernews:50678938",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Understanding FAT16",
+   "url": "https://fat16.asciitweezers.com/",
+   "description": "Understanding FAT16 – an interactive filesystem explainer. I made this explorable explanation of the FAT16 filesystem. This was largely to satisfy my own childhood curiosity about the defrag screen, but I thought others might appreciate it too. It's very text heavy but there are a number of interact",
+   "published": "2026-11-28T16:00:01.000Z",
+   "signals": {
+    "points": 107,
+    "comments": 17
+   },
+   "tags": [],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "FAT16 Explorer",
+    "summary": "Interactive filesystem explainer with visual minigame.",
+    "customer": "Computer science students",
+    "businessModel": "Ads or donation-based",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Small niche of CS learners",
+     "competition": "Low competition for interactive explainers",
+     "buildability": "Can build in a few weeks",
+     "local": "Great for university computer science courses",
+     "monetization": "Hard to monetize direct consumers"
+    },
+    "localIdea": "Translate into Uzbek/Russian and sell as an interactive teaching tool to local universities like INHA or TUIT."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.3,
+     "market": 4,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 3
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "techcrunch:/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals": {
+   "id": "techcrunch:/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Pure raises $13 million to build a modern market for precious metals",
+   "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+   "description": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+   "published": "2026-12-01T14:21:59.000Z",
+   "signals": {
+    "fundingUsd": 13000000
+   },
+   "tags": [
+    "Startups",
+    "Andreessen Horowitz",
+    "Gold",
+    "Pure"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Pure",
+    "summary": "Online marketplace for precious metals.",
+    "customer": "Investors",
+    "businessModel": "Trading fees",
+    "category": "Fintech",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.6
+   }
+  },
+  "techcrunch:/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds": {
+   "id": "techcrunch:/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Khosla Ventures files to raise more than $6B across three new funds",
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "description": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+   "published": "2026-12-01T14:20:50.000Z",
+   "signals": {
+    "fundingUsd": 6000000000
+   },
+   "tags": [
+    "Startups",
+    "Venture",
+    "fundraising",
+    "Khosla Ventures"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Khosla Ventures Fundraising",
+    "summary": "Venture capital firm raising new funds.",
+    "customer": "Investors",
+    "businessModel": "Management fees",
+    "category": "Finance",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
+  },
+  "techcrunch:/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome": {
+   "id": "techcrunch:/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+   "published": "2026-12-01T14:00:00.000Z",
+   "signals": {
+    "fundingUsd": 8900000
+   },
+   "tags": [
+    "Startups",
+    "Biotech & Health",
+    "AI",
+    "Fundraising",
+    "Exclusive"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "FoodMarble",
+    "summary": "Breath testing device and app for gut health.",
+    "customer": "Patients",
+    "businessModel": "Device sales and app subscription",
+    "category": "Biotech",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "techcrunch:/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project": {
+   "id": "techcrunch:/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Colossal Biosciences unveils 2 new dire wolf cubs as part of its de-extinction project",
+   "url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
+   "description": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
+   "published": "2026-12-01T13:47:39.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Biotech & Health",
+    "Startups",
+    "Colossal Biosciences"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Colossal Biosciences",
+    "summary": "Genetic de-extinction biotechnology company.",
+    "customer": "Researchers",
+    "businessModel": "Grants and investments",
+    "category": "Biotech",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": {
+   "id": "techcrunch:/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "published": "2026-12-01T08:30:00.000Z",
+   "signals": {
+    "fundingUsd": 27000000
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "ai models"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Soket AI",
+    "summary": "Developing trillion-parameter AI models in India.",
+    "customer": "Enterprises",
+    "businessModel": "API access",
+    "category": "Artificial Intelligence",
+    "geography": "India",
+    "scores": {
+     "market": 9,
+     "competition": 2,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive global demand for AI models.",
+     "competition": "Dominated by tech giants.",
+     "buildability": "Requires billions in capital and hardware.",
+     "local": "Not relevant for local context.",
+     "monetization": "High cost to train and serve."
+    },
+    "localIdea": "Skip this capital-intensive idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.3,
+     "market": 9,
+     "competition": 2,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 8
+    },
+    "total": 5.2
+   }
+  },
+  "techcrunch:/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space": {
+   "id": "techcrunch:/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "This startup uses AI to predict building and bridge collapses from space",
+   "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+   "published": "2026-11-30T14:23:06.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Space",
+    "Startups",
+    "insurance"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Caelus Space",
+    "summary": "Using satellite images and AI to detect building and bridge collapses.",
+    "customer": "Insurance and infrastructure firms",
+    "businessModel": "Enterprise SaaS",
+    "category": "Space Tech",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 1,
+     "local": 4,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Niche enterprise and government market.",
+     "competition": "Few direct space-AI startups.",
+     "buildability": "Requires satellite data access and deep tech.",
+     "local": "Complex sales cycles with Uzbek state entities.",
+     "monetization": "High contract values."
+    },
+    "localIdea": "Skip this due to heavy hardware and satellite data dependencies."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 6,
+     "competition": 8,
+     "buildability": 1,
+     "local": 4,
+     "monetization": 9
+    },
+    "total": 5.1
+   }
+  },
+  "techcrunch:/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation": {
+   "id": "techcrunch:/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "description": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+   "published": "2026-11-30T14:11:43.000Z",
+   "signals": {
+    "fundingUsd": 2200000000
+   },
+   "tags": [
+    "AI",
+    "Hardware",
+    "Startups",
+    "Coatue Management",
+    "CPU",
+    "semiconductor chips",
+    "Sequioa"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Nuvacore",
+    "summary": "Next-generation CPU startup building semiconductor chips.",
+    "customer": "Data centers and hardware makers",
+    "businessModel": "Hardware sales",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 9,
+     "buildability": 0,
+     "local": 1,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Trillion-dollar chip market.",
+     "competition": "Competing with Intel, AMD, NVIDIA.",
+     "buildability": "Requires billions and fabrication plants.",
+     "local": "No semiconductor manufacturing in Uzbekistan.",
+     "monetization": "Massive hardware sales."
+    },
+    "localIdea": "Skip this as semiconductor manufacturing is impossible to build locally."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 9,
+     "competition": 9,
+     "buildability": 0,
+     "local": 1,
+     "monetization": 9
+    },
+    "total": 6.7
+   }
+  },
+  "techcrunch:/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body": {
+   "id": "techcrunch:/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "published": "2026-11-29T21:54:57.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Biotech & Health",
+    "Startups",
+    "smart ring",
+    "smart watch",
+    "wearable devices",
+    "xpanceo"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Smart Wearables Trend",
+    "summary": "News article about wearable tech on eyes and skin.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "General news article",
+     "competition": "Not applicable",
+     "buildability": "Not applicable",
+     "local": "Not applicable",
+     "monetization": "Not applicable"
+    },
+    "localIdea": "Not a startup opportunity."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": {
+   "id": "techcrunch:/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "published": "2026-12-01T08:00:00.000Z",
+   "signals": {
+    "fundingUsd": 500000000
+   },
+   "tags": [
+    "AI",
+    "Venture",
+    "aries",
+    "General Catalyst",
+    "Private Equity",
+    "roll up"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Aries Global",
+    "summary": "Acquiring software companies and updating them with AI.",
+    "customer": "Software businesses",
+    "businessModel": "Private equity roll-up",
+    "category": "Venture Capital",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 4,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Niche PE market.",
+     "competition": "Competing with major PE firms.",
+     "buildability": "Needs large funds and legal setup.",
+     "local": "Local software M&A market is tiny.",
+     "monetization": "Exit multiples on acquired software."
+    },
+    "localIdea": "Skip this finance-heavy approach."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 5,
+     "competition": 4,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 5.7
+   }
+  },
+  "techcrunch:/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent": {
+   "id": "techcrunch:/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Africa’s LoftyInc Capital closes $60M fund to back early-stage startups",
+   "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+   "description": "Since its founding in 2017, LofyInc Capital has backed more than 150 companies across 15 African markets, including Kenya, Nigeria, and South Africa.",
+   "published": "2026-12-01T06:00:00.000Z",
+   "signals": {
+    "fundingUsd": 60000000
+   },
+   "tags": [
+    "Venture",
+    "Africa"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "LoftyInc Capital",
+    "summary": "Venture capital fund investing in early-stage African startups.",
+    "customer": "Startup founders",
+    "businessModel": "Management fees and carry",
+    "category": "Venture Capital",
+    "geography": "Africa",
+    "scores": {
+     "market": 4,
+     "competition": 5,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Limited to African tech ecosystem.",
+     "competition": "Many existing VCs.",
+     "buildability": "Requires raising a large fund.",
+     "local": "Focused on Africa, not Central Asia.",
+     "monetization": "Standard VC fund economics."
+    },
+    "localIdea": "Skip this as it is a VC fund announcement."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.3,
+     "market": 4,
+     "competition": 5,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 7
+    },
+    "total": 5.4
+   }
+  },
+  "appstore:556653197": {
+   "id": "appstore:556653197",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "DICK’S Sporting Goods",
+   "url": "https://apps.apple.com/us/app/dicks-sporting-goods/id556653197",
+   "description": "iPhone app by Dick's Sporting Goods. Category: Shopping, Health & Fitness. Now #12 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 12
+   },
+   "tags": [
+    "Shopping",
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Sporting Goods Marketplace",
+    "summary": "An online marketplace for sports equipment and apparel.",
+    "customer": "Sports enthusiasts",
+    "businessModel": "Commission on sales and seller subscriptions",
+    "category": "E-commerce",
+    "geography": "Tashkent",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing interest in fitness in Uzbekistan.",
+     "competition": "Few online sports stores exist.",
+     "buildability": "Standard e-commerce templates can be used quickly.",
+     "local": "Strong demand for affordable sports gear.",
+     "monetization": "Taking a cut of every sale is proven."
+    },
+    "localIdea": "Partner with local brands and use Uzum or Telegram for marketing."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.5,
+     "market": 7,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 8.2
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:983156458": {
+   "id": "appstore:983156458",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Microsoft Authenticator",
+   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
+   "description": "iPhone app by Microsoft Corporation. Category: Productivity, Utilities. Now #22 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 22
+   },
+   "tags": [
+    "Productivity",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Microsoft Authenticator",
+    "summary": "Enterprise security app.",
+    "customer": "Businesses",
+    "businessModel": "B2B software",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not applicable for copy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.2
+   }
+  },
+  "appstore:1454725763": {
+   "id": "appstore:1454725763",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Amazon Flex",
+   "url": "https://apps.apple.com/us/app/amazon-flex/id1454725763",
+   "description": "iPhone app by AMZN Mobile LLC. Category: Business. Now #54 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 54
+   },
+   "tags": [
+    "Business"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Crowdsourced Delivery",
+    "summary": "App connecting people who need items delivered with drivers already on the move.",
+    "customer": "E-commerce shops and individuals",
+    "businessModel": "Delivery fee commission",
+    "category": "Logistics",
+    "geography": "Tashkent",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Rapidly growing delivery needs in cities.",
+     "competition": "Few peer-to-peer delivery apps exist.",
+     "buildability": "Requires matching algorithm and mobile app.",
+     "local": "High traffic and growing courier demand.",
+     "monetization": "Charging a fee per completed delivery."
+    },
+    "localIdea": "Focus on local drivers using Yandex Go model adapted for small cargo."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 8,
+     "competition": 8,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1370293473": {
+   "id": "appstore:1370293473",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "VPN - Super Unlimited Proxy",
+   "url": "https://apps.apple.com/us/app/vpn-super-unlimited-proxy/id1370293473",
+   "description": "iPhone app by Mobile Jump Pte Ltd. Category: Productivity, Utilities. Now #56 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 56
+   },
+   "tags": [
+    "Productivity",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Local VPN Service",
+    "summary": "Fast and secure VPN service for bypassing blocks.",
+    "customer": "Internet users",
+    "businessModel": "Monthly subscription",
+    "category": "Utilities",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 5,
+     "buildability": 7,
+     "local": 10,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Huge demand for reliable internet access.",
+     "competition": "Many global VPNs exist but local payment is hard.",
+     "buildability": "Open-source protocols make building easy.",
+     "local": "Must support local payment systems like Click and Payme.",
+     "monetization": "Paid monthly subscriptions."
+    },
+    "localIdea": "Integrate local payment gateways and market via Telegram channels."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.3,
+     "market": 9,
+     "competition": 5,
+     "buildability": 7,
+     "local": 10,
+     "monetization": 9
+    },
+    "total": 7.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1113153706": {
+   "id": "appstore:1113153706",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Microsoft Teams",
+   "url": "https://apps.apple.com/us/app/microsoft-teams/id1113153706",
+   "description": "iPhone app by Microsoft Corporation. Category: Business, Productivity. Now #61 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 61
+   },
+   "tags": [
+    "Business",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Microsoft Teams",
+    "summary": "Enterprise communication tool.",
+    "customer": "Corporate teams",
+    "businessModel": "B2B SaaS",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not suitable for local startup copying due to giant incumbents."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.8
+   }
+  },
+  "appstore:1056813463": {
+   "id": "appstore:1056813463",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Dunkin'",
+   "url": "https://apps.apple.com/us/app/dunkin/id1056813463",
+   "description": "iPhone app by Dunkin' Donuts. Category: Food & Drink. Now #70 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 70
+   },
+   "tags": [
+    "Food & Drink"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Coffee Shop Loyalty App",
+    "summary": "Digital loyalty cards and ordering app for local coffee chains.",
+    "customer": "Coffee lovers",
+    "businessModel": "Monthly SaaS fee from cafes plus ads",
+    "category": "Food & Drink",
+    "geography": "Tashkent",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Cafe culture is booming in Tashkent.",
+     "competition": "Most cafes still use paper cards.",
+     "buildability": "Simple mobile app with QR code scanning.",
+     "local": "Fits the mobile-first habits of urban youth.",
+     "monetization": "Subscription fee charged to coffee shops."
+    },
+    "localIdea": "Bundle ordering and loyalty into one app for popular local coffee chains."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.6,
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 7.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:507874739": {
+   "id": "appstore:507874739",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Drive",
+   "url": "https://apps.apple.com/us/app/google-drive/id507874739",
+   "description": "iPhone app by Google. Category: Productivity. Now #81 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 81
+   },
+   "tags": [
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Google Drive",
+    "summary": "Cloud storage service.",
+    "customer": "All internet users",
+    "businessModel": "Freemium storage",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Too much competition from global giants."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "appstore:1545013661": {
+   "id": "appstore:1545013661",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Madewell",
+   "url": "https://apps.apple.com/us/app/madewell/id1545013661",
+   "description": "iPhone app by JCrew Group INC. Category: Shopping, Lifestyle. Now #87 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 87
+   },
+   "tags": [
+    "Shopping",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Local Fashion Brand App",
+    "summary": "Mobile shopping app for modern local clothing brands.",
+    "customer": "Young urban shoppers",
+    "businessModel": "Direct sales commission",
+    "category": "Shopping",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Rise of domestic fashion designers.",
+     "competition": "Few dedicated apps for local brands.",
+     "buildability": "Easy to launch using Shopify or custom no-code.",
+     "local": "High preference for local clothing and fast delivery.",
+     "monetization": "Direct margin on clothing sales."
+    },
+    "localIdea": "Aggregate top local clothing designers into a single mobile app with Click/Payme checkout."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:842842640": {
+   "id": "appstore:842842640",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Docs",
+   "url": "https://apps.apple.com/us/app/google-docs/id842842640",
+   "description": "iPhone app by Google. Category: Productivity, Business. Now #88 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "tags": [
+    "Productivity",
+    "Business"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Google Docs",
+    "summary": "Collaborative document editing tool.",
+    "customer": "Knowledge workers",
+    "businessModel": "Free/Enterprise",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Dominated by global players."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
+  },
+  "appstore:382952264": {
+   "id": "appstore:382952264",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "MyChart",
+   "url": "https://apps.apple.com/us/app/mychart/id382952264",
+   "description": "iPhone app by Epic. Category: Medical. Now #89 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 89
+   },
+   "tags": [
+    "Medical"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Private Clinic Booking App",
+    "summary": "App to book appointments with doctors and view medical records.",
+    "customer": "Patients and clinics",
+    "businessModel": "SaaS for clinics and booking commissions",
+    "category": "Medical",
+    "geography": "Tashkent",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Private healthcare is growing rapidly.",
+     "competition": "Fragmented clinic booking systems.",
+     "buildability": "Needs scheduling software and database.",
+     "local": "High demand for trusted private doctors.",
+     "monetization": "Subscription fees for clinics and per-booking fees."
+    },
+    "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:388497605": {
+   "id": "appstore:388497605",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Authenticator",
+   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
+   "description": "iPhone app by Google. Category: Utilities. Now #92 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 92
+   },
+   "tags": [
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "AuthUz",
+    "summary": "Two-factor authentication app for secure logins.",
+    "customer": "Banks and IT companies",
+    "businessModel": "Enterprise licensing and support",
+    "category": "Cybersecurity",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 3,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing demand for security.",
+     "competition": "Google and Apple dominate.",
+     "buildability": "Simple crypto app to build.",
+     "local": "Local banks need compliance.",
+     "monetization": "B2B security contracts."
+    },
+    "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 7,
+     "competition": 3,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6670251421": {
+   "id": "appstore:6670251421",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Quince: Luxury Essentials",
+   "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
+   "description": "iPhone app by Lastbrand Inc. Category: Shopping, Lifestyle. Now #93 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "tags": [
+    "Shopping",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Tashkent Quince",
+    "summary": "Direct-to-consumer luxury essentials at lower prices.",
+    "customer": "Middle-class shoppers",
+    "businessModel": "E-commerce retail markup",
+    "category": "E-commerce",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Large retail market.",
+     "competition": "Many local brands exist.",
+     "buildability": "Requires supply chain and logistics.",
+     "local": "Growing middle class in Tashkent.",
+     "monetization": "Product sales profit margin."
+    },
+    "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 8,
+     "competition": 5,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6738967378": {
+   "id": "appstore:6738967378",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Edits: Video Editor",
+   "url": "https://apps.apple.com/us/app/edits-video-editor/id6738967378",
+   "description": "iPhone app by Instagram, Inc.. Category: Photo & Video, Productivity. Now #94 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "tags": [
+    "Photo & Video",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzVideo Edit",
+    "summary": "Simple mobile video editor for social media creators.",
+    "customer": "Content creators and small businesses",
+    "businessModel": "In-app purchases and subscriptions",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 2,
+     "buildability": 5,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge demand for video content.",
+     "competition": "CapCut dominates globally.",
+     "buildability": "Requires video processing expertise.",
+     "local": "Localized templates and Uzbek music.",
+     "monetization": "Payme and Click subscriptions."
+    },
+    "localIdea": "Add popular Uzbek pop music tracks and local wedding video templates for instant popularity."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 9,
+     "competition": 2,
+     "buildability": 5,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:951937596": {
+   "id": "appstore:951937596",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Microsoft Outlook",
+   "url": "https://apps.apple.com/us/app/microsoft-outlook/id951937596",
+   "description": "iPhone app by Microsoft Corporation. Category: Productivity, Business. Now #95 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "tags": [
+    "Productivity",
+    "Business"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Microsoft Outlook",
+    "summary": "Email and calendar client by Microsoft.",
+    "customer": "Enterprise workers",
+    "businessModel": "Office 365 subscription",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Massive global enterprise market.",
+     "competition": "Google and Microsoft dominate.",
+     "buildability": "Takes decades to build.",
+     "local": "Used by large companies in Uzbekistan.",
+     "monetization": "Enterprise SaaS."
+    },
+    "localIdea": "Not suitable for a startup to copy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 9,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 9
+    },
+    "total": 5.1
+   }
+  },
+  "appstore:1451754591": {
+   "id": "appstore:1451754591",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "DoorDash - Dasher",
+   "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
+   "description": "iPhone app by DoorDash, Inc.. Category: Business. Now #99 in US top free apps.",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "tags": [
+    "Business"
+   ],
+   "firstSeen": "2026-12-01T19:24:38.061Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "ExpressUz Courier",
+    "summary": "App for delivery workers to manage orders and routes.",
+    "customer": "Courier workers",
+    "businessModel": "Commission on deliveries",
+    "category": "Logistics",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Delivery is growing fast.",
+     "competition": "Yandex and Uzum dominate.",
+     "buildability": "Standard marketplace app.",
+     "local": "High demand for logistics apps.",
+     "monetization": "Commission per delivery."
+    },
+    "localIdea": "Create a flexible gig-economy delivery app integrated with local payment wallets."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }
