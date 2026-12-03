@@ -10,7 +10,7 @@
    "published": "2026-11-29T18:35:17.000Z",
    "signals": {
     "points": 29,
-    "comments": 42
+    "comments": 43
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -118,7 +118,7 @@
    "published": "2026-11-29T04:52:21.000Z",
    "signals": {
     "points": 60,
-    "comments": 35
+    "comments": 36
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -271,7 +271,7 @@
    "published": "2026-11-28T21:47:13.000Z",
    "signals": {
     "points": 62,
-    "comments": 24
+    "comments": 25
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -324,7 +324,7 @@
    "description": "Archive95, an independent archive of the early web. Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archi",
    "published": "2026-11-28T21:17:51.000Z",
    "signals": {
-    "points": 158,
+    "points": 160,
     "comments": 23
    },
    "tags": [],
@@ -355,7 +355,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 9.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -374,7 +374,7 @@
    "description": "I made a tiny live replica of SFO. Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 623,
+    "points": 628,
     "comments": 186
    },
    "tags": [],
@@ -636,7 +636,7 @@
    "description": "unLAB.run – homelab in a tab using unkernel. To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open sour",
    "published": "2026-11-28T07:26:18.000Z",
    "signals": {
-    "points": 19,
+    "points": 21,
     "comments": 3
    },
    "tags": [],
@@ -667,7 +667,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.4,
      "market": 7,
      "competition": 7,
      "buildability": 4,
@@ -689,7 +689,7 @@
    "description": "A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab.",
    "published": "2026-11-28T00:16:59.000Z",
    "signals": {
-    "points": 39,
+    "points": 41,
     "comments": 13
    },
    "tags": [],
@@ -720,7 +720,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.5,
+     "momentum": 6.6,
      "market": 8,
      "competition": 6,
      "buildability": 4,
@@ -792,7 +792,7 @@
    "description": "DragDropMath – Learn math by feel. Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the ri",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 180,
+    "points": 181,
     "comments": 51
    },
    "tags": [],
@@ -823,7 +823,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 9.6,
      "market": 8,
      "competition": 7,
      "buildability": 8,
@@ -896,8 +896,8 @@
    "description": "bouncemarket – a live prediction market game for a bouncing ball. a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is determini",
    "published": "2026-11-27T15:01:50.000Z",
    "signals": {
-    "points": 430,
-    "comments": 149
+    "points": 432,
+    "comments": 150
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -1151,7 +1151,7 @@
    "published": "2026-11-26T14:44:22.000Z",
    "signals": {
     "points": 313,
-    "comments": 123
+    "comments": 124
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -37631,8 +37631,8 @@
    "description": "GoModel – an open-source AI gateway – LiteLLM alternative. In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decid",
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
-    "points": 36,
-    "comments": 8
+    "points": 65,
+    "comments": 36
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37662,14 +37662,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.4,
+     "momentum": 7.6,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 6,
      "monetization": 8
     },
-    "total": 6.8
+    "total": 7.2
    },
    "seenIn": [
     "hackernews"
@@ -37684,8 +37684,8 @@
    "description": "A GUI for polishing the text your coding agent writes.",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 172,
-    "comments": 78
+    "points": 226,
+    "comments": 100
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37715,14 +37715,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.7,
+     "momentum": 10,
      "market": 6,
      "competition": 7,
      "buildability": 8,
      "local": 7,
      "monetization": 7
     },
-    "total": 7.6
+    "total": 7.7
    },
    "seenIn": [
     "hackernews"
@@ -37737,8 +37737,8 @@
    "description": "Device, a free open-source DAW for Mac, Windows and Linux.",
    "published": "2026-11-30T19:18:14.000Z",
    "signals": {
-    "points": 191,
-    "comments": 88
+    "points": 205,
+    "comments": 97
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37790,8 +37790,8 @@
    "description": "ZAR – A new archive format with history, deduplication, encryption.",
    "published": "2026-11-30T16:23:12.000Z",
    "signals": {
-    "points": 43,
-    "comments": 23
+    "points": 51,
+    "comments": 30
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37821,7 +37821,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.8,
+     "momentum": 7.2,
      "market": 6,
      "competition": 7,
      "buildability": 6,
@@ -37843,7 +37843,7 @@
    "description": "Dictate, an iPhone dictation keyboard that cleans up text on-device.",
    "published": "2026-11-30T16:04:30.000Z",
    "signals": {
-    "points": 32,
+    "points": 33,
     "comments": 16
    },
    "tags": [],
@@ -37874,7 +37874,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 6.3,
      "market": 8,
      "competition": 6,
      "buildability": 7,
@@ -37949,8 +37949,8 @@
    "description": "Symphony – sandboxed coding agents you manage like tickets.",
    "published": "2026-11-30T13:12:59.000Z",
    "signals": {
-    "points": 43,
-    "comments": 19
+    "points": 44,
+    "comments": 21
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37987,7 +37987,7 @@
      "local": 6,
      "monetization": 8
     },
-    "total": 6.1
+    "total": 6.2
    },
    "seenIn": [
     "hackernews"
@@ -38055,8 +38055,8 @@
    "description": "15,000 HN-recommended books, 100 AI insights per book.",
    "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 22,
-    "comments": 7
+    "points": 26,
+    "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -38086,14 +38086,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.9,
      "market": 8,
      "competition": 7,
      "buildability": 7,
      "local": 5,
      "monetization": 7
     },
-    "total": 6.5
+    "total": 6.6
    },
    "seenIn": [
     "hackernews"
@@ -38108,7 +38108,7 @@
    "description": "Web app to practice piano from a MIDI file. While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but ",
    "published": "2026-11-30T12:49:23.000Z",
    "signals": {
-    "points": 45,
+    "points": 46,
     "comments": 33
    },
    "tags": [],
@@ -38146,7 +38146,7 @@
      "local": 6,
      "monetization": 6
     },
-    "total": 6.2
+    "total": 6.3
    },
    "seenIn": [
     "hackernews"
@@ -38161,8 +38161,8 @@
    "description": "Understanding FAT16 – an interactive filesystem explainer. I made this explorable explanation of the FAT16 filesystem. This was largely to satisfy my own childhood curiosity about the defrag screen, but I thought others might appreciate it too. It's very text heavy but there are a number of interact",
    "published": "2026-11-28T16:00:01.000Z",
    "signals": {
-    "points": 107,
-    "comments": 17
+    "points": 126,
+    "comments": 23
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -38192,14 +38192,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.3,
+     "momentum": 8.6,
      "market": 4,
      "competition": 8,
      "buildability": 8,
      "local": 7,
      "monetization": 3
     },
-    "total": 6.6
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -38214,7 +38214,7 @@
    "description": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
    "published": "2026-12-01T14:21:59.000Z",
    "signals": {
-    "fundingUsd": 13000000
+    "fundingUsd": 12500000
    },
    "tags": [
     "Startups",
@@ -39549,6 +39549,1854 @@
      "monetization": 7
     },
     "total": 6.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:50735795": {
+   "id": "hackernews:50735795",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Open-source guitar practice studio with stem extraction and NAM rigs",
+   "url": "https://guitarist.tools",
+   "description": "Open-source guitar practice studio with stem extraction and NAM rigs.",
+   "published": "2026-12-02T20:40:38.000Z",
+   "signals": {
+    "points": 59,
+    "comments": 26
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Open-Source Guitar Studio",
+    "summary": "Practice tool for guitar players with audio stem extraction.",
+    "customer": "Musicians and guitar players",
+    "businessModel": "Open source donations or premium cloud features",
+    "category": "Music",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche musician audience.",
+     "competition": "Few open-source alternatives.",
+     "buildability": "Can use existing open-source audio AI models.",
+     "local": "Musicians in Uzbekistan lack good practice software.",
+     "monetization": "Niche apps struggle to charge."
+    },
+    "localIdea": "Build a localized music practice app with popular Uzbek and Russian songs for local musicians."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 5,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 4
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50730725": {
+   "id": "hackernews:50730725",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Warpspec",
+   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "description": "Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC.",
+   "published": "2026-12-02T15:51:19.000Z",
+   "signals": {
+    "points": 83,
+    "comments": 11
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Warpspec",
+    "summary": "GPU TLA+ model checker",
+    "customer": "Software engineers",
+    "businessModel": "Open source or enterprise license",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 2,
+     "local": 1,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Very niche developer audience.",
+     "competition": "Unique GPU approach.",
+     "buildability": "Requires deep systems programming.",
+     "local": "Almost no formal verification users in Uzbekistan.",
+     "monetization": "Hard to monetize niche tools locally."
+    },
+    "localIdea": "Not viable for the local market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 3,
+     "competition": 8,
+     "buildability": 2,
+     "local": 1,
+     "monetization": 4
+    },
+    "total": 4.6
+   }
+  },
+  "hackernews:50730306": {
+   "id": "hackernews:50730306",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Pryzmera",
+   "url": "https://pryzmera.com/",
+   "description": "Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat. In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that woul",
+   "published": "2026-12-02T15:27:15.000Z",
+   "signals": {
+    "points": 101,
+    "comments": 41
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Pryzmera",
+    "summary": "Fast CAD PDF viewer",
+    "customer": "Engineers and architects",
+    "businessModel": "Software license",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche CAD viewing market.",
+     "competition": "Unique high-performance rendering.",
+     "buildability": "Extremely hard rendering engine.",
+     "local": "Some demand in construction, but low willingness to pay.",
+     "monetization": "Per-seat software license."
+    },
+    "localIdea": "Build a simple mobile PDF reader optimized for low-end phones popular in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.4,
+     "market": 4,
+     "competition": 7,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 5.2
+   }
+  },
+  "hackernews:50727375": {
+   "id": "hackernews:50727375",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Code like a Viking (Hávamál programming language)",
+   "url": "https://joisig.com/code-like-a-viking",
+   "description": "Code like a Viking (Hávamál programming language). A puzzle programming language where programs look like Hávamál, in the specific metre with alliteration required. Designed as a fun way to do Advent of Code style puzzles. Make it work, make it a poem, make it beautiful.",
+   "published": "2026-12-02T10:27:45.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 15
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Code like a Viking",
+    "summary": "Poetic puzzle programming language",
+    "customer": "Programmers",
+    "businessModel": "Free / Open Source",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 9,
+     "buildability": 6,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Purely for fun and hobbyists.",
+     "competition": "No direct competitors.",
+     "buildability": "Easy to build as a hobby project.",
+     "local": "English and Viking theme do not fit well locally.",
+     "monetization": "No monetization."
+    },
+    "localIdea": "Create an Uzbek folklore-themed coding game to teach kids programming in the Uzbek language."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.1,
+     "market": 2,
+     "competition": 9,
+     "buildability": 6,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.8
+   }
+  },
+  "hackernews:50724857": {
+   "id": "hackernews:50724857",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Open-Source Tour of Python",
+   "url": "https://tourofpython.dev",
+   "description": "Open-Source Tour of Python. Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms",
+   "published": "2026-12-02T04:05:03.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Open-Source Tour of Python",
+    "summary": "Free Python learning platform",
+    "customer": "Job seekers",
+    "businessModel": "Free",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 4,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Large market for coding learners.",
+     "competition": "Many free tutorials exist.",
+     "buildability": "Easy to curate content.",
+     "local": "Useful if translated to Uzbek or Russian.",
+     "monetization": "Hard to monetize free guides directly."
+    },
+    "localIdea": "Build a free, open-source Python and JavaScript tutorial site in the Uzbek language to capture local learners."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 7,
+     "competition": 4,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 2
+    },
+    "total": 5.4
+   }
+  },
+  "hackernews:50709791": {
+   "id": "hackernews:50709791",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Comentr",
+   "url": "https://www.comentr.com/",
+   "description": "Comentr – community+forum based discussions and deeply nested comments. I’ve been working on Comentr, a community discussion site for a while now. I started the original project about 15 years ago, and I’ve spent the last few years rebuilding it. I grew up using BBSs and web forums, and I miss those",
+   "published": "2026-12-01T01:59:38.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 7
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Comentr",
+    "summary": "Community forum platform with nested comments and moderation",
+    "customer": "Online communities and creators",
+    "businessModel": "SaaS subscriptions or ads",
+    "category": "Social",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche community market",
+     "competition": "Many forum alternatives",
+     "buildability": "Easy to build quickly",
+     "local": "Russian and Uzbek language support is easy",
+     "monetization": "Hard to monetize forums directly"
+    },
+    "localIdea": "Launch a niche forum platform tailored for local Uzbek tech, crypto, or gaming communities in Uzbek and Russian."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 5,
+     "competition": 5,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 4
+    },
+    "total": 5.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50693207": {
+   "id": "hackernews:50693207",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Gully Cricket",
+   "url": "https://varun.ca/gully-cricket/",
+   "description": "Gully Cricket.",
+   "published": "2026-11-29T22:49:09.000Z",
+   "signals": {
+    "points": 124,
+    "comments": 39
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Gully Cricket",
+    "summary": "",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "Games",
+    "geography": "India",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 7,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Very niche topic",
+     "competition": "Local sports games exist",
+     "buildability": "Simple to build",
+     "local": "Cricket is not popular in Uzbekistan",
+     "monetization": "Ad-supported, low revenue"
+    },
+    "localIdea": "Not relevant for Uzbekistan, adapt for local sports like football or kurash instead."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.8,
+     "market": 2,
+     "competition": 5,
+     "buildability": 7,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.8
+   }
+  },
+  "hackernews:50690132": {
+   "id": "hackernews:50690132",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Learn Japanese kanji by understanding their parts",
+   "url": "https://p.migdal.pl/kanly/",
+   "description": "Learn Japanese kanji by understanding their parts. Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncratic, or refer to my native Polish). I struggled ",
+   "published": "2026-11-29T17:34:59.000Z",
+   "signals": {
+    "points": 194,
+    "comments": 79
+   },
+   "tags": [],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Learn Japanese kanji",
+    "summary": "",
+    "customer": "Japanese learners",
+    "businessModel": "Free PWA",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 4,
+     "buildability": 9,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Small language learner segment",
+     "competition": "Many language apps",
+     "buildability": "Simple web app",
+     "local": "Low demand in Uzbekistan",
+     "monetization": "Hard to monetize free PWA"
+    },
+    "localIdea": "Build an app to learn Korean or English for Uzbek speakers instead, as demand for those languages is massive."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 3,
+     "competition": 4,
+     "buildability": 9,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 5.4
+   }
+  },
+  "ycombinator:protoflow-ai": {
+   "id": "ycombinator:protoflow-ai",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "ProtoFlow AI",
+   "url": "https://www.protoflow.ai/",
+   "description": "AI Native PCB Design. From prompt to verifiable output.. ProtoFlow is an AI-native PCB design tool that helps hardware engineers turn plain-English requirements into electronic designs. Engineers can work with AI and edit designs directly in the same workspace, from schematics and component selectio",
+   "published": "2026-12-02T18:55:11.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "tags": [
+    "B2B",
+    "Design Tools",
+    "Electronics",
+    "AI"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "ProtoFlow AI",
+    "summary": "AI native PCB design tool",
+    "customer": "Hardware engineers",
+    "businessModel": "SaaS subscription",
+    "category": "Design Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Small hardware engineering market in Uzbekistan.",
+     "competition": "Few direct AI PCB tools.",
+     "buildability": "Very complex deep tech.",
+     "local": "Niche for local market, low demand.",
+     "monetization": "SaaS model works globally."
+    },
+    "localIdea": "Hard to adapt for Uzbekistan due to very few hardware engineering startups and local firms."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 4,
+     "competition": 7,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 6
+    },
+    "total": 4.6
+   }
+  },
+  "ycombinator:agentweb": {
+   "id": "ycombinator:agentweb",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "AgentWeb",
+   "url": "https://www.agentweb.us",
+   "description": "we build reliable web infrastructure for agents. AgentWeb is the action index for the web. We turn real websites into verified, callable actions that AI agents can run reliably, without the need for a browser. We are 300x cheaper and 40x faster than any computer use agent / harness and can do work o",
+   "published": "2026-12-02T18:09:51.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "B2B",
+    "Infrastructure",
+    "APIs"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "AgentWeb",
+    "summary": "Web infrastructure for AI agents",
+    "customer": "Developers",
+    "businessModel": "API usage fees",
+    "category": "Infrastructure",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing market for AI agents.",
+     "competition": "Early stage space.",
+     "buildability": "Requires advanced scraping and parsing.",
+     "local": "Low local demand for agent infrastructure.",
+     "monetization": "Pay-per-call API model."
+    },
+    "localIdea": "Build local web scrapers for Uzbek e-commerce to feed local AI assistants instead."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 6,
+     "competition": 6,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 7
+    },
+    "total": 5.1
+   }
+  },
+  "ycombinator:nutation-research": {
+   "id": "ycombinator:nutation-research",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Nutation Research",
+   "url": "https://www.nutationresearch.com/",
+   "description": "Embodied super-intelligence that learns and behaves like humans. RSI is nearing and if there isn't a fundamental paradigm shift our definition of intelligence will run away toward soulless, uncreative machines to which we will soon be subservient. Frontier labs are still obsessed with scaling simple",
+   "published": "2026-12-02T10:29:48.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "tags": [
+    "Industrials",
+    "Deep Learning",
+    "Machine Learning",
+    "Robotics",
+    "AI"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Nutation Research",
+    "summary": "Embodied super-intelligence research",
+    "customer": "AI research labs",
+    "businessModel": "Research grants and enterprise AI",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Long-term futuristic market.",
+     "competition": "Competing with OpenAI and Google.",
+     "buildability": "Requires top-tier AI scientists.",
+     "local": "No local AI research infrastructure.",
+     "monetization": "Unclear long-term monetization."
+    },
+    "localIdea": "Not applicable to Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 5,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 5
+    },
+    "total": 4.1
+   }
+  },
+  "ycombinator:infinilearn": {
+   "id": "ycombinator:infinilearn",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Infinilearn",
+   "url": "http://infinilearn.com",
+   "description": "Infinilearn is a math RPG for 3rd–9th graders.. Infinilearn is a retro-style math RPG for grades 3-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure.\r\n\r\nHow it works:\r\n- Create your custom character\r\n- Explore the world and follow the story\r\n- Battle",
+   "published": "2026-12-01T19:47:53.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 0
+   },
+   "tags": [
+    "Education",
+    "Education",
+    "Gaming"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Infinilearn",
+    "summary": "Math RPG game for kids",
+    "customer": "Parents",
+    "businessModel": "Subscription",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge market for K-12 education.",
+     "competition": "Gamified learning has moderate competition.",
+     "buildability": "Can be built quickly with game engines.",
+     "local": "Parents in Uzbekistan willingly pay for children's education.",
+     "monetization": "In-app purchases or monthly subscription via Click/Payme."
+    },
+    "localIdea": "Create a gamified math app in Uzbek for school kids, integrating local payment systems like Click and Payme for subscriptions."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 6,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "ycombinator:melso": {
+   "id": "ycombinator:melso",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Melso",
+   "url": "https://melso.ai",
+   "description": "Self-driving accounting, tax and payroll. Melso is the accounting and tax firm that drives itself. We keep a company's books, run its payroll and file its taxes. AI agents do the bookkeeping and our own engines do the math.\r\n\r\nTwo ways to use it. Hire it from Claude: add Melso and say \"invoice Acme ",
+   "published": "2026-12-01T19:18:14.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "B2B",
+    "Fintech",
+    "SaaS",
+    "AI"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Melso",
+    "summary": "AI-powered automated accounting, tax, and payroll platform",
+    "customer": "Small and medium businesses",
+    "businessModel": "SaaS subscription and API usage fees",
+    "category": "Fintech",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 6,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Every business needs accounting",
+     "competition": "Few AI players locally",
+     "buildability": "Complex integration with tax laws",
+     "local": "Fits local tax automation needs",
+     "monetization": "Clear monthly SaaS model"
+    },
+    "localIdea": "Build an AI bookkeeping assistant integrated with Uzbekistan's Soliq tax APIs and local bank accounts like Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 9,
+     "competition": 6,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 9
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "techcrunch:/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed": {
+   "id": "techcrunch:/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "description": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+   "published": "2026-12-02T21:42:03.000Z",
+   "signals": {
+    "fundingUsd": 1200000000
+   },
+   "tags": [
+    "Startups",
+    "TC",
+    "Jeff Dean"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Discovery Loop",
+    "summary": "Stealth AI infrastructure startup.",
+    "customer": "Enterprise",
+    "businessModel": "Enterprise software",
+    "category": "AI",
+    "geography": "USA",
+    "scores": {
+     "market": 9,
+     "competition": 5,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Huge AI enterprise market.",
+     "competition": "Backed by top tier talent.",
+     "buildability": "Requires world-class researchers and funding.",
+     "local": "Not relevant to local Uzbek market needs.",
+     "monetization": "High-ticket enterprise sales."
+    },
+    "localIdea": "Not applicable for local execution due to deep tech complexity and lack of local AI research hubs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 9,
+     "competition": 5,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 9
+    },
+    "total": 6.4
+   }
+  },
+  "techcrunch:/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": {
+   "id": "techcrunch:/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "description": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+   "published": "2026-12-02T13:00:00.000Z",
+   "signals": {
+    "fundingUsd": 75000000
+   },
+   "tags": [
+    "Startups",
+    "AI",
+    "Bessemer Venture Partners",
+    "Index Ventures",
+    "Sequoia Capital",
+    "Exclusive",
+    "AI agents"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Ora",
+    "summary": "AI agent research and web readiness",
+    "customer": "Enterprise AI labs",
+    "businessModel": "Enterprise contracts",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 3,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global AI market.",
+     "competition": "Backed by top VCs, heavy competition.",
+     "buildability": "Requires elite AI research team.",
+     "local": "Irrelevant for local tech ecosystem.",
+     "monetization": "Large enterprise deals."
+    },
+    "localIdea": "Not suitable for local founders."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.6,
+     "market": 8,
+     "competition": 3,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 8
+    },
+    "total": 5.3
+   }
+  },
+  "techcrunch:/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation": {
+   "id": "techcrunch:/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AI data startup Eon raises $250M at $7B valuation",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "description": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+   "published": "2026-12-01T19:38:52.000Z",
+   "signals": {
+    "fundingUsd": 250000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "TC"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Eon",
+    "summary": "AI data cloud infrastructure startup",
+    "customer": "Enterprise companies",
+    "businessModel": "Cloud software subscription",
+    "category": "Cloud Computing",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 3,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge cloud market",
+     "competition": "Heavy competition from giants",
+     "buildability": "Requires massive tech",
+     "local": "Not relevant for local market",
+     "monetization": "Enterprise cloud pricing"
+    },
+    "localIdea": "Too complex and capital intensive for Uzbekistan right now."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 8,
+     "competition": 3,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 6
+   }
+  },
+  "techcrunch:/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund": {
+   "id": "techcrunch:/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "description": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+   "published": "2026-12-02T07:00:00.000Z",
+   "signals": {
+    "fundingUsd": 215000000
+   },
+   "tags": [
+    "Venture",
+    "Exclusive",
+    "Planet A Ventures"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Planet A fund expansion",
+    "summary": "Climate and society venture fund",
+    "customer": "Startups",
+    "businessModel": "Fund management fees",
+    "category": "Venture Capital",
+    "geography": "Europe",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 2,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Broad venture market.",
+     "competition": "Many VC funds exist.",
+     "buildability": "Requires raising large capital.",
+     "local": "Fund focuses on Europe.",
+     "monetization": "Standard VC management and carry fees."
+    },
+    "localIdea": "Launch an early-stage angel syndicate in Tashkent focusing on local impact and tech."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 2,
+     "monetization": 7
+    },
+    "total": 6
+   }
+  },
+  "appstore:638323895": {
+   "id": "appstore:638323895",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "BURGER KING® App",
+   "url": "https://apps.apple.com/us/app/burger-king-app/id638323895",
+   "description": "iPhone app by Burger King Corporation. Category: Food & Drink, Lifestyle. Now #27 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 27
+   },
+   "tags": [
+    "Food & Drink",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "BURGER KING® App",
+    "summary": "Official mobile app for Burger King food ordering and loyalty.",
+    "customer": "Fast food consumers",
+    "businessModel": "In-app food sales",
+    "category": "Food & Drink",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.2
+   }
+  },
+  "appstore:1017492454": {
+   "id": "appstore:1017492454",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "YouTube Music",
+   "url": "https://apps.apple.com/us/app/youtube-music/id1017492454",
+   "description": "iPhone app by Google. Category: Music, Entertainment. Now #42 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 42
+   },
+   "tags": [
+    "Music",
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "YouTube Music",
+    "summary": "Music streaming service by Google.",
+    "customer": "Music listeners",
+    "businessModel": "Subscription",
+    "category": "Music",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2
+   }
+  },
+  "appstore:546505307": {
+   "id": "appstore:546505307",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Zoom Workplace",
+   "url": "https://apps.apple.com/us/app/zoom-workplace/id546505307",
+   "description": "iPhone app by Zoom Communications, Inc.. Category: Business, Productivity. Now #54 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 54
+   },
+   "tags": [
+    "Business",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Zoom Workplace",
+    "summary": "Video conferencing and team collaboration tool.",
+    "customer": "Businesses and remote workers",
+    "businessModel": "SaaS subscription",
+    "category": "Business",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.8
+   }
+  },
+  "appstore:298867247": {
+   "id": "appstore:298867247",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Chase Mobile®: Bank & Invest",
+   "url": "https://apps.apple.com/us/app/chase-mobile-bank-invest/id298867247",
+   "description": "iPhone app by JPMorgan Chase & Co.. Category: Finance, Productivity. Now #78 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 78
+   },
+   "tags": [
+    "Finance",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Chase Mobile®",
+    "summary": "Banking and investment app for Chase customers.",
+    "customer": "Bank account holders",
+    "businessModel": "Financial fees and interest",
+    "category": "Finance",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "appstore:1510944943": {
+   "id": "appstore:1510944943",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Cleanup: Phone Storage Cleaner",
+   "url": "https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943",
+   "description": "iPhone app by CODEWAY TECHNOLOGIES - FZCO. Category: Utilities, Photo & Video. Now #82 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "tags": [
+    "Utilities",
+    "Photo & Video"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Phone Storage Cleaner",
+    "summary": "Mobile utility app to clean duplicate photos and free up phone storage.",
+    "customer": "Smartphone users",
+    "businessModel": "In-app purchases and subscriptions",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge smartphone user base.",
+     "competition": "Moderate international competition.",
+     "buildability": "Easy MVP for small team.",
+     "local": "High demand among budget phones with limited storage.",
+     "monetization": "Freemium model works well."
+    },
+    "localIdea": "Build a simple cleaner app localized in Uzbek and Russian, integrated with local payment gateways like Click and Payme for premium features."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 6,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:336377331": {
+   "id": "appstore:336377331",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "UPS",
+   "url": "https://apps.apple.com/us/app/ups/id336377331",
+   "description": "iPhone app by UPS. Category: Business, Productivity. Now #83 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "tags": [
+    "Business",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "UPS",
+    "summary": "Package tracking and shipping management app.",
+    "customer": "Shippers and receivers",
+    "businessModel": "Shipping fees",
+    "category": "Business",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "appstore:586447913": {
+   "id": "appstore:586447913",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Microsoft Word",
+   "url": "https://apps.apple.com/us/app/microsoft-word/id586447913",
+   "description": "iPhone app by Microsoft Corporation. Category: Productivity. Now #84 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "tags": [
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Microsoft Word",
+    "summary": "Document creation and editing software.",
+    "customer": "Professionals and students",
+    "businessModel": "Subscription",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "appstore:842849113": {
+   "id": "appstore:842849113",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Sheets",
+   "url": "https://apps.apple.com/us/app/google-sheets/id842849113",
+   "description": "iPhone app by Google. Category: Productivity, Business. Now #85 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 85
+   },
+   "tags": [
+    "Productivity",
+    "Business"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Google Sheets",
+    "summary": "Cloud-based spreadsheet editor.",
+    "customer": "Businesses and individuals",
+    "businessModel": "Free with cloud storage upsell",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "appstore:444553167": {
+   "id": "appstore:444553167",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "ADP Mobile Solutions",
+   "url": "https://apps.apple.com/us/app/adp-mobile-solutions/id444553167",
+   "description": "iPhone app by ADP, Inc. Category: Business, Finance. Now #87 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 87
+   },
+   "tags": [
+    "Business",
+    "Finance"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "ADP Mobile Solutions",
+    "summary": "Payroll and HR management app for employees.",
+    "customer": "Corporate employers",
+    "businessModel": "B2B SaaS",
+    "category": "Business",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
+  },
+  "appstore:490179405": {
+   "id": "appstore:490179405",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Okta Verify",
+   "url": "https://apps.apple.com/us/app/okta-verify/id490179405",
+   "description": "iPhone app by Okta, Inc.. Category: Business, Productivity. Now #88 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "tags": [
+    "Business",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Okta Verify",
+    "summary": "Multi-factor authentication security app for enterprises.",
+    "customer": "Corporate IT departments",
+    "businessModel": "B2B enterprise licensing",
+    "category": "Business",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
+  },
+  "appstore:6448634850": {
+   "id": "appstore:6448634850",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Split Pay: Split Bills in Two",
+   "url": "https://apps.apple.com/us/app/split-pay-split-bills-in-two/id6448634850",
+   "description": "iPhone app by Visible Ideas. Category: Finance. Now #91 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "tags": [
+    "Finance"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Bill Splitter",
+    "summary": "App to split restaurant and cafe bills easily among friends.",
+    "customer": "Young adults and diners",
+    "businessModel": "Commissions from restaurants or premium features",
+    "category": "Finance",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 9,
+     "local": 9,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing café culture in Tashkent.",
+     "competition": "Very few direct competitors locally.",
+     "buildability": "Simple app to build quickly.",
+     "local": "Integrates easily with Click and Payme.",
+     "monetization": "Hard to charge users directly."
+    },
+    "localIdea": "Integrate with local payment apps like Click and Payme to settle restaurant bills directly between friends."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 7,
+     "competition": 8,
+     "buildability": 9,
+     "local": 9,
+     "monetization": 6
+    },
+    "total": 7.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:836215269": {
+   "id": "appstore:836215269",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Chime® – Mobile Banking",
+   "url": "https://apps.apple.com/us/app/chime-mobile-banking/id836215269",
+   "description": "iPhone app by Chime Financial, Inc.. Category: Finance, Lifestyle. Now #93 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "tags": [
+    "Finance",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "NeoBank Uzbekistan",
+    "summary": "Mobile-first digital bank with no physical branches.",
+    "customer": "Underbanked population and youth",
+    "businessModel": "Interchange fees and loans",
+    "category": "Finance",
+    "geography": "USA",
+    "scores": {
+     "market": 10,
+     "competition": 3,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Huge demand for modern banking.",
+     "competition": "Strong local banks exist.",
+     "buildability": "Requires banking licenses and heavy regulation.",
+     "local": "Strict central bank rules.",
+     "monetization": "High potential via lending."
+    },
+    "localIdea": "Partner with an existing licensed local bank to launch a modern branded frontend experience."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 10,
+     "competition": 3,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 9
+    },
+    "total": 5.6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:454638411": {
+   "id": "appstore:454638411",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Messenger",
+   "url": "https://apps.apple.com/us/app/messenger/id454638411",
+   "description": "iPhone app by Meta Platforms, Inc.. Category: Social Networking, Productivity. Now #95 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "tags": [
+    "Social Networking",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Messenger",
+    "summary": "Messaging app by Meta.",
+    "customer": "General public",
+    "businessModel": "Advertising",
+    "category": "Social",
+    "geography": "Global",
+    "scores": {
+     "market": 10,
+     "competition": 0,
+     "buildability": 0,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Massive global market.",
+     "competition": "Dominated by giants like Telegram.",
+     "buildability": "Impossibly complex to rebuild.",
+     "local": "Telegram is already king in Uzbekistan.",
+     "monetization": "Ads require massive scale."
+    },
+    "localIdea": "Not suitable for copying since Telegram dominates the local messaging market completely."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 10,
+     "competition": 0,
+     "buildability": 0,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 4.6
+   }
+  },
+  "appstore:288429040": {
+   "id": "appstore:288429040",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "LinkedIn: Community & Network",
+   "url": "https://apps.apple.com/us/app/linkedin-community-network/id288429040",
+   "description": "iPhone app by LinkedIn Corporation. Category: Business. Now #96 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "tags": [
+    "Business"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Local Career Network",
+    "summary": "Professional networking platform for local jobs.",
+    "customer": "Job seekers and employers",
+    "businessModel": "Recruiter subscriptions and job postings",
+    "category": "Business",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing white-collar job market.",
+     "competition": "Few professional networks, mostly job boards.",
+     "buildability": "Standard web and mobile platform.",
+     "local": "High demand for local tech and office talent.",
+     "monetization": "Companies pay for hiring tools."
+    },
+    "localIdea": "Focus on connecting Uzbek youth with remote jobs and top local tech companies."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6794501026": {
+   "id": "appstore:6794501026",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Grok Bot",
+   "url": "https://apps.apple.com/us/app/grok-bot/id6794501026",
+   "description": "iPhone app by X Corp.. Category: Productivity. Now #97 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "tags": [
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Grok Bot",
+    "summary": "AI assistant by X Corp.",
+    "customer": "AI users",
+    "businessModel": "Subscription",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge global AI demand.",
+     "competition": "Dominated by OpenAI and Google.",
+     "buildability": "Requires massive AI infrastructure.",
+     "local": "English-first tools struggle with Uzbek language.",
+     "monetization": "SaaS subscriptions."
+    },
+    "localIdea": "Build a wrapper focused specifically on Uzbek language processing using open-source models."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 9,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 4.9
+   }
+  },
+  "appstore:395545555": {
+   "id": "appstore:395545555",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "CVS Health",
+   "url": "https://apps.apple.com/us/app/cvs-health/id395545555",
+   "description": "iPhone app by CVS Pharmacy. Category: Medical, Shopping. Now #98 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "tags": [
+    "Medical",
+    "Shopping"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "CVS Health",
+    "summary": "Pharmacy and retail health app.",
+    "customer": "Patients",
+    "businessModel": "Retail and pharmacy sales",
+    "category": "Medical",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 2,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Healthcare is a massive market.",
+     "competition": "Deeply established pharmacy chains.",
+     "buildability": "Needs physical infrastructure and supply chain.",
+     "local": "Different healthcare regulations and insurance.",
+     "monetization": "Retail margins."
+    },
+    "localIdea": "Partner with local pharmacy chains to build a unified medicine delivery app."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 8,
+     "competition": 2,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 4.5
+   }
+  },
+  "appstore:488818252": {
+   "id": "appstore:488818252",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Chick-fil-A",
+   "url": "https://apps.apple.com/us/app/chick-fil-a/id488818252",
+   "description": "iPhone app by Chick-fil-A, Inc.. Category: Food & Drink, Lifestyle. Now #99 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "tags": [
+    "Food & Drink",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Chick-fil-A",
+    "summary": "Fast food restaurant mobile app.",
+    "customer": "Restaurant customers",
+    "businessModel": "Food sales",
+    "category": "Food & Drink",
+    "geography": "USA",
+    "scores": {
+     "market": 9,
+     "competition": 1,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Everyone eats fast food.",
+     "competition": "Strong global franchise brands.",
+     "buildability": "Requires physical restaurants.",
+     "local": "International franchise not operating locally.",
+     "monetization": "Food retail margins."
+    },
+    "localIdea": "Launch a white-label mobile ordering app for local fast-food chains in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 9,
+     "competition": 1,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 4.9
+   }
+  },
+  "appstore:1638253339": {
+   "id": "appstore:1638253339",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "AHEALTH: Get Healthy Get Paid",
+   "url": "https://apps.apple.com/us/app/ahealth-get-healthy-get-paid/id1638253339",
+   "description": "iPhone app by Gravity Labs Co., Ltd.. Category: Health & Fitness. Now #100 in US top free apps.",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-03T00:34:23.771Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Move-to-Earn Health App",
+    "summary": "App that pays users crypto or cash for walking and exercising.",
+    "customer": "Health-conscious consumers",
+    "businessModel": "Brand partnerships and ads",
+    "category": "Health",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Popular trend among youth.",
+     "competition": "Low local competition.",
+     "buildability": "Easy to track steps via phone sensors.",
+     "local": "Gamification works well with local youth.",
+     "monetization": "Hard to sustain payouts."
+    },
+    "localIdea": "Reward users with discounts at local coffee shops and gyms for daily step goals."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 7,
+     "competition": 8,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 6.6
    },
    "seenIn": [
     "appstore"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:25:24.528Z",
+ "updated": "2026-12-03T00:35:03.478Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 19
+   "count": 20
   },
   "appstore": {
    "ok": true,
-   "count": 16
+   "count": 19
   },
   "producthunt": {
    "ok": true,
@@ -138,7 +138,7 @@
    "url": "https://dragdropmath.com/",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 180,
+    "points": 181,
     "comments": 51
    },
    "isOpportunity": true,
@@ -164,7 +164,7 @@
    },
    "localIdea": "Translate into Uzbek and align with the local school math curriculum for grades 5-11.",
    "parts": {
-    "momentum": 9.5,
+    "momentum": 9.6,
     "market": 8,
     "competition": 7,
     "buildability": 8,
@@ -723,6 +723,52 @@
    "total": 7.7
   },
   {
+   "id": "hackernews:50713581",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A GUI for polishing the text your coding agent writes",
+   "url": "https://draftmux.raine.dev/",
+   "published": "2026-12-01T11:29:50.000Z",
+   "signals": {
+    "points": 226,
+    "comments": 100
+   },
+   "isOpportunity": true,
+   "name": "CodeAgent GUI",
+   "summary": "A tool to edit and polish text written by coding agents.",
+   "customer": "Software developers",
+   "businessModel": "Subscription fee",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing developer base globally.",
+    "competition": "Few direct GUI wrappers for coding text.",
+    "buildability": "Can build MVP quickly using web tech.",
+    "local": "Remote devs in Uzbekistan work globally.",
+    "monetization": "SaaS subscription paid via Stripe or local cards."
+   },
+   "localIdea": "Target local software outsourcing agencies in Tashkent whose developers use AI coding tools.",
+   "parts": {
+    "momentum": 10,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 7.7
+  },
+  {
    "id": "appstore:1454725763",
    "source": "appstore",
    "seenIn": [
@@ -1178,52 +1224,6 @@
     "buildability": 7,
     "local": 8,
     "monetization": 8
-   },
-   "total": 7.6
-  },
-  {
-   "id": "hackernews:50713581",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "A GUI for polishing the text your coding agent writes",
-   "url": "https://draftmux.raine.dev/",
-   "published": "2026-12-01T11:29:50.000Z",
-   "signals": {
-    "points": 172,
-    "comments": 78
-   },
-   "isOpportunity": true,
-   "name": "CodeAgent GUI",
-   "summary": "A tool to edit and polish text written by coding agents.",
-   "customer": "Software developers",
-   "businessModel": "Subscription fee",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing developer base globally.",
-    "competition": "Few direct GUI wrappers for coding text.",
-    "buildability": "Can build MVP quickly using web tech.",
-    "local": "Remote devs in Uzbekistan work globally.",
-    "monetization": "SaaS subscription paid via Stripe or local cards."
-   },
-   "localIdea": "Target local software outsourcing agencies in Tashkent whose developers use AI coding tools.",
-   "parts": {
-    "momentum": 9.7,
-    "market": 6,
-    "competition": 7,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 7
    },
    "total": 7.6
   },
@@ -1924,7 +1924,7 @@
    "published": "2026-11-29T18:35:17.000Z",
    "signals": {
     "points": 29,
-    "comments": 42
+    "comments": 43
    },
    "isOpportunity": true,
    "name": "Flat-rate AI wrapper",
@@ -2555,6 +2555,141 @@
    "total": 7.3
   },
   {
+   "id": "appstore:1510944943",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Cleanup: Phone Storage Cleaner",
+   "url": "https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "isOpportunity": true,
+   "name": "Phone Storage Cleaner",
+   "summary": "Mobile utility app to clean duplicate photos and free up phone storage.",
+   "customer": "Smartphone users",
+   "businessModel": "In-app purchases and subscriptions",
+   "category": "Utilities",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge smartphone user base.",
+    "competition": "Moderate international competition.",
+    "buildability": "Easy MVP for small team.",
+    "local": "High demand among budget phones with limited storage.",
+    "monetization": "Freemium model works well."
+   },
+   "localIdea": "Build a simple cleaner app localized in Uzbek and Russian, integrated with local payment gateways like Click and Payme for premium features.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
+   "id": "appstore:6448634850",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Split Pay: Split Bills in Two",
+   "url": "https://apps.apple.com/us/app/split-pay-split-bills-in-two/id6448634850",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "isOpportunity": true,
+   "name": "Bill Splitter",
+   "summary": "App to split restaurant and cafe bills easily among friends.",
+   "customer": "Young adults and diners",
+   "businessModel": "Commissions from restaurants or premium features",
+   "category": "Finance",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 9,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing café culture in Tashkent.",
+    "competition": "Very few direct competitors locally.",
+    "buildability": "Simple app to build quickly.",
+    "local": "Integrates easily with Click and Payme.",
+    "monetization": "Hard to charge users directly."
+   },
+   "localIdea": "Integrate with local payment apps like Click and Payme to settle restaurant bills directly between friends.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 7,
+    "competition": 8,
+    "buildability": 9,
+    "local": 9,
+    "monetization": 6
+   },
+   "total": 7.3
+  },
+  {
+   "id": "appstore:288429040",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "LinkedIn: Community & Network",
+   "url": "https://apps.apple.com/us/app/linkedin-community-network/id288429040",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "Local Career Network",
+   "summary": "Professional networking platform for local jobs.",
+   "customer": "Job seekers and employers",
+   "businessModel": "Recruiter subscriptions and job postings",
+   "category": "Business",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing white-collar job market.",
+    "competition": "Few professional networks, mostly job boards.",
+    "buildability": "Standard web and mobile platform.",
+    "local": "High demand for local tech and office talent.",
+    "monetization": "Companies pay for hiring tools."
+   },
+   "localIdea": "Focus on connecting Uzbek youth with remote jobs and top local tech companies.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50429636",
    "source": "hackernews",
    "seenIn": [
@@ -3056,6 +3191,52 @@
     "buildability": 3,
     "local": 6,
     "monetization": 9
+   },
+   "total": 7.2
+  },
+  {
+   "id": "hackernews:50715415",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "GoModel",
+   "url": "https://gomodel.enterpilot.io/",
+   "published": "2026-12-01T14:24:52.000Z",
+   "signals": {
+    "points": 65,
+    "comments": 36
+   },
+   "isOpportunity": true,
+   "name": "Central Asia AI Gateway",
+   "summary": "Open-source AI gateway to manage LLM traffic and costs.",
+   "customer": "Software development companies",
+   "businessModel": "Enterprise support and cloud hosting",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every company is adopting AI.",
+    "competition": "LiteLLM is a strong rival.",
+    "buildability": "Can be built quickly by skilled devs.",
+    "local": "Local tech firms adopt AI tools.",
+    "monetization": "Enterprise licenses."
+   },
+   "localIdea": "Offer managed AI gateway hosting for Central Asian banks and fintechs needing data privacy.",
+   "parts": {
+    "momentum": 7.6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 8
    },
    "total": 7.2
   },
@@ -4586,7 +4767,7 @@
    "url": "https://github.com/satviksinha/dictate",
    "published": "2026-11-30T16:04:30.000Z",
    "signals": {
-    "points": 32,
+    "points": 33,
     "comments": 16
    },
    "isOpportunity": true,
@@ -4612,7 +4793,7 @@
    },
    "localIdea": "Build an Uzbek voice-to-text keyboard that automatically formats spoken Uzbek into proper business grammar.",
    "parts": {
-    "momentum": 6.2,
+    "momentum": 6.3,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -4632,8 +4813,8 @@
    "url": "https://bouncemarket.minhanhday.com/",
    "published": "2026-11-27T15:01:50.000Z",
    "signals": {
-    "points": 430,
-    "comments": 149
+    "points": 432,
+    "comments": 150
    },
    "isOpportunity": true,
    "name": "Bouncemarket",
@@ -5368,7 +5549,7 @@
    "published": "2026-11-28T21:47:13.000Z",
    "signals": {
     "points": 62,
-    "comments": 24
+    "comments": 25
    },
    "isOpportunity": true,
    "name": "Venndetta data puzzles",
@@ -6507,52 +6688,6 @@
    "total": 6.8
   },
   {
-   "id": "hackernews:50715415",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "GoModel",
-   "url": "https://gomodel.enterpilot.io/",
-   "published": "2026-12-01T14:24:52.000Z",
-   "signals": {
-    "points": 36,
-    "comments": 8
-   },
-   "isOpportunity": true,
-   "name": "Central Asia AI Gateway",
-   "summary": "Open-source AI gateway to manage LLM traffic and costs.",
-   "customer": "Software development companies",
-   "businessModel": "Enterprise support and cloud hosting",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Every company is adopting AI.",
-    "competition": "LiteLLM is a strong rival.",
-    "buildability": "Can be built quickly by skilled devs.",
-    "local": "Local tech firms adopt AI tools.",
-    "monetization": "Enterprise licenses."
-   },
-   "localIdea": "Offer managed AI gateway hosting for Central Asian banks and fintechs needing data privacy.",
-   "parts": {
-    "momentum": 6.4,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 8
-   },
-   "total": 6.8
-  },
-  {
    "id": "hackernews:50704595",
    "source": "hackernews",
    "seenIn": [
@@ -6563,8 +6698,8 @@
    "url": "https://devicedaw.github.io/",
    "published": "2026-11-30T19:18:14.000Z",
    "signals": {
-    "points": 191,
-    "comments": 88
+    "points": 205,
+    "comments": 97
    },
    "isOpportunity": true,
    "name": "OpenDAW",
@@ -6595,6 +6730,52 @@
     "buildability": 3,
     "local": 8,
     "monetization": 5
+   },
+   "total": 6.8
+  },
+  {
+   "id": "ycombinator:melso",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Melso",
+   "url": "https://melso.ai",
+   "published": "2026-12-01T19:18:14.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "isOpportunity": true,
+   "name": "Melso",
+   "summary": "AI-powered automated accounting, tax, and payroll platform",
+   "customer": "Small and medium businesses",
+   "businessModel": "SaaS subscription and API usage fees",
+   "category": "Fintech",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Every business needs accounting",
+    "competition": "Few AI players locally",
+    "buildability": "Complex integration with tax laws",
+    "local": "Fits local tax automation needs",
+    "monetization": "Clear monthly SaaS model"
+   },
+   "localIdea": "Build an AI bookkeeping assistant integrated with Uzbekistan's Soliq tax APIs and local bank accounts like Click and Payme.",
+   "parts": {
+    "momentum": 6,
+    "market": 9,
+    "competition": 6,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 9
    },
    "total": 6.8
   },
@@ -7375,6 +7556,144 @@
     "buildability": 2,
     "local": 8,
     "monetization": 8
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50678938",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Understanding FAT16",
+   "url": "https://fat16.asciitweezers.com/",
+   "published": "2026-11-28T16:00:01.000Z",
+   "signals": {
+    "points": 126,
+    "comments": 23
+   },
+   "isOpportunity": true,
+   "name": "FAT16 Explorer",
+   "summary": "Interactive filesystem explainer with visual minigame.",
+   "customer": "Computer science students",
+   "businessModel": "Ads or donation-based",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Small niche of CS learners",
+    "competition": "Low competition for interactive explainers",
+    "buildability": "Can build in a few weeks",
+    "local": "Great for university computer science courses",
+    "monetization": "Hard to monetize direct consumers"
+   },
+   "localIdea": "Translate into Uzbek/Russian and sell as an interactive teaching tool to local universities like INHA or TUIT.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 4,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 3
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50735795",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
+   "url": "https://guitarist.tools",
+   "published": "2026-12-02T20:40:38.000Z",
+   "signals": {
+    "points": 59,
+    "comments": 26
+   },
+   "isOpportunity": true,
+   "name": "Open-Source Guitar Studio",
+   "summary": "Practice tool for guitar players with audio stem extraction.",
+   "customer": "Musicians and guitar players",
+   "businessModel": "Open source donations or premium cloud features",
+   "category": "Music",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche musician audience.",
+    "competition": "Few open-source alternatives.",
+    "buildability": "Can use existing open-source audio AI models.",
+    "local": "Musicians in Uzbekistan lack good practice software.",
+    "monetization": "Niche apps struggle to charge."
+   },
+   "localIdea": "Build a localized music practice app with popular Uzbek and Russian songs for local musicians.",
+   "parts": {
+    "momentum": 7.4,
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 6.7
+  },
+  {
+   "id": "ycombinator:infinilearn",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Infinilearn",
+   "url": "http://infinilearn.com",
+   "published": "2026-12-01T19:47:53.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 0
+   },
+   "isOpportunity": true,
+   "name": "Infinilearn",
+   "summary": "Math RPG game for kids",
+   "customer": "Parents",
+   "businessModel": "Subscription",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Huge market for K-12 education.",
+    "competition": "Gamified learning has moderate competition.",
+    "buildability": "Can be built quickly with game engines.",
+    "local": "Parents in Uzbekistan willingly pay for children's education.",
+    "monetization": "In-app purchases or monthly subscription via Click/Payme."
+   },
+   "localIdea": "Create a gamified math app in Uzbek for school kids, integrating local payment systems like Click and Payme for subscriptions.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 7
    },
    "total": 6.7
   },
@@ -8529,48 +8848,93 @@
    "total": 6.6
   },
   {
-   "id": "hackernews:50678938",
+   "id": "hackernews:50699148",
    "source": "hackernews",
    "seenIn": [
     "hackernews"
    ],
    "kind": "startup",
-   "title": "Understanding FAT16",
-   "url": "https://fat16.asciitweezers.com/",
-   "published": "2026-11-28T16:00:01.000Z",
+   "title": "15,000 HN-recommended books, 100 AI insights per book",
+   "url": "https://books.opendb.app/",
+   "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 107,
-    "comments": 17
+    "points": 26,
+    "comments": 16
    },
    "isOpportunity": true,
-   "name": "FAT16 Explorer",
-   "summary": "Interactive filesystem explainer with visual minigame.",
-   "customer": "Computer science students",
-   "businessModel": "Ads or donation-based",
-   "category": "Education",
+   "name": "BookAI Insights",
+   "summary": "AI insights generated from recommended books.",
+   "customer": "Avid readers and students",
+   "businessModel": "Subscription per book or monthly fee",
+   "category": "EdTech",
    "geography": "Global",
    "scores": {
-    "market": 4,
-    "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 3
+    "market": 8,
+    "competition": 7,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
    },
    "reasons": {
-    "market": "Small niche of CS learners",
-    "competition": "Low competition for interactive explainers",
-    "buildability": "Can build in a few weeks",
-    "local": "Great for university computer science courses",
-    "monetization": "Hard to monetize direct consumers"
+    "market": "Huge demand for quick learning",
+    "competition": "Many AI summary apps exist",
+    "buildability": "Easy to build using LLM APIs",
+    "local": "Low demand in Uzbek language yet",
+    "monetization": "In-app purchases and subscriptions"
    },
-   "localIdea": "Translate into Uzbek/Russian and sell as an interactive teaching tool to local universities like INHA or TUIT.",
+   "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
    "parts": {
-    "momentum": 8.3,
-    "market": 4,
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 7,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.6
+  },
+  {
+   "id": "appstore:1638253339",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "AHEALTH: Get Healthy Get Paid",
+   "url": "https://apps.apple.com/us/app/ahealth-get-healthy-get-paid/id1638253339",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Move-to-Earn Health App",
+   "summary": "App that pays users crypto or cash for walking and exercising.",
+   "customer": "Health-conscious consumers",
+   "businessModel": "Brand partnerships and ads",
+   "category": "Health",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
     "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 3
+    "buildability": 7,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Popular trend among youth.",
+    "competition": "Low local competition.",
+    "buildability": "Easy to track steps via phone sensors.",
+    "local": "Gamification works well with local youth.",
+    "monetization": "Hard to sustain payouts."
+   },
+   "localIdea": "Reward users with discounts at local coffee shops and gyms for daily step goals.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 8,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 5
    },
    "total": 6.6
   },
@@ -8585,7 +8949,7 @@
    "url": "https://tinysfo.com/",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 623,
+    "points": 628,
     "comments": 186
    },
    "isOpportunity": true,
@@ -9817,52 +10181,6 @@
    "total": 6.5
   },
   {
-   "id": "hackernews:50699148",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "15,000 HN-recommended books, 100 AI insights per book",
-   "url": "https://books.opendb.app/",
-   "published": "2026-11-30T12:53:12.000Z",
-   "signals": {
-    "points": 22,
-    "comments": 7
-   },
-   "isOpportunity": true,
-   "name": "BookAI Insights",
-   "summary": "AI insights generated from recommended books.",
-   "customer": "Avid readers and students",
-   "businessModel": "Subscription per book or monthly fee",
-   "category": "EdTech",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Huge demand for quick learning",
-    "competition": "Many AI summary apps exist",
-    "buildability": "Easy to build using LLM APIs",
-    "local": "Low demand in Uzbek language yet",
-    "monetization": "In-app purchases and subscriptions"
-   },
-   "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
-   "parts": {
-    "momentum": 5.5,
-    "market": 8,
-    "competition": 7,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "total": 6.5
-  },
-  {
    "id": "hackernews:50673018",
    "source": "hackernews",
    "seenIn": [
@@ -9873,7 +10191,7 @@
    "url": "https://tesseracted.com/experiments-llm-os/",
    "published": "2026-11-28T00:16:59.000Z",
    "signals": {
-    "points": 39,
+    "points": 41,
     "comments": 13
    },
    "isOpportunity": true,
@@ -9899,7 +10217,7 @@
    },
    "localIdea": "Package lightweight Uzbek language models to run entirely in browser tabs for secure government or banking applications.",
    "parts": {
-    "momentum": 6.5,
+    "momentum": 6.6,
     "market": 8,
     "competition": 6,
     "buildability": 4,
@@ -10746,8 +11064,8 @@
    "url": "https://github.com/brmmm3/zar-rs",
    "published": "2026-11-30T16:23:12.000Z",
    "signals": {
-    "points": 43,
-    "comments": 23
+    "points": 51,
+    "comments": 30
    },
    "isOpportunity": true,
    "name": "ZAR Archive",
@@ -10772,7 +11090,7 @@
    },
    "localIdea": "Offer secure local backup solutions to Uzbek banks and government agencies needing data encryption.",
    "parts": {
-    "momentum": 6.8,
+    "momentum": 7.2,
     "market": 6,
     "competition": 7,
     "buildability": 6,
@@ -11514,6 +11832,52 @@
     "buildability": 4,
     "local": 3,
     "monetization": 8
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50699112",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Web app to practice piano from a MIDI file",
+   "url": "https://piano.alexitc.com",
+   "published": "2026-11-30T12:49:23.000Z",
+   "signals": {
+    "points": 46,
+    "comments": 33
+   },
+   "isOpportunity": true,
+   "name": "Web MIDI Piano Practice",
+   "summary": "Web app to practice piano using MIDI files with loop controls.",
+   "customer": "Piano learners and hobbyists",
+   "businessModel": "Monthly subscription or one-time purchase",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche music learning audience",
+    "competition": "Several desktop and web apps",
+    "buildability": "Moderate frontend and Web MIDI work",
+    "local": "Music schools in Tashkent are growing",
+    "monetization": "Standard subscription model"
+   },
+   "localIdea": "Partner with private music academies in Tashkent to offer it as a practice tool.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 6,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 6
    },
    "total": 6.3
   },
@@ -12297,48 +12661,48 @@
    "total": 6.2
   },
   {
-   "id": "hackernews:50699112",
+   "id": "hackernews:50699367",
    "source": "hackernews",
    "seenIn": [
     "hackernews"
    ],
    "kind": "startup",
-   "title": "Web app to practice piano from a MIDI file",
-   "url": "https://piano.alexitc.com",
-   "published": "2026-11-30T12:49:23.000Z",
+   "title": "Symphony",
+   "url": "https://symphony.stavros.io",
+   "published": "2026-11-30T13:12:59.000Z",
    "signals": {
-    "points": 45,
-    "comments": 33
+    "points": 44,
+    "comments": 21
    },
    "isOpportunity": true,
-   "name": "Web MIDI Piano Practice",
-   "summary": "Web app to practice piano using MIDI files with loop controls.",
-   "customer": "Piano learners and hobbyists",
-   "businessModel": "Monthly subscription or one-time purchase",
-   "category": "EdTech",
+   "name": "Symphony",
+   "summary": "Sandboxed coding agents managed like tasks.",
+   "customer": "Software development agencies",
+   "businessModel": "SaaS subscription per developer seat",
+   "category": "Developer Tools",
    "geography": "Global",
    "scores": {
-    "market": 6,
+    "market": 7,
     "competition": 6,
-    "buildability": 6,
+    "buildability": 3,
     "local": 6,
-    "monetization": 6
+    "monetization": 8
    },
    "reasons": {
-    "market": "Niche music learning audience",
-    "competition": "Several desktop and web apps",
-    "buildability": "Moderate frontend and Web MIDI work",
-    "local": "Music schools in Tashkent are growing",
-    "monetization": "Standard subscription model"
+    "market": "Growing global dev market",
+    "competition": "Few direct agent-ticket hybrids",
+    "buildability": "Requires advanced AI integration",
+    "local": "Remote work is rising in Uzbekistan",
+    "monetization": "Clear B2B SaaS pricing"
    },
-   "localIdea": "Partner with private music academies in Tashkent to offer it as a practice tool.",
+   "localIdea": "Sell this workflow automation tool to top IT outstaffing companies in Tashkent.",
    "parts": {
-    "momentum": 7,
-    "market": 6,
+    "momentum": 6.8,
+    "market": 7,
     "competition": 6,
-    "buildability": 6,
+    "buildability": 3,
     "local": 6,
-    "monetization": 6
+    "monetization": 8
    },
    "total": 6.2
   },
@@ -13033,52 +13397,6 @@
    "total": 6.1
   },
   {
-   "id": "hackernews:50699367",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Symphony",
-   "url": "https://symphony.stavros.io",
-   "published": "2026-11-30T13:12:59.000Z",
-   "signals": {
-    "points": 43,
-    "comments": 19
-   },
-   "isOpportunity": true,
-   "name": "Symphony",
-   "summary": "Sandboxed coding agents managed like tasks.",
-   "customer": "Software development agencies",
-   "businessModel": "SaaS subscription per developer seat",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 6,
-    "buildability": 3,
-    "local": 6,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing global dev market",
-    "competition": "Few direct agent-ticket hybrids",
-    "buildability": "Requires advanced AI integration",
-    "local": "Remote work is rising in Uzbekistan",
-    "monetization": "Clear B2B SaaS pricing"
-   },
-   "localIdea": "Sell this workflow automation tool to top IT outstaffing companies in Tashkent.",
-   "parts": {
-    "momentum": 6.8,
-    "market": 7,
-    "competition": 6,
-    "buildability": 3,
-    "local": 6,
-    "monetization": 8
-   },
-   "total": 6.1
-  },
-  {
    "id": "appstore:6670251421",
    "source": "appstore",
    "seenIn": [
@@ -13134,7 +13452,7 @@
    "url": "https://unlab.run",
    "published": "2026-11-28T07:26:18.000Z",
    "signals": {
-    "points": 19,
+    "points": 21,
     "comments": 3
    },
    "isOpportunity": true,
@@ -13160,7 +13478,7 @@
    },
    "localIdea": "Partner with Uzbek coding schools (Najot Ta'lim, PDP) to provide browser-based Linux labs for students without powerful PCs.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.4,
     "market": 7,
     "competition": 7,
     "buildability": 4,
@@ -16110,6 +16428,51 @@
    "total": 5.6
   },
   {
+   "id": "appstore:836215269",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Chime® – Mobile Banking",
+   "url": "https://apps.apple.com/us/app/chime-mobile-banking/id836215269",
+   "published": "2026-12-03T00:34:23.651Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "NeoBank Uzbekistan",
+   "summary": "Mobile-first digital bank with no physical branches.",
+   "customer": "Underbanked population and youth",
+   "businessModel": "Interchange fees and loans",
+   "category": "Finance",
+   "geography": "USA",
+   "scores": {
+    "market": 10,
+    "competition": 3,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Huge demand for modern banking.",
+    "competition": "Strong local banks exist.",
+    "buildability": "Requires banking licenses and heavy regulation.",
+    "local": "Strict central bank rules.",
+    "monetization": "High potential via lending."
+   },
+   "localIdea": "Partner with an existing licensed local bank to launch a modern branded frontend experience.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 10,
+    "competition": 3,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 9
+   },
+   "total": 5.6
+  },
+  {
    "id": "ycombinator:fluxcap",
    "source": "ycombinator",
    "seenIn": [
@@ -16382,6 +16745,52 @@
     "buildability": 3,
     "local": 3,
     "monetization": 8
+   },
+   "total": 5.5
+  },
+  {
+   "id": "hackernews:50709791",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Comentr",
+   "url": "https://www.comentr.com/",
+   "published": "2026-12-01T01:59:38.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 7
+   },
+   "isOpportunity": true,
+   "name": "Comentr",
+   "summary": "Community forum platform with nested comments and moderation",
+   "customer": "Online communities and creators",
+   "businessModel": "SaaS subscriptions or ads",
+   "category": "Social",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche community market",
+    "competition": "Many forum alternatives",
+    "buildability": "Easy to build quickly",
+    "local": "Russian and Uzbek language support is easy",
+    "monetization": "Hard to monetize forums directly"
+   },
+   "localIdea": "Launch a niche forum platform tailored for local Uzbek tech, crypto, or gaming communities in Uzbek and Russian.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 5,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 4
    },
    "total": 5.5
   },
