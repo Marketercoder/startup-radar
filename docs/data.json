@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:35:03.478Z",
+ "updated": "2026-12-04T03:15:32.315Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 50
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 20
+   "count": 24
   },
   "appstore": {
    "ok": true,
-   "count": 19
+   "count": 8
   },
   "producthunt": {
    "ok": true,
@@ -138,7 +138,7 @@
    "url": "https://dragdropmath.com/",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 181,
+    "points": 182,
     "comments": 51
    },
    "isOpportunity": true,
@@ -733,8 +733,8 @@
    "url": "https://draftmux.raine.dev/",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 226,
-    "comments": 100
+    "points": 233,
+    "comments": 102
    },
    "isOpportunity": true,
    "name": "CodeAgent GUI",
@@ -1503,6 +1503,51 @@
    "total": 7.5
   },
   {
+   "id": "appstore:6737783441",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "(Not Boring) Camera",
+   "url": "https://apps.apple.com/us/app/not-boring-camera/id6737783441",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 34
+   },
+   "isOpportunity": true,
+   "name": "Aesthetic Camera App",
+   "summary": "A photo and video utility app with unique filters and widgets.",
+   "customer": "Mobile phone users",
+   "businessModel": "In-app purchases and subscription",
+   "category": "Photo & Video",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Everyone with a smartphone loves taking photos.",
+    "competition": "Many camera apps exist, but cool designs win.",
+    "buildability": "A small dev team can build an MVP quickly.",
+    "local": "Very popular among youth in Uzbekistan.",
+    "monetization": "Easy to charge via local app stores or Uzcard."
+   },
+   "localIdea": "Build a camera app with local retro aesthetics, Central Asian patterns, and integrate Click or Payme for subscriptions.",
+   "parts": {
+    "momentum": 8.4,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.5
+  },
+  {
    "id": "hackernews:50561199",
    "source": "hackernews",
    "seenIn": [
@@ -1907,6 +1952,51 @@
     "market": 8,
     "competition": 7,
     "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:1636235979",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "ReelShort - Stream Drama & TV",
+   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 64
+   },
+   "isOpportunity": true,
+   "name": "Vertical Short Drama App",
+   "summary": "Streaming platform for ultra-short vertical fiction dramas.",
+   "customer": "Mobile entertainment consumers",
+   "businessModel": "Pay-per-episode and subscriptions",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for quick mobile entertainment.",
+    "competition": "Few local players doing vertical drama series.",
+    "buildability": "Requires video streaming tech and content production.",
+    "local": "Local soap operas are extremely popular in Uzbekistan.",
+    "monetization": "Users pay small amounts to unlock the next episode."
+   },
+   "localIdea": "Produce cheap 1-minute emotional drama series in Uzbek and Russian, and sell episodes via Telegram bots.",
+   "parts": {
+    "momentum": 6.9,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
     "local": 9,
     "monetization": 8
    },
@@ -3205,8 +3295,8 @@
    "url": "https://gomodel.enterpilot.io/",
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
-    "points": 65,
-    "comments": 36
+    "points": 66,
+    "comments": 37
    },
    "isOpportunity": true,
    "name": "Central Asia AI Gateway",
@@ -3231,12 +3321,104 @@
    },
    "localIdea": "Offer managed AI gateway hosting for Central Asian banks and fintechs needing data privacy.",
    "parts": {
-    "momentum": 7.6,
+    "momentum": 7.7,
     "market": 8,
     "competition": 6,
     "buildability": 7,
     "local": 6,
     "monetization": 8
+   },
+   "total": 7.2
+  },
+  {
+   "id": "hackernews:50735795",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
+   "url": "https://guitarist.tools",
+   "published": "2026-12-02T20:40:38.000Z",
+   "signals": {
+    "points": 175,
+    "comments": 54
+   },
+   "isOpportunity": true,
+   "name": "Open-Source Guitar Studio",
+   "summary": "Practice tool for guitar players with audio stem extraction.",
+   "customer": "Musicians and guitar players",
+   "businessModel": "Open source donations or premium cloud features",
+   "category": "Music",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche musician audience.",
+    "competition": "Few open-source alternatives.",
+    "buildability": "Can use existing open-source audio AI models.",
+    "local": "Musicians in Uzbekistan lack good practice software.",
+    "monetization": "Niche apps struggle to charge."
+   },
+   "localIdea": "Build a localized music practice app with popular Uzbek and Russian songs for local musicians.",
+   "parts": {
+    "momentum": 9.5,
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 7.2
+  },
+  {
+   "id": "hackernews:50706368",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "ArchLang",
+   "url": "https://playground.archlang.uk/",
+   "published": "2026-11-30T21:08:14.000Z",
+   "signals": {
+    "points": 195,
+    "comments": 57
+   },
+   "isOpportunity": true,
+   "name": "ArchLang",
+   "summary": "Write floor plans as code and compile to SVG, DXF, or PDF.",
+   "customer": "Architects and civil engineers",
+   "businessModel": "Subscription software",
+   "category": "PropTech",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Steady demand from architecture firms.",
+    "competition": "Few code-based CAD tools.",
+    "buildability": "Requires strong parser and rendering logic.",
+    "local": "Construction boom in Tashkent.",
+    "monetization": "SaaS for architecture studios."
+   },
+   "localIdea": "Sell to local construction and architectural companies in Tashkent currently using AutoCAD.",
+   "parts": {
+    "momentum": 9.7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
    },
    "total": 7.2
   },
@@ -3921,6 +4103,51 @@
    "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app.",
    "parts": {
     "momentum": 5.6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.1
+  },
+  {
+   "id": "appstore:477128284",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Etsy: Shop from Real People",
+   "url": "https://apps.apple.com/us/app/etsy-shop-from-real-people/id477128284",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "Handmade Marketplace",
+   "summary": "Global online marketplace for handmade and vintage goods.",
+   "customer": "Buyers and local artisans",
+   "businessModel": "Commission on sales and listing fees",
+   "category": "Shopping",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Strong traditional craft culture in Central Asia.",
+    "competition": "No dominant local marketplace for handmade crafts.",
+    "buildability": "Requires a two-sided marketplace platform.",
+    "local": "Uzbekistan has rich traditions in ceramics, carpets, and crafts.",
+    "monetization": "Take a cut of each artisan sale."
+   },
+   "localIdea": "Create an Etsy clone for Uzbek artisans to sell traditional crafts globally and locally, integrated with Uzcard.",
+   "parts": {
+    "momentum": 5.4,
     "market": 8,
     "competition": 7,
     "buildability": 6,
@@ -4803,6 +5030,52 @@
    "total": 7
   },
   {
+   "id": "hackernews:50744619",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "HyScribe",
+   "url": "https://github.com/hyscaler/HyScribe",
+   "published": "2026-12-03T12:28:00.000Z",
+   "signals": {
+    "points": 89,
+    "comments": 74
+   },
+   "isOpportunity": true,
+   "name": "HyScribe",
+   "summary": "Rust-based WordPress alternative",
+   "customer": "Website owners and developers",
+   "businessModel": "Open source with hosted tiers",
+   "category": "Web Hosting",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Huge market for CMS alternatives.",
+    "competition": "Many CMS platforms exist.",
+    "buildability": "Requires strong Rust developers.",
+    "local": "WordPress is very popular in Uzbekistan.",
+    "monetization": "Managed hosting fees."
+   },
+   "localIdea": "Market as a fast, secure WordPress alternative for Uzbek news sites and e-commerce stores.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50667726",
    "source": "hackernews",
    "seenIn": [
@@ -5534,6 +5807,51 @@
     "buildability": 8,
     "local": 7,
     "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6762023973",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "7 Brew Coffee",
+   "url": "https://apps.apple.com/us/app/7-brew-coffee/id6762023973",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "isOpportunity": true,
+   "name": "Coffee Shop App",
+   "summary": "Mobile app for ordering and loyalty in coffee shop chains.",
+   "customer": "Coffee drinkers",
+   "businessModel": "In-app food sales",
+   "category": "Food & Drink",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Coffee shop culture is growing fast in Tashkent.",
+    "competition": "Few local coffee chains have good custom apps.",
+    "buildability": "Standard ordering templates make it easy to build.",
+    "local": "Coffee chains are booming in major Uzbek cities.",
+    "monetization": "Sales of coffee and pastries."
+   },
+   "localIdea": "Partner with a growing Tashkent coffee chain to launch a white-label mobile ordering and loyalty app with Payme.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 6.9
   },
@@ -6698,8 +7016,8 @@
    "url": "https://devicedaw.github.io/",
    "published": "2026-11-30T19:18:14.000Z",
    "signals": {
-    "points": 205,
-    "comments": 97
+    "points": 207,
+    "comments": 100
    },
    "isOpportunity": true,
    "name": "OpenDAW",
@@ -6776,6 +7094,98 @@
     "buildability": 4,
     "local": 7,
     "monetization": 9
+   },
+   "total": 6.8
+  },
+  {
+   "id": "hackernews:50742379",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "misa77",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "published": "2026-12-03T08:07:51.000Z",
+   "signals": {
+    "points": 263,
+    "comments": 87
+   },
+   "isOpportunity": true,
+   "name": "misa77",
+   "summary": "High-speed data decompression library",
+   "customer": "Data centers and tech companies",
+   "businessModel": "Dual licensing or enterprise support",
+   "category": "Data Infrastructure",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Important for large scale data.",
+    "competition": "Few rivals beating zstd speeds.",
+    "buildability": "Requires low-level programming skills.",
+    "local": "Niche appeal locally.",
+    "monetization": "Enterprise licensing."
+   },
+   "localIdea": "License compression tech to local telecom operators handling massive data logs.",
+   "parts": {
+    "momentum": 10,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 5
+   },
+   "total": 6.8
+  },
+  {
+   "id": "hackernews:50740889",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Self-hosted Docker image registry. One container, two simple accounts",
+   "url": "https://github.com/dellarb/registreasy",
+   "published": "2026-12-03T04:53:34.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 32
+   },
+   "isOpportunity": true,
+   "name": "Registreasy",
+   "summary": "Simple self-hosted Docker registry",
+   "customer": "Developers and small dev teams",
+   "businessModel": "Open source or paid support",
+   "category": "DevOps",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Standard developer utility.",
+    "competition": "Few lightweight alternatives.",
+    "buildability": "Very easy MVP build.",
+    "local": "Great for local software houses.",
+    "monetization": "Donations or paid hosting."
+   },
+   "localIdea": "Package it as a plug-and-play local server tool for Uzbek software agencies with slow internet.",
+   "parts": {
+    "momentum": 7.1,
+    "market": 5,
+    "competition": 8,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 4
    },
    "total": 6.8
   },
@@ -7570,7 +7980,7 @@
    "url": "https://fat16.asciitweezers.com/",
    "published": "2026-11-28T16:00:01.000Z",
    "signals": {
-    "points": 126,
+    "points": 127,
     "comments": 23
    },
    "isOpportunity": true,
@@ -7596,58 +8006,12 @@
    },
    "localIdea": "Translate into Uzbek/Russian and sell as an interactive teaching tool to local universities like INHA or TUIT.",
    "parts": {
-    "momentum": 8.6,
+    "momentum": 8.7,
     "market": 4,
     "competition": 8,
     "buildability": 8,
     "local": 7,
     "monetization": 3
-   },
-   "total": 6.7
-  },
-  {
-   "id": "hackernews:50735795",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
-   "url": "https://guitarist.tools",
-   "published": "2026-12-02T20:40:38.000Z",
-   "signals": {
-    "points": 59,
-    "comments": 26
-   },
-   "isOpportunity": true,
-   "name": "Open-Source Guitar Studio",
-   "summary": "Practice tool for guitar players with audio stem extraction.",
-   "customer": "Musicians and guitar players",
-   "businessModel": "Open source donations or premium cloud features",
-   "category": "Music",
-   "geography": "Global",
-   "scores": {
-    "market": 5,
-    "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 4
-   },
-   "reasons": {
-    "market": "Niche musician audience.",
-    "competition": "Few open-source alternatives.",
-    "buildability": "Can use existing open-source audio AI models.",
-    "local": "Musicians in Uzbekistan lack good practice software.",
-    "monetization": "Niche apps struggle to charge."
-   },
-   "localIdea": "Build a localized music practice app with popular Uzbek and Russian songs for local musicians.",
-   "parts": {
-    "momentum": 7.4,
-    "market": 5,
-    "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 4
    },
    "total": 6.7
   },
@@ -7698,6 +8062,51 @@
    "total": 6.7
   },
   {
+   "id": "appstore:1532016072",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Cinnabon",
+   "url": "https://apps.apple.com/us/app/cinnabon/id1532016072",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Bakery Chain App",
+   "summary": "Mobile app for fast-food bakery ordering and rewards.",
+   "customer": "Fast food consumers",
+   "businessModel": "In-app food sales",
+   "category": "Food & Drink",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Fast food and bakery chains are very popular.",
+    "competition": "Local fast food apps are often basic.",
+    "buildability": "Easy to build using standard food delivery templates.",
+    "local": "Sweets and pastry culture is huge in Central Asia.",
+    "monetization": "Direct sales of baked goods."
+   },
+   "localIdea": "Build a loyalty and delivery app for a local bakery or pastry chain in Tashkent with Click payments.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
    "id": "hackernews:50680411",
    "source": "hackernews",
    "seenIn": [
@@ -7740,6 +8149,52 @@
     "buildability": 8,
     "local": 5,
     "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:50675831",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Fleetlayer",
+   "url": "https://fleetlayer.ai/",
+   "published": "2026-11-28T08:37:09.000Z",
+   "signals": {
+    "points": 36,
+    "comments": 34
+   },
+   "isOpportunity": true,
+   "name": "Fleetlayer AI Manager",
+   "summary": "Framework for running and orchestrating multiple AI agent sessions across machines.",
+   "customer": "AI engineers and power users",
+   "businessModel": "SaaS subscription per seat",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand among heavy AI developers.",
+    "competition": "Early stage space with few established leaders.",
+    "buildability": "Requires deep systems engineering knowledge.",
+    "local": "Can target outsourcing software developers in Central Asia.",
+    "monetization": "Monthly SaaS subscription for teams."
+   },
+   "localIdea": "Build a localized management panel for IT outsourcing agencies in Uzbekistan to coordinate multiple AI coding assistants.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 8
    },
    "total": 6.6
   },
@@ -8858,8 +9313,8 @@
    "url": "https://books.opendb.app/",
    "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 26,
-    "comments": 16
+    "points": 27,
+    "comments": 17
    },
    "isOpportunity": true,
    "name": "BookAI Insights",
@@ -8884,7 +9339,7 @@
    },
    "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
    "parts": {
-    "momentum": 5.9,
+    "momentum": 6,
     "market": 8,
     "competition": 7,
     "buildability": 7,
@@ -8939,6 +9394,52 @@
    "total": 6.6
   },
   {
+   "id": "hackernews:50746009",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Nixorium",
+   "url": "https://github.com/giovantenne/nixorium",
+   "published": "2026-12-03T14:15:12.000Z",
+   "signals": {
+    "points": 130,
+    "comments": 49
+   },
+   "isOpportunity": true,
+   "name": "Nixorium",
+   "summary": "NixOS fleet management tool",
+   "customer": "System administrators and IT teams",
+   "businessModel": "Open source or enterprise subscription",
+   "category": "DevOps",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche IT infrastructure market.",
+    "competition": "Low direct competition.",
+    "buildability": "Can be built in weeks by skilled devs.",
+    "local": "Used by local universities and IT hubs.",
+    "monetization": "Enterprise support tiers."
+   },
+   "localIdea": "Sell IT infrastructure management to Uzbek universities and government tech labs.",
+   "parts": {
+    "momentum": 9,
+    "market": 4,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
    "id": "hackernews:50681616",
    "source": "hackernews",
    "seenIn": [
@@ -8949,8 +9450,8 @@
    "url": "https://tinysfo.com/",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 628,
-    "comments": 186
+    "points": 634,
+    "comments": 187
    },
    "isOpportunity": true,
    "name": "SFO Browser Replica",
@@ -8981,52 +9482,6 @@
     "buildability": 6,
     "local": 4,
     "monetization": 3
-   },
-   "total": 6.5
-  },
-  {
-   "id": "hackernews:50675831",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Fleetlayer",
-   "url": "https://fleetlayer.ai/",
-   "published": "2026-11-28T08:37:09.000Z",
-   "signals": {
-    "points": 35,
-    "comments": 31
-   },
-   "isOpportunity": true,
-   "name": "Fleetlayer AI Manager",
-   "summary": "Framework for running and orchestrating multiple AI agent sessions across machines.",
-   "customer": "AI engineers and power users",
-   "businessModel": "SaaS subscription per seat",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 5,
-    "local": 5,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "High demand among heavy AI developers.",
-    "competition": "Early stage space with few established leaders.",
-    "buildability": "Requires deep systems engineering knowledge.",
-    "local": "Can target outsourcing software developers in Central Asia.",
-    "monetization": "Monthly SaaS subscription for teams."
-   },
-   "localIdea": "Build a localized management panel for IT outsourcing agencies in Uzbekistan to coordinate multiple AI coding assistants.",
-   "parts": {
-    "momentum": 6.5,
-    "market": 7,
-    "competition": 8,
-    "buildability": 5,
-    "local": 5,
-    "monetization": 8
    },
    "total": 6.5
   },
@@ -10181,6 +10636,52 @@
    "total": 6.5
   },
   {
+   "id": "hackernews:50704833",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Fork-point",
+   "url": "https://github.com/hiAndrewQuinn/fork-point",
+   "published": "2026-11-30T19:30:37.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 0
+   },
+   "isOpportunity": true,
+   "name": "Fork-point",
+   "summary": "Language learning app that lets you rewind to your first mistake.",
+   "customer": "Language learners",
+   "businessModel": "Freemium subscription",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Huge demand for language learning.",
+    "competition": "Many flashcard and tutoring apps.",
+    "buildability": "Can build MVP quickly.",
+    "local": "High demand to learn English and Russian.",
+    "monetization": "In-app subscriptions via Click or Payme."
+   },
+   "localIdea": "Focus on English and Korean learning for Uzbek youth, integrating local payment gateways like Click and Payme.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 8,
+    "competition": 4,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:50673018",
    "source": "hackernews",
    "seenIn": [
@@ -11065,7 +11566,7 @@
    "published": "2026-11-30T16:23:12.000Z",
    "signals": {
     "points": 51,
-    "comments": 30
+    "comments": 31
    },
    "isOpportunity": true,
    "name": "ZAR Archive",
@@ -11846,7 +12347,7 @@
    "url": "https://piano.alexitc.com",
    "published": "2026-11-30T12:49:23.000Z",
    "signals": {
-    "points": 46,
+    "points": 47,
     "comments": 33
    },
    "isOpportunity": true,
@@ -11872,7 +12373,7 @@
    },
    "localIdea": "Partner with private music academies in Tashkent to offer it as a practice tool.",
    "parts": {
-    "momentum": 7,
+    "momentum": 7.1,
     "market": 6,
     "competition": 6,
     "buildability": 6,
@@ -12707,6 +13208,98 @@
    "total": 6.2
   },
   {
+   "id": "hackernews:50747906",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Even More Gestures",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "published": "2026-12-03T16:07:38.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 4
+   },
+   "isOpportunity": true,
+   "name": "Even More Gestures",
+   "summary": "Mac trackpad gesture utility tool",
+   "customer": "Mac users and professionals",
+   "businessModel": "One-time software purchase",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Limited to Mac users.",
+    "competition": "Few modern alternatives.",
+    "buildability": "Easy for a small team to build.",
+    "local": "Popular among remote workers in Tashkent.",
+    "monetization": "Simple one-time payment."
+   },
+   "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.2
+  },
+  {
+   "id": "hackernews:50734761",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Scene.p10node",
+   "url": "https://scene.p10node.org/en",
+   "published": "2026-12-02T19:43:26.000Z",
+   "signals": {
+    "points": 40,
+    "comments": 0
+   },
+   "isOpportunity": true,
+   "name": "Scene Handbook",
+   "summary": "A digital handbook for camera angles and film techniques.",
+   "customer": "Film students and indie creators",
+   "businessModel": "One-time purchase or monthly subscription",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche audience of filmmakers.",
+    "competition": "Few direct interactive handbooks exist.",
+    "buildability": "Easy to build a web app or e-book.",
+    "local": "Growing local film industry in Tashkent.",
+    "monetization": "Direct digital sales."
+   },
+   "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
+   "parts": {
+    "momentum": 6.5,
+    "market": 4,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.2
+  },
+  {
    "id": "hackernews:50631791",
    "source": "hackernews",
    "seenIn": [
@@ -13362,7 +13955,7 @@
    "published": "2026-11-30T15:30:36.000Z",
    "signals": {
     "points": 17,
-    "comments": 3
+    "comments": 4
    },
    "isOpportunity": true,
    "name": "Local Bakery AI",
@@ -14407,6 +15000,51 @@
    "total": 6
   },
   {
+   "id": "appstore:1395696823",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Govee Home",
+   "url": "https://apps.apple.com/us/app/govee-home/id1395696823",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "Smart Home IoT App",
+   "summary": "Control center app for smart home devices and gadgets.",
+   "customer": "Smart home owners",
+   "businessModel": "Hardware sales and software services",
+   "category": "Utilities",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Smart home adoption is rising with new apartments.",
+    "competition": "Global giants exist, but local support is weak.",
+    "buildability": "Hard due to hardware integration and firmware needs.",
+    "local": "New real estate boom in Tashkent drives smart home demand.",
+    "monetization": "Selling smart devices and premium cloud features."
+   },
+   "localIdea": "Resell affordable white-label smart home sensors and bulbs with a Russian-language local control app.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6
+  },
+  {
    "id": "hackernews:50642300",
    "source": "hackernews",
    "seenIn": [
@@ -15371,6 +16009,52 @@
    "total": 5.9
   },
   {
+   "id": "hackernews:50749041",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "ArkType 3.0",
+   "url": "https://arktype.io/docs/blog/3.0",
+   "published": "2026-12-03T17:15:40.000Z",
+   "signals": {
+    "points": 38,
+    "comments": 8
+   },
+   "isOpportunity": true,
+   "name": "ArkType",
+   "summary": "Precompiled TypeScript validator",
+   "customer": "Software developers",
+   "businessModel": "Open source with paid enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche developer tool market.",
+    "competition": "Few direct competitors in fast type validation.",
+    "buildability": "Can be built by a small team quickly.",
+    "local": "Developers in Uzbekistan use TS/JS widely.",
+    "monetization": "Hard to monetize open source directly."
+   },
+   "localIdea": "Translate documentation to Uzbek/Russian and market it to local software outsourcing agencies.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 5
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -15735,6 +16419,52 @@
     "buildability": 1,
     "local": 3,
     "monetization": 7
+   },
+   "total": 5.8
+  },
+  {
+   "id": "hackernews:50733032",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Pump Up",
+   "url": "https://pumpup.com",
+   "published": "2026-12-02T18:12:40.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 19
+   },
+   "isOpportunity": true,
+   "name": "Pump Up",
+   "summary": "Build agentic workflows to automate startup growth tasks.",
+   "customer": "Startup founders and operators",
+   "businessModel": "SaaS subscription",
+   "category": "B2B SaaS",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every startup wants growth automation.",
+    "competition": "Many AI workflow tools emerging.",
+    "buildability": "Requires advanced AI integrations.",
+    "local": "Low tech-maturity in local startups.",
+    "monetization": "Monthly SaaS fees."
+   },
+   "localIdea": "Focus on automating sales for local outsourcing companies exporting services abroad.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 8,
+    "competition": 5,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
    },
    "total": 5.8
   },

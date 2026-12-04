@@ -374,8 +374,8 @@
    "description": "I made a tiny live replica of SFO. Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so",
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
-    "points": 628,
-    "comments": 186
+    "points": 634,
+    "comments": 187
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -582,8 +582,8 @@
    "description": "Fleetlayer – Framework for running many AI agents on multiple machines. Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts m",
    "published": "2026-11-28T08:37:09.000Z",
    "signals": {
-    "points": 35,
-    "comments": 31
+    "points": 36,
+    "comments": 34
    },
    "tags": [],
    "firstSeen": "2026-11-29T20:22:32.493Z",
@@ -613,14 +613,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.5,
+     "momentum": 6.6,
      "market": 7,
      "competition": 8,
      "buildability": 5,
      "local": 5,
      "monetization": 8
     },
-    "total": 6.5
+    "total": 6.6
    },
    "seenIn": [
     "hackernews"
@@ -792,7 +792,7 @@
    "description": "DragDropMath – Learn math by feel. Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the ri",
    "published": "2026-11-27T17:56:28.000Z",
    "signals": {
-    "points": 181,
+    "points": 182,
     "comments": 51
    },
    "tags": [],
@@ -37035,7 +37035,7 @@
    "description": "A 300k-line Zig desktop environment with its own compositor,GUI toolkit. the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure. rediwm.redios.org if you want a visual tour. Thanks!",
    "published": "2026-11-29T23:12:16.000Z",
    "signals": {
-    "points": 65,
+    "points": 66,
     "comments": 29
    },
    "tags": [],
@@ -37631,8 +37631,8 @@
    "description": "GoModel – an open-source AI gateway – LiteLLM alternative. In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decid",
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
-    "points": 65,
-    "comments": 36
+    "points": 66,
+    "comments": 37
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37662,7 +37662,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.6,
+     "momentum": 7.7,
      "market": 8,
      "competition": 6,
      "buildability": 7,
@@ -37684,8 +37684,8 @@
    "description": "A GUI for polishing the text your coding agent writes.",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 226,
-    "comments": 100
+    "points": 233,
+    "comments": 102
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37737,8 +37737,8 @@
    "description": "Device, a free open-source DAW for Mac, Windows and Linux.",
    "published": "2026-11-30T19:18:14.000Z",
    "signals": {
-    "points": 205,
-    "comments": 97
+    "points": 207,
+    "comments": 100
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37791,7 +37791,7 @@
    "published": "2026-11-30T16:23:12.000Z",
    "signals": {
     "points": 51,
-    "comments": 30
+    "comments": 31
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -37897,7 +37897,7 @@
    "published": "2026-11-30T15:30:36.000Z",
    "signals": {
     "points": 17,
-    "comments": 3
+    "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -38055,8 +38055,8 @@
    "description": "15,000 HN-recommended books, 100 AI insights per book.",
    "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 26,
-    "comments": 16
+    "points": 27,
+    "comments": 17
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -38086,7 +38086,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6,
      "market": 8,
      "competition": 7,
      "buildability": 7,
@@ -38108,7 +38108,7 @@
    "description": "Web app to practice piano from a MIDI file. While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but ",
    "published": "2026-11-30T12:49:23.000Z",
    "signals": {
-    "points": 46,
+    "points": 47,
     "comments": 33
    },
    "tags": [],
@@ -38139,7 +38139,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 7.1,
      "market": 6,
      "competition": 6,
      "buildability": 6,
@@ -38161,7 +38161,7 @@
    "description": "Understanding FAT16 – an interactive filesystem explainer. I made this explorable explanation of the FAT16 filesystem. This was largely to satisfy my own childhood curiosity about the defrag screen, but I thought others might appreciate it too. It's very text heavy but there are a number of interact",
    "published": "2026-11-28T16:00:01.000Z",
    "signals": {
-    "points": 126,
+    "points": 127,
     "comments": 23
    },
    "tags": [],
@@ -38192,7 +38192,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.6,
+     "momentum": 8.7,
      "market": 4,
      "competition": 8,
      "buildability": 8,
@@ -39563,8 +39563,8 @@
    "description": "Open-source guitar practice studio with stem extraction and NAM rigs.",
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
-    "points": 59,
-    "comments": 26
+    "points": 175,
+    "comments": 54
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39594,14 +39594,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.4,
+     "momentum": 9.5,
      "market": 5,
      "competition": 8,
      "buildability": 8,
      "local": 7,
      "monetization": 4
     },
-    "total": 6.7
+    "total": 7.2
    },
    "seenIn": [
     "hackernews"
@@ -39616,8 +39616,8 @@
    "description": "Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC.",
    "published": "2026-12-02T15:51:19.000Z",
    "signals": {
-    "points": 83,
-    "comments": 11
+    "points": 103,
+    "comments": 19
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39647,14 +39647,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 8.3,
      "market": 3,
      "competition": 8,
      "buildability": 2,
      "local": 1,
      "monetization": 4
     },
-    "total": 4.6
+    "total": 4.7
    }
   },
   "hackernews:50730306": {
@@ -39666,8 +39666,8 @@
    "description": "Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat. In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that woul",
    "published": "2026-12-02T15:27:15.000Z",
    "signals": {
-    "points": 101,
-    "comments": 41
+    "points": 161,
+    "comments": 69
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39697,14 +39697,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.4,
+     "momentum": 9.5,
      "market": 4,
      "competition": 7,
      "buildability": 2,
      "local": 3,
      "monetization": 5
     },
-    "total": 5.2
+    "total": 5.5
    }
   },
   "hackernews:50727375": {
@@ -39716,7 +39716,7 @@
    "description": "Code like a Viking (Hávamál programming language). A puzzle programming language where programs look like Hávamál, in the specific metre with alliteration required. Designed as a fun way to do Advent of Code style puzzles. Make it work, make it a poem, make it beautiful.",
    "published": "2026-12-02T10:27:45.000Z",
    "signals": {
-    "points": 54,
+    "points": 58,
     "comments": 15
    },
    "tags": [],
@@ -39747,14 +39747,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 7.2,
      "market": 2,
      "competition": 9,
      "buildability": 6,
      "local": 2,
      "monetization": 1
     },
-    "total": 4.8
+    "total": 4.9
    }
   },
   "hackernews:50724857": {
@@ -39869,8 +39869,8 @@
    "description": "Gully Cricket.",
    "published": "2026-11-29T22:49:09.000Z",
    "signals": {
-    "points": 124,
-    "comments": 39
+    "points": 130,
+    "comments": 41
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39900,7 +39900,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.8,
+     "momentum": 8.9,
      "market": 2,
      "competition": 5,
      "buildability": 7,
@@ -39919,8 +39919,8 @@
    "description": "Learn Japanese kanji by understanding their parts. Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncratic, or refer to my native Polish). I struggled ",
    "published": "2026-11-29T17:34:59.000Z",
    "signals": {
-    "points": 194,
-    "comments": 79
+    "points": 211,
+    "comments": 82
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39957,7 +39957,7 @@
      "local": 2,
      "monetization": 1
     },
-    "total": 5.4
+    "total": 5.5
    }
   },
   "ycombinator:protoflow-ai": {
@@ -41397,6 +41397,1346 @@
      "monetization": 5
     },
     "total": 6.6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:50749041": {
+   "id": "hackernews:50749041",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "ArkType 3.0",
+   "url": "https://arktype.io/docs/blog/3.0",
+   "description": "ArkType 3.0 – Set-theoretic precompiled TS validator. ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is",
+   "published": "2026-12-03T17:15:40.000Z",
+   "signals": {
+    "points": 38,
+    "comments": 8
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "ArkType",
+    "summary": "Precompiled TypeScript validator",
+    "customer": "Software developers",
+    "businessModel": "Open source with paid enterprise support",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche developer tool market.",
+     "competition": "Few direct competitors in fast type validation.",
+     "buildability": "Can be built by a small team quickly.",
+     "local": "Developers in Uzbekistan use TS/JS widely.",
+     "monetization": "Hard to monetize open source directly."
+    },
+    "localIdea": "Translate documentation to Uzbek/Russian and market it to local software outsourcing agencies."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 5
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50747906": {
+   "id": "hackernews:50747906",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Even More Gestures",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "description": "Even More Gestures – Mac trackpad gestures with presets for 60 apps. Hey HN...I'm Paul Arterburn and I've been dabbling in software for a few decades now. I built this tool to scratch my own itch: after relying so heavily on BetterTouchTool and spending so much time setting it up, I wanted a way to ",
+   "published": "2026-12-03T16:07:38.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 4
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Even More Gestures",
+    "summary": "Mac trackpad gesture utility tool",
+    "customer": "Mac users and professionals",
+    "businessModel": "One-time software purchase",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 6,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Limited to Mac users.",
+     "competition": "Few modern alternatives.",
+     "buildability": "Easy for a small team to build.",
+     "local": "Popular among remote workers in Tashkent.",
+     "monetization": "Simple one-time payment."
+    },
+    "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 5,
+     "competition": 6,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50746009": {
+   "id": "hackernews:50746009",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Nixorium",
+   "url": "https://github.com/giovantenne/nixorium",
+   "description": "Nixorium – NixOS fleet management, in daily use in my school's labs.",
+   "published": "2026-12-03T14:15:12.000Z",
+   "signals": {
+    "points": 130,
+    "comments": 49
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Nixorium",
+    "summary": "NixOS fleet management tool",
+    "customer": "System administrators and IT teams",
+    "businessModel": "Open source or enterprise subscription",
+    "category": "DevOps",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche IT infrastructure market.",
+     "competition": "Low direct competition.",
+     "buildability": "Can be built in weeks by skilled devs.",
+     "local": "Used by local universities and IT hubs.",
+     "monetization": "Enterprise support tiers."
+    },
+    "localIdea": "Sell IT infrastructure management to Uzbek universities and government tech labs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 4,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50744619": {
+   "id": "hackernews:50744619",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "HyScribe",
+   "url": "https://github.com/hyscaler/HyScribe",
+   "description": "HyScribe – A drop-in replacement for WordPress, written in Rust.",
+   "published": "2026-12-03T12:28:00.000Z",
+   "signals": {
+    "points": 89,
+    "comments": 74
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "HyScribe",
+    "summary": "Rust-based WordPress alternative",
+    "customer": "Website owners and developers",
+    "businessModel": "Open source with hosted tiers",
+    "category": "Web Hosting",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge market for CMS alternatives.",
+     "competition": "Many CMS platforms exist.",
+     "buildability": "Requires strong Rust developers.",
+     "local": "WordPress is very popular in Uzbekistan.",
+     "monetization": "Managed hosting fees."
+    },
+    "localIdea": "Market as a fast, secure WordPress alternative for Uzbek news sites and e-commerce stores."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.6,
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50742379": {
+   "id": "hackernews:50742379",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "misa77",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "description": "misa77 – Up to 3x faster decompression than zstd, with better ratios.",
+   "published": "2026-12-03T08:07:51.000Z",
+   "signals": {
+    "points": 263,
+    "comments": 87
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "misa77",
+    "summary": "High-speed data decompression library",
+    "customer": "Data centers and tech companies",
+    "businessModel": "Dual licensing or enterprise support",
+    "category": "Data Infrastructure",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Important for large scale data.",
+     "competition": "Few rivals beating zstd speeds.",
+     "buildability": "Requires low-level programming skills.",
+     "local": "Niche appeal locally.",
+     "monetization": "Enterprise licensing."
+    },
+    "localIdea": "License compression tech to local telecom operators handling massive data logs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 5
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50740889": {
+   "id": "hackernews:50740889",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Self-hosted Docker image registry. One container, two simple accounts",
+   "url": "https://github.com/dellarb/registreasy",
+   "description": "Self-hosted Docker image registry. One container, two simple accounts. I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the",
+   "published": "2026-12-03T04:53:34.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 32
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Registreasy",
+    "summary": "Simple self-hosted Docker registry",
+    "customer": "Developers and small dev teams",
+    "businessModel": "Open source or paid support",
+    "category": "DevOps",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Standard developer utility.",
+     "competition": "Few lightweight alternatives.",
+     "buildability": "Very easy MVP build.",
+     "local": "Great for local software houses.",
+     "monetization": "Donations or paid hosting."
+    },
+    "localIdea": "Package it as a plug-and-play local server tool for Uzbek software agencies with slow internet."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.1,
+     "market": 5,
+     "competition": 8,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 4
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50734761": {
+   "id": "hackernews:50734761",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Scene.p10node",
+   "url": "https://scene.p10node.org/en",
+   "description": "Scene.p10node – A handbook of camera angles, shots and film technique.",
+   "published": "2026-12-02T19:43:26.000Z",
+   "signals": {
+    "points": 40,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Scene Handbook",
+    "summary": "A digital handbook for camera angles and film techniques.",
+    "customer": "Film students and indie creators",
+    "businessModel": "One-time purchase or monthly subscription",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 6,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche audience of filmmakers.",
+     "competition": "Few direct interactive handbooks exist.",
+     "buildability": "Easy to build a web app or e-book.",
+     "local": "Growing local film industry in Tashkent.",
+     "monetization": "Direct digital sales."
+    },
+    "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.5,
+     "market": 4,
+     "competition": 6,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50733032": {
+   "id": "hackernews:50733032",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Pump Up",
+   "url": "https://pumpup.com",
+   "description": "Pump Up – Build agentic workflows to grow your startup. Hello HN! We’re Leo and Mandeep, founders of Pump Up ( https://pumpup.com ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years, as the ",
+   "published": "2026-12-02T18:12:40.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 19
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Pump Up",
+    "summary": "Build agentic workflows to automate startup growth tasks.",
+    "customer": "Startup founders and operators",
+    "businessModel": "SaaS subscription",
+    "category": "B2B SaaS",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 5,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Every startup wants growth automation.",
+     "competition": "Many AI workflow tools emerging.",
+     "buildability": "Requires advanced AI integrations.",
+     "local": "Low tech-maturity in local startups.",
+     "monetization": "Monthly SaaS fees."
+    },
+    "localIdea": "Focus on automating sales for local outsourcing companies exporting services abroad."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 8,
+     "competition": 5,
+     "buildability": 5,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 5.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50706875": {
+   "id": "hackernews:50706875",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Simulating a 1975 dungeon board game to fix its class balance",
+   "url": "https://github.com/someben/dungeon-bang",
+   "description": "Simulating a 1975 dungeon board game to fix its class balance.",
+   "published": "2026-11-30T21:42:26.000Z",
+   "signals": {
+    "points": 115,
+    "comments": 44
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Simulating a 1975 dungeon board game",
+    "summary": "Simulating a 1975 dungeon board game to fix class balance.",
+    "customer": "Hobbyists",
+    "businessModel": "None",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Too small and academic.",
+     "competition": "Not applicable.",
+     "buildability": "Simple hobby project.",
+     "local": "No local relevance.",
+     "monetization": "No monetization plan."
+    },
+    "localIdea": "Not viable for a commercial startup in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.7,
+     "market": 1,
+     "competition": 5,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.7
+   }
+  },
+  "hackernews:50706368": {
+   "id": "hackernews:50706368",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "ArchLang",
+   "url": "https://playground.archlang.uk/",
+   "description": "ArchLang – floor plans as code, compiled to SVG/DXF/PDF.",
+   "published": "2026-11-30T21:08:14.000Z",
+   "signals": {
+    "points": 195,
+    "comments": 57
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "ArchLang",
+    "summary": "Write floor plans as code and compile to SVG, DXF, or PDF.",
+    "customer": "Architects and civil engineers",
+    "businessModel": "Subscription software",
+    "category": "PropTech",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Steady demand from architecture firms.",
+     "competition": "Few code-based CAD tools.",
+     "buildability": "Requires strong parser and rendering logic.",
+     "local": "Construction boom in Tashkent.",
+     "monetization": "SaaS for architecture studios."
+    },
+    "localIdea": "Sell to local construction and architectural companies in Tashkent currently using AutoCAD."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.7,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 7.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50704833": {
+   "id": "hackernews:50704833",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Fork-point",
+   "url": "https://github.com/hiAndrewQuinn/fork-point",
+   "description": "Fork-point – Practice a language by rewinding to your first mistake.",
+   "published": "2026-11-30T19:30:37.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Fork-point",
+    "summary": "Language learning app that lets you rewind to your first mistake.",
+    "customer": "Language learners",
+    "businessModel": "Freemium subscription",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge demand for language learning.",
+     "competition": "Many flashcard and tutoring apps.",
+     "buildability": "Can build MVP quickly.",
+     "local": "High demand to learn English and Russian.",
+     "monetization": "In-app subscriptions via Click or Payme."
+    },
+    "localIdea": "Focus on English and Korean learning for Uzbek youth, integrating local payment gateways like Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 8,
+     "competition": 4,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "techcrunch:/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation": {
+   "id": "techcrunch:/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Inference startup Baseten raises $3B at $30B valuation",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "published": "2026-12-03T23:49:46.000Z",
+   "signals": {
+    "fundingUsd": 3000000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "TC"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Baseten Funding",
+    "summary": "AI inference startup raises a large venture round.",
+    "customer": "AI developers",
+    "businessModel": "AI infrastructure fees",
+    "category": "Startups",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 3,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High-end AI infrastructure is globally competitive.",
+     "competition": "Extremely fierce competition from cloud giants.",
+     "buildability": "Requires deep tech and massive compute resources.",
+     "local": "Too advanced for the current local market stage.",
+     "monetization": "Usage-based cloud pricing."
+    },
+    "localIdea": "None, focus on simpler software applications for the local market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 5,
+     "competition": 3,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 7
+    },
+    "total": 5.4
+   }
+  },
+  "techcrunch:/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom": {
+   "id": "techcrunch:/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "published": "2026-12-03T22:22:38.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "emergent",
+    "Google",
+    "Google Ads",
+    "Replit",
+    "vibe coding"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "AI Coding Ads",
+    "summary": "News article about AI coding tools integrating advertising.",
+    "customer": "Developers",
+    "businessModel": "Advertising",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 4,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "General tech industry news piece.",
+     "competition": "Not a specific product to copy.",
+     "buildability": "Not applicable.",
+     "local": "Not actionable for local founders.",
+     "monetization": "Ad revenue."
+    },
+    "localIdea": "None, this is industry news."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 4,
+     "competition": 4,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 3.8
+   }
+  },
+  "techcrunch:/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b": {
+   "id": "techcrunch:/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "description": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+   "published": "2026-12-03T21:43:28.000Z",
+   "signals": {
+    "fundingUsd": 78000000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "TC",
+    "cognition"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Cognition",
+    "summary": "AI software development agent",
+    "customer": "Enterprise software teams",
+    "businessModel": "Subscription SaaS",
+    "category": "Artificial Intelligence",
+    "geography": "Global",
+    "scores": {
+     "market": 10,
+     "competition": 2,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 10
+    },
+    "reasons": {
+     "market": "Huge global demand for software engineering.",
+     "competition": "Many well-funded rivals.",
+     "buildability": "Requires advanced AI research.",
+     "local": "Low local enterprise adoption.",
+     "monetization": "High monthly enterprise fees."
+    },
+    "localIdea": "Build a localized Uzbek AI coding assistant trained on local business logic and tax compliance rules."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 10,
+     "competition": 2,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 10
+    },
+    "total": 6.4
+   }
+  },
+  "techcrunch:/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup": {
+   "id": "techcrunch:/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "published": "2026-12-03T16:27:49.000Z",
+   "signals": {
+    "fundingUsd": 4000000000
+   },
+   "tags": [
+    "AI",
+    "Security",
+    "Startups",
+    "Aikido",
+    "PSG"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Aikido Security",
+    "summary": "All-in-one developer security platform",
+    "customer": "Software development teams",
+    "businessModel": "SaaS subscription",
+    "category": "Cybersecurity",
+    "geography": "Europe",
+    "scores": {
+     "market": 8,
+     "competition": 3,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for security tools.",
+     "competition": "Crowded cybersecurity market.",
+     "buildability": "Requires deep security expertise.",
+     "local": "Local firms rarely buy specialized security SaaS.",
+     "monetization": "Per-developer monthly subscription."
+    },
+    "localIdea": "Offer a simplified security scanning service for local fintechs complying with Central Asian banking regulations."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 8,
+     "competition": 3,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 6.3
+   }
+  },
+  "techcrunch:/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut": {
+   "id": "techcrunch:/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+   "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "description": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+   "published": "2026-12-03T05:00:00.000Z",
+   "signals": {
+    "fundingUsd": 100000000
+   },
+   "tags": [
+    "Fintech",
+    "Startups",
+    "BharatPe",
+    "Exclusive",
+    "Mirae Asset Venture Investments",
+    "tiger global",
+    "Tiger Global Management"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "BharatPe",
+    "summary": "Merchant payment network and fintech",
+    "customer": "Small merchants",
+    "businessModel": "Transaction fees and lending",
+    "category": "Fintech",
+    "geography": "India",
+    "scores": {
+     "market": 9,
+     "competition": 2,
+     "buildability": 2,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive retail market.",
+     "competition": "Heavy competition in fintech.",
+     "buildability": "Requires heavy licensing and capital.",
+     "local": "Mirrors local QR payment trends.",
+     "monetization": "MDR fees and merchant loans."
+    },
+    "localIdea": "Copy the merchant QR-code aggregator model for bazaars and small shops in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 9,
+     "competition": 2,
+     "buildability": 2,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.7
+   }
+  },
+  "techcrunch:/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend": {
+   "id": "techcrunch:/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
+   "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+   "description": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+   "published": "2026-12-03T01:44:59.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Exclusive",
+    "In Brief",
+    "manifest"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Manifest",
+    "summary": "AI-powered law firm rollup",
+    "customer": "Legal clients",
+    "businessModel": "Legal service fees",
+    "category": "Legal Tech",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large legal services market.",
+     "competition": "Traditional law firms.",
+     "buildability": "Requires actual legal licenses and staff.",
+     "local": "Local laws and language differ entirely.",
+     "monetization": "High-ticket legal fees."
+    },
+    "localIdea": "Build an AI contract review tool tailored specifically to Uzbek civil and commercial law."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 7,
+     "competition": 5,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 8
+    },
+    "total": 4.6
+   }
+  },
+  "techcrunch:/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups": {
+   "id": "techcrunch:/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "T. Rowe Price raises $880M for late-stage startups",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+   "published": "2026-12-04T00:38:56.000Z",
+   "signals": {
+    "fundingUsd": 880000000
+   },
+   "tags": [
+    "Fundraising",
+    "Venture"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "T. Rowe Price Fundraise",
+    "summary": "News about a large venture capital fundraise.",
+    "customer": "Investors",
+    "businessModel": "None",
+    "category": "Venture",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Just a financial news article.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "No direct relevance to local operations.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "None, as this is general financial news."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 1,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 3.9
+   }
+  },
+  "appstore:6737783441": {
+   "id": "appstore:6737783441",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "(Not Boring) Camera",
+   "url": "https://apps.apple.com/us/app/not-boring-camera/id6737783441",
+   "description": "iPhone app by Not Boring Software LLC. Category: Photo & Video, Utilities. Now #34 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 34
+   },
+   "tags": [
+    "Photo & Video",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Aesthetic Camera App",
+    "summary": "A photo and video utility app with unique filters and widgets.",
+    "customer": "Mobile phone users",
+    "businessModel": "In-app purchases and subscription",
+    "category": "Photo & Video",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Everyone with a smartphone loves taking photos.",
+     "competition": "Many camera apps exist, but cool designs win.",
+     "buildability": "A small dev team can build an MVP quickly.",
+     "local": "Very popular among youth in Uzbekistan.",
+     "monetization": "Easy to charge via local app stores or Uzcard."
+    },
+    "localIdea": "Build a camera app with local retro aesthetics, Central Asian patterns, and integrate Click or Payme for subscriptions."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.4,
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1636235979": {
+   "id": "appstore:1636235979",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "ReelShort - Stream Drama & TV",
+   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "description": "iPhone app by NewLeaf Publishing. Category: Entertainment. Now #64 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 64
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Vertical Short Drama App",
+    "summary": "Streaming platform for ultra-short vertical fiction dramas.",
+    "customer": "Mobile entertainment consumers",
+    "businessModel": "Pay-per-episode and subscriptions",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge demand for quick mobile entertainment.",
+     "competition": "Few local players doing vertical drama series.",
+     "buildability": "Requires video streaming tech and content production.",
+     "local": "Local soap operas are extremely popular in Uzbekistan.",
+     "monetization": "Users pay small amounts to unlock the next episode."
+    },
+    "localIdea": "Produce cheap 1-minute emotional drama series in Uzbek and Russian, and sell episodes via Telegram bots."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.9,
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6762023973": {
+   "id": "appstore:6762023973",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "7 Brew Coffee",
+   "url": "https://apps.apple.com/us/app/7-brew-coffee/id6762023973",
+   "description": "iPhone app by Brew Culture, LLC. Category: Food & Drink. Now #83 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "tags": [
+    "Food & Drink"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Coffee Shop App",
+    "summary": "Mobile app for ordering and loyalty in coffee shop chains.",
+    "customer": "Coffee drinkers",
+    "businessModel": "In-app food sales",
+    "category": "Food & Drink",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Coffee shop culture is growing fast in Tashkent.",
+     "competition": "Few local coffee chains have good custom apps.",
+     "buildability": "Standard ordering templates make it easy to build.",
+     "local": "Coffee chains are booming in major Uzbek cities.",
+     "monetization": "Sales of coffee and pastries."
+    },
+    "localIdea": "Partner with a growing Tashkent coffee chain to launch a white-label mobile ordering and loyalty app with Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:477128284": {
+   "id": "appstore:477128284",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Etsy: Shop from Real People",
+   "url": "https://apps.apple.com/us/app/etsy-shop-from-real-people/id477128284",
+   "description": "iPhone app by Etsy, Inc.. Category: Shopping, Lifestyle. Now #93 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "tags": [
+    "Shopping",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Handmade Marketplace",
+    "summary": "Global online marketplace for handmade and vintage goods.",
+    "customer": "Buyers and local artisans",
+    "businessModel": "Commission on sales and listing fees",
+    "category": "Shopping",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Strong traditional craft culture in Central Asia.",
+     "competition": "No dominant local marketplace for handmade crafts.",
+     "buildability": "Requires a two-sided marketplace platform.",
+     "local": "Uzbekistan has rich traditions in ceramics, carpets, and crafts.",
+     "monetization": "Take a cut of each artisan sale."
+    },
+    "localIdea": "Create an Etsy clone for Uzbek artisans to sell traditional crafts globally and locally, integrated with Uzcard."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1395696823": {
+   "id": "appstore:1395696823",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Govee Home",
+   "url": "https://apps.apple.com/us/app/govee-home/id1395696823",
+   "description": "iPhone app by Shenzhen Intellirocks Tech Co. Ltd.. Category: Utilities. Now #97 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "tags": [
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Smart Home IoT App",
+    "summary": "Control center app for smart home devices and gadgets.",
+    "customer": "Smart home owners",
+    "businessModel": "Hardware sales and software services",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Smart home adoption is rising with new apartments.",
+     "competition": "Global giants exist, but local support is weak.",
+     "buildability": "Hard due to hardware integration and firmware needs.",
+     "local": "New real estate boom in Tashkent drives smart home demand.",
+     "monetization": "Selling smart devices and premium cloud features."
+    },
+    "localIdea": "Resell affordable white-label smart home sensors and bulbs with a Russian-language local control app."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 7,
+     "competition": 7,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6443686328": {
+   "id": "appstore:6443686328",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Link to Windows",
+   "url": "https://apps.apple.com/us/app/link-to-windows/id6443686328",
+   "description": "iPhone app by Microsoft Corporation. Category: Productivity, Utilities. Now #98 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "tags": [
+    "Productivity",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Link to Windows",
+    "summary": "Microsoft utility integrating phones with Windows PCs.",
+    "customer": "PC users",
+    "businessModel": "Free OS feature",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 2,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche utility for desktop users.",
+     "competition": "Built directly into Windows operating system.",
+     "buildability": "Requires deep OS-level engineering.",
+     "local": "Relevant for PC users in Uzbekistan but not a startup.",
+     "monetization": "Not monetized directly."
+    },
+    "localIdea": "Not applicable for a local startup launch."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 5,
+     "competition": 2,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 3.7
+   }
+  },
+  "appstore:1532016072": {
+   "id": "appstore:1532016072",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Cinnabon",
+   "url": "https://apps.apple.com/us/app/cinnabon/id1532016072",
+   "description": "iPhone app by Cinnabon® Franchisor SPV LLC.. Category: Food & Drink. Now #100 in US top free apps.",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Food & Drink"
+   ],
+   "firstSeen": "2026-12-04T03:14:55.331Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Bakery Chain App",
+    "summary": "Mobile app for fast-food bakery ordering and rewards.",
+    "customer": "Fast food consumers",
+    "businessModel": "In-app food sales",
+    "category": "Food & Drink",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Fast food and bakery chains are very popular.",
+     "competition": "Local fast food apps are often basic.",
+     "buildability": "Easy to build using standard food delivery templates.",
+     "local": "Sweets and pastry culture is huge in Central Asia.",
+     "monetization": "Direct sales of baked goods."
+    },
+    "localIdea": "Build a loyalty and delivery app for a local bakery or pastry chain in Tashkent with Click payments."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 7,
+     "competition": 7,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 6.7
    },
    "seenIn": [
     "appstore"
