@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:15:32.315Z",
+ "updated": "2026-12-05T10:47:59.116Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 24
+   "count": 22
   },
   "appstore": {
    "ok": true,
-   "count": 8
+   "count": 21
   },
   "producthunt": {
    "ok": true,
@@ -733,7 +733,7 @@
    "url": "https://draftmux.raine.dev/",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 233,
+    "points": 234,
     "comments": 102
    },
    "isOpportunity": true,
@@ -2060,7 +2060,7 @@
    "published": "2026-11-29T14:06:26.000Z",
    "signals": {
     "points": 31,
-    "comments": 29
+    "comments": 30
    },
    "isOpportunity": true,
    "name": "Browser PDF Editor",
@@ -2645,6 +2645,52 @@
    "total": 7.3
   },
   {
+   "id": "hackernews:50735795",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
+   "url": "https://guitarist.tools",
+   "published": "2026-12-02T20:40:38.000Z",
+   "signals": {
+    "points": 185,
+    "comments": 59
+   },
+   "isOpportunity": true,
+   "name": "Open-Source Guitar Studio",
+   "summary": "Practice tool for guitar players with audio stem extraction.",
+   "customer": "Musicians and guitar players",
+   "businessModel": "Open source donations or premium cloud features",
+   "category": "Music",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche musician audience.",
+    "competition": "Few open-source alternatives.",
+    "buildability": "Can use existing open-source audio AI models.",
+    "local": "Musicians in Uzbekistan lack good practice software.",
+    "monetization": "Niche apps struggle to charge."
+   },
+   "localIdea": "Build a localized music practice app with popular Uzbek and Russian songs for local musicians.",
+   "parts": {
+    "momentum": 9.7,
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 7.3
+  },
+  {
    "id": "appstore:1510944943",
    "source": "appstore",
    "seenIn": [
@@ -2776,6 +2822,52 @@
     "buildability": 8,
     "local": 9,
     "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
+   "id": "hackernews:50706368",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "ArchLang",
+   "url": "https://playground.archlang.uk/",
+   "published": "2026-11-30T21:08:14.000Z",
+   "signals": {
+    "points": 269,
+    "comments": 68
+   },
+   "isOpportunity": true,
+   "name": "ArchLang",
+   "summary": "Write floor plans as code and compile to SVG, DXF, or PDF.",
+   "customer": "Architects and civil engineers",
+   "businessModel": "Subscription software",
+   "category": "PropTech",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Steady demand from architecture firms.",
+    "competition": "Few code-based CAD tools.",
+    "buildability": "Requires strong parser and rendering logic.",
+    "local": "Construction boom in Tashkent.",
+    "monetization": "SaaS for architecture studios."
+   },
+   "localIdea": "Sell to local construction and architectural companies in Tashkent currently using AutoCAD.",
+   "parts": {
+    "momentum": 10,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
    },
    "total": 7.3
   },
@@ -3295,8 +3387,8 @@
    "url": "https://gomodel.enterpilot.io/",
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
-    "points": 66,
-    "comments": 37
+    "points": 68,
+    "comments": 38
    },
    "isOpportunity": true,
    "name": "Central Asia AI Gateway",
@@ -3331,93 +3423,46 @@
    "total": 7.2
   },
   {
-   "id": "hackernews:50735795",
-   "source": "hackernews",
+   "id": "appstore:6472232952",
+   "source": "appstore",
    "seenIn": [
-    "hackernews"
+    "appstore"
    ],
    "kind": "startup",
-   "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
-   "url": "https://guitarist.tools",
-   "published": "2026-12-02T20:40:38.000Z",
+   "title": "Koupon: Promo Codes & Deals",
+   "url": "https://apps.apple.com/us/app/koupon-promo-codes-deals/id6472232952",
+   "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "points": 175,
-    "comments": 54
+    "chartRank": 73
    },
    "isOpportunity": true,
-   "name": "Open-Source Guitar Studio",
-   "summary": "Practice tool for guitar players with audio stem extraction.",
-   "customer": "Musicians and guitar players",
-   "businessModel": "Open source donations or premium cloud features",
-   "category": "Music",
-   "geography": "Global",
+   "name": "Koupon",
+   "summary": "Aggregator of promo codes, discounts, and deals.",
+   "customer": "Shoppers and brands",
+   "businessModel": "Affiliate commission and ads",
+   "category": "Shopping",
+   "geography": "US",
    "scores": {
-    "market": 5,
-    "competition": 8,
+    "market": 8,
+    "competition": 6,
     "buildability": 8,
-    "local": 7,
-    "monetization": 4
-   },
-   "reasons": {
-    "market": "Niche musician audience.",
-    "competition": "Few open-source alternatives.",
-    "buildability": "Can use existing open-source audio AI models.",
-    "local": "Musicians in Uzbekistan lack good practice software.",
-    "monetization": "Niche apps struggle to charge."
-   },
-   "localIdea": "Build a localized music practice app with popular Uzbek and Russian songs for local musicians.",
-   "parts": {
-    "momentum": 9.5,
-    "market": 5,
-    "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 4
-   },
-   "total": 7.2
-  },
-  {
-   "id": "hackernews:50706368",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "ArchLang",
-   "url": "https://playground.archlang.uk/",
-   "published": "2026-11-30T21:08:14.000Z",
-   "signals": {
-    "points": 195,
-    "comments": 57
-   },
-   "isOpportunity": true,
-   "name": "ArchLang",
-   "summary": "Write floor plans as code and compile to SVG, DXF, or PDF.",
-   "customer": "Architects and civil engineers",
-   "businessModel": "Subscription software",
-   "category": "PropTech",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 6,
-    "local": 6,
+    "local": 8,
     "monetization": 7
    },
    "reasons": {
-    "market": "Steady demand from architecture firms.",
-    "competition": "Few code-based CAD tools.",
-    "buildability": "Requires strong parser and rendering logic.",
-    "local": "Construction boom in Tashkent.",
-    "monetization": "SaaS for architecture studios."
+    "market": "Large price-sensitive shopper base.",
+    "competition": "Few dedicated coupon apps in Central Asia.",
+    "buildability": "Easy to build directory app or web platform.",
+    "local": "High demand for discounts among local consumers.",
+    "monetization": "Brand sponsorships and affiliate commissions."
    },
-   "localIdea": "Sell to local construction and architectural companies in Tashkent currently using AutoCAD.",
+   "localIdea": "Launch a discount and cashback app partnering with local Tashkent restaurants, cafes, and Uzum market.",
    "parts": {
-    "momentum": 9.7,
-    "market": 6,
-    "competition": 7,
-    "buildability": 6,
-    "local": 6,
+    "momentum": 6.4,
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
     "monetization": 7
    },
    "total": 7.2
@@ -4153,6 +4198,52 @@
     "buildability": 6,
     "local": 9,
     "monetization": 8
+   },
+   "total": 7.1
+  },
+  {
+   "id": "hackernews:50766754",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "AI tools that run in browser via WebGPU with no uploads",
+   "url": "https://offlaneai.com/",
+   "published": "2026-12-04T20:58:12.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 17
+   },
+   "isOpportunity": true,
+   "name": "WebGPU AI Media Tools",
+   "summary": "Browser-based AI media tools running locally via WebGPU without file uploads.",
+   "customer": "Designers, students, and small business owners in Uzbekistan.",
+   "businessModel": "Freemium with ads or paid pro features.",
+   "category": "Developer Tools",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Many users need quick photo and video edits without heavy software.",
+    "competition": "Few local competitors offer browser-based local AI tools.",
+    "buildability": "Requires complex frontend work and WebGPU optimization.",
+    "local": "Great for regions with unstable or slow internet connectivity.",
+    "monetization": "Hard to charge users directly in emerging markets."
+   },
+   "localIdea": "Translate the UI to Uzbek and Russian, and integrate local Click and Payme gateways for premium features.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 5
    },
    "total": 7.1
   },
@@ -5040,8 +5131,8 @@
    "url": "https://github.com/hyscaler/HyScribe",
    "published": "2026-12-03T12:28:00.000Z",
    "signals": {
-    "points": 89,
-    "comments": 74
+    "points": 94,
+    "comments": 80
    },
    "isOpportunity": true,
    "name": "HyScribe",
@@ -5066,7 +5157,7 @@
    },
    "localIdea": "Market as a fast, secure WordPress alternative for Uzbek news sites and e-commerce stores.",
    "parts": {
-    "momentum": 8.6,
+    "momentum": 8.7,
     "market": 8,
     "competition": 4,
     "buildability": 6,
@@ -5852,6 +5943,98 @@
     "buildability": 8,
     "local": 7,
     "monetization": 6
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50763534",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "My little VHS digitization project that turned into a family archive",
+   "url": "https://tapesplit.org",
+   "published": "2026-12-04T17:01:04.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "VHS Digitization and Family Archive",
+   "summary": "Software tool to digitize, organize, and create family archives from old home videos.",
+   "customer": "Families wanting to preserve old memories.",
+   "businessModel": "One-time fee per tape digitized or subscription for cloud storage.",
+   "category": "Consumer Media",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 9,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many families have old VHS tapes from weddings and Soviet times.",
+    "competition": "Almost no digital services doing this systematically.",
+    "buildability": "Can be built using standard AI media processing libraries.",
+    "local": "High emotional value in local cultures regarding family history.",
+    "monetization": "Charge a clear fee per tape processed locally."
+   },
+   "localIdea": "Offer a pickup-and-delivery service in Tashkent where you digitize old family VHS and cassette tapes.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 6,
+    "competition": 9,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "ycombinator:mogura",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Mogura",
+   "url": "https://mogura.ai/",
+   "published": "2026-12-03T02:06:56.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 0
+   },
+   "isOpportunity": true,
+   "name": "Mogura AEO Optimization",
+   "summary": "Answer engine optimization tool to help brands get discovered by AI agents like ChatGPT and Claude.",
+   "customer": "E-commerce brands and marketing agencies.",
+   "businessModel": "Monthly SaaS subscription.",
+   "category": "Marketing",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing number of local brands want online visibility.",
+    "competition": "Zero AEO competitors in Central Asia.",
+    "buildability": "Requires scraping and API integrations with LLMs.",
+    "local": "Can be adapted for local search platforms and Yandex/Google.",
+    "monetization": "High willingness to pay from growing local retailers."
+   },
+   "localIdea": "Adapt for Uzum Market sellers to help their products rank better in AI-driven shopping searches.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
    },
    "total": 6.9
   },
@@ -7016,7 +7199,7 @@
    "url": "https://devicedaw.github.io/",
    "published": "2026-11-30T19:18:14.000Z",
    "signals": {
-    "points": 207,
+    "points": 208,
     "comments": 100
    },
    "isOpportunity": true,
@@ -7108,8 +7291,8 @@
    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 263,
-    "comments": 87
+    "points": 282,
+    "comments": 92
    },
    "isOpportunity": true,
    "name": "misa77",
@@ -7154,8 +7337,8 @@
    "url": "https://github.com/dellarb/registreasy",
    "published": "2026-12-03T04:53:34.000Z",
    "signals": {
-    "points": 49,
-    "comments": 32
+    "points": 51,
+    "comments": 33
    },
    "isOpportunity": true,
    "name": "Registreasy",
@@ -7180,7 +7363,7 @@
    },
    "localIdea": "Package it as a plug-and-play local server tool for Uzbek software agencies with slow internet.",
    "parts": {
-    "momentum": 7.1,
+    "momentum": 7.2,
     "market": 5,
     "competition": 8,
     "buildability": 9,
@@ -7970,6 +8153,52 @@
    "total": 6.7
   },
   {
+   "id": "hackernews:50699148",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "15,000 HN-recommended books, 100 AI insights per book",
+   "url": "https://books.opendb.app/",
+   "published": "2026-11-30T12:53:12.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 18
+   },
+   "isOpportunity": true,
+   "name": "BookAI Insights",
+   "summary": "AI insights generated from recommended books.",
+   "customer": "Avid readers and students",
+   "businessModel": "Subscription per book or monthly fee",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Huge demand for quick learning",
+    "competition": "Many AI summary apps exist",
+    "buildability": "Easy to build using LLM APIs",
+    "local": "Low demand in Uzbek language yet",
+    "monetization": "In-app purchases and subscriptions"
+   },
+   "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
    "id": "hackernews:50678938",
    "source": "hackernews",
    "seenIn": [
@@ -7981,7 +8210,7 @@
    "published": "2026-11-28T16:00:01.000Z",
    "signals": {
     "points": 127,
-    "comments": 23
+    "comments": 25
    },
    "isOpportunity": true,
    "name": "FAT16 Explorer",
@@ -8062,6 +8291,52 @@
    "total": 6.7
   },
   {
+   "id": "hackernews:50746009",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Nixorium",
+   "url": "https://github.com/giovantenne/nixorium",
+   "published": "2026-12-03T14:15:12.000Z",
+   "signals": {
+    "points": 147,
+    "comments": 52
+   },
+   "isOpportunity": true,
+   "name": "Nixorium",
+   "summary": "NixOS fleet management tool",
+   "customer": "System administrators and IT teams",
+   "businessModel": "Open source or enterprise subscription",
+   "category": "DevOps",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche IT infrastructure market.",
+    "competition": "Low direct competition.",
+    "buildability": "Can be built in weeks by skilled devs.",
+    "local": "Used by local universities and IT hubs.",
+    "monetization": "Enterprise support tiers."
+   },
+   "localIdea": "Sell IT infrastructure management to Uzbek universities and government tech labs.",
+   "parts": {
+    "momentum": 9.2,
+    "market": 4,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
    "id": "appstore:1532016072",
    "source": "appstore",
    "seenIn": [
@@ -8103,6 +8378,52 @@
     "buildability": 8,
     "local": 8,
     "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
+   "id": "ycombinator:championeffect",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "ChampionEffect",
+   "url": "https://championeffect.com",
+   "published": "2026-11-05T23:12:46.000Z",
+   "signals": {
+    "ycBatch": "Fall 2026",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "ChampionEffect",
+   "summary": "An AI coach for employees that teaches AI workflows inside Slack and Teams.",
+   "customer": "B2B enterprises",
+   "businessModel": "SaaS subscription per employee",
+   "category": "B2B SaaS",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "High demand for AI upskilling in companies.",
+    "competition": "Many AI tutoring tools, but few enterprise workflow coaches.",
+    "buildability": "Can be built quickly using LLM APIs and chat bots.",
+    "local": "Great for local IT companies and outsourcing firms adopting AI.",
+    "monetization": "Monthly corporate subscription."
+   },
+   "localIdea": "Adapt for Telegram since it is more popular than Slack in Uzbekistan, targeting local outsourcing agencies and banks.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 5,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 9
    },
    "total": 6.7
   },
@@ -8286,52 +8607,6 @@
     "competition": 6,
     "buildability": 5,
     "local": 7,
-    "monetization": 8
-   },
-   "total": 6.6
-  },
-  {
-   "id": "ycombinator:championeffect-inc",
-   "source": "ycombinator",
-   "seenIn": [
-    "ycombinator"
-   ],
-   "kind": "startup",
-   "title": "ChampionEffect Inc.",
-   "url": "https://championeffect.com",
-   "published": "2026-11-05T23:12:46.000Z",
-   "signals": {
-    "ycBatch": "Fall 2026",
-    "teamSize": 2
-   },
-   "isOpportunity": true,
-   "name": "ChampionEffect Inc.",
-   "summary": "AI coach integrated into Slack and Teams for employee training.",
-   "customer": "Corporate enterprises",
-   "businessModel": "Per-user monthly SaaS subscription",
-   "category": "eLearning",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 5,
-    "local": 6,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Every company wants to adopt AI",
-    "competition": "Global tools lack local language support",
-    "buildability": "Requires LLM integration and chat bots",
-    "local": "Growing IT sector uses corporate chat tools",
-    "monetization": "Standard B2B per-seat pricing"
-   },
-   "localIdea": "Launch an AI training bot in Telegram for local corporate employees to learn business tools.",
-   "parts": {
-    "momentum": 6,
-    "market": 8,
-    "competition": 7,
-    "buildability": 5,
-    "local": 6,
     "monetization": 8
    },
    "total": 6.6
@@ -9303,52 +9578,6 @@
    "total": 6.6
   },
   {
-   "id": "hackernews:50699148",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "15,000 HN-recommended books, 100 AI insights per book",
-   "url": "https://books.opendb.app/",
-   "published": "2026-11-30T12:53:12.000Z",
-   "signals": {
-    "points": 27,
-    "comments": 17
-   },
-   "isOpportunity": true,
-   "name": "BookAI Insights",
-   "summary": "AI insights generated from recommended books.",
-   "customer": "Avid readers and students",
-   "businessModel": "Subscription per book or monthly fee",
-   "category": "EdTech",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Huge demand for quick learning",
-    "competition": "Many AI summary apps exist",
-    "buildability": "Easy to build using LLM APIs",
-    "local": "Low demand in Uzbek language yet",
-    "monetization": "In-app purchases and subscriptions"
-   },
-   "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
-   "parts": {
-    "momentum": 6,
-    "market": 8,
-    "competition": 7,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "total": 6.6
-  },
-  {
    "id": "appstore:1638253339",
    "source": "appstore",
    "seenIn": [
@@ -9394,52 +9623,6 @@
    "total": 6.6
   },
   {
-   "id": "hackernews:50746009",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Nixorium",
-   "url": "https://github.com/giovantenne/nixorium",
-   "published": "2026-12-03T14:15:12.000Z",
-   "signals": {
-    "points": 130,
-    "comments": 49
-   },
-   "isOpportunity": true,
-   "name": "Nixorium",
-   "summary": "NixOS fleet management tool",
-   "customer": "System administrators and IT teams",
-   "businessModel": "Open source or enterprise subscription",
-   "category": "DevOps",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 8,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Niche IT infrastructure market.",
-    "competition": "Low direct competition.",
-    "buildability": "Can be built in weeks by skilled devs.",
-    "local": "Used by local universities and IT hubs.",
-    "monetization": "Enterprise support tiers."
-   },
-   "localIdea": "Sell IT infrastructure management to Uzbek universities and government tech labs.",
-   "parts": {
-    "momentum": 9,
-    "market": 4,
-    "competition": 8,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 6
-   },
-   "total": 6.6
-  },
-  {
    "id": "hackernews:50681616",
    "source": "hackernews",
    "seenIn": [
@@ -9451,7 +9634,7 @@
    "published": "2026-11-28T20:19:37.000Z",
    "signals": {
     "points": 634,
-    "comments": 187
+    "comments": 188
    },
    "isOpportunity": true,
    "name": "SFO Browser Replica",
@@ -12473,6 +12656,98 @@
    "total": 6.3
   },
   {
+   "id": "hackernews:50747906",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Even More Gestures",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "published": "2026-12-03T16:07:38.000Z",
+   "signals": {
+    "points": 25,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "Even More Gestures",
+   "summary": "Mac trackpad gesture utility tool",
+   "customer": "Mac users and professionals",
+   "businessModel": "One-time software purchase",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Limited to Mac users.",
+    "competition": "Few modern alternatives.",
+    "buildability": "Easy for a small team to build.",
+    "local": "Popular among remote workers in Tashkent.",
+    "monetization": "Simple one-time payment."
+   },
+   "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50760200",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Turaen / Local-first AI coding workspace for Windows",
+   "url": "https://turaen.com/",
+   "published": "2026-12-04T13:05:47.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "Local-first AI Coding Workspace",
+   "summary": "Local-first AI coding workspace for Windows environments.",
+   "customer": "Software developers and IT students.",
+   "businessModel": "Subscription software license.",
+   "category": "Developer Tools",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 4,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing IT outsourcing sector in Uzbekistan needs local tools.",
+    "competition": "Few local developer-focused AI tools.",
+    "buildability": "Requires complex desktop application and AI integration.",
+    "local": "Fits well with the government's IT Park initiatives.",
+    "monetization": "Subscription model paid via local cards."
+   },
+   "localIdea": "Market to students at Inha University and Tashkent University of Information Technologies.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 8,
+    "buildability": 4,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 6.3
+  },
+  {
    "id": "hackernews:50633531",
    "source": "hackernews",
    "seenIn": [
@@ -13208,52 +13483,6 @@
    "total": 6.2
   },
   {
-   "id": "hackernews:50747906",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Even More Gestures",
-   "url": "https://github.com/parterburn/even-more-gestures",
-   "published": "2026-12-03T16:07:38.000Z",
-   "signals": {
-    "points": 20,
-    "comments": 4
-   },
-   "isOpportunity": true,
-   "name": "Even More Gestures",
-   "summary": "Mac trackpad gesture utility tool",
-   "customer": "Mac users and professionals",
-   "businessModel": "One-time software purchase",
-   "category": "Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 5,
-    "competition": 6,
-    "buildability": 9,
-    "local": 7,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Limited to Mac users.",
-    "competition": "Few modern alternatives.",
-    "buildability": "Easy for a small team to build.",
-    "local": "Popular among remote workers in Tashkent.",
-    "monetization": "Simple one-time payment."
-   },
-   "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 5,
-    "competition": 6,
-    "buildability": 9,
-    "local": 7,
-    "monetization": 6
-   },
-   "total": 6.2
-  },
-  {
    "id": "hackernews:50734761",
    "source": "hackernews",
    "seenIn": [
@@ -13264,8 +13493,8 @@
    "url": "https://scene.p10node.org/en",
    "published": "2026-12-02T19:43:26.000Z",
    "signals": {
-    "points": 40,
-    "comments": 0
+    "points": 45,
+    "comments": 2
    },
    "isOpportunity": true,
    "name": "Scene Handbook",
@@ -13290,7 +13519,7 @@
    },
    "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
    "parts": {
-    "momentum": 6.5,
+    "momentum": 6.7,
     "market": 4,
     "competition": 6,
     "buildability": 8,
@@ -15000,6 +15229,52 @@
    "total": 6
   },
   {
+   "id": "hackernews:50749041",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "ArkType 3.0",
+   "url": "https://arktype.io/docs/blog/3.0",
+   "published": "2026-12-03T17:15:40.000Z",
+   "signals": {
+    "points": 51,
+    "comments": 15
+   },
+   "isOpportunity": true,
+   "name": "ArkType",
+   "summary": "Precompiled TypeScript validator",
+   "customer": "Software developers",
+   "businessModel": "Open source with paid enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche developer tool market.",
+    "competition": "Few direct competitors in fast type validation.",
+    "buildability": "Can be built by a small team quickly.",
+    "local": "Developers in Uzbekistan use TS/JS widely.",
+    "monetization": "Hard to monetize open source directly."
+   },
+   "localIdea": "Translate documentation to Uzbek/Russian and market it to local software outsourcing agencies.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 5
+   },
+   "total": 6
+  },
+  {
    "id": "appstore:1395696823",
    "source": "appstore",
    "seenIn": [
@@ -16004,52 +16279,6 @@
     "competition": 5,
     "buildability": 8,
     "local": 7,
-    "monetization": 5
-   },
-   "total": 5.9
-  },
-  {
-   "id": "hackernews:50749041",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "ArkType 3.0",
-   "url": "https://arktype.io/docs/blog/3.0",
-   "published": "2026-12-03T17:15:40.000Z",
-   "signals": {
-    "points": 38,
-    "comments": 8
-   },
-   "isOpportunity": true,
-   "name": "ArkType",
-   "summary": "Precompiled TypeScript validator",
-   "customer": "Software developers",
-   "businessModel": "Open source with paid enterprise support",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 6,
-    "local": 4,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Niche developer tool market.",
-    "competition": "Few direct competitors in fast type validation.",
-    "buildability": "Can be built by a small team quickly.",
-    "local": "Developers in Uzbekistan use TS/JS widely.",
-    "monetization": "Hard to monetize open source directly."
-   },
-   "localIdea": "Translate documentation to Uzbek/Russian and market it to local software outsourcing agencies.",
-   "parts": {
-    "momentum": 6.4,
-    "market": 6,
-    "competition": 7,
-    "buildability": 6,
-    "local": 4,
     "monetization": 5
    },
    "total": 5.9
@@ -17703,6 +17932,52 @@
     "competition": 6,
     "buildability": 4,
     "local": 3,
+    "monetization": 8
+   },
+   "total": 5.4
+  },
+  {
+   "id": "hackernews:50718669",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Type anything, knit a real sweater",
+   "url": "https://artspark.ai/knit",
+   "published": "2026-12-01T18:10:26.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "AI Custom Sweater Shop",
+   "summary": "An online shop that generates custom knit sweaters from text or photos using AI.",
+   "customer": "Retail shoppers",
+   "businessModel": "E-commerce product sales",
+   "category": "E-commerce",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Niche fashion product with decent demand.",
+    "competition": "Low direct competition in custom AI apparel.",
+    "buildability": "Relies on third-party print-on-demand APIs.",
+    "local": "Low local income, but good for local wool production and export.",
+    "monetization": "Direct markup on physical goods."
+   },
+   "localIdea": "Partner with local Uzbek wool producers and artisans to offer custom traditional or modern sweaters with local delivery.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 5,
+    "competition": 6,
+    "buildability": 6,
+    "local": 4,
     "monetization": 8
    },
    "total": 5.4
