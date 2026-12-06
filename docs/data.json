@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:47:59.116Z",
+ "updated": "2026-12-06T10:27:07.231Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 51
+   "count": 45
   },
   "ycombinator": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "appstore": {
    "ok": true,
-   "count": 21
+   "count": 12
   },
   "producthunt": {
    "ok": true,
@@ -733,7 +733,7 @@
    "url": "https://draftmux.raine.dev/",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 234,
+    "points": 235,
     "comments": 102
    },
    "isOpportunity": true,
@@ -1543,6 +1543,51 @@
     "competition": 6,
     "buildability": 7,
     "local": 8,
+    "monetization": 7
+   },
+   "total": 7.5
+  },
+  {
+   "id": "appstore:570060128",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Duolingo: Learn Languages",
+   "url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "isOpportunity": true,
+   "name": "Uzbek-English Language App",
+   "summary": "Interactive platform for learning foreign languages.",
+   "customer": "Students and job seekers.",
+   "businessModel": "Subscription model for premium features.",
+   "category": "Education",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 8,
+    "buildability": 6,
+    "local": 10,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Huge demand to learn English and Russian for better jobs.",
+    "competition": "Few localized apps focus on Uzbek-to-English learning.",
+    "buildability": "Requires content creation and standard app development.",
+    "local": "Critical need for local language explanations.",
+    "monetization": "Monthly subscriptions paid via local cards."
+   },
+   "localIdea": "Create gamified courses teaching English and Russian specifically explained in the Uzbek language.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 9,
+    "competition": 8,
+    "buildability": 6,
+    "local": 10,
     "monetization": 7
    },
    "total": 7.5
@@ -2655,7 +2700,7 @@
    "url": "https://guitarist.tools",
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
-    "points": 185,
+    "points": 187,
     "comments": 59
    },
    "isOpportunity": true,
@@ -2836,8 +2881,8 @@
    "url": "https://playground.archlang.uk/",
    "published": "2026-11-30T21:08:14.000Z",
    "signals": {
-    "points": 269,
-    "comments": 68
+    "points": 271,
+    "comments": 69
    },
    "isOpportunity": true,
    "name": "ArchLang",
@@ -3388,7 +3433,7 @@
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
     "points": 68,
-    "comments": 38
+    "comments": 39
    },
    "isOpportunity": true,
    "name": "Central Asia AI Gateway",
@@ -3419,6 +3464,52 @@
     "buildability": 7,
     "local": 6,
     "monetization": 8
+   },
+   "total": 7.2
+  },
+  {
+   "id": "hackernews:50766754",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "AI tools that run in browser via WebGPU with no uploads",
+   "url": "https://offlaneai.com/",
+   "published": "2026-12-04T20:58:12.000Z",
+   "signals": {
+    "points": 37,
+    "comments": 18
+   },
+   "isOpportunity": true,
+   "name": "WebGPU AI Media Tools",
+   "summary": "Browser-based AI media tools running locally via WebGPU without file uploads.",
+   "customer": "Designers, students, and small business owners in Uzbekistan.",
+   "businessModel": "Freemium with ads or paid pro features.",
+   "category": "Developer Tools",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Many users need quick photo and video edits without heavy software.",
+    "competition": "Few local competitors offer browser-based local AI tools.",
+    "buildability": "Requires complex frontend work and WebGPU optimization.",
+    "local": "Great for regions with unstable or slow internet connectivity.",
+    "monetization": "Hard to charge users directly in emerging markets."
+   },
+   "localIdea": "Translate the UI to Uzbek and Russian, and integrate local Click and Payme gateways for premium features.",
+   "parts": {
+    "momentum": 6.5,
+    "market": 8,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 5
    },
    "total": 7.2
   },
@@ -3464,6 +3555,51 @@
     "buildability": 8,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7.2
+  },
+  {
+   "id": "appstore:1182474649",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Fetch: Earn Rewards Every Day",
+   "url": "https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "isOpportunity": true,
+   "name": "Uzbek Cashback Club",
+   "summary": "Earn rewards and cashback for daily grocery shopping.",
+   "customer": "Supermarket shoppers",
+   "businessModel": "Brand promotions and commissions",
+   "category": "Shopping",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Millions of daily grocery shoppers in Tashkent.",
+    "competition": "Few digital receipt apps exist here.",
+    "buildability": "Simple mobile app scanning QR codes.",
+    "local": "Fits local retail habits and desire for discounts.",
+    "monetization": "FMCG brands pay for user purchase data and promos."
+   },
+   "localIdea": "Partner with local supermarket chains like Korzinka and Makro, integrate receipt scanning with Uzum or Payme.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 8,
+    "competition": 7,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7.2
   },
@@ -4198,52 +4334,6 @@
     "buildability": 6,
     "local": 9,
     "monetization": 8
-   },
-   "total": 7.1
-  },
-  {
-   "id": "hackernews:50766754",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "AI tools that run in browser via WebGPU with no uploads",
-   "url": "https://offlaneai.com/",
-   "published": "2026-12-04T20:58:12.000Z",
-   "signals": {
-    "points": 33,
-    "comments": 17
-   },
-   "isOpportunity": true,
-   "name": "WebGPU AI Media Tools",
-   "summary": "Browser-based AI media tools running locally via WebGPU without file uploads.",
-   "customer": "Designers, students, and small business owners in Uzbekistan.",
-   "businessModel": "Freemium with ads or paid pro features.",
-   "category": "Developer Tools",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 8,
-    "competition": 8,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Many users need quick photo and video edits without heavy software.",
-    "competition": "Few local competitors offer browser-based local AI tools.",
-    "buildability": "Requires complex frontend work and WebGPU optimization.",
-    "local": "Great for regions with unstable or slow internet connectivity.",
-    "monetization": "Hard to charge users directly in emerging markets."
-   },
-   "localIdea": "Translate the UI to Uzbek and Russian, and integrate local Click and Payme gateways for premium features.",
-   "parts": {
-    "momentum": 6.3,
-    "market": 8,
-    "competition": 8,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 5
    },
    "total": 7.1
   },
@@ -5167,6 +5257,142 @@
    "total": 7
   },
   {
+   "id": "hackernews:50763534",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "My little VHS digitization project that turned into a family archive",
+   "url": "https://tapesplit.org",
+   "published": "2026-12-04T17:01:04.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "VHS Digitization and Family Archive",
+   "summary": "Software tool to digitize, organize, and create family archives from old home videos.",
+   "customer": "Families wanting to preserve old memories.",
+   "businessModel": "One-time fee per tape digitized or subscription for cloud storage.",
+   "category": "Consumer Media",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 9,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many families have old VHS tapes from weddings and Soviet times.",
+    "competition": "Almost no digital services doing this systematically.",
+    "buildability": "Can be built using standard AI media processing libraries.",
+    "local": "High emotional value in local cultures regarding family history.",
+    "monetization": "Charge a clear fee per tape processed locally."
+   },
+   "localIdea": "Offer a pickup-and-delivery service in Tashkent where you digitize old family VHS and cassette tapes.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 9,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:1058959277",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Uber Eats: Food & Groceries",
+   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 86
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Quick Commerce",
+   "summary": "On-demand delivery of groceries and restaurant meals.",
+   "customer": "Busy city dwellers.",
+   "businessModel": "Delivery fees and supplier commissions.",
+   "category": "Food & Drink",
+   "geography": "Major Uzbek cities",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing middle class in Tashkent and Samarkand.",
+    "competition": "Established players present, but market is still expanding.",
+    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
+    "local": "High smartphone penetration and reliance on mobile payments.",
+    "monetization": "Markup on goods and delivery fees."
+   },
+   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:500003565",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Ticketmaster－Buy, Sell Tickets",
+   "url": "https://apps.apple.com/us/app/ticketmaster-buy-sell-tickets/id500003565",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "Central Asia Event Ticketing",
+   "summary": "Platform to buy and sell tickets for concerts and sports.",
+   "customer": "Event goers and concert fans.",
+   "businessModel": "Service fee per ticket sold.",
+   "category": "Entertainment",
+   "geography": "Uzbekistan and Kazakhstan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Increasing number of concerts and cultural events in Tashkent.",
+    "competition": "Dominated by traditional offline ticket booths.",
+    "buildability": "Standard marketplace and QR code generation.",
+    "local": "Integration with local payment gateways is essential.",
+    "monetization": "Commission fee on every ticket sold."
+   },
+   "localIdea": "Digitize event ticketing for concerts and football matches in Tashkent with instant Click/Payme checkout.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50667726",
    "source": "hackernews",
    "seenIn": [
@@ -5947,52 +6173,6 @@
    "total": 6.9
   },
   {
-   "id": "hackernews:50763534",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "My little VHS digitization project that turned into a family archive",
-   "url": "https://tapesplit.org",
-   "published": "2026-12-04T17:01:04.000Z",
-   "signals": {
-    "points": 23,
-    "comments": 10
-   },
-   "isOpportunity": true,
-   "name": "VHS Digitization and Family Archive",
-   "summary": "Software tool to digitize, organize, and create family archives from old home videos.",
-   "customer": "Families wanting to preserve old memories.",
-   "businessModel": "One-time fee per tape digitized or subscription for cloud storage.",
-   "category": "Consumer Media",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 6,
-    "competition": 9,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many families have old VHS tapes from weddings and Soviet times.",
-    "competition": "Almost no digital services doing this systematically.",
-    "buildability": "Can be built using standard AI media processing libraries.",
-    "local": "High emotional value in local cultures regarding family history.",
-    "monetization": "Charge a clear fee per tape processed locally."
-   },
-   "localIdea": "Offer a pickup-and-delivery service in Tashkent where you digitize old family VHS and cassette tapes.",
-   "parts": {
-    "momentum": 5.6,
-    "market": 6,
-    "competition": 9,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6.9
-  },
-  {
    "id": "ycombinator:mogura",
    "source": "ycombinator",
    "seenIn": [
@@ -6034,6 +6214,96 @@
     "competition": 9,
     "buildability": 6,
     "local": 6,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:497387361",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Taco Bell Fast Food & Delivery",
+   "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 80
+   },
+   "isOpportunity": true,
+   "name": "Tashkent Food Delivery",
+   "summary": "Fast food ordering and delivery mobile application.",
+   "customer": "Urban consumers and local restaurants.",
+   "businessModel": "Commission on each food order.",
+   "category": "Food & Drink",
+   "geography": "Tashkent, Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for food delivery in Tashkent.",
+    "competition": "Yandex Eats exists, but room for niche players.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "Integrates easily with local payment apps like Click and Payme.",
+    "monetization": "Commission per order and delivery fees."
+   },
+   "localIdea": "Partner with local fast-food chains and popular national cuisine spots in Tashkent. Integrate local payment methods.",
+   "parts": {
+    "momentum": 6.1,
+    "market": 8,
+    "competition": 5,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:436491861",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Domino's Pizza USA",
+   "url": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 90
+   },
+   "isOpportunity": true,
+   "name": "Local Pizza Franchise App",
+   "summary": "Mobile app for ordering pizza and tracking delivery.",
+   "customer": "Pizza lovers in major cities.",
+   "businessModel": "Direct sales of food items.",
+   "category": "Food & Drink",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Fast food consumption is growing rapidly in urban centers.",
+    "competition": "Fewer branded pizza delivery apps compared to US.",
+    "buildability": "Simple e-commerce and delivery tracking setup.",
+    "local": "High demand for western-style fast food among youth.",
+    "monetization": "Direct profit margin on food sales."
+   },
+   "localIdea": "Launch a localized pizza chain in Tashkent with unique local toppings like local cheese and meat.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
     "monetization": 8
    },
    "total": 6.9
@@ -7291,8 +7561,8 @@
    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 282,
-    "comments": 92
+    "points": 285,
+    "comments": 93
    },
    "isOpportunity": true,
    "name": "misa77",
@@ -7369,6 +7639,52 @@
     "buildability": 9,
     "local": 7,
     "monetization": 4
+   },
+   "total": 6.8
+  },
+  {
+   "id": "hackernews:50734761",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Scene.p10node",
+   "url": "https://scene.p10node.org/en",
+   "published": "2026-12-02T19:43:26.000Z",
+   "signals": {
+    "points": 159,
+    "comments": 22
+   },
+   "isOpportunity": true,
+   "name": "Scene Handbook",
+   "summary": "A digital handbook for camera angles and film techniques.",
+   "customer": "Film students and indie creators",
+   "businessModel": "One-time purchase or monthly subscription",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche audience of filmmakers.",
+    "competition": "Few direct interactive handbooks exist.",
+    "buildability": "Easy to build a web app or e-book.",
+    "local": "Growing local film industry in Tashkent.",
+    "monetization": "Direct digital sales."
+   },
+   "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
+   "parts": {
+    "momentum": 9,
+    "market": 4,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 6.8
   },
@@ -8163,8 +8479,8 @@
    "url": "https://books.opendb.app/",
    "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 28,
-    "comments": 18
+    "points": 29,
+    "comments": 19
    },
    "isOpportunity": true,
    "name": "BookAI Insights",
@@ -8189,7 +8505,7 @@
    },
    "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
    "parts": {
-    "momentum": 6,
+    "momentum": 6.1,
     "market": 8,
     "competition": 7,
     "buildability": 7,
@@ -8301,7 +8617,7 @@
    "url": "https://github.com/giovantenne/nixorium",
    "published": "2026-12-03T14:15:12.000Z",
    "signals": {
-    "points": 147,
+    "points": 151,
     "comments": 52
    },
    "isOpportunity": true,
@@ -8424,6 +8740,141 @@
     "buildability": 7,
     "local": 6,
     "monetization": 9
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:6776180188",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "MultiShorts",
+   "url": "https://apps.apple.com/us/app/multishorts/id6776180188",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "Short Drama Streaming",
+   "summary": "App for watching vertical short-form fiction series.",
+   "customer": "Mobile entertainment consumers.",
+   "businessModel": "Pay-per-episode and subscriptions.",
+   "category": "Entertainment",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High consumption of drama content on mobile phones.",
+    "competition": "Very little local competition in vertical dramas.",
+    "buildability": "Standard video streaming app architecture.",
+    "local": "Produce short soap operas in the Uzbek language.",
+    "monetization": "Unlock later episodes for small micro-payments."
+   },
+   "localIdea": "Produce short, emotional melodrama series featuring popular local actors in Tashkent.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:436672029",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "AliExpress - Shopping App",
+   "url": "https://apps.apple.com/us/app/aliexpress-shopping-app/id436672029",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Cross-Border E-Commerce Hub",
+   "summary": "Marketplace for buying affordable goods from China.",
+   "customer": "Price-conscious shoppers.",
+   "businessModel": "Product markups and shipping fees.",
+   "category": "Shopping",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 4,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for cheap electronics and clothing from China.",
+    "competition": "Uzum and global players operate, but logistics can improve.",
+    "buildability": "Requires complex supply chain and logistics integration.",
+    "local": "Must partner with local postal and pickup points.",
+    "monetization": "Margin on goods and logistics markup."
+   },
+   "localIdea": "Create an easy Uzbek-language interface for ordering cheap goods from China with local pickup lockers.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 9,
+    "competition": 6,
+    "buildability": 4,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:6827515025",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "QiMAP: Iraq Maps & Navigation",
+   "url": "https://apps.apple.com/us/app/qimap-iraq-maps-navigation/id6827515025",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 44
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Local Map",
+   "summary": "Custom maps and navigation for Uzbekistan cities.",
+   "customer": "Drivers and tourists",
+   "businessModel": "B2B ads and delivery integration",
+   "category": "Navigation",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing car ownership in Tashkent.",
+    "competition": "Yandex is strong, but niche local delivery maps have space.",
+    "buildability": "Maps take time to map and update.",
+    "local": "High demand for local delivery routes in Uzbek.",
+    "monetization": "Ads from local cafes and shops."
+   },
+   "localIdea": "Focus on mapping small mahallas and bazaars where global maps fail, integrating with local Click payments.",
+   "parts": {
+    "momentum": 7.9,
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 6
    },
    "total": 6.7
   },
@@ -9619,6 +10070,51 @@
     "buildability": 7,
     "local": 8,
     "monetization": 5
+   },
+   "total": 6.6
+  },
+  {
+   "id": "appstore:1539090879",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "TV Remote - Universal Control",
+   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "isOpportunity": true,
+   "name": "Universal Smart TV Remote",
+   "summary": "Phone app to control home appliances and TVs.",
+   "customer": "Smartphone users",
+   "businessModel": "In-app ads and premium features",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Almost everyone has a smartphone and a TV.",
+    "competition": "Many generic apps, few localized ones.",
+    "buildability": "Easy to build using standard IR blaster or Wi-Fi APIs.",
+    "local": "Works well with various imported TV brands in local homes.",
+    "monetization": "Display ads or remove ads for a small fee via Click."
+   },
+   "localIdea": "Translate fully to Uzbek and Russian, support popular cheap TV brands sold in local bazaars.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
    },
    "total": 6.6
   },
@@ -10865,6 +11361,51 @@
    "total": 6.5
   },
   {
+   "id": "appstore:6449206831",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Scoopz: Your People Your Video",
+   "url": "https://apps.apple.com/us/app/scoopz-your-people-your-video/id6449206831",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "Local Video Social App",
+   "summary": "Short-form video app focused on local creators.",
+   "customer": "Gen Z and young adults.",
+   "businessModel": "In-app purchases and digital advertising.",
+   "category": "Entertainment",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 5,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large youth population in Uzbekistan loves mobile video.",
+    "competition": "Global apps like TikTok dominate, but local content is growing.",
+    "buildability": "Requires complex video streaming and recommendation algorithms.",
+    "local": "Content in Uzbek and Russian appeals directly to locals.",
+    "monetization": "Ads and virtual gifts bought via local wallets."
+   },
+   "localIdea": "Focus on local humor, traditions, and music trends to attract the first wave of Uzbek creators.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 7,
+    "competition": 7,
+    "buildability": 5,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:50673018",
    "source": "hackernews",
    "seenIn": [
@@ -11784,6 +12325,51 @@
    "total": 6.4
   },
   {
+   "id": "appstore:6751375364",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "AgeEra - Face & Photo AI",
+   "url": "https://apps.apple.com/us/app/ageera-face-photo-ai/id6751375364",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "AI Photo & Face Editor",
+   "summary": "Fun AI filters and face aging photo generator.",
+   "customer": "Gen Z mobile users",
+   "businessModel": "In-app subscriptions and weekly passes",
+   "category": "Photo",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 3,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for viral social media content.",
+    "competition": "Stiff global competition from Prisma and others.",
+    "buildability": "Uses open-source AI models wrapped in an app.",
+    "local": "Teens in Uzbekistan love sharing filtered photos on Telegram/Instagram.",
+    "monetization": "Weekly subscriptions via App Store and Google Play."
+   },
+   "localIdea": "Add local traditional clothing filters or funny local meme templates to go viral on Uzbek Telegram channels.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 8,
+    "competition": 3,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -12576,7 +13162,7 @@
    "url": "https://apps.apple.com/us/app/edits-video-editor/id6738967378",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 94
+    "chartRank": 99
    },
    "isOpportunity": true,
    "name": "UzVideo Edit",
@@ -12601,7 +13187,7 @@
    },
    "localIdea": "Add popular Uzbek pop music tracks and local wedding video templates for instant popularity.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.1,
     "market": 9,
     "competition": 2,
     "buildability": 5,
@@ -12666,7 +13252,7 @@
    "url": "https://github.com/parterburn/even-more-gestures",
    "published": "2026-12-03T16:07:38.000Z",
    "signals": {
-    "points": 25,
+    "points": 26,
     "comments": 6
    },
    "isOpportunity": true,
@@ -12692,7 +13278,7 @@
    },
    "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments.",
    "parts": {
-    "momentum": 5.7,
+    "momentum": 5.8,
     "market": 5,
     "competition": 6,
     "buildability": 9,
@@ -13483,48 +14069,48 @@
    "total": 6.2
   },
   {
-   "id": "hackernews:50734761",
-   "source": "hackernews",
+   "id": "ycombinator:fluid",
+   "source": "ycombinator",
    "seenIn": [
-    "hackernews"
+    "ycombinator"
    ],
    "kind": "startup",
-   "title": "Scene.p10node",
-   "url": "https://scene.p10node.org/en",
-   "published": "2026-12-02T19:43:26.000Z",
+   "title": "Fluid",
+   "url": "https://fluid.sh/",
+   "published": "2026-11-30T04:39:26.000Z",
    "signals": {
-    "points": 45,
-    "comments": 2
+    "ycBatch": "Winter 2027",
+    "teamSize": 3
    },
    "isOpportunity": true,
-   "name": "Scene Handbook",
-   "summary": "A digital handbook for camera angles and film techniques.",
-   "customer": "Film students and indie creators",
-   "businessModel": "One-time purchase or monthly subscription",
-   "category": "Education",
+   "name": "Fluid",
+   "summary": "Portable, stateful compute infrastructure for AI workloads.",
+   "customer": "AI companies and enterprises",
+   "businessModel": "Usage-based cloud pricing",
+   "category": "Cloud Infrastructure",
    "geography": "Global",
    "scores": {
-    "market": 4,
-    "competition": 6,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
+    "market": 9,
+    "competition": 7,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 9
    },
    "reasons": {
-    "market": "Niche audience of filmmakers.",
-    "competition": "Few direct interactive handbooks exist.",
-    "buildability": "Easy to build a web app or e-book.",
-    "local": "Growing local film industry in Tashkent.",
-    "monetization": "Direct digital sales."
+    "market": "Massive global demand for AI compute.",
+    "competition": "Competing with major cloud giants.",
+    "buildability": "Requires deep distributed systems engineering.",
+    "local": "Low local enterprise AI demand currently.",
+    "monetization": "High value cloud infrastructure fees."
    },
-   "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
+   "localIdea": "Not ideal for Uzbekistan due to high infrastructure complexity and low local AI compute demand.",
    "parts": {
-    "momentum": 6.7,
-    "market": 4,
-    "competition": 6,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
+    "momentum": 6,
+    "market": 9,
+    "competition": 7,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 9
    },
    "total": 6.2
   },
@@ -15320,6 +15906,52 @@
    "total": 6
   },
   {
+   "id": "hackernews:50771404",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "url": "https://gitvolt.com/",
+   "published": "2026-12-05T08:17:20.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 0
+   },
+   "isOpportunity": true,
+   "name": "GitVolt",
+   "summary": "Fast desktop Git client built for developer productivity.",
+   "customer": "Software developers and tech companies",
+   "businessModel": "Paid desktop license",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing developer population in Uzbekistan.",
+    "competition": "Competes with GitKraken and free tools.",
+    "buildability": "Can be built by skilled devs quickly.",
+    "local": "Fits remote and local IT companies well.",
+    "monetization": "Direct software licenses work globally."
+   },
+   "localIdea": "Target local outsourcing IT parks and software houses in Tashkent with discounted team licenses.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 6,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6
+  },
+  {
    "id": "hackernews:50642300",
    "source": "hackernews",
    "seenIn": [
@@ -16284,6 +16916,52 @@
    "total": 5.9
   },
   {
+   "id": "hackernews:50733032",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Pump Up",
+   "url": "https://pumpup.com",
+   "published": "2026-12-02T18:12:40.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 19
+   },
+   "isOpportunity": true,
+   "name": "Pump Up",
+   "summary": "Build agentic workflows to automate startup growth tasks.",
+   "customer": "Startup founders and operators",
+   "businessModel": "SaaS subscription",
+   "category": "B2B SaaS",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every startup wants growth automation.",
+    "competition": "Many AI workflow tools emerging.",
+    "buildability": "Requires advanced AI integrations.",
+    "local": "Low tech-maturity in local startups.",
+    "monetization": "Monthly SaaS fees."
+   },
+   "localIdea": "Focus on automating sales for local outsourcing companies exporting services abroad.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 8,
+    "competition": 5,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -16648,52 +17326,6 @@
     "buildability": 1,
     "local": 3,
     "monetization": 7
-   },
-   "total": 5.8
-  },
-  {
-   "id": "hackernews:50733032",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Pump Up",
-   "url": "https://pumpup.com",
-   "published": "2026-12-02T18:12:40.000Z",
-   "signals": {
-    "points": 19,
-    "comments": 19
-   },
-   "isOpportunity": true,
-   "name": "Pump Up",
-   "summary": "Build agentic workflows to automate startup growth tasks.",
-   "customer": "Startup founders and operators",
-   "businessModel": "SaaS subscription",
-   "category": "B2B SaaS",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 5,
-    "buildability": 5,
-    "local": 4,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Every startup wants growth automation.",
-    "competition": "Many AI workflow tools emerging.",
-    "buildability": "Requires advanced AI integrations.",
-    "local": "Low tech-maturity in local startups.",
-    "monetization": "Monthly SaaS fees."
-   },
-   "localIdea": "Focus on automating sales for local outsourcing companies exporting services abroad.",
-   "parts": {
-    "momentum": 5.4,
-    "market": 8,
-    "competition": 5,
-    "buildability": 5,
-    "local": 4,
-    "monetization": 8
    },
    "total": 5.8
   },
@@ -17750,6 +18382,51 @@
     "buildability": 8,
     "local": 6,
     "monetization": 4
+   },
+   "total": 5.5
+  },
+  {
+   "id": "appstore:1018368216",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Cantina: AI Video & Characters",
+   "url": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "isOpportunity": true,
+   "name": "AI Avatar Generator",
+   "summary": "Generate AI characters and videos from photos.",
+   "customer": "Content creators and youth.",
+   "businessModel": "Credits based in-app purchases.",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 4,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Trendy category with high initial interest.",
+    "competition": "Extremely crowded with global AI tools.",
+    "buildability": "Requires API integration with heavy AI models.",
+    "local": "Can be localized with traditional Uzbek clothing filters.",
+    "monetization": "Pay-per-generation model."
+   },
+   "localIdea": "Add local cultural elements, like traditional Uzbek atlas patterns and national hats, to AI avatar styles.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 6,
+    "competition": 4,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
    },
    "total": 5.5
   },
