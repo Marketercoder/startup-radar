@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:27:07.231Z",
+ "updated": "2026-12-07T11:38:22.126Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -23,7 +23,7 @@
   },
   "appstore": {
    "ok": true,
-   "count": 12
+   "count": 13
   },
   "producthunt": {
    "ok": true,
@@ -36,51 +36,6 @@
   }
  },
  "items": [
-  {
-   "id": "appstore:556653197",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DICK’S Sporting Goods",
-   "url": "https://apps.apple.com/us/app/dicks-sporting-goods/id556653197",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 12
-   },
-   "isOpportunity": true,
-   "name": "Sporting Goods Marketplace",
-   "summary": "An online marketplace for sports equipment and apparel.",
-   "customer": "Sports enthusiasts",
-   "businessModel": "Commission on sales and seller subscriptions",
-   "category": "E-commerce",
-   "geography": "Tashkent",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing interest in fitness in Uzbekistan.",
-    "competition": "Few online sports stores exist.",
-    "buildability": "Standard e-commerce templates can be used quickly.",
-    "local": "Strong demand for affordable sports gear.",
-    "monetization": "Taking a cut of every sale is proven."
-   },
-   "localIdea": "Partner with local brands and use Uzum or Telegram for marketing.",
-   "parts": {
-    "momentum": 9.5,
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 8.2
-  },
   {
    "id": "hackernews:50137950",
    "source": "hackernews",
@@ -586,47 +541,47 @@
    "total": 7.8
   },
   {
-   "id": "appstore:1370293473",
+   "id": "appstore:556653197",
    "source": "appstore",
    "seenIn": [
     "appstore"
    ],
    "kind": "startup",
-   "title": "VPN - Super Unlimited Proxy",
-   "url": "https://apps.apple.com/us/app/vpn-super-unlimited-proxy/id1370293473",
+   "title": "DICK’S Sporting Goods",
+   "url": "https://apps.apple.com/us/app/dicks-sporting-goods/id556653197",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 56
+    "chartRank": 44
    },
    "isOpportunity": true,
-   "name": "Local VPN Service",
-   "summary": "Fast and secure VPN service for bypassing blocks.",
-   "customer": "Internet users",
-   "businessModel": "Monthly subscription",
-   "category": "Utilities",
-   "geography": "Uzbekistan",
+   "name": "Sporting Goods Marketplace",
+   "summary": "An online marketplace for sports equipment and apparel.",
+   "customer": "Sports enthusiasts",
+   "businessModel": "Commission on sales and seller subscriptions",
+   "category": "E-commerce",
+   "geography": "Tashkent",
    "scores": {
-    "market": 9,
-    "competition": 5,
-    "buildability": 7,
-    "local": 10,
-    "monetization": 9
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
    },
    "reasons": {
-    "market": "Huge demand for reliable internet access.",
-    "competition": "Many global VPNs exist but local payment is hard.",
-    "buildability": "Open-source protocols make building easy.",
-    "local": "Must support local payment systems like Click and Payme.",
-    "monetization": "Paid monthly subscriptions."
+    "market": "Growing interest in fitness in Uzbekistan.",
+    "competition": "Few online sports stores exist.",
+    "buildability": "Standard e-commerce templates can be used quickly.",
+    "local": "Strong demand for affordable sports gear.",
+    "monetization": "Taking a cut of every sale is proven."
    },
-   "localIdea": "Integrate local payment gateways and market via Telegram channels.",
+   "localIdea": "Partner with local brands and use Uzum or Telegram for marketing.",
    "parts": {
-    "momentum": 7.3,
-    "market": 9,
-    "competition": 5,
-    "buildability": 7,
-    "local": 10,
-    "monetization": 9
+    "momentum": 7.9,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7.8
   },
@@ -733,7 +688,7 @@
    "url": "https://draftmux.raine.dev/",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 235,
+    "points": 237,
     "comments": 102
    },
    "isOpportunity": true,
@@ -2690,6 +2645,51 @@
    "total": 7.3
   },
   {
+   "id": "appstore:1370293473",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "VPN - Super Unlimited Proxy",
+   "url": "https://apps.apple.com/us/app/vpn-super-unlimited-proxy/id1370293473",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "isOpportunity": true,
+   "name": "Local VPN Service",
+   "summary": "Fast and secure VPN service for bypassing blocks.",
+   "customer": "Internet users",
+   "businessModel": "Monthly subscription",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 7,
+    "local": 10,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Huge demand for reliable internet access.",
+    "competition": "Many global VPNs exist but local payment is hard.",
+    "buildability": "Open-source protocols make building easy.",
+    "local": "Must support local payment systems like Click and Payme.",
+    "monetization": "Paid monthly subscriptions."
+   },
+   "localIdea": "Integrate local payment gateways and market via Telegram channels.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 9,
+    "competition": 5,
+    "buildability": 7,
+    "local": 10,
+    "monetization": 9
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50735795",
    "source": "hackernews",
    "seenIn": [
@@ -2700,8 +2700,8 @@
    "url": "https://guitarist.tools",
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
-    "points": 187,
-    "comments": 59
+    "points": 189,
+    "comments": 60
    },
    "isOpportunity": true,
    "name": "Open-Source Guitar Studio",
@@ -2881,8 +2881,8 @@
    "url": "https://playground.archlang.uk/",
    "published": "2026-11-30T21:08:14.000Z",
    "signals": {
-    "points": 271,
-    "comments": 69
+    "points": 272,
+    "comments": 70
    },
    "isOpportunity": true,
    "name": "ArchLang",
@@ -3478,7 +3478,7 @@
    "url": "https://offlaneai.com/",
    "published": "2026-12-04T20:58:12.000Z",
    "signals": {
-    "points": 37,
+    "points": 39,
     "comments": 18
    },
    "isOpportunity": true,
@@ -3504,7 +3504,7 @@
    },
    "localIdea": "Translate the UI to Uzbek and Russian, and integrate local Click and Payme gateways for premium features.",
    "parts": {
-    "momentum": 6.5,
+    "momentum": 6.6,
     "market": 8,
     "competition": 8,
     "buildability": 6,
@@ -5222,7 +5222,7 @@
    "published": "2026-12-03T12:28:00.000Z",
    "signals": {
     "points": 94,
-    "comments": 80
+    "comments": 81
    },
    "isOpportunity": true,
    "name": "HyScribe",
@@ -5267,7 +5267,7 @@
    "url": "https://tapesplit.org",
    "published": "2026-12-04T17:01:04.000Z",
    "signals": {
-    "points": 28,
+    "points": 29,
     "comments": 11
    },
    "isOpportunity": true,
@@ -6124,6 +6124,52 @@
     "buildability": 8,
     "local": 7,
     "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50734761",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Scene.p10node",
+   "url": "https://scene.p10node.org/en",
+   "published": "2026-12-02T19:43:26.000Z",
+   "signals": {
+    "points": 179,
+    "comments": 29
+   },
+   "isOpportunity": true,
+   "name": "Scene Handbook",
+   "summary": "A digital handbook for camera angles and film techniques.",
+   "customer": "Film students and indie creators",
+   "businessModel": "One-time purchase or monthly subscription",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche audience of filmmakers.",
+    "competition": "Few direct interactive handbooks exist.",
+    "buildability": "Easy to build a web app or e-book.",
+    "local": "Growing local film industry in Tashkent.",
+    "monetization": "Direct digital sales."
+   },
+   "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
+   "parts": {
+    "momentum": 9.3,
+    "market": 4,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 6.9
   },
@@ -7561,8 +7607,8 @@
    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 285,
-    "comments": 93
+    "points": 287,
+    "comments": 96
    },
    "isOpportunity": true,
    "name": "misa77",
@@ -7607,7 +7653,7 @@
    "url": "https://github.com/dellarb/registreasy",
    "published": "2026-12-03T04:53:34.000Z",
    "signals": {
-    "points": 51,
+    "points": 52,
     "comments": 33
    },
    "isOpportunity": true,
@@ -7639,52 +7685,6 @@
     "buildability": 9,
     "local": 7,
     "monetization": 4
-   },
-   "total": 6.8
-  },
-  {
-   "id": "hackernews:50734761",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Scene.p10node",
-   "url": "https://scene.p10node.org/en",
-   "published": "2026-12-02T19:43:26.000Z",
-   "signals": {
-    "points": 159,
-    "comments": 22
-   },
-   "isOpportunity": true,
-   "name": "Scene Handbook",
-   "summary": "A digital handbook for camera angles and film techniques.",
-   "customer": "Film students and indie creators",
-   "businessModel": "One-time purchase or monthly subscription",
-   "category": "Education",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 6,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Niche audience of filmmakers.",
-    "competition": "Few direct interactive handbooks exist.",
-    "buildability": "Easy to build a web app or e-book.",
-    "local": "Growing local film industry in Tashkent.",
-    "monetization": "Direct digital sales."
-   },
-   "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
-   "parts": {
-    "momentum": 9,
-    "market": 4,
-    "competition": 6,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
    },
    "total": 6.8
   },
@@ -8479,7 +8479,7 @@
    "url": "https://books.opendb.app/",
    "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 29,
+    "points": 30,
     "comments": 19
    },
    "isOpportunity": true,
@@ -8505,7 +8505,7 @@
    },
    "localIdea": "Translate and summarize bestselling business books into Uzbek and Russian for local entrepreneurs.",
    "parts": {
-    "momentum": 6.1,
+    "momentum": 6.2,
     "market": 8,
     "competition": 7,
     "buildability": 7,
@@ -12325,6 +12325,52 @@
    "total": 6.4
   },
   {
+   "id": "hackernews:50747906",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Even More Gestures",
+   "url": "https://github.com/parterburn/even-more-gestures",
+   "published": "2026-12-03T16:07:38.000Z",
+   "signals": {
+    "points": 27,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "Even More Gestures",
+   "summary": "Mac trackpad gesture utility tool",
+   "customer": "Mac users and professionals",
+   "businessModel": "One-time software purchase",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Limited to Mac users.",
+    "competition": "Few modern alternatives.",
+    "buildability": "Easy for a small team to build.",
+    "local": "Popular among remote workers in Tashkent.",
+    "monetization": "Simple one-time payment."
+   },
+   "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.4
+  },
+  {
    "id": "appstore:6751375364",
    "source": "appstore",
    "seenIn": [
@@ -13117,7 +13163,7 @@
    "published": "2026-11-30T12:49:23.000Z",
    "signals": {
     "points": 47,
-    "comments": 33
+    "comments": 34
    },
    "isOpportunity": true,
    "name": "Web MIDI Piano Practice",
@@ -13238,52 +13284,6 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
-   },
-   "total": 6.3
-  },
-  {
-   "id": "hackernews:50747906",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Even More Gestures",
-   "url": "https://github.com/parterburn/even-more-gestures",
-   "published": "2026-12-03T16:07:38.000Z",
-   "signals": {
-    "points": 26,
-    "comments": 6
-   },
-   "isOpportunity": true,
-   "name": "Even More Gestures",
-   "summary": "Mac trackpad gesture utility tool",
-   "customer": "Mac users and professionals",
-   "businessModel": "One-time software purchase",
-   "category": "Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 5,
-    "competition": 6,
-    "buildability": 9,
-    "local": 7,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Limited to Mac users.",
-    "competition": "Few modern alternatives.",
-    "buildability": "Easy for a small team to build.",
-    "local": "Popular among remote workers in Tashkent.",
-    "monetization": "Simple one-time payment."
-   },
-   "localIdea": "Bundle it with other productivity tools for remote workers in Tashkent using local Uzcard/Humo payments.",
-   "parts": {
-    "momentum": 5.8,
-    "market": 5,
-    "competition": 6,
-    "buildability": 9,
-    "local": 7,
-    "monetization": 6
    },
    "total": 6.3
   },
@@ -14815,7 +14815,7 @@
    "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 93
+    "chartRank": 86
    },
    "isOpportunity": true,
    "name": "Tashkent Quince",
@@ -14840,11 +14840,57 @@
    },
    "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.8,
     "market": 8,
     "competition": 5,
     "buildability": 4,
     "local": 7,
+    "monetization": 7
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:50771404",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+   "url": "https://gitvolt.com/",
+   "published": "2026-12-05T08:17:20.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 0
+   },
+   "isOpportunity": true,
+   "name": "GitVolt",
+   "summary": "Fast desktop Git client built for developer productivity.",
+   "customer": "Software developers and tech companies",
+   "businessModel": "Paid desktop license",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing developer population in Uzbekistan.",
+    "competition": "Competes with GitKraken and free tools.",
+    "buildability": "Can be built by skilled devs quickly.",
+    "local": "Fits remote and local IT companies well.",
+    "monetization": "Direct software licenses work globally."
+   },
+   "localIdea": "Target local outsourcing IT parks and software houses in Tashkent with discounted team licenses.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 6,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
     "monetization": 7
    },
    "total": 6.1
@@ -15906,52 +15952,6 @@
    "total": 6
   },
   {
-   "id": "hackernews:50771404",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "GitVolt 2.0, rewritten using GPUI for massive performance improvements",
-   "url": "https://gitvolt.com/",
-   "published": "2026-12-05T08:17:20.000Z",
-   "signals": {
-    "points": 16,
-    "comments": 0
-   },
-   "isOpportunity": true,
-   "name": "GitVolt",
-   "summary": "Fast desktop Git client built for developer productivity.",
-   "customer": "Software developers and tech companies",
-   "businessModel": "Paid desktop license",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 5,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing developer population in Uzbekistan.",
-    "competition": "Competes with GitKraken and free tools.",
-    "buildability": "Can be built by skilled devs quickly.",
-    "local": "Fits remote and local IT companies well.",
-    "monetization": "Direct software licenses work globally."
-   },
-   "localIdea": "Target local outsourcing IT parks and software houses in Tashkent with discounted team licenses.",
-   "parts": {
-    "momentum": 4.9,
-    "market": 6,
-    "competition": 5,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6
-  },
-  {
    "id": "hackernews:50642300",
    "source": "hackernews",
    "seenIn": [
@@ -16958,6 +16958,52 @@
     "buildability": 5,
     "local": 4,
     "monetization": 8
+   },
+   "total": 5.9
+  },
+  {
+   "id": "hackernews:50784033",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Rootbar",
+   "url": "https://rootbar.app/",
+   "published": "2026-12-06T14:23:59.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 22
+   },
+   "isOpportunity": true,
+   "name": "Rootbar",
+   "summary": "A macOS menu bar app that organizes open windows by project.",
+   "customer": "Mac users and developers",
+   "businessModel": "One-time purchase or freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche audience of Mac power users",
+    "competition": "Few direct project-based window managers",
+    "buildability": "Easy for a solo developer",
+    "local": "Works anywhere, but Mac share is low in Uzbekistan",
+    "monetization": "Paid app download"
+   },
+   "localIdea": "Build a Windows and Mac utility focused on local remote workers in Tashkent who juggle many client projects.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 4,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 5
    },
    "total": 5.9
   },
@@ -18977,6 +19023,52 @@
     "buildability": 5,
     "local": 3,
     "monetization": 5
+   },
+   "total": 5.2
+  },
+  {
+   "id": "hackernews:50767278",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dex by SuperDurable",
+   "url": "https://superdurable.io/",
+   "published": "2026-12-04T21:39:40.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 12
+   },
+   "isOpportunity": true,
+   "name": "Dex Durable Execution Engine",
+   "summary": "A lightweight workflow execution engine built in Rust with zero dependencies.",
+   "customer": "Software developers and engineering teams",
+   "businessModel": "Open source with enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing need for reliable backend systems",
+    "competition": "Few lightweight alternatives",
+    "buildability": "Requires deep systems programming expertise",
+    "local": "Can be sold to local IT outsourcing companies",
+    "monetization": "Enterprise licenses and support"
+   },
+   "localIdea": "Offer cloud infrastructure reliability consulting in Tashkent using lightweight open-source tools for local fintechs.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 6,
+    "competition": 6,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 7
    },
    "total": 5.2
   },

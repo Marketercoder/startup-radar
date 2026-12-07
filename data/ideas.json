@@ -37524,7 +37524,7 @@
    "description": "iPhone app by Canva. Category: Photo & Video, Productivity. Now #98 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 84
    },
    "tags": [
     "Photo & Video",
@@ -37557,14 +37557,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.3
+    "total": 1.5
    }
   },
   "appstore:6444946155": {
@@ -37685,7 +37685,7 @@
    "description": "A GUI for polishing the text your coding agent writes.",
    "published": "2026-12-01T11:29:50.000Z",
    "signals": {
-    "points": 235,
+    "points": 237,
     "comments": 102
    },
    "tags": [],
@@ -38056,7 +38056,7 @@
    "description": "15,000 HN-recommended books, 100 AI insights per book.",
    "published": "2026-11-30T12:53:12.000Z",
    "signals": {
-    "points": 29,
+    "points": 30,
     "comments": 19
    },
    "tags": [],
@@ -38087,7 +38087,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 6.2,
      "market": 8,
      "competition": 7,
      "buildability": 7,
@@ -38110,7 +38110,7 @@
    "published": "2026-11-30T12:49:23.000Z",
    "signals": {
     "points": 47,
-    "comments": 33
+    "comments": 34
    },
    "tags": [],
    "firstSeen": "2026-12-01T19:24:38.061Z",
@@ -38760,7 +38760,7 @@
    "description": "iPhone app by Dick's Sporting Goods. Category: Shopping, Health & Fitness. Now #12 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 12
+    "chartRank": 44
    },
    "tags": [
     "Shopping",
@@ -38793,14 +38793,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 7.9,
      "market": 7,
      "competition": 7,
      "buildability": 8,
      "local": 9,
      "monetization": 8
     },
-    "total": 8.2
+    "total": 7.8
    },
    "seenIn": [
     "appstore"
@@ -38921,7 +38921,7 @@
    "description": "iPhone app by Mobile Jump Pte Ltd. Category: Productivity, Utilities. Now #56 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 56
+    "chartRank": 98
    },
    "tags": [
     "Productivity",
@@ -38954,14 +38954,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 5.2,
      "market": 9,
      "competition": 5,
      "buildability": 7,
      "local": 10,
      "monetization": 9
     },
-    "total": 7.8
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -39082,7 +39082,7 @@
    "description": "iPhone app by Google. Category: Productivity. Now #81 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 81
+    "chartRank": 97
    },
    "tags": [
     "Productivity"
@@ -39114,14 +39114,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 5.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 1.3
    }
   },
   "appstore:1545013661": {
@@ -39348,7 +39348,7 @@
    "description": "iPhone app by Lastbrand Inc. Category: Shopping, Lifestyle. Now #93 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 93
+    "chartRank": 86
    },
    "tags": [
     "Shopping",
@@ -39381,7 +39381,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.8,
      "market": 8,
      "competition": 5,
      "buildability": 4,
@@ -39564,8 +39564,8 @@
    "description": "Open-source guitar practice studio with stem extraction and NAM rigs.",
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
-    "points": 187,
-    "comments": 59
+    "points": 189,
+    "comments": 60
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39618,7 +39618,7 @@
    "published": "2026-12-02T15:51:19.000Z",
    "signals": {
     "points": 109,
-    "comments": 19
+    "comments": 20
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39668,7 +39668,7 @@
    "published": "2026-12-02T15:27:15.000Z",
    "signals": {
     "points": 178,
-    "comments": 71
+    "comments": 75
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39698,7 +39698,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.7,
+     "momentum": 9.8,
      "market": 4,
      "competition": 7,
      "buildability": 2,
@@ -41465,7 +41465,7 @@
    "description": "Even More Gestures – Mac trackpad gestures with presets for 60 apps. Hey HN...I'm Paul Arterburn and I've been dabbling in software for a few decades now. I built this tool to scratch my own itch: after relying so heavily on BetterTouchTool and spending so much time setting it up, I wanted a way to ",
    "published": "2026-12-03T16:07:38.000Z",
    "signals": {
-    "points": 26,
+    "points": 27,
     "comments": 6
    },
    "tags": [],
@@ -41503,7 +41503,7 @@
      "local": 7,
      "monetization": 6
     },
-    "total": 6.3
+    "total": 6.4
    },
    "seenIn": [
     "hackernews"
@@ -41572,7 +41572,7 @@
    "published": "2026-12-03T12:28:00.000Z",
    "signals": {
     "points": 94,
-    "comments": 80
+    "comments": 81
    },
    "tags": [],
    "firstSeen": "2026-12-04T03:14:55.331Z",
@@ -41624,8 +41624,8 @@
    "description": "misa77 – Up to 3x faster decompression than zstd, with better ratios.",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 285,
-    "comments": 93
+    "points": 287,
+    "comments": 96
    },
    "tags": [],
    "firstSeen": "2026-12-04T03:14:55.331Z",
@@ -41677,7 +41677,7 @@
    "description": "Self-hosted Docker image registry. One container, two simple accounts. I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the",
    "published": "2026-12-03T04:53:34.000Z",
    "signals": {
-    "points": 51,
+    "points": 52,
     "comments": 33
    },
    "tags": [],
@@ -41730,8 +41730,8 @@
    "description": "Scene.p10node – A handbook of camera angles, shots and film technique.",
    "published": "2026-12-02T19:43:26.000Z",
    "signals": {
-    "points": 159,
-    "comments": 22
+    "points": 179,
+    "comments": 29
    },
    "tags": [],
    "firstSeen": "2026-12-04T03:14:55.331Z",
@@ -41761,14 +41761,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 9.3,
      "market": 4,
      "competition": 6,
      "buildability": 8,
      "local": 7,
      "monetization": 6
     },
-    "total": 6.8
+    "total": 6.9
    },
    "seenIn": [
     "hackernews"
@@ -41886,8 +41886,8 @@
    "description": "ArchLang – floor plans as code, compiled to SVG/DXF/PDF.",
    "published": "2026-11-30T21:08:14.000Z",
    "signals": {
-    "points": 271,
-    "comments": 69
+    "points": 272,
+    "comments": 70
    },
    "tags": [],
    "firstSeen": "2026-12-04T03:14:55.331Z",
@@ -42752,7 +42752,7 @@
    "description": "AI tools that run in browser via WebGPU with no uploads. Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my wo",
    "published": "2026-12-04T20:58:12.000Z",
    "signals": {
-    "points": 37,
+    "points": 39,
     "comments": 18
    },
    "tags": [],
@@ -42783,7 +42783,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.5,
+     "momentum": 6.6,
      "market": 8,
      "competition": 8,
      "buildability": 6,
@@ -42805,8 +42805,8 @@
    "description": "Plastic disk force chain simulator. I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redist",
    "published": "2026-12-04T19:15:57.000Z",
    "signals": {
-    "points": 29,
-    "comments": 9
+    "points": 52,
+    "comments": 15
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -42836,14 +42836,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 7,
      "market": 3,
      "competition": 7,
      "buildability": 9,
      "local": 4,
      "monetization": 1
     },
-    "total": 5.2
+    "total": 5.5
    }
   },
   "hackernews:50763534": {
@@ -42855,7 +42855,7 @@
    "description": "My little VHS digitization project that turned into a family archive. Thirty-one hours of my family's home videos, and no idea where to start. So I built something to watch them for me.",
    "published": "2026-12-04T17:01:04.000Z",
    "signals": {
-    "points": 28,
+    "points": 29,
     "comments": 11
    },
    "tags": [],
@@ -42908,8 +42908,8 @@
    "description": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX. Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on ",
    "published": "2026-12-04T16:03:19.000Z",
    "signals": {
-    "points": 346,
-    "comments": 163
+    "points": 348,
+    "comments": 168
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -43062,7 +43062,7 @@
    "published": "2026-12-03T06:51:12.000Z",
    "signals": {
     "points": 55,
-    "comments": 42
+    "comments": 56
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -43092,7 +43092,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.4,
+     "momentum": 7.6,
      "market": 2,
      "competition": 5,
      "buildability": 1,
@@ -44119,7 +44119,7 @@
    "description": "iPhone app by Hypernova Limited. Category: Graphics & Design. Now #87 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 73
+    "chartRank": 100
    },
    "tags": [
     "Graphics & Design"
@@ -44151,14 +44151,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.4,
+     "momentum": 5.1,
      "market": 3,
      "competition": 8,
      "buildability": 8,
      "local": 4,
      "monetization": 4
     },
-    "total": 5.6
+    "total": 5.3
    }
   },
   "appstore:436491861": {
@@ -44499,7 +44499,7 @@
    "description": "D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters.",
    "published": "2026-12-05T21:38:56.000Z",
    "signals": {
-    "points": 27,
+    "points": 33,
     "comments": 2
    },
    "tags": [],
@@ -44530,14 +44530,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 6.1,
      "market": 2,
      "competition": 5,
      "buildability": 6,
      "local": 2,
      "monetization": 1
     },
-    "total": 3.9
+    "total": 4
    }
   },
   "hackernews:50776426": {
@@ -44549,8 +44549,8 @@
    "description": "Ibex a C++ engine for Polars and standalone DSL. IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=",
    "published": "2026-12-05T18:37:56.000Z",
    "signals": {
-    "points": 26,
-    "comments": 7
+    "points": 28,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-06T10:26:26.900Z",
@@ -44580,14 +44580,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 5.9,
      "market": 3,
      "competition": 4,
      "buildability": 1,
      "local": 1,
      "monetization": 2
     },
-    "total": 3.1
+    "total": 3.2
    }
   },
   "hackernews:50772972": {
@@ -44599,8 +44599,8 @@
    "description": "Post-quantum secure boot for the ESP32 and Pico 2.",
    "published": "2026-12-05T12:50:49.000Z",
    "signals": {
-    "points": 88,
-    "comments": 30
+    "points": 92,
+    "comments": 31
    },
    "tags": [],
    "firstSeen": "2026-12-06T10:26:26.900Z",
@@ -44630,7 +44630,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 8.2,
      "market": 3,
      "competition": 5,
      "buildability": 2,
@@ -44649,7 +44649,7 @@
    "description": "GitVolt 2.0, rewritten using GPUI for massive performance improvements. Release notes with performance numbers: https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0 For the past couple months, I've been building GitVolt. I obviously built it as a replacement for GitKraken, which I had been usin",
    "published": "2026-12-05T08:17:20.000Z",
    "signals": {
-    "points": 16,
+    "points": 21,
     "comments": 0
    },
    "tags": [],
@@ -44680,14 +44680,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.9,
+     "momentum": 5.4,
      "market": 6,
      "competition": 5,
      "buildability": 6,
      "local": 8,
      "monetization": 7
     },
-    "total": 6
+    "total": 6.1
    },
    "seenIn": [
     "hackernews"
@@ -45124,6 +45124,398 @@
     },
     "total": 4.5
    }
+  },
+  "hackernews:50788058": {
+   "id": "hackernews:50788058",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "German Enigma Machine Walkthrough",
+   "url": "https://raemond.com/enigma/",
+   "description": "German Enigma Machine Walkthrough.",
+   "published": "2026-12-06T21:36:50.000Z",
+   "signals": {
+    "points": 144,
+    "comments": 12
+   },
+   "tags": [],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50785564": {
+   "id": "hackernews:50785564",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Opsh",
+   "url": "https://opsh.dev/",
+   "description": "Opsh – A terminal AI assistant for Linux servers over SSH.",
+   "published": "2026-12-06T17:20:26.000Z",
+   "signals": {
+    "points": 31,
+    "comments": 18
+   },
+   "tags": [],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50784033": {
+   "id": "hackernews:50784033",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Rootbar",
+   "url": "https://rootbar.app/",
+   "description": "Rootbar – A bar above the macOS Dock that sorts windows by project.",
+   "published": "2026-12-06T14:23:59.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 22
+   },
+   "tags": [],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rootbar",
+    "summary": "A macOS menu bar app that organizes open windows by project.",
+    "customer": "Mac users and developers",
+    "businessModel": "One-time purchase or freemium",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche audience of Mac power users",
+     "competition": "Few direct project-based window managers",
+     "buildability": "Easy for a solo developer",
+     "local": "Works anywhere, but Mac share is low in Uzbekistan",
+     "monetization": "Paid app download"
+    },
+    "localIdea": "Build a Windows and Mac utility focused on local remote workers in Tashkent who juggle many client projects."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50783719": {
+   "id": "hackernews:50783719",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+   "url": "https://github.com/boutell/tinydvd",
+   "description": "TinyDVD shrinks DVDs by 75% while preserving menus and special features.",
+   "published": "2026-12-06T13:39:40.000Z",
+   "signals": {
+    "points": 22,
+    "comments": 21
+   },
+   "tags": [],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "TinyDVD",
+    "summary": "A software tool to shrink DVD file sizes while keeping menus.",
+    "customer": "DVD collectors and archivists",
+    "businessModel": "One-time software license",
+    "category": "Media Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 4,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Very small dying market",
+     "competition": "Old niche tools exist",
+     "buildability": "Simple compression wrapper",
+     "local": "DVDs are largely obsolete in Central Asia",
+     "monetization": "One-time fee"
+    },
+    "localIdea": "Skip this idea as DVDs are not used in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 2,
+     "competition": 4,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 3
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:50767278": {
+   "id": "hackernews:50767278",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Dex by SuperDurable",
+   "url": "https://superdurable.io/",
+   "description": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies. Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback. https://github.c",
+   "published": "2026-12-04T21:39:40.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 12
+   },
+   "tags": [],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Dex Durable Execution Engine",
+    "summary": "A lightweight workflow execution engine built in Rust with zero dependencies.",
+    "customer": "Software developers and engineering teams",
+    "businessModel": "Open source with enterprise support",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing need for reliable backend systems",
+     "competition": "Few lightweight alternatives",
+     "buildability": "Requires deep systems programming expertise",
+     "local": "Can be sold to local IT outsourcing companies",
+     "monetization": "Enterprise licenses and support"
+    },
+    "localIdea": "Offer cloud infrastructure reliability consulting in Tashkent using lightweight open-source tools for local fintechs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 6,
+     "competition": 6,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 5.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "techcrunch:/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
+   "id": "techcrunch:/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "published": "2026-12-06T21:42:49.000Z",
+   "signals": {
+    "fundingUsd": 100000000
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "vibe coding"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
+   "id": "techcrunch:/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "published": "2026-12-06T16:32:36.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Media & Entertainment",
+    "Startups"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Pangram AI Detector",
+    "summary": "An AI content detection tool for written media.",
+    "customer": "Educators and media companies",
+    "businessModel": "SaaS subscription",
+    "category": "AI Security",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 3,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Medium demand in education",
+     "competition": "Many existing AI detectors",
+     "buildability": "Complex AI engineering required",
+     "local": "Low demand in Uzbekistan currently",
+     "monetization": "Standard monthly subscriptions"
+    },
+    "localIdea": "Not a strong fit for Uzbekistan yet due to low adoption of AI in local schools."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 5,
+     "competition": 3,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 4.1
+   }
+  },
+  "appstore:6670430706": {
+   "id": "appstore:6670430706",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "DramaWave - Dramas & Reels",
+   "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
+   "description": "iPhone app by SKYWORK AI PTE LTD. Category: Entertainment. Now #72 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 72
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6479529917": {
+   "id": "appstore:6479529917",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "BitePal: Food Calorie Tracker",
+   "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917",
+   "description": "iPhone app by Reface Lithuania UAB. Category: Health & Fitness. Now #77 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 77
+   },
+   "tags": [
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6760536822": {
+   "id": "appstore:6760536822",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Health100",
+   "url": "https://apps.apple.com/us/app/health100/id6760536822",
+   "description": "iPhone app by Health100 LLC. Category: Medical, Health & Fitness. Now #78 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 78
+   },
+   "tags": [
+    "Medical",
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:1508186374": {
+   "id": "appstore:1508186374",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Peacock TV: Stream TV & Movies",
+   "url": "https://apps.apple.com/us/app/peacock-tv-stream-tv-movies/id1508186374",
+   "description": "iPhone app by Peacock TV LLC. Category: Entertainment. Now #82 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:530168168": {
+   "id": "appstore:530168168",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Paramount+",
+   "url": "https://apps.apple.com/us/app/paramount/id530168168",
+   "description": "iPhone app by CBS Interactive. Category: Entertainment. Now #87 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 87
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:503451073": {
+   "id": "appstore:503451073",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Alibaba.com B2B Trade App",
+   "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073",
+   "description": "iPhone app by ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.. Category: Shopping, Business. Now #88 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "tags": [
+    "Shopping",
+    "Business"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:401626263": {
+   "id": "appstore:401626263",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Airbnb",
+   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
+   "description": "iPhone app by Airbnb, Inc.. Category: Travel, Lifestyle. Now #90 in US top free apps.",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 90
+   },
+   "tags": [
+    "Travel",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
   }
  }
 }
