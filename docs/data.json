@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:38:22.126Z",
+ "updated": "2026-12-08T13:17:58.156Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 42
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 22
+   "count": 19
   },
   "appstore": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "producthunt": {
    "ok": true,
@@ -2701,7 +2701,7 @@
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
     "points": 189,
-    "comments": 60
+    "comments": 62
    },
    "isOpportunity": true,
    "name": "Open-Source Guitar Studio",
@@ -3432,7 +3432,7 @@
    "url": "https://gomodel.enterpilot.io/",
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
-    "points": 68,
+    "points": 69,
     "comments": 39
    },
    "isOpportunity": true,
@@ -3458,7 +3458,7 @@
    },
    "localIdea": "Offer managed AI gateway hosting for Central Asian banks and fintechs needing data privacy.",
    "parts": {
-    "momentum": 7.7,
+    "momentum": 7.8,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -4258,7 +4258,7 @@
    "url": "https://apps.apple.com/us/app/mychart/id382952264",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 89
+    "chartRank": 87
    },
    "isOpportunity": true,
    "name": "Private Clinic Booking App",
@@ -4283,7 +4283,7 @@
    },
    "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app.",
    "parts": {
-    "momentum": 5.6,
+    "momentum": 5.7,
     "market": 8,
     "competition": 7,
     "buildability": 6,
@@ -5222,7 +5222,7 @@
    "published": "2026-12-03T12:28:00.000Z",
    "signals": {
     "points": 94,
-    "comments": 81
+    "comments": 82
    },
    "isOpportunity": true,
    "name": "HyScribe",
@@ -6138,8 +6138,8 @@
    "url": "https://scene.p10node.org/en",
    "published": "2026-12-02T19:43:26.000Z",
    "signals": {
-    "points": 179,
-    "comments": 29
+    "points": 186,
+    "comments": 33
    },
    "isOpportunity": true,
    "name": "Scene Handbook",
@@ -6164,7 +6164,7 @@
    },
    "localIdea": "Translate into Uzbek and Russian. Partner with local film schools and young creators in Tashkent.",
    "parts": {
-    "momentum": 9.3,
+    "momentum": 9.4,
     "market": 4,
     "competition": 6,
     "buildability": 8,
@@ -7607,7 +7607,7 @@
    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 287,
+    "points": 290,
     "comments": 96
    },
    "isOpportunity": true,
@@ -8617,7 +8617,7 @@
    "url": "https://github.com/giovantenne/nixorium",
    "published": "2026-12-03T14:15:12.000Z",
    "signals": {
-    "points": 151,
+    "points": 152,
     "comments": 52
    },
    "isOpportunity": true,
@@ -8643,7 +8643,7 @@
    },
    "localIdea": "Sell IT infrastructure management to Uzbek universities and government tech labs.",
    "parts": {
-    "momentum": 9.2,
+    "momentum": 9.3,
     "market": 4,
     "competition": 8,
     "buildability": 7,
@@ -13253,7 +13253,7 @@
    "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 98
    },
    "isOpportunity": true,
    "name": "ExpressUz Courier",
@@ -13278,7 +13278,7 @@
    },
    "localIdea": "Create a flexible gig-economy delivery app integrated with local payment wallets.",
    "parts": {
-    "momentum": 5.1,
+    "momentum": 5.2,
     "market": 8,
     "competition": 4,
     "buildability": 6,
@@ -14861,7 +14861,7 @@
    "published": "2026-12-05T08:17:20.000Z",
    "signals": {
     "points": 21,
-    "comments": 0
+    "comments": 2
    },
    "isOpportunity": true,
    "name": "GitVolt",
@@ -15826,7 +15826,7 @@
    "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 92
+    "chartRank": 95
    },
    "isOpportunity": true,
    "name": "AuthUz",
@@ -15851,7 +15851,7 @@
    },
    "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
    "parts": {
-    "momentum": 5.5,
+    "momentum": 5.3,
     "market": 7,
     "competition": 3,
     "buildability": 6,
@@ -15871,7 +15871,7 @@
    "url": "https://arktype.io/docs/blog/3.0",
    "published": "2026-12-03T17:15:40.000Z",
    "signals": {
-    "points": 51,
+    "points": 52,
     "comments": 15
    },
    "isOpportunity": true,
@@ -16972,8 +16972,8 @@
    "url": "https://rootbar.app/",
    "published": "2026-12-06T14:23:59.000Z",
    "signals": {
-    "points": 32,
-    "comments": 22
+    "points": 33,
+    "comments": 26
    },
    "isOpportunity": true,
    "name": "Rootbar",
@@ -16998,7 +16998,7 @@
    },
    "localIdea": "Build a Windows and Mac utility focused on local remote workers in Tashkent who juggle many client projects.",
    "parts": {
-    "momentum": 6.3,
+    "momentum": 6.4,
     "market": 4,
     "competition": 7,
     "buildability": 8,

@@ -37251,7 +37251,7 @@
    "description": "iPhone app by Walmart. Category: Business. Now #77 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 77
+    "chartRank": 91
    },
    "tags": [
     "Business"
@@ -37283,14 +37283,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 5.5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.6
+    "total": 1.4
    }
   },
   "appstore:6466786430": {
@@ -37632,7 +37632,7 @@
    "description": "GoModel – an open-source AI gateway – LiteLLM alternative. In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decid",
    "published": "2026-12-01T14:24:52.000Z",
    "signals": {
-    "points": 68,
+    "points": 69,
     "comments": 39
    },
    "tags": [],
@@ -37663,7 +37663,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.7,
+     "momentum": 7.8,
      "market": 8,
      "competition": 6,
      "buildability": 7,
@@ -38817,7 +38817,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity, Utilities. Now #22 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 22
+    "chartRank": 29
    },
    "tags": [
     "Productivity",
@@ -38850,7 +38850,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 8.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -38980,7 +38980,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Business, Productivity. Now #61 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 61
+    "chartRank": 80
    },
    "tags": [
     "Business",
@@ -39013,14 +39013,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 6.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.8
+    "total": 1.5
    }
   },
   "appstore:1056813463": {
@@ -39194,7 +39194,7 @@
    "description": "iPhone app by Google. Category: Productivity, Business. Now #88 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 69
    },
    "tags": [
     "Productivity",
@@ -39227,14 +39227,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 6.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.4
+    "total": 1.7
    }
   },
   "appstore:382952264": {
@@ -39246,7 +39246,7 @@
    "description": "iPhone app by Epic. Category: Medical. Now #89 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 89
+    "chartRank": 87
    },
    "tags": [
     "Medical"
@@ -39278,7 +39278,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.7,
      "market": 8,
      "competition": 7,
      "buildability": 6,
@@ -39300,7 +39300,7 @@
    "description": "iPhone app by Google. Category: Utilities. Now #92 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 92
+    "chartRank": 95
    },
    "tags": [
     "Utilities"
@@ -39332,7 +39332,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.3,
      "market": 7,
      "competition": 3,
      "buildability": 6,
@@ -39516,7 +39516,7 @@
    "description": "iPhone app by DoorDash, Inc.. Category: Business. Now #99 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 98
    },
    "tags": [
     "Business"
@@ -39548,7 +39548,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 8,
      "competition": 4,
      "buildability": 6,
@@ -39571,7 +39571,7 @@
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
     "points": 189,
-    "comments": 60
+    "comments": 62
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -39675,7 +39675,7 @@
    "published": "2026-12-02T15:27:15.000Z",
    "signals": {
     "points": 178,
-    "comments": 75
+    "comments": 76
    },
    "tags": [],
    "firstSeen": "2026-12-03T00:34:23.771Z",
@@ -41419,7 +41419,7 @@
    "description": "ArkType 3.0 – Set-theoretic precompiled TS validator. ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is",
    "published": "2026-12-03T17:15:40.000Z",
    "signals": {
-    "points": 51,
+    "points": 52,
     "comments": 15
    },
    "tags": [],
@@ -41525,7 +41525,7 @@
    "description": "Nixorium – NixOS fleet management, in daily use in my school's labs.",
    "published": "2026-12-03T14:15:12.000Z",
    "signals": {
-    "points": 151,
+    "points": 152,
     "comments": 52
    },
    "tags": [],
@@ -41556,7 +41556,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 9.3,
      "market": 4,
      "competition": 8,
      "buildability": 7,
@@ -41579,7 +41579,7 @@
    "published": "2026-12-03T12:28:00.000Z",
    "signals": {
     "points": 94,
-    "comments": 81
+    "comments": 82
    },
    "tags": [],
    "firstSeen": "2026-12-04T03:14:55.331Z",
@@ -41631,7 +41631,7 @@
    "description": "misa77 – Up to 3x faster decompression than zstd, with better ratios.",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 287,
+    "points": 290,
     "comments": 96
    },
    "tags": [],
@@ -41737,8 +41737,8 @@
    "description": "Scene.p10node – A handbook of camera angles, shots and film technique.",
    "published": "2026-12-02T19:43:26.000Z",
    "signals": {
-    "points": 179,
-    "comments": 29
+    "points": 186,
+    "comments": 33
    },
    "tags": [],
    "firstSeen": "2026-12-04T03:14:55.331Z",
@@ -41768,7 +41768,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.3,
+     "momentum": 9.4,
      "market": 4,
      "competition": 6,
      "buildability": 8,
@@ -42814,8 +42814,8 @@
    "description": "Plastic disk force chain simulator. I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redist",
    "published": "2026-12-04T19:15:57.000Z",
    "signals": {
-    "points": 52,
-    "comments": 15
+    "points": 57,
+    "comments": 19
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -42845,7 +42845,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 7.2,
      "market": 3,
      "competition": 7,
      "buildability": 9,
@@ -42917,8 +42917,8 @@
    "description": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX. Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on ",
    "published": "2026-12-04T16:03:19.000Z",
    "signals": {
-    "points": 348,
-    "comments": 168
+    "points": 350,
+    "comments": 174
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -43020,7 +43020,7 @@
    "description": "Fuck it – how I surrendered my privacy to agents.",
    "published": "2026-12-03T14:56:33.000Z",
    "signals": {
-    "points": 36,
+    "points": 37,
     "comments": 20
    },
    "tags": [],
@@ -44609,7 +44609,7 @@
    "description": "Post-quantum secure boot for the ESP32 and Pico 2.",
    "published": "2026-12-05T12:50:49.000Z",
    "signals": {
-    "points": 92,
+    "points": 97,
     "comments": 31
    },
    "tags": [],
@@ -44640,14 +44640,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.2,
+     "momentum": 8.3,
      "market": 3,
      "competition": 5,
      "buildability": 2,
      "local": 1,
      "monetization": 3
     },
-    "total": 4.1
+    "total": 4.2
    }
   },
   "hackernews:50771404": {
@@ -44660,7 +44660,7 @@
    "published": "2026-12-05T08:17:20.000Z",
    "signals": {
     "points": 21,
-    "comments": 0
+    "comments": 2
    },
    "tags": [],
    "firstSeen": "2026-12-06T10:26:26.900Z",
@@ -45144,8 +45144,8 @@
    "description": "German Enigma Machine Walkthrough.",
    "published": "2026-12-06T21:36:50.000Z",
    "signals": {
-    "points": 144,
-    "comments": 12
+    "points": 170,
+    "comments": 17
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
@@ -45161,8 +45161,8 @@
    "description": "Opsh – A terminal AI assistant for Linux servers over SSH.",
    "published": "2026-12-06T17:20:26.000Z",
    "signals": {
-    "points": 31,
-    "comments": 18
+    "points": 33,
+    "comments": 21
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
@@ -45178,8 +45178,8 @@
    "description": "Rootbar – A bar above the macOS Dock that sorts windows by project.",
    "published": "2026-12-06T14:23:59.000Z",
    "signals": {
-    "points": 32,
-    "comments": 22
+    "points": 33,
+    "comments": 26
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
@@ -45209,7 +45209,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.4,
      "market": 4,
      "competition": 7,
      "buildability": 8,
@@ -45231,8 +45231,8 @@
    "description": "TinyDVD shrinks DVDs by 75% while preserving menus and special features.",
    "published": "2026-12-06T13:39:40.000Z",
    "signals": {
-    "points": 22,
-    "comments": 21
+    "points": 32,
+    "comments": 26
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
@@ -45262,14 +45262,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 6.3,
      "market": 2,
      "competition": 4,
      "buildability": 8,
      "local": 2,
      "monetization": 3
     },
-    "total": 4.2
+    "total": 4.4
    }
   },
   "hackernews:50767278": {
@@ -45524,6 +45524,345 @@
     "Lifestyle"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50803342": {
+   "id": "hackernews:50803342",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Postbird",
+   "url": "https://postbirdapp.com/",
+   "description": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows.",
+   "published": "2026-12-08T01:55:52.000Z",
+   "signals": {
+    "points": 68,
+    "comments": 18
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50802246": {
+   "id": "hackernews:50802246",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Frostbyte",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "description": "Frostbyte – A lightweight Linear alternative for you and Claude Code. Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never used most of the features the big tools offer, so Frostbyte railroads you into the three things I think are the most important: - Getting ideas out of my head and into a more detailed plan before I forget them - Planning work in rel",
+   "published": "2026-12-07T23:38:36.000Z",
+   "signals": {
+    "points": 44,
+    "comments": 29
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50799160": {
+   "id": "hackernews:50799160",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "description": "I found a dead Microsoft URL on a $3 shirt and registered it.",
+   "published": "2026-12-07T19:11:24.000Z",
+   "signals": {
+    "points": 408,
+    "comments": 87
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50798894": {
+   "id": "hackernews:50798894",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A map of where your savings would last a lifetime",
+   "url": "https://wheretoretire.app",
+   "description": "A map of where your savings would last a lifetime.",
+   "published": "2026-12-07T18:50:29.000Z",
+   "signals": {
+    "points": 108,
+    "comments": 80
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50795896": {
+   "id": "hackernews:50795896",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Replace ads with words you want to learn",
+   "url": "https://palimpscape.com",
+   "description": "Replace ads with words you want to learn.",
+   "published": "2026-12-07T14:51:24.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50795469": {
+   "id": "hackernews:50795469",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Free Bank Money",
+   "url": "https://freebankmoney.com/",
+   "description": "Free Bank Money – how I earned $8300 opening US bank accounts. Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) because I was tired of sites that rank offers by affiliate payout, showing me promotions I wasn't actually eligible for, and keeping track of everything in a spreadsheet. It is the most comprehensive list of bank bonuses anywhere, more than any other website: 102 live bonuses from 48 banks and credit unions, 73 checking and 29 savings. We scan 124 banks weekly to find you the best promotion for you. No credit cards or APY-only promos. No impact to your credit, other than some rare exceptions. - Filter by state, monthly direct deposit, available cash, and account type. - Ranked by fastest payout first, then bonus size. Ranking is never affected by affiliate payouts. - I read the terms and break them down for you. The site tells you which bonuses you actually qualify for, and when you can earn another bonus from a bank you already opened. - Free sign-in to track your bonuses and applications. No bank sign-ins, ever. I also wrote up what opening bank accounts does to your credit, from my own reports: 35 banks, 1 hard pull total. You'll also see the raw data of how I made $8300: https://freebankmoney.com/does-opening-a-bank-account-affect... Stack: React + Vite, Node + Express, Postgres. Email me at phil@freebankmoney.com and I'll personally help you make money from banks.",
+   "published": "2026-12-07T14:14:01.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 18
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50792969": {
+   "id": "hackernews:50792969",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Low-Poly Version of Helsinki",
+   "url": "https://helsinki.catjam.fi/",
+   "description": "Low-Poly Version of Helsinki. After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely available data stream of real-time public transport vehicle locations",
+   "published": "2026-12-07T09:06:16.000Z",
+   "signals": {
+    "points": 142,
+    "comments": 45
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50789458": {
+   "id": "hackernews:50789458",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "WhatUpSF",
+   "url": "https://www.whatupsf.com/",
+   "description": "WhatUpSF – A web radio app that plays artists performing in SF tonight. I've lived in San Francisco for over 15 years and wanted a different way to discover the city's live music scene. What if the city itself curated a radio station every day? I built WhatUpSF, a web radio app that follows the calendars of local music venues and continuously plays music from artists performing across the city that evening. An interactive map lets you discover who's playing, where and when. The programming changes every day. No signup, no personalized recommendations. Just the music that happens to be playing in the city tonight. I also had a little too much fun designing three different map experiences: Escape from the Matrix, There Will Be Concrete, and a more conventional interactive map. It's a personal project. I'd love to hear what you think.",
+   "published": "2026-12-07T00:32:19.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50788153": {
+   "id": "hackernews:50788153",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Plays",
+   "url": "https://github.com/velocityzen/Plays",
+   "description": "Plays – a video player for macOS and Linux that gets HDR right. Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 20) correctly; EDR on macOS, tone mapped elsewhere - Takes screenshots with correct colors - Casts to Chromecast, Google TV, Apple TV, DLNA, with HDR passthrough or SDR conversion - Plays many files or streams side by side, each in its own block with its own audio output - `plays` CLI with JSON output, plus Lua scripting - Hardware decoding: VideoToolbox, VA-API, NVDEC, VDPAU. Built on gpui (Zed's UI framework) The blocks layout and Lua scripting were inspired by Rex, Superlogical's terminal multiplexer ( https://www.superlogical.com/rex ) – a player you can arrange and script like terminal panes.",
+   "published": "2026-12-06T21:46:30.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50774390": {
+   "id": "hackernews:50774390",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "GVX",
+   "url": "https://github.com/gfire-sigs/gvx",
+   "description": "GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android). Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace. It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows ( https://github.com/ironpark/gvx-desktop ) . I paid special attention to minimizing drift from gVisor and designed the architecture for easy maintenance while tracking upstream. Any feedback is welcome.",
+   "published": "2026-12-05T15:20:15.000Z",
+   "signals": {
+    "points": 70,
+    "comments": 16
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50746858": {
+   "id": "hackernews:50746858",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Meta",
+   "url": "https://github.com/gitkb/meta",
+   "description": "Meta – Multi-repo workspaces and parallel Git worktree sets in Rust. We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.yaml file defines child repo folders and git uris. That's it. gitignore the children, and you now have scoped repos in a repeatable structure. Add --recursive and --all flags, and now you have the ability to manage graphs of repos as if they were a monorepo but with per-repo permissions, per-repo ci and deployment concerns, no platform or language idiosyncrasies, etc. We use it daily on a graph of ~110 nested repos in our architecture. `meta -A project list` prints the repo graph, `meta -A exec -- ...` runs commands across them in parallel, and `meta git worktree` creates isolated worktree sets for just the repos a feature touches: - meta git clone // clones your root parent, and then clones all children - meta -A git status // do a git status on all repos in the graph - meta -A git pull // do a git pull on all repos in the graph - meta git worktree create feat-auth --repo libs/core --repo services/api --repo apps/web // create a worktree set with just the repos a feature needs - meta git worktree remove feat-auth // nuke the whole thing when done We've found frontier models make use of this naturally, spin up small worktree sets for cross-repo changes without colliding with each o",
+   "published": "2026-12-03T15:07:59.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 11
+   },
+   "tags": [],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "ycombinator:jog": {
+   "id": "ycombinator:jog",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Jog",
+   "url": "https://usejog.com",
+   "description": "Jog is a faster, cheaper, and more reliable way to run CI. Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. \r\n\r\nSwitching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend.\r\n\r\nWe have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But there’s so much more to do!\r\n\r\nWe’ve grown to hundreds of customers and 7 figures in less than a month. \r\n\r\nIf you’re fighting CI today, try out Jog.",
+   "published": "2026-12-07T17:25:59.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "tags": [
+    "B2B",
+    "B2B",
+    "Infrastructure"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:932493382": {
+   "id": "appstore:932493382",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Revolut: send, spend, and save",
+   "url": "https://apps.apple.com/us/app/revolut-send-spend-and-save/id932493382",
+   "description": "iPhone app by Revolut Ltd. Category: Finance, Travel. Now #24 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 24
+   },
+   "tags": [
+    "Finance",
+    "Travel"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:1043837948": {
+   "id": "appstore:1043837948",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Oura",
+   "url": "https://apps.apple.com/us/app/oura/id1043837948",
+   "description": "iPhone app by Oura Health Oy. Category: Health & Fitness, Lifestyle. Now #66 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 66
+   },
+   "tags": [
+    "Health & Fitness",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:417356701": {
+   "id": "appstore:417356701",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Talking John Dog",
+   "url": "https://apps.apple.com/us/app/talking-john-dog/id417356701",
+   "description": "iPhone app by Kaufcom GmbH. Category: Entertainment. Now #75 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 75
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:1111876388": {
+   "id": "appstore:1111876388",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "T-Life",
+   "url": "https://apps.apple.com/us/app/t-life/id1111876388",
+   "description": "iPhone app by T-Mobile. Category: Lifestyle, Utilities. Now #92 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 92
+   },
+   "tags": [
+    "Lifestyle",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:1593779280": {
+   "id": "appstore:1593779280",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "ReciMe: Recipes & Meal Planner",
+   "url": "https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280",
+   "description": "iPhone app by ReciMe Pty Ltd. Category: Food & Drink, Social Networking. Now #94 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "tags": [
+    "Food & Drink",
+    "Social Networking"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:1558240027": {
+   "id": "appstore:1558240027",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Meta AI",
+   "url": "https://apps.apple.com/us/app/meta-ai/id1558240027",
+   "description": "iPhone app by Meta Platforms, Inc.. Category: Productivity, Photo & Video. Now #96 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "tags": [
+    "Productivity",
+    "Photo & Video"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:962194608": {
+   "id": "appstore:962194608",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Photos: Backup & Edit",
+   "url": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608",
+   "description": "iPhone app by Google. Category: Photo & Video. Now #100 in US top free apps.",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Photo & Video"
+   ],
+   "firstSeen": "2026-12-08T13:17:13.564Z",
    "ai": null,
    "score": null
   }
