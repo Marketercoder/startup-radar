@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:17:58.156Z",
+ "updated": "2026-12-09T14:58:07.934Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 42
+   "count": 45
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 19
+   "count": 16
   },
   "appstore": {
    "ok": true,
-   "count": 14
+   "count": 8
   },
   "producthunt": {
    "ok": true,
@@ -765,6 +765,52 @@
     "buildability": 6,
     "local": 9,
     "monetization": 8
+   },
+   "total": 7.7
+  },
+  {
+   "id": "hackernews:50792969",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Low-Poly Version of Helsinki",
+   "url": "https://helsinki.catjam.fi/",
+   "published": "2026-12-07T09:06:16.000Z",
+   "signals": {
+    "points": 152,
+    "comments": 49
+   },
+   "isOpportunity": true,
+   "name": "Tashkent City 3D Map",
+   "summary": "Interactive 3D map with real-time public transport tracking",
+   "customer": "City commuters and tourists",
+   "businessModel": "B2B ads for transport companies",
+   "category": "Mapping",
+   "geography": "Tashkent",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Millions of people use public transport daily in Tashkent.",
+    "competition": "Very few interactive 3D transport maps exist locally.",
+    "buildability": "Requires gathering open data and 3D rendering skills.",
+    "local": "Solves real daily commute problems in Tashkent.",
+    "monetization": "Harder to monetize directly from users; needs B2B or ads."
+   },
+   "localIdea": "Partner with Tashkent city transport authorities to build a 3D transit tracker app with local language support.",
+   "parts": {
+    "momentum": 9.2,
+    "market": 7,
+    "competition": 9,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 5
    },
    "total": 7.7
   },
@@ -2003,6 +2049,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:401626263",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Airbnb",
+   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 90
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Home Stay",
+   "summary": "Platform for renting local homes and apartments to tourists",
+   "customer": "Travelers and tourists",
+   "businessModel": "Commission on bookings",
+   "category": "Travel",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
+    "competition": "Few local platforms specialize in unique local home stays.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "High demand for local lodging with Click and Payme payments.",
+    "monetization": "Charging a small fee per booking is very reliable."
+   },
+   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
    "id": "hackernews:50690687",
    "source": "hackernews",
    "seenIn": [
@@ -2700,7 +2791,7 @@
    "url": "https://guitarist.tools",
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
-    "points": 189,
+    "points": 190,
     "comments": 62
    },
    "isOpportunity": true,
@@ -3478,7 +3569,7 @@
    "url": "https://offlaneai.com/",
    "published": "2026-12-04T20:58:12.000Z",
    "signals": {
-    "points": 39,
+    "points": 40,
     "comments": 18
    },
    "isOpportunity": true,
@@ -5268,7 +5359,7 @@
    "published": "2026-12-04T17:01:04.000Z",
    "signals": {
     "points": 29,
-    "comments": 11
+    "comments": 12
    },
    "isOpportunity": true,
    "name": "VHS Digitization and Family Archive",
@@ -6138,7 +6229,7 @@
    "url": "https://scene.p10node.org/en",
    "published": "2026-12-02T19:43:26.000Z",
    "signals": {
-    "points": 186,
+    "points": 188,
     "comments": 33
    },
    "isOpportunity": true,
@@ -6275,7 +6366,7 @@
    "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 80
+    "chartRank": 78
    },
    "isOpportunity": true,
    "name": "Tashkent Food Delivery",
@@ -6300,7 +6391,7 @@
    },
    "localIdea": "Partner with local fast-food chains and popular national cuisine spots in Tashkent. Integrate local payment methods.",
    "parts": {
-    "momentum": 6.1,
+    "momentum": 6.2,
     "market": 8,
     "competition": 5,
     "buildability": 6,
@@ -6351,6 +6442,98 @@
     "buildability": 7,
     "local": 8,
     "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50785564",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Opsh",
+   "url": "https://opsh.dev/",
+   "published": "2026-12-06T17:20:26.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 21
+   },
+   "isOpportunity": true,
+   "name": "SSH Linux AI Assistant",
+   "summary": "Terminal AI assistant for managing Linux servers via SSH",
+   "customer": "System administrators and IT companies",
+   "businessModel": "Monthly SaaS subscription",
+   "category": "DevOps",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing IT sector and software companies in Tashkent.",
+    "competition": "Few local terminal AI tools exist.",
+    "buildability": "Can be built using existing LLM APIs and CLI wrappers.",
+    "local": "Solves server management for local IT outsourcing firms.",
+    "monetization": "Clear B2B SaaS pricing model for companies."
+   },
+   "localIdea": "Market this tool to local IT outsourcing companies in Tashkent to help junior admins manage servers faster.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50798894",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A map of where your savings would last a lifetime",
+   "url": "https://wheretoretire.app",
+   "published": "2026-12-07T18:50:29.000Z",
+   "signals": {
+    "points": 125,
+    "comments": 98
+   },
+   "isOpportunity": true,
+   "name": "Nomad Cost of Living Map",
+   "summary": "Interactive map showing where personal savings last the longest globally.",
+   "customer": "Digital nomads and remote workers",
+   "businessModel": "Affiliate commissions and premium travel guides",
+   "category": "Travel",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing global nomad audience, but niche.",
+    "competition": "Several cost of living comparison sites exist.",
+    "buildability": "Easy to build with public data and simple frontend.",
+    "local": "Low relevance for local Uzbek income earners.",
+    "monetization": "Relies on affiliate clicks for hotels and flights."
+   },
+   "localIdea": "Adapt it for domestic migrants inside Uzbekistan moving to Tashkent, comparing rent and living costs across different districts.",
+   "parts": {
+    "momentum": 9.4,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 5
    },
    "total": 6.9
   },
@@ -7607,7 +7790,7 @@
    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 290,
+    "points": 292,
     "comments": 96
    },
    "isOpportunity": true,
@@ -8617,7 +8800,7 @@
    "url": "https://github.com/giovantenne/nixorium",
    "published": "2026-12-03T14:15:12.000Z",
    "signals": {
-    "points": 152,
+    "points": 153,
     "comments": 52
    },
    "isOpportunity": true,
@@ -8874,6 +9057,52 @@
     "competition": 4,
     "buildability": 5,
     "local": 9,
+    "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50795896",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Replace ads with words you want to learn",
+   "url": "https://palimpscape.com",
+   "published": "2026-12-07T14:51:24.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 8
+   },
+   "isOpportunity": true,
+   "name": "Ad Vocabulary Replacement",
+   "summary": "Browser extension replacing digital ads with foreign language vocabulary.",
+   "customer": "Language learners and students",
+   "businessModel": "Freemium subscription for advanced word decks",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Huge global audience wanting to learn languages.",
+    "competition": "Very few direct competitors in this exact niche.",
+    "buildability": "Simple browser extension MVP can be built quickly.",
+    "local": "Good fit as English learning is massive in Uzbekistan.",
+    "monetization": "Freemium model with monthly subscriptions."
+   },
+   "localIdea": "Target Uzbek speakers learning English by replacing ad spaces with useful English-Uzbek vocabulary flashcards.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 6,
     "monetization": 6
    },
    "total": 6.7
@@ -10115,6 +10344,51 @@
     "buildability": 8,
     "local": 8,
     "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
+   "id": "appstore:6670430706",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DramaWave - Dramas & Reels",
+   "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 72
+   },
+   "isOpportunity": true,
+   "name": "DramaWave",
+   "summary": "Short-form vertical drama videos and reels app.",
+   "customer": "Mobile entertainment consumers",
+   "businessModel": "In-app purchases and coin unlocks per episode",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global demand for short mobile video content.",
+    "competition": "Crowded market with many TikTok-style apps.",
+    "buildability": "Requires content licensing and custom video streaming app.",
+    "local": "High smartphone penetration and love for video in Uzbekistan.",
+    "monetization": "Pay-per-episode microtransactions work well via local wallets."
+   },
+   "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments.",
+   "parts": {
+    "momentum": 6.5,
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
    },
    "total": 6.6
   },
@@ -11406,6 +11680,52 @@
    "total": 6.5
   },
   {
+   "id": "hackernews:50789458",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "WhatUpSF",
+   "url": "https://www.whatupsf.com/",
+   "published": "2026-12-07T00:32:19.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 0
+   },
+   "isOpportunity": true,
+   "name": "Tashkent Nightlife Radio",
+   "summary": "Curated web radio playing music from local artists performing tonight",
+   "customer": "Music fans and event-goers",
+   "businessModel": "Ticket sales commission and sponsorships",
+   "category": "Entertainment",
+   "geography": "Tashkent",
+   "scores": {
+    "market": 5,
+    "competition": 10,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche market of young music enthusiasts in Tashkent.",
+    "competition": "Zero direct competitors in the local market.",
+    "buildability": "Simple web app and audio streaming setup.",
+    "local": "Fits the growing cafe and indie music scene in Tashkent.",
+    "monetization": "Can earn from venue promotions and event ticket sales."
+   },
+   "localIdea": "Launch a web app featuring indie bands playing in Tashkent cafes, integrated with local ticket booking bots.",
+   "parts": {
+    "momentum": 4.8,
+    "market": 5,
+    "competition": 10,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:50673018",
    "source": "hackernews",
    "seenIn": [
@@ -12411,6 +12731,51 @@
     "competition": 3,
     "buildability": 7,
     "local": 8,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
+   "id": "appstore:6479529917",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "BitePal: Food Calorie Tracker",
+   "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 77
+   },
+   "isOpportunity": true,
+   "name": "BitePal",
+   "summary": "AI-powered food and calorie tracking app.",
+   "customer": "Health-conscious individuals and dieters",
+   "businessModel": "In-app subscription",
+   "category": "Health & Fitness",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge global market for weight loss and fitness.",
+    "competition": "Extremely crowded with MyFitnessPal and giants.",
+    "buildability": "Standard mobile app using third-party AI image APIs.",
+    "local": "Growing urban fitness trend in Tashkent.",
+    "monetization": "Standard monthly or yearly subscription model."
+   },
+   "localIdea": "Train the AI model to recognize traditional Central Asian dishes like Plov, Manti, and Samsa for accurate calorie counting.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 6,
     "monetization": 8
    },
    "total": 6.4
@@ -14805,51 +15170,6 @@
    "total": 6.1
   },
   {
-   "id": "appstore:6670251421",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Quince: Luxury Essentials",
-   "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 86
-   },
-   "isOpportunity": true,
-   "name": "Tashkent Quince",
-   "summary": "Direct-to-consumer luxury essentials at lower prices.",
-   "customer": "Middle-class shoppers",
-   "businessModel": "E-commerce retail markup",
-   "category": "E-commerce",
-   "geography": "USA",
-   "scores": {
-    "market": 8,
-    "competition": 5,
-    "buildability": 4,
-    "local": 7,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Large retail market.",
-    "competition": "Many local brands exist.",
-    "buildability": "Requires supply chain and logistics.",
-    "local": "Growing middle class in Tashkent.",
-    "monetization": "Product sales profit margin."
-   },
-   "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen.",
-   "parts": {
-    "momentum": 5.8,
-    "market": 8,
-    "competition": 5,
-    "buildability": 4,
-    "local": 7,
-    "monetization": 7
-   },
-   "total": 6.1
-  },
-  {
    "id": "hackernews:50771404",
    "source": "hackernews",
    "seenIn": [
@@ -14860,7 +15180,7 @@
    "url": "https://gitvolt.com/",
    "published": "2026-12-05T08:17:20.000Z",
    "signals": {
-    "points": 21,
+    "points": 22,
     "comments": 2
    },
    "isOpportunity": true,
@@ -14886,7 +15206,7 @@
    },
    "localIdea": "Target local outsourcing IT parks and software houses in Tashkent with discounted team licenses.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.5,
     "market": 6,
     "competition": 5,
     "buildability": 6,
@@ -15861,6 +16181,51 @@
    "total": 6
   },
   {
+   "id": "appstore:6670251421",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Quince: Luxury Essentials",
+   "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "Tashkent Quince",
+   "summary": "Direct-to-consumer luxury essentials at lower prices.",
+   "customer": "Middle-class shoppers",
+   "businessModel": "E-commerce retail markup",
+   "category": "E-commerce",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large retail market.",
+    "competition": "Many local brands exist.",
+    "buildability": "Requires supply chain and logistics.",
+    "local": "Growing middle class in Tashkent.",
+    "monetization": "Product sales profit margin."
+   },
+   "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 5,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6
+  },
+  {
    "id": "hackernews:50749041",
    "source": "hackernews",
    "seenIn": [
@@ -15948,6 +16313,97 @@
     "buildability": 4,
     "local": 6,
     "monetization": 7
+   },
+   "total": 6
+  },
+  {
+   "id": "appstore:503451073",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Alibaba.com B2B Trade App",
+   "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "isOpportunity": true,
+   "name": "Alibaba B2B Trade App",
+   "summary": "Global wholesale marketplace connecting buyers and suppliers.",
+   "customer": "Small businesses and wholesale traders",
+   "businessModel": "Commission, verification fees, and ads",
+   "category": "B2B Commerce",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 3,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global B2B trade volume.",
+    "competition": "Dominated by giants like Alibaba and Global Sources.",
+    "buildability": "Complex marketplace requiring years of trust-building.",
+    "local": "High demand for importing goods from China to Uzbekistan.",
+    "monetization": "Supplier verification fees and promoted listings."
+   },
+   "localIdea": "Build a localized B2B marketplace specifically connecting Uzbek textile and produce manufacturers with buyers in Russia and Kazakhstan.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 9,
+    "competition": 3,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6
+  },
+  {
+   "id": "hackernews:50795469",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Free Bank Money",
+   "url": "https://freebankmoney.com/",
+   "published": "2026-12-07T14:14:01.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 18
+   },
+   "isOpportunity": true,
+   "name": "Bank Bonus Aggregator",
+   "summary": "Platform tracking bank account opening bonuses and promotions.",
+   "customer": "Personal finance enthusiasts",
+   "businessModel": "Affiliate payouts or premium alerts",
+   "category": "Finance",
+   "geography": "USA",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 3,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche audience focused on personal finance hacking.",
+    "competition": "Low competition outside the US market.",
+    "buildability": "Simple directory site built in weeks.",
+    "local": "Local banks rarely offer cash sign-up bonuses.",
+    "monetization": "Hard to monetize via bank affiliate links locally."
+   },
+   "localIdea": "Adapt to track high-yield savings account rates and loyalty cashback programs across Uzbek commercial banks like Kapitalbank and TBC.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 3,
+    "monetization": 6
    },
    "total": 6
   },
@@ -16973,7 +17429,7 @@
    "published": "2026-12-06T14:23:59.000Z",
    "signals": {
     "points": 33,
-    "comments": 26
+    "comments": 28
    },
    "isOpportunity": true,
    "name": "Rootbar",
@@ -17743,6 +18199,51 @@
    "total": 5.7
   },
   {
+   "id": "appstore:6760536822",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Health100",
+   "url": "https://apps.apple.com/us/app/health100/id6760536822",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 78
+   },
+   "isOpportunity": true,
+   "name": "Health100",
+   "summary": "Medical and health tracking mobile application.",
+   "customer": "Patients and wellness seekers",
+   "businessModel": "Subscription and telemedicine commissions",
+   "category": "Healthcare",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large evergreen market for health tracking.",
+    "competition": "Many established health apps and wearables.",
+    "buildability": "Needs compliance, security, and medical integrations.",
+    "local": "Local healthcare digital adoption is still in early stages.",
+    "monetization": "Subscriptions or doctor consultation fees."
+   },
+   "localIdea": "Build a simple symptom checker and clinic booking app integrated with local Tashkent private medical centers.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 5.7
+  },
+  {
    "id": "hackernews:50064840",
    "source": "hackernews",
    "seenIn": [
@@ -18075,7 +18576,7 @@
    "url": "https://apps.apple.com/us/app/chime-mobile-banking/id836215269",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 93
+    "chartRank": 95
    },
    "isOpportunity": true,
    "name": "NeoBank Uzbekistan",
@@ -18100,7 +18601,7 @@
    },
    "localIdea": "Partner with an existing licensed local bank to launch a modern branded frontend experience.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.3,
     "market": 10,
     "competition": 3,
     "buildability": 2,

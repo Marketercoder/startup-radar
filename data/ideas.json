@@ -39354,7 +39354,7 @@
    "description": "iPhone app by Lastbrand Inc. Category: Shopping, Lifestyle. Now #93 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 86
+    "chartRank": 97
    },
    "tags": [
     "Shopping",
@@ -39387,14 +39387,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 5.2,
      "market": 8,
      "competition": 5,
      "buildability": 4,
      "local": 7,
      "monetization": 7
     },
-    "total": 6.1
+    "total": 6
    },
    "seenIn": [
     "appstore"
@@ -39464,7 +39464,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity, Business. Now #95 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 99
    },
    "tags": [
     "Productivity",
@@ -39497,14 +39497,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 5.1,
      "market": 9,
      "competition": 1,
      "buildability": 1,
      "local": 5,
      "monetization": 9
     },
-    "total": 5.1
+    "total": 5
    }
   },
   "appstore:1451754591": {
@@ -39570,7 +39570,7 @@
    "description": "Open-source guitar practice studio with stem extraction and NAM rigs.",
    "published": "2026-12-02T20:40:38.000Z",
    "signals": {
-    "points": 189,
+    "points": 190,
     "comments": 62
    },
    "tags": [],
@@ -39624,7 +39624,7 @@
    "description": "Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC.",
    "published": "2026-12-02T15:51:19.000Z",
    "signals": {
-    "points": 109,
+    "points": 110,
     "comments": 20
    },
    "tags": [],
@@ -40577,7 +40577,7 @@
    "description": "iPhone app by Zoom Communications, Inc.. Category: Business, Productivity. Now #54 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 54
+    "chartRank": 79
    },
    "tags": [
     "Business",
@@ -40610,14 +40610,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.4,
+     "momentum": 6.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.8
+    "total": 1.5
    }
   },
   "appstore:298867247": {
@@ -41049,7 +41049,7 @@
    "description": "iPhone app by Chime Financial, Inc.. Category: Finance, Lifestyle. Now #93 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 93
+    "chartRank": 95
    },
    "tags": [
     "Finance",
@@ -41082,7 +41082,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.3,
      "market": 10,
      "competition": 3,
      "buildability": 2,
@@ -41210,7 +41210,7 @@
    "description": "iPhone app by X Corp.. Category: Productivity. Now #97 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 100
    },
    "tags": [
     "Productivity"
@@ -41242,14 +41242,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.1,
      "market": 9,
      "competition": 1,
      "buildability": 1,
      "local": 5,
      "monetization": 7
     },
-    "total": 4.9
+    "total": 4.8
    }
   },
   "appstore:395545555": {
@@ -41525,7 +41525,7 @@
    "description": "Nixorium – NixOS fleet management, in daily use in my school's labs.",
    "published": "2026-12-03T14:15:12.000Z",
    "signals": {
-    "points": 152,
+    "points": 153,
     "comments": 52
    },
    "tags": [],
@@ -41631,7 +41631,7 @@
    "description": "misa77 – Up to 3x faster decompression than zstd, with better ratios.",
    "published": "2026-12-03T08:07:51.000Z",
    "signals": {
-    "points": 290,
+    "points": 292,
     "comments": 96
    },
    "tags": [],
@@ -41737,7 +41737,7 @@
    "description": "Scene.p10node – A handbook of camera angles, shots and film technique.",
    "published": "2026-12-02T19:43:26.000Z",
    "signals": {
-    "points": 186,
+    "points": 188,
     "comments": 33
    },
    "tags": [],
@@ -42761,7 +42761,7 @@
    "description": "AI tools that run in browser via WebGPU with no uploads. Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my wo",
    "published": "2026-12-04T20:58:12.000Z",
    "signals": {
-    "points": 39,
+    "points": 40,
     "comments": 18
    },
    "tags": [],
@@ -42814,8 +42814,8 @@
    "description": "Plastic disk force chain simulator. I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redist",
    "published": "2026-12-04T19:15:57.000Z",
    "signals": {
-    "points": 57,
-    "comments": 19
+    "points": 58,
+    "comments": 21
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -42845,7 +42845,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.3,
      "market": 3,
      "competition": 7,
      "buildability": 9,
@@ -42865,7 +42865,7 @@
    "published": "2026-12-04T17:01:04.000Z",
    "signals": {
     "points": 29,
-    "comments": 11
+    "comments": 12
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -42917,7 +42917,7 @@
    "description": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX. Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on ",
    "published": "2026-12-04T16:03:19.000Z",
    "signals": {
-    "points": 350,
+    "points": 351,
     "comments": 174
    },
    "tags": [],
@@ -43021,7 +43021,7 @@
    "published": "2026-12-03T14:56:33.000Z",
    "signals": {
     "points": 37,
-    "comments": 20
+    "comments": 21
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -43071,7 +43071,7 @@
    "published": "2026-12-03T06:51:12.000Z",
    "signals": {
     "points": 55,
-    "comments": 56
+    "comments": 58
    },
    "tags": [],
    "firstSeen": "2026-12-05T10:47:03.124Z",
@@ -43963,7 +43963,7 @@
    "description": "iPhone app by Taco Bell. Category: Food & Drink, Lifestyle. Now #80 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 80
+    "chartRank": 78
    },
    "tags": [
     "Food & Drink",
@@ -43996,7 +43996,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 6.2,
      "market": 8,
      "competition": 5,
      "buildability": 6,
@@ -44609,7 +44609,7 @@
    "description": "Post-quantum secure boot for the ESP32 and Pico 2.",
    "published": "2026-12-05T12:50:49.000Z",
    "signals": {
-    "points": 97,
+    "points": 98,
     "comments": 31
    },
    "tags": [],
@@ -44659,7 +44659,7 @@
    "description": "GitVolt 2.0, rewritten using GPUI for massive performance improvements. Release notes with performance numbers: https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0 For the past couple months, I've been building GitVolt. I obviously built it as a replacement for GitKraken, which I had been usin",
    "published": "2026-12-05T08:17:20.000Z",
    "signals": {
-    "points": 21,
+    "points": 22,
     "comments": 2
    },
    "tags": [],
@@ -44690,7 +44690,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.5,
      "market": 6,
      "competition": 5,
      "buildability": 6,
@@ -45144,13 +45144,46 @@
    "description": "German Enigma Machine Walkthrough.",
    "published": "2026-12-06T21:36:50.000Z",
    "signals": {
-    "points": 170,
-    "comments": 17
+    "points": 173,
+    "comments": 20
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "German Enigma Machine Walkthrough",
+    "summary": "Educational article about historical Enigma machines",
+    "customer": "History hobbyists",
+    "businessModel": "None",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 9,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Very small niche of history hobbyists.",
+     "competition": "Many historical blogs exist.",
+     "buildability": "Content creation is easy.",
+     "local": "Not tailored to Uzbek audience or language.",
+     "monetization": "Zero direct monetization potential."
+    },
+    "localIdea": "Not a startup opportunity."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.2,
+     "market": 2,
+     "competition": 5,
+     "buildability": 9,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 5.3
+   }
   },
   "hackernews:50785564": {
    "id": "hackernews:50785564",
@@ -45166,8 +45199,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "SSH Linux AI Assistant",
+    "summary": "Terminal AI assistant for managing Linux servers via SSH",
+    "customer": "System administrators and IT companies",
+    "businessModel": "Monthly SaaS subscription",
+    "category": "DevOps",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing IT sector and software companies in Tashkent.",
+     "competition": "Few local terminal AI tools exist.",
+     "buildability": "Can be built using existing LLM APIs and CLI wrappers.",
+     "local": "Solves server management for local IT outsourcing firms.",
+     "monetization": "Clear B2B SaaS pricing model for companies."
+    },
+    "localIdea": "Market this tool to local IT outsourcing companies in Tashkent to help junior admins manage servers faster."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50784033": {
    "id": "hackernews:50784033",
@@ -45179,7 +45248,7 @@
    "published": "2026-12-06T14:23:59.000Z",
    "signals": {
     "points": 33,
-    "comments": 26
+    "comments": 28
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
@@ -45342,8 +45411,41 @@
     "vibe coding"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Anything Shutdown",
+    "summary": "AI app builder startup shutting down",
+    "customer": "Founders and developers",
+    "businessModel": "Subscription SaaS",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Company is closed down.",
+     "competition": "Irrelevant.",
+     "buildability": "Irrelevant.",
+     "local": "Irrelevant.",
+     "monetization": "Irrelevant."
+    },
+    "localIdea": "Not applicable as the startup has failed and shut down."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.3
+   }
   },
   "techcrunch:/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
    "id": "techcrunch:/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
@@ -45413,8 +45515,44 @@
     "Entertainment"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "DramaWave",
+    "summary": "Short-form vertical drama videos and reels app.",
+    "customer": "Mobile entertainment consumers",
+    "businessModel": "In-app purchases and coin unlocks per episode",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 4,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive global demand for short mobile video content.",
+     "competition": "Crowded market with many TikTok-style apps.",
+     "buildability": "Requires content licensing and custom video streaming app.",
+     "local": "High smartphone penetration and love for video in Uzbekistan.",
+     "monetization": "Pay-per-episode microtransactions work well via local wallets."
+    },
+    "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.5,
+     "market": 9,
+     "competition": 4,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:6479529917": {
    "id": "appstore:6479529917",
@@ -45431,8 +45569,44 @@
     "Health & Fitness"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "BitePal",
+    "summary": "AI-powered food and calorie tracking app.",
+    "customer": "Health-conscious individuals and dieters",
+    "businessModel": "In-app subscription",
+    "category": "Health & Fitness",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global market for weight loss and fitness.",
+     "competition": "Extremely crowded with MyFitnessPal and giants.",
+     "buildability": "Standard mobile app using third-party AI image APIs.",
+     "local": "Growing urban fitness trend in Tashkent.",
+     "monetization": "Standard monthly or yearly subscription model."
+    },
+    "localIdea": "Train the AI model to recognize traditional Central Asian dishes like Plov, Manti, and Samsa for accurate calorie counting."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:6760536822": {
    "id": "appstore:6760536822",
@@ -45450,8 +45624,44 @@
     "Health & Fitness"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Health100",
+    "summary": "Medical and health tracking mobile application.",
+    "customer": "Patients and wellness seekers",
+    "businessModel": "Subscription and telemedicine commissions",
+    "category": "Healthcare",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 4,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Large evergreen market for health tracking.",
+     "competition": "Many established health apps and wearables.",
+     "buildability": "Needs compliance, security, and medical integrations.",
+     "local": "Local healthcare digital adoption is still in early stages.",
+     "monetization": "Subscriptions or doctor consultation fees."
+    },
+    "localIdea": "Build a simple symptom checker and clinic booking app integrated with local Tashkent private medical centers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 7,
+     "competition": 4,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 5.7
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:1508186374": {
    "id": "appstore:1508186374",
@@ -45468,8 +45678,41 @@
     "Entertainment"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Peacock TV",
+    "summary": "Major US streaming service for movies and TV shows.",
+    "customer": "TV and movie viewers",
+    "businessModel": "Subscription and ad-supported tiers",
+    "category": "Entertainment",
+    "geography": "USA",
+    "scores": {
+     "market": 9,
+     "competition": 1,
+     "buildability": 0,
+     "local": 1,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive US entertainment market.",
+     "competition": "Dominated by Netflix, Disney, and global giants.",
+     "buildability": "Requires hundreds of millions in content licensing.",
+     "local": "No rights, localization, or local payment support.",
+     "monetization": "Subscription fees."
+    },
+    "localIdea": "Not suitable for Uzbekistan due to high licensing costs and heavy competition from free pirate streaming sites."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 9,
+     "competition": 1,
+     "buildability": 0,
+     "local": 1,
+     "monetization": 8
+    },
+    "total": 4.4
+   }
   },
   "appstore:530168168": {
    "id": "appstore:530168168",
@@ -45486,8 +45729,41 @@
     "Entertainment"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Paramount+",
+    "summary": "Global subscription video streaming service.",
+    "customer": "Movie and sports fans",
+    "businessModel": "Monthly subscription",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 2,
+     "buildability": 0,
+     "local": 2,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global media market.",
+     "competition": "Competing against heavily entrenched streaming giants.",
+     "buildability": "Requires massive capital and content libraries.",
+     "local": "No local language support or regional payment integration.",
+     "monetization": "Monthly streaming subscriptions."
+    },
+    "localIdea": "Not applicable for a small startup team in Uzbekistan as it requires massive studio backing."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 9,
+     "competition": 2,
+     "buildability": 0,
+     "local": 2,
+     "monetization": 8
+    },
+    "total": 4.6
+   }
   },
   "appstore:503451073": {
    "id": "appstore:503451073",
@@ -45505,8 +45781,44 @@
     "Business"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Alibaba B2B Trade App",
+    "summary": "Global wholesale marketplace connecting buyers and suppliers.",
+    "customer": "Small businesses and wholesale traders",
+    "businessModel": "Commission, verification fees, and ads",
+    "category": "B2B Commerce",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 3,
+     "buildability": 2,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive global B2B trade volume.",
+     "competition": "Dominated by giants like Alibaba and Global Sources.",
+     "buildability": "Complex marketplace requiring years of trust-building.",
+     "local": "High demand for importing goods from China to Uzbekistan.",
+     "monetization": "Supplier verification fees and promoted listings."
+    },
+    "localIdea": "Build a localized B2B marketplace specifically connecting Uzbek textile and produce manufacturers with buyers in Russia and Kazakhstan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 9,
+     "competition": 3,
+     "buildability": 2,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:401626263": {
    "id": "appstore:401626263",
@@ -45524,8 +45836,44 @@
     "Lifestyle"
    ],
    "firstSeen": "2026-12-07T11:37:56.708Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Uzbekistan Home Stay",
+    "summary": "Platform for renting local homes and apartments to tourists",
+    "customer": "Travelers and tourists",
+    "businessModel": "Commission on bookings",
+    "category": "Travel",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
+     "competition": "Few local platforms specialize in unique local home stays.",
+     "buildability": "Standard marketplace app can be built quickly.",
+     "local": "High demand for local lodging with Click and Payme payments.",
+     "monetization": "Charging a small fee per booking is very reliable."
+    },
+    "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 8,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "hackernews:50803342": {
    "id": "hackernews:50803342",
@@ -45536,8 +45884,8 @@
    "description": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows.",
    "published": "2026-12-08T01:55:52.000Z",
    "signals": {
-    "points": 68,
-    "comments": 18
+    "points": 81,
+    "comments": 21
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -45553,8 +45901,8 @@
    "description": "Frostbyte – A lightweight Linear alternative for you and Claude Code. Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never used most of the features the big tools offer, so Frostbyte railroads you into the three things I think are the most important: - Getting ideas out of my head and into a more detailed plan before I forget them - Planning work in rel",
    "published": "2026-12-07T23:38:36.000Z",
    "signals": {
-    "points": 44,
-    "comments": 29
+    "points": 56,
+    "comments": 36
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -45570,8 +45918,8 @@
    "description": "I found a dead Microsoft URL on a $3 shirt and registered it.",
    "published": "2026-12-07T19:11:24.000Z",
    "signals": {
-    "points": 408,
-    "comments": 87
+    "points": 532,
+    "comments": 105
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -45587,13 +45935,49 @@
    "description": "A map of where your savings would last a lifetime.",
    "published": "2026-12-07T18:50:29.000Z",
    "signals": {
-    "points": 108,
-    "comments": 80
+    "points": 125,
+    "comments": 98
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Nomad Cost of Living Map",
+    "summary": "Interactive map showing where personal savings last the longest globally.",
+    "customer": "Digital nomads and remote workers",
+    "businessModel": "Affiliate commissions and premium travel guides",
+    "category": "Travel",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 4,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Growing global nomad audience, but niche.",
+     "competition": "Several cost of living comparison sites exist.",
+     "buildability": "Easy to build with public data and simple frontend.",
+     "local": "Low relevance for local Uzbek income earners.",
+     "monetization": "Relies on affiliate clicks for hotels and flights."
+    },
+    "localIdea": "Adapt it for domestic migrants inside Uzbekistan moving to Tashkent, comparing rent and living costs across different districts."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.4,
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 4,
+     "monetization": 5
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50795896": {
    "id": "hackernews:50795896",
@@ -45604,13 +45988,49 @@
    "description": "Replace ads with words you want to learn.",
    "published": "2026-12-07T14:51:24.000Z",
    "signals": {
-    "points": 16,
-    "comments": 6
+    "points": 21,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Ad Vocabulary Replacement",
+    "summary": "Browser extension replacing digital ads with foreign language vocabulary.",
+    "customer": "Language learners and students",
+    "businessModel": "Freemium subscription for advanced word decks",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Huge global audience wanting to learn languages.",
+     "competition": "Very few direct competitors in this exact niche.",
+     "buildability": "Simple browser extension MVP can be built quickly.",
+     "local": "Good fit as English learning is massive in Uzbekistan.",
+     "monetization": "Freemium model with monthly subscriptions."
+    },
+    "localIdea": "Target Uzbek speakers learning English by replacing ad spaces with useful English-Uzbek vocabulary flashcards."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50795469": {
    "id": "hackernews:50795469",
@@ -45618,7 +46038,7 @@
    "kind": "startup",
    "name": "Free Bank Money",
    "url": "https://freebankmoney.com/",
-   "description": "Free Bank Money – how I earned $8300 opening US bank accounts. Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) because I was tired of sites that rank offers by affiliate payout, showing me promotions I wasn't actually eligible for, and keeping track of everything in a spreadsheet. It is the most comprehensive list of bank bonuses anywhere, more than any other website: 102 live bonuses from 48 banks and credit unions, 73 checking and 29 savings. We scan 124 banks weekly to find you the best promotion for you. No credit cards or APY-only promos. No impact to your credit, other than some rare exceptions. - Filter by state, monthly direct deposit, available cash, and account type. - Ranked by fastest payout first, then bonus size. Ranking is never affected by affiliate payouts. - I read the terms and break them down for you. The site tells you which bonuses you actually qualify for, and when you can earn another bonus from a bank you already opened. - Free sign-in to track your bonuses and applications. No bank sign-ins, ever. I also wrote up what opening bank accounts does to your credit, from my own reports: 35 banks, 1 hard pull total. You'll also see the raw data of how I made $8300: https://freebankmoney.com/does-opening-a-bank-account-affect... Stack: React + Vite, Node + Express, Postgres. Email me at phil@freebankmoney.com and I'll personally help you make money from banks.",
+   "description": "Free Bank Money – how I earned $8300 opening US bank accounts. Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) because I was tired of sites that rank offers by affiliate payout, showing me promotions I wasn't act",
    "published": "2026-12-07T14:14:01.000Z",
    "signals": {
     "points": 32,
@@ -45626,8 +46046,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Bank Bonus Aggregator",
+    "summary": "Platform tracking bank account opening bonuses and promotions.",
+    "customer": "Personal finance enthusiasts",
+    "businessModel": "Affiliate payouts or premium alerts",
+    "category": "Finance",
+    "geography": "USA",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 8,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche audience focused on personal finance hacking.",
+     "competition": "Low competition outside the US market.",
+     "buildability": "Simple directory site built in weeks.",
+     "local": "Local banks rarely offer cash sign-up bonuses.",
+     "monetization": "Hard to monetize via bank affiliate links locally."
+    },
+    "localIdea": "Adapt to track high-yield savings account rates and loyalty cashback programs across Uzbek commercial banks like Kapitalbank and TBC."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 5,
+     "competition": 8,
+     "buildability": 8,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50792969": {
    "id": "hackernews:50792969",
@@ -45635,16 +46091,52 @@
    "kind": "startup",
    "name": "Low-Poly Version of Helsinki",
    "url": "https://helsinki.catjam.fi/",
-   "description": "Low-Poly Version of Helsinki. After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely available data stream of real-time public transport vehicle locations",
+   "description": "Low-Poly Version of Helsinki. After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely available data stream of real-time pub",
    "published": "2026-12-07T09:06:16.000Z",
    "signals": {
-    "points": 142,
-    "comments": 45
+    "points": 152,
+    "comments": 49
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Tashkent City 3D Map",
+    "summary": "Interactive 3D map with real-time public transport tracking",
+    "customer": "City commuters and tourists",
+    "businessModel": "B2B ads for transport companies",
+    "category": "Mapping",
+    "geography": "Tashkent",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Millions of people use public transport daily in Tashkent.",
+     "competition": "Very few interactive 3D transport maps exist locally.",
+     "buildability": "Requires gathering open data and 3D rendering skills.",
+     "local": "Solves real daily commute problems in Tashkent.",
+     "monetization": "Harder to monetize directly from users; needs B2B or ads."
+    },
+    "localIdea": "Partner with Tashkent city transport authorities to build a 3D transit tracker app with local language support."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.2,
+     "market": 7,
+     "competition": 9,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 7.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50789458": {
    "id": "hackernews:50789458",
@@ -45652,7 +46144,7 @@
    "kind": "startup",
    "name": "WhatUpSF",
    "url": "https://www.whatupsf.com/",
-   "description": "WhatUpSF – A web radio app that plays artists performing in SF tonight. I've lived in San Francisco for over 15 years and wanted a different way to discover the city's live music scene. What if the city itself curated a radio station every day? I built WhatUpSF, a web radio app that follows the calendars of local music venues and continuously plays music from artists performing across the city that evening. An interactive map lets you discover who's playing, where and when. The programming changes every day. No signup, no personalized recommendations. Just the music that happens to be playing in the city tonight. I also had a little too much fun designing three different map experiences: Escape from the Matrix, There Will Be Concrete, and a more conventional interactive map. It's a personal project. I'd love to hear what you think.",
+   "description": "WhatUpSF – A web radio app that plays artists performing in SF tonight. I've lived in San Francisco for over 15 years and wanted a different way to discover the city's live music scene. What if the city itself curated a radio station every day? I built WhatUpSF, a web radio app that follows the cale",
    "published": "2026-12-07T00:32:19.000Z",
    "signals": {
     "points": 15,
@@ -45660,8 +46152,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Tashkent Nightlife Radio",
+    "summary": "Curated web radio playing music from local artists performing tonight",
+    "customer": "Music fans and event-goers",
+    "businessModel": "Ticket sales commission and sponsorships",
+    "category": "Entertainment",
+    "geography": "Tashkent",
+    "scores": {
+     "market": 5,
+     "competition": 10,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche market of young music enthusiasts in Tashkent.",
+     "competition": "Zero direct competitors in the local market.",
+     "buildability": "Simple web app and audio streaming setup.",
+     "local": "Fits the growing cafe and indie music scene in Tashkent.",
+     "monetization": "Can earn from venue promotions and event ticket sales."
+    },
+    "localIdea": "Launch a web app featuring indie bands playing in Tashkent cafes, integrated with local ticket booking bots."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 5,
+     "competition": 10,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 4
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50788153": {
    "id": "hackernews:50788153",
@@ -45669,16 +46197,49 @@
    "kind": "startup",
    "name": "Plays",
    "url": "https://github.com/velocityzen/Plays",
-   "description": "Plays – a video player for macOS and Linux that gets HDR right. Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 20) correctly; EDR on macOS, tone mapped elsewhere - Takes screenshots with correct colors - Casts to Chromecast, Google TV, Apple TV, DLNA, with HDR passthrough or SDR conversion - Plays many files or streams side by side, each in its own block with its own audio output - `plays` CLI with JSON output, plus Lua scripting - Hardware decoding: VideoToolbox, VA-API, NVDEC, VDPAU. Built on gpui (Zed's UI framework) The blocks layout and Lua scripting were inspired by Rex, Superlogical's terminal multiplexer ( https://www.superlogical.com/rex ) – a player you can arrange and script like terminal panes.",
+   "description": "Plays – a video player for macOS and Linux that gets HDR right. Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 2",
    "published": "2026-12-06T21:46:30.000Z",
    "signals": {
-    "points": 17,
+    "points": 18,
     "comments": 3
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Plays",
+    "summary": "HDR video player for macOS and Linux",
+    "customer": "Developers and video editors",
+    "businessModel": "Open source / donations",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 4,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Niche audience of desktop power users.",
+     "competition": "VLC and other media players dominate.",
+     "buildability": "Complex desktop app requiring low-level hardware integration.",
+     "local": "Low relevance to local business needs in Uzbekistan.",
+     "monetization": "Difficult to monetize open-source desktop players."
+    },
+    "localIdea": "Not a good fit for Uzbekistan due to niche desktop focus."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 3,
+     "competition": 4,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 2
+    },
+    "total": 3.4
+   }
   },
   "hackernews:50774390": {
    "id": "hackernews:50774390",
@@ -45689,7 +46250,7 @@
    "description": "GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android). Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace. It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows ( https://github.com/ironpark/gvx-desktop ) . I paid special attention to minimizing drift from gVisor and designed the architecture for easy maintenance while tracking upstream. Any feedback is welcome.",
    "published": "2026-12-05T15:20:15.000Z",
    "signals": {
-    "points": 70,
+    "points": 74,
     "comments": 16
    },
    "tags": [],
@@ -45706,8 +46267,8 @@
    "description": "Meta – Multi-repo workspaces and parallel Git worktree sets in Rust. We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.yaml file defines child repo folders and git uris. That's it. gitignore the children, and you now have scoped repos in a repeatable structure. Add --recursive and --all flags, and now you have the ability to manage graphs of repos as if they were a monorepo but with per-repo permissions, per-repo ci and deployment concerns, no platform or language idiosyncrasies, etc. We use it daily on a graph of ~110 nested repos in our architecture. `meta -A project list` prints the repo graph, `meta -A exec -- ...` runs commands across them in parallel, and `meta git worktree` creates isolated worktree sets for just the repos a feature touches: - meta git clone // clones your root parent, and then clones all children - meta -A git status // do a git status on all repos in the graph - meta -A git pull // do a git pull on all repos in the graph - meta git worktree create feat-auth --repo libs/core --repo services/api --repo apps/web // create a worktree set with just the repos a feature needs - meta git worktree remove feat-auth // nuke the whole thing when done We've found frontier models make use of this naturally, spin up small worktree sets for cross-repo changes without colliding with each o",
    "published": "2026-12-03T15:07:59.000Z",
    "signals": {
-    "points": 33,
-    "comments": 11
+    "points": 34,
+    "comments": 12
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -45720,7 +46281,7 @@
    "kind": "startup",
    "name": "Jog",
    "url": "https://usejog.com",
-   "description": "Jog is a faster, cheaper, and more reliable way to run CI. Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. \r\n\r\nSwitching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend.\r\n\r\nWe have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But there’s so much more to do!\r\n\r\nWe’ve grown to hundreds of customers and 7 figures in less than a month. \r\n\r\nIf you’re fighting CI today, try out Jog.",
+   "description": "Jog is a faster, cheaper, and more reliable way to run CI. Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. \r\n\r\nSwitching to Jog is a one-line change. Billed by the second. No subscription and no minim",
    "published": "2026-12-07T17:25:59.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
@@ -45732,8 +46293,41 @@
     "Infrastructure"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Jog",
+    "summary": "Faster and cheaper CI runners for GitHub Actions.",
+    "customer": "Software developers and engineering teams",
+    "businessModel": "Pay-per-second usage fees",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 4,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large global market of software companies.",
+     "competition": "Competing with GitHub and established CI tools.",
+     "buildability": "Requires deep infrastructure expertise and time.",
+     "local": "Few local tech companies use advanced CI infrastructure.",
+     "monetization": "Clear usage-based billing model."
+    },
+    "localIdea": "Not viable for Uzbekistan due to the small local market of high-end software development teams needing advanced CI."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 4,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 5.2
+   }
   },
   "appstore:932493382": {
    "id": "appstore:932493382",
@@ -45863,6 +46457,372 @@
     "Photo & Video"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50820622": {
+   "id": "hackernews:50820622",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine",
+   "url": "https://twitter.com/redp314/status/2130027338125721705",
+   "description": "Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine.",
+   "published": "2026-12-09T09:55:27.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50807506": {
+   "id": "hackernews:50807506",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Gaussian Splat of a Blue Morpho Didius",
+   "url": "https://superspl.at/scene/5a0f9818",
+   "description": "Gaussian Splat of a Blue Morpho Didius. Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044",
+   "published": "2026-12-08T12:47:49.000Z",
+   "signals": {
+    "points": 184,
+    "comments": 32
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50807502": {
+   "id": "hackernews:50807502",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Minimail",
+   "url": "https://github.com/riseandignite/minimail",
+   "description": "Minimail – A Gmail client for multiple accounts and AI agents. I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CLI does summaries, tags, drafts and auto-spam 4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don't know I opened it What it can't, yet: 1. It's local, so no mobile support 2. Gmail only 3. No local models support. AI features use Claude CLI, so that text goes to Anthropic You can run a quick demo without connecting anything: \"bun i && bun run demo\". If you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes. I know that many spend hours in email every day and want to optimize/automate different things. I see Minimail as a primitive or starting point for others to build on. So fork it and tell your Claude/Codex what you wish your Gmail would do. Any feedback is welcome.",
+   "published": "2026-12-08T12:47:36.000Z",
+   "signals": {
+    "points": 46,
+    "comments": 28
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50807427": {
+   "id": "hackernews:50807427",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Ladybird browser engine ported to Android",
+   "url": "https://tenlux.tech/ladybird/en/",
+   "description": "Ladybird browser engine ported to Android.",
+   "published": "2026-12-08T12:38:05.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50782864": {
+   "id": "hackernews:50782864",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Clx 0.6",
+   "url": "https://news.ycombinator.com/item?id=50782864",
+   "description": "Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite. Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across ",
+   "published": "2026-12-06T11:01:42.000Z",
+   "signals": {
+    "points": 95,
+    "comments": 32
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Clx Lua Compiler",
+    "summary": "Ahead-of-time Lua native compiler",
+    "customer": "Software developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 5,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Niche tool for Lua programming language users.",
+     "competition": "Existing compilers and interpreters.",
+     "buildability": "Requires advanced systems programming skills.",
+     "local": "Little demand for niche compiler tools locally.",
+     "monetization": "Open source projects are hard to monetize."
+    },
+    "localIdea": "Not suitable as a commercial startup for Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.2,
+     "market": 4,
+     "competition": 5,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 2
+    },
+    "total": 4.9
+   }
+  },
+  "hackernews:50779728": {
+   "id": "hackernews:50779728",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Agora",
+   "url": "https://news.ycombinator.com/item?id=50779728",
+   "description": "Agora – The Project Explorer (2.5D/3D Civ style). My taxonomy: cooperative environments comprise 3 first class citizens - Documents, Data and Code. The glue code to service immutable Docs (text, media) was replaced with introduction of HTTP/HTML by Sir Tim. Mutable Data for multi-user environments a",
+   "published": "2026-12-06T00:54:13.000Z",
+   "signals": {
+    "points": 25,
+    "comments": 8
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Agora Project Explorer",
+    "summary": "Civilization style project explorer combining docs data and code",
+    "customer": "Software architects",
+    "businessModel": "SaaS",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 6,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Complex developer tools have smaller initial markets.",
+     "competition": "Many project management tools exist.",
+     "buildability": "Very complex multi-disciplinary system to build.",
+     "local": "Too complex for the current local market maturity.",
+     "monetization": "Standard enterprise SaaS model."
+    },
+    "localIdea": "Too complex to build as an MVP for the local market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 4,
+     "competition": 6,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 5
+    },
+    "total": 4.7
+   }
+  },
+  "hackernews:50777569": {
+   "id": "hackernews:50777569",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "FiiO Snowsky Disc player custom firmware",
+   "url": "https://github.com/olegantonyan/discfw",
+   "description": "FiiO Snowsky Disc player custom firmware. This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately. discfw is new rootfs built in buildroot on top of stock kernel. Among improvements to performance and functionality is also about 20% more pow",
+   "published": "2026-12-05T20:37:56.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 26
+   },
+   "tags": [],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "FiiO Snowsky Custom Firmware",
+    "summary": "Custom builtroot firmware for audio disc players",
+    "customer": "Audiophiles and hardware tinkerers",
+    "businessModel": "Open source / donations",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 7,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Extremely niche hardware enthusiast market.",
+     "competition": "Few people make custom firmware for niche players.",
+     "buildability": "Requires deep low-level embedded systems knowledge.",
+     "local": "Almost no local market for niche audiophile hardware.",
+     "monetization": "Very hard to monetize custom firmware."
+    },
+    "localIdea": "Not a viable startup idea for Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 2,
+     "competition": 7,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 4.3
+   }
+  },
+  "ycombinator:sisyphus-labs": {
+   "id": "ycombinator:sisyphus-labs",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Sisyphus Labs",
+   "url": "https://sisyphuslabs.ai",
+   "description": "Dori, the super-agent that works like you.",
+   "published": "2026-12-04T07:25:47.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 1
+   },
+   "tags": [
+    "B2B",
+    "Developer Tools",
+    "Open Source",
+    "AI Assistant"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round": {
+   "id": "techcrunch:/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+   "published": "2026-12-08T22:54:27.000Z",
+   "signals": {
+    "fundingUsd": 126000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "AI",
+    "data",
+    "robots"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal": {
+   "id": "techcrunch:/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "description": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+   "published": "2026-12-08T18:00:00.000Z",
+   "signals": {
+    "fundingUsd": 125000000
+   },
+   "tags": [
+    "Startups",
+    "Transportation",
+    "Mottu",
+    "Uber"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem": {
+   "id": "techcrunch:/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "description": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+   "published": "2026-12-08T16:41:00.000Z",
+   "signals": {
+    "fundingUsd": 35000000
+   },
+   "tags": [
+    "Crypto",
+    "Security",
+    "Startups",
+    "cybersecurity",
+    "Exclusive",
+    "Formal"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": {
+   "id": "techcrunch:/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+   "published": "2026-12-08T14:00:00.000Z",
+   "signals": {
+    "fundingUsd": 6000000
+   },
+   "tags": [
+    "AI",
+    "Apps",
+    "Commerce",
+    "Fundraising",
+    "Startups",
+    "food ordering",
+    "grubhub"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6754301136": {
+   "id": "appstore:6754301136",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Swerve: AI Chat & Stories",
+   "url": "https://apps.apple.com/us/app/swerve-ai-chat-stories/id6754301136",
+   "description": "iPhone app by MSPW Labs, Inc.. Category: Entertainment. Now #73 in US top free apps.",
+   "published": "2026-12-09T14:56:45.822Z",
+   "signals": {
+    "chartRank": 73
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6758488675": {
+   "id": "appstore:6758488675",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "EMOCHI World: AI Story Chat",
+   "url": "https://apps.apple.com/us/app/emochi-world-ai-story-chat/id6758488675",
+   "description": "iPhone app by MESORA PTE. LTD.. Category: Entertainment. Now #84 in US top free apps.",
+   "published": "2026-12-09T14:56:45.822Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-09T14:56:45.901Z",
    "ai": null,
    "score": null
   }
