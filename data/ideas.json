@@ -40525,7 +40525,7 @@
    "description": "iPhone app by Google. Category: Music, Entertainment. Now #42 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 42
+    "chartRank": 64
    },
    "tags": [
     "Music",
@@ -40558,14 +40558,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8,
+     "momentum": 6.9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2
+    "total": 1.7
    }
   },
   "appstore:546505307": {
@@ -40788,7 +40788,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity. Now #84 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 84
+    "chartRank": 99
    },
    "tags": [
     "Productivity"
@@ -40820,14 +40820,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 5.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 1.3
    }
   },
   "appstore:842849113": {
@@ -41104,7 +41104,7 @@
    "description": "iPhone app by Meta Platforms, Inc.. Category: Social Networking, Productivity. Now #95 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 82
    },
    "tags": [
     "Social Networking",
@@ -41137,14 +41137,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 6,
      "market": 10,
      "competition": 0,
      "buildability": 0,
      "local": 5,
      "monetization": 5
     },
-    "total": 4.6
+    "total": 4.7
    }
   },
   "appstore:288429040": {
@@ -41313,7 +41313,7 @@
    "description": "iPhone app by Chick-fil-A, Inc.. Category: Food & Drink, Lifestyle. Now #99 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 92
+    "chartRank": 89
    },
    "tags": [
     "Food & Drink",
@@ -41346,14 +41346,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.6,
      "market": 9,
      "competition": 1,
      "buildability": 3,
      "local": 3,
      "monetization": 8
     },
-    "total": 5
+    "total": 5.1
    }
   },
   "appstore:1638253339": {
@@ -42492,7 +42492,7 @@
    "description": "iPhone app by Brew Culture, LLC. Category: Food & Drink. Now #83 in US top free apps.",
    "published": "2026-12-04T03:14:55.269Z",
    "signals": {
-    "chartRank": 83
+    "chartRank": 81
    },
    "tags": [
     "Food & Drink"
@@ -42524,14 +42524,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6,
      "market": 7,
      "competition": 8,
      "buildability": 8,
      "local": 7,
      "monetization": 6
     },
-    "total": 6.9
+    "total": 7
    },
    "seenIn": [
     "appstore"
@@ -44399,7 +44399,7 @@
    "description": "iPhone app by Ticketmaster. Category: Entertainment, Music. Now #97 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 70
    },
    "tags": [
     "Entertainment",
@@ -44432,14 +44432,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 6.6,
      "market": 8,
      "competition": 7,
      "buildability": 6,
      "local": 9,
      "monetization": 8
     },
-    "total": 7
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -45144,7 +45144,7 @@
    "description": "German Enigma Machine Walkthrough.",
    "published": "2026-12-06T21:36:50.000Z",
    "signals": {
-    "points": 173,
+    "points": 175,
     "comments": 20
    },
    "tags": [],
@@ -45195,7 +45195,7 @@
    "published": "2026-12-06T17:20:26.000Z",
    "signals": {
     "points": 33,
-    "comments": 21
+    "comments": 22
    },
    "tags": [],
    "firstSeen": "2026-12-07T11:37:56.708Z",
@@ -45350,7 +45350,7 @@
    "description": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies. Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback. https://github.c",
    "published": "2026-12-04T21:39:40.000Z",
    "signals": {
-    "points": 15,
+    "points": 16,
     "comments": 12
    },
    "tags": [],
@@ -45381,14 +45381,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.9,
+     "momentum": 5,
      "market": 6,
      "competition": 6,
      "buildability": 3,
      "local": 5,
      "monetization": 7
     },
-    "total": 5.2
+    "total": 5.3
    },
    "seenIn": [
     "hackernews"
@@ -45884,13 +45884,49 @@
    "description": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows.",
    "published": "2026-12-08T01:55:52.000Z",
    "signals": {
-    "points": 81,
-    "comments": 21
+    "points": 82,
+    "comments": 22
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Postbird Local",
+    "summary": "Lightweight Postgres database GUI for developers.",
+    "customer": "Software developers and database admins.",
+    "businessModel": "Paid desktop license or open-source donations.",
+    "category": "Developer Tools",
+    "geography": "Central Asia",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing IT sector and software outsourcing in Tashkent.",
+     "competition": "Few lightweight desktop tools tailored for regional devs.",
+     "buildability": "Easy MVP for a small engineering team in weeks.",
+     "local": "Great fit for local tech hubs and outsourcing companies.",
+     "monetization": "One-time software license fee via Click or Payme."
+    },
+    "localIdea": "Market directly to local IT outsourcing companies and coding bootcamps in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.9,
+     "market": 6,
+     "competition": 8,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50802246": {
    "id": "hackernews:50802246",
@@ -45898,16 +45934,52 @@
    "kind": "startup",
    "name": "Frostbyte",
    "url": "https://getfrostbyte.dev/?via=hn",
-   "description": "Frostbyte – A lightweight Linear alternative for you and Claude Code. Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never used most of the features the big tools offer, so Frostbyte railroads you into the three things I think are the most important: - Getting ideas out of my head and into a more detailed plan before I forget them - Planning work in rel",
+   "description": "Frostbyte – A lightweight Linear alternative for you and Claude Code. Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So",
    "published": "2026-12-07T23:38:36.000Z",
    "signals": {
-    "points": 56,
-    "comments": 36
+    "points": 57,
+    "comments": 39
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "TaskFlow AI",
+    "summary": "Project management tool integrated with AI coding agents.",
+    "customer": "Local software development teams and startups.",
+    "businessModel": "SaaS subscription per user.",
+    "category": "Productivity",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Many software startups launching in Central Asia.",
+     "competition": "Linear is too complex, Trello is too basic.",
+     "buildability": "Can build a web-based board in weeks.",
+     "local": "Localized support and pricing for Uzbek tech companies.",
+     "monetization": "Monthly SaaS subscription paid in local currency."
+    },
+    "localIdea": "Build a simplified project tracker with Telegram bot notifications for task updates, highly popular in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 7,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50799160": {
    "id": "hackernews:50799160",
@@ -45918,13 +45990,46 @@
    "description": "I found a dead Microsoft URL on a $3 shirt and registered it.",
    "published": "2026-12-07T19:11:24.000Z",
    "signals": {
-    "points": 532,
-    "comments": 105
+    "points": 544,
+    "comments": 110
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Dead URL Registration Story",
+    "summary": "An anecdote about buying an expired corporate URL from a t-shirt.",
+    "customer": "Blog readers",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 10,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Just a news anecdote",
+     "competition": "Not applicable",
+     "buildability": "Not a product",
+     "local": "Not applicable",
+     "monetization": "No revenue model"
+    },
+    "localIdea": "Not a business idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 1,
+     "competition": 5,
+     "buildability": 10,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 5.8
+   }
   },
   "hackernews:50798894": {
    "id": "hackernews:50798894",
@@ -45935,8 +46040,8 @@
    "description": "A map of where your savings would last a lifetime.",
    "published": "2026-12-07T18:50:29.000Z",
    "signals": {
-    "points": 125,
-    "comments": 98
+    "points": 129,
+    "comments": 101
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -45966,7 +46071,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.4,
+     "momentum": 9.5,
      "market": 6,
      "competition": 7,
      "buildability": 8,
@@ -45989,7 +46094,7 @@
    "published": "2026-12-07T14:51:24.000Z",
    "signals": {
     "points": 21,
-    "comments": 8
+    "comments": 9
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46019,7 +46124,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.5,
      "market": 7,
      "competition": 8,
      "buildability": 8,
@@ -46094,8 +46199,8 @@
    "description": "Low-Poly Version of Helsinki. After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely available data stream of real-time pub",
    "published": "2026-12-07T09:06:16.000Z",
    "signals": {
-    "points": 152,
-    "comments": 49
+    "points": 154,
+    "comments": 50
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46125,7 +46230,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 9.3,
      "market": 7,
      "competition": 9,
      "buildability": 6,
@@ -46147,8 +46252,8 @@
    "description": "WhatUpSF – A web radio app that plays artists performing in SF tonight. I've lived in San Francisco for over 15 years and wanted a different way to discover the city's live music scene. What if the city itself curated a radio station every day? I built WhatUpSF, a web radio app that follows the cale",
    "published": "2026-12-07T00:32:19.000Z",
    "signals": {
-    "points": 15,
-    "comments": 0
+    "points": 16,
+    "comments": 1
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46178,7 +46283,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.8,
+     "momentum": 4.9,
      "market": 5,
      "competition": 10,
      "buildability": 9,
@@ -46200,7 +46305,7 @@
    "description": "Plays – a video player for macOS and Linux that gets HDR right. Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 2",
    "published": "2026-12-06T21:46:30.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 3
    },
    "tags": [],
@@ -46231,14 +46336,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 3,
      "competition": 4,
      "buildability": 2,
      "local": 3,
      "monetization": 2
     },
-    "total": 3.4
+    "total": 3.5
    }
   },
   "hackernews:50774390": {
@@ -46247,16 +46352,49 @@
    "kind": "startup",
    "name": "GVX",
    "url": "https://github.com/gfire-sigs/gvx",
-   "description": "GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android). Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace. It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows ( https://github.com/ironpark/gvx-desktop ) . I paid special attention to minimizing drift from gVisor and designed the architecture for easy maintenance while tracking upstream. Any feedback is welcome.",
+   "description": "GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android). Hi HackerNews, I'm the author of gvx. I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor's Sentry application kernel in userspace. It supports standard",
    "published": "2026-12-05T15:20:15.000Z",
    "signals": {
-    "points": 74,
+    "points": 77,
     "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "GVX Container Runner",
+    "summary": "Unprivileged Linux containers via gVisor for desktop OS.",
+    "customer": "Software developers and DevOps engineers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 4,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Niche DevOps tool",
+     "competition": "Docker and Podman dominate",
+     "buildability": "Requires deep systems programming",
+     "local": "Global developer utility",
+     "monetization": "Hard to monetize open-source CLI tools"
+    },
+    "localIdea": "Too technical and niche for a local startup focus."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.7,
+     "market": 5,
+     "competition": 4,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 3
+    },
+    "total": 4.9
+   }
   },
   "hackernews:50746858": {
    "id": "hackernews:50746858",
@@ -46264,7 +46402,7 @@
    "kind": "startup",
    "name": "Meta",
    "url": "https://github.com/gitkb/meta",
-   "description": "Meta – Multi-repo workspaces and parallel Git worktree sets in Rust. We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.yaml file defines child repo folders and git uris. That's it. gitignore the children, and you now have scoped repos in a repeatable structure. Add --recursive and --all flags, and now you have the ability to manage graphs of repos as if they were a monorepo but with per-repo permissions, per-repo ci and deployment concerns, no platform or language idiosyncrasies, etc. We use it daily on a graph of ~110 nested repos in our architecture. `meta -A project list` prints the repo graph, `meta -A exec -- ...` runs commands across them in parallel, and `meta git worktree` creates isolated worktree sets for just the repos a feature touches: - meta git clone // clones your root parent, and then clones all children - meta -A git status // do a git status on all repos in the graph - meta -A git pull // do a git pull on all repos in the graph - meta git worktree create feat-auth --repo libs/core --repo services/api --repo apps/web // create a worktree set with just the repos a feature needs - meta git worktree remove feat-auth // nuke the whole thing when done We've found frontier models make use of this naturally, spin up small worktree sets for cross-repo changes without colliding with each o",
+   "description": "Meta – Multi-repo workspaces and parallel Git worktree sets in Rust. We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo's .meta.",
    "published": "2026-12-03T15:07:59.000Z",
    "signals": {
     "points": 34,
@@ -46272,8 +46410,41 @@
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Meta",
+    "summary": "Multi-repo workspaces and parallel Git worktree sets in Rust.",
+    "customer": "Developers",
+    "businessModel": "Open source, free",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche audience of software developers.",
+     "competition": "Many git workflow tools exist.",
+     "buildability": "Can be built by skilled engineers in months.",
+     "local": "Can be used by local software development teams.",
+     "monetization": "Hard to monetize open-source command-line tools directly."
+    },
+    "localIdea": "Not a direct business opportunity since it is an open-source developer utility with no clear monetization."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 4,
+     "competition": 7,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 1
+    },
+    "total": 5
+   }
   },
   "ycombinator:jog": {
    "id": "ycombinator:jog",
@@ -46345,8 +46516,44 @@
     "Travel"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Uzbekistan Neobank",
+    "summary": "Digital-first mobile banking and multi-currency travel card.",
+    "customer": "Tech-savvy citizens and travelers.",
+    "businessModel": "Interchange fees, subscription plans, and FX markup.",
+    "category": "Fintech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 6,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "High smartphone penetration and growing digital finance usage.",
+     "competition": "Traditional banks are slow, but fintech apps are growing.",
+     "buildability": "Requires heavy regulatory approvals and banking licenses.",
+     "local": "Must integrate tightly with Humo, Uzcard, Click, and Payme.",
+     "monetization": "Commissions on transactions and card subscriptions."
+    },
+    "localIdea": "Build a sleek financial super-app offering virtual cards, easy money transfers, and high-yield savings in local currency."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.9,
+     "market": 9,
+     "competition": 6,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 9
+    },
+    "total": 7.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:1043837948": {
    "id": "appstore:1043837948",
@@ -46364,8 +46571,41 @@
     "Lifestyle"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.7
+   }
   },
   "appstore:417356701": {
    "id": "appstore:417356701",
@@ -46382,8 +46622,41 @@
     "Entertainment"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.6
+   }
   },
   "appstore:1111876388": {
    "id": "appstore:1111876388",
@@ -46401,8 +46674,41 @@
     "Utilities"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
   },
   "appstore:1593779280": {
    "id": "appstore:1593779280",
@@ -46420,8 +46726,44 @@
     "Social Networking"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzbekRecipes",
+    "summary": "Recipe sharing and meal planning mobile app.",
+    "customer": "Urban families and busy parents in Tashkent.",
+    "businessModel": "Subscriptions for premium diet plans and grocery store ads.",
+    "category": "Food & Drink",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Large population with deep cooking traditions.",
+     "competition": "Few localized meal planning apps exist.",
+     "buildability": "Simple mobile app to build quickly.",
+     "local": "Fits local food culture and uses local payment methods.",
+     "monetization": "Easy to charge for premium recipes or partner with supermarkets."
+    },
+    "localIdea": "Focus on traditional Uzbek dishes like plov and manti, add local grocery delivery integration via Uzum Market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 6
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:1558240027": {
    "id": "appstore:1558240027",
@@ -46439,8 +46781,41 @@
     "Photo & Video"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Meta AI",
+    "summary": "AI assistant built into social media platforms.",
+    "customer": "Global smartphone users",
+    "businessModel": "Ad revenue",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 10,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Massive global market",
+     "competition": "Dominated by tech giants",
+     "buildability": "Requires billions in infrastructure",
+     "local": "Not localized for Uzbekistan",
+     "monetization": "Indirect ad monetization"
+    },
+    "localIdea": "Not viable to copy directly."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 10,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.5
+   }
   },
   "appstore:962194608": {
    "id": "appstore:962194608",
@@ -46457,8 +46832,41 @@
     "Photo & Video"
    ],
    "firstSeen": "2026-12-08T13:17:13.564Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Google Photos",
+    "summary": "Cloud photo backup and editing service.",
+    "customer": "Smartphone users",
+    "businessModel": "Freemium cloud storage",
+    "category": "Photo & Video",
+    "geography": "Global",
+    "scores": {
+     "market": 10,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Global scale",
+     "competition": "Built into every phone OS",
+     "buildability": "Requires massive infrastructure",
+     "local": "Global product",
+     "monetization": "Storage subscriptions"
+    },
+    "localIdea": "Not viable to copy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 10,
+     "competition": 1,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.4
+   }
   },
   "hackernews:50820622": {
    "id": "hackernews:50820622",
@@ -46469,13 +46877,46 @@
    "description": "Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine.",
    "published": "2026-12-09T09:55:27.000Z",
    "signals": {
-    "points": 16,
-    "comments": 0
+    "points": 22,
+    "comments": 2
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
   },
   "hackernews:50807506": {
    "id": "hackernews:50807506",
@@ -46483,16 +46924,49 @@
    "kind": "startup",
    "name": "Gaussian Splat of a Blue Morpho Didius",
    "url": "https://superspl.at/scene/5a0f9818",
-   "description": "Gaussian Splat of a Blue Morpho Didius. Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044",
+   "description": "Gaussian Splat of a Blue Morpho Didius. Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.a",
    "published": "2026-12-08T12:47:49.000Z",
    "signals": {
-    "points": 184,
-    "comments": 32
+    "points": 196,
+    "comments": 33
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Gaussian Splat of a Blue Morpho Didius",
+    "summary": "3D rendering of butterfly scans using neural graphics.",
+    "customer": "3D designers and researchers",
+    "businessModel": "Open source",
+    "category": "3D Graphics",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 5,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Niche 3D graphics audience",
+     "competition": "Many graphics tech demos",
+     "buildability": "Complex tech",
+     "local": "Not relevant to local market",
+     "monetization": "Hard to monetize directly"
+    },
+    "localIdea": "Not relevant for Uzbekistan market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.5,
+     "market": 3,
+     "competition": 5,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 2
+    },
+    "total": 5.1
+   }
   },
   "hackernews:50807502": {
    "id": "hackernews:50807502",
@@ -46500,16 +46974,52 @@
    "kind": "startup",
    "name": "Minimail",
    "url": "https://github.com/riseandignite/minimail",
-   "description": "Minimail – A Gmail client for multiple accounts and AI agents. I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CLI does summaries, tags, drafts and auto-spam 4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don't know I opened it What it can't, yet: 1. It's local, so no mobile support 2. Gmail only 3. No local models support. AI features use Claude CLI, so that text goes to Anthropic You can run a quick demo without connecting anything: \"bun i && bun run demo\". If you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes. I know that many spend hours in email every day and want to optimize/automate different things. I see Minimail as a primitive or starting point for others to build on. So fork it and tell your Claude/Codex what you wish your Gmail would do. Any feedback is welcome.",
+   "description": "Minimail – A Gmail client for multiple accounts and AI agents. I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and ope",
    "published": "2026-12-08T12:47:36.000Z",
    "signals": {
-    "points": 46,
-    "comments": 28
+    "points": 54,
+    "comments": 34
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzMail AI",
+    "summary": "Local email client with AI features and unified inbox.",
+    "customer": "Local office workers and freelancers.",
+    "businessModel": "Freemium desktop app with pro features.",
+    "category": "Productivity",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing white-collar workforce in Tashkent.",
+     "competition": "Low competition for desktop email clients.",
+     "buildability": "Can be built quickly using open-source mail libraries.",
+     "local": "Useful for Russian and Uzbek speakers.",
+     "monetization": "Paid upgrade for advanced AI automation tools."
+    },
+    "localIdea": "Add support for local mail providers and Yandex, and integrate local AI translation for English and Russian emails."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.3,
+     "market": 6,
+     "competition": 7,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50807427": {
    "id": "hackernews:50807427",
@@ -46525,8 +47035,41 @@
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Ladybird Android Port",
+    "summary": "Independent web browser engine ported to mobile.",
+    "customer": "Developers and tech enthusiasts",
+    "businessModel": "Open source donations",
+    "category": "Browsers",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche browser project",
+     "competition": "Dominated by Blink and WebKit",
+     "buildability": "Extremely hard browser engine development",
+     "local": "Global developer tool",
+     "monetization": "Donations only"
+    },
+    "localIdea": "Not suitable for local startups."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 2.9
+   }
   },
   "hackernews:50782864": {
    "id": "hackernews:50782864",
@@ -46537,8 +47080,8 @@
    "description": "Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite. Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across ",
    "published": "2026-12-06T11:01:42.000Z",
    "signals": {
-    "points": 95,
-    "comments": 32
+    "points": 99,
+    "comments": 33
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -46568,7 +47111,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.2,
+     "momentum": 8.3,
      "market": 4,
      "competition": 5,
      "buildability": 3,
@@ -46587,8 +47130,8 @@
    "description": "Agora – The Project Explorer (2.5D/3D Civ style). My taxonomy: cooperative environments comprise 3 first class citizens - Documents, Data and Code. The glue code to service immutable Docs (text, media) was replaced with introduction of HTTP/HTML by Sir Tim. Mutable Data for multi-user environments a",
    "published": "2026-12-06T00:54:13.000Z",
    "signals": {
-    "points": 25,
-    "comments": 8
+    "points": 26,
+    "comments": 9
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -46618,7 +47161,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.8,
      "market": 4,
      "competition": 6,
      "buildability": 3,
@@ -46637,8 +47180,8 @@
    "description": "FiiO Snowsky Disc player custom firmware. This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately. discfw is new rootfs built in buildroot on top of stock kernel. Among improvements to performance and functionality is also about 20% more pow",
    "published": "2026-12-05T20:37:56.000Z",
    "signals": {
-    "points": 54,
-    "comments": 26
+    "points": 59,
+    "comments": 28
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -46668,7 +47211,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.4,
      "market": 2,
      "competition": 7,
      "buildability": 3,
@@ -46697,8 +47240,44 @@
     "AI Assistant"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Dori AI",
+    "summary": "AI super-agent that works like a human.",
+    "customer": "B2B software companies",
+    "businessModel": "SaaS subscription",
+    "category": "AI Assistant",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 6,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Huge demand for AI productivity tools globally.",
+     "competition": "Many AI agents exist, but super-agents are emerging.",
+     "buildability": "Requires advanced AI research and engineering.",
+     "local": "Can be used by local IT outstaffing companies.",
+     "monetization": "Monthly subscription per active user."
+    },
+    "localIdea": "Adapt the AI to support Uzbek and Russian languages for local customer support and software development automation."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 9,
+     "competition": 6,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 9
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "techcrunch:/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round": {
    "id": "techcrunch:/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
@@ -46719,8 +47298,41 @@
     "robots"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.3,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.3
+   }
   },
   "techcrunch:/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal": {
    "id": "techcrunch:/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
@@ -46740,8 +47352,44 @@
     "Uber"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Mottu Clone",
+    "summary": "Motorcycle rental platform for delivery workers.",
+    "customer": "Delivery couriers and gig workers.",
+    "businessModel": "Daily or weekly bike rental fees.",
+    "category": "Transportation",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 5,
+     "local": 9,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Huge demand from growing food delivery services.",
+     "competition": "Few structured rental options exist.",
+     "buildability": "Requires buying physical bikes and managing maintenance.",
+     "local": "Fits the booming delivery market in Tashkent.",
+     "monetization": "Steady recurring rental income from workers."
+    },
+    "localIdea": "Partner with local delivery apps like Yandex and Uzum to rent bikes directly to couriers using Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.3,
+     "market": 8,
+     "competition": 8,
+     "buildability": 5,
+     "local": 9,
+     "monetization": 9
+    },
+    "total": 8.1
+   },
+   "seenIn": [
+    "techcrunch"
+   ]
   },
   "techcrunch:/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem": {
    "id": "techcrunch:/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
@@ -46763,8 +47411,41 @@
     "Formal"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.6,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.9
+   }
   },
   "techcrunch:/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": {
    "id": "techcrunch:/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
@@ -46787,8 +47468,41 @@
     "grubhub"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.3
+   }
   },
   "appstore:6754301136": {
    "id": "appstore:6754301136",
@@ -46825,6 +47539,754 @@
    "firstSeen": "2026-12-09T14:56:45.901Z",
    "ai": null,
    "score": null
+  },
+  "hackernews:50833907": {
+   "id": "hackernews:50833907",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Ultra-wideband pt. 1",
+   "url": "https://awill.co/uwb-pt1",
+   "description": "Ultra-wideband pt. 1 – how it works. an introduction to magical technology known as ultra-wideband(uwb).",
+   "published": "2026-12-10T05:26:16.000Z",
+   "signals": {
+    "points": 55,
+    "comments": 17
+   },
+   "tags": [],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Ultra-wideband pt. 1",
+    "summary": "Technical article explaining ultra-wideband technology.",
+    "customer": "Engineers",
+    "businessModel": "None",
+    "category": "Technology",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 9,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche technical audience.",
+     "competition": "Informational content.",
+     "buildability": "Easy to read.",
+     "local": "Language barrier for local readers.",
+     "monetization": "No direct monetization."
+    },
+    "localIdea": "Not a business idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 2,
+     "competition": 5,
+     "buildability": 9,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 5.1
+   }
+  },
+  "hackernews:50831784": {
+   "id": "hackernews:50831784",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Canaryfile. Post-quantum E2EE file sending",
+   "url": "https://canaryfile.com",
+   "description": "Canaryfile. Post-quantum E2EE file sending. For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key.",
+   "published": "2026-12-10T00:56:54.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Canaryfile",
+    "summary": "Post-quantum encrypted file sharing tool.",
+    "customer": "Privacy-conscious users and businesses",
+    "businessModel": "Freemium subscription",
+    "category": "Security",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing demand for data security.",
+     "competition": "Few local encrypted sharing tools.",
+     "buildability": "Can build with open-source crypto libraries.",
+     "local": "Useful for local legal and financial firms.",
+     "monetization": "Paid tiers for larger files."
+    },
+    "localIdea": "Offer secure file transfer for local banks and law firms needing high data privacy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50829555": {
+   "id": "hackernews:50829555",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "NearAuth",
+   "url": "https://nearauth.ai/continuous-authentication",
+   "description": "NearAuth – Your phone being next to your laptop is the second factor.",
+   "published": "2026-12-09T21:57:34.000Z",
+   "signals": {
+    "points": 37,
+    "comments": 47
+   },
+   "tags": [],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50823019": {
+   "id": "hackernews:50823019",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "The Sticker Kitchen",
+   "url": "https://thestickerkitchen.com",
+   "description": "The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers. Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We've just received our first sample batches from the printer and we were surprised how much we loved them!! People have been commenting on them and asking how they can get them too. They definitely add some fun to our house. Feedback on any part of the experience will be so welcome! We want this to be a fun, wholesome and easy experience. The main problem we have so far is likeness on the photographic style (we provide 4 distinct styles, and were considering removing photographic but when it gets it right it works very well). We have a flow for adding extra photos of the person to improve the likeness but it's limited in how well it works. Would love if someone had ideas on this. US only for now. We can't guarantee that the sheets will come before Christmas, but our printing partner gives 5-8 days for delivery and we aim to have a This is related to what I built last year (custom coloring books - https://news.ycombinator.com/item?id=43791992 ), except I've made it way leaner and better. People only now have to upload one photo, it's much much cheaper, and it's much easier to mail. I also think it's more fun. Thanks for taking a look!",
+   "published": "2026-12-09T14:30:26.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 20
+   },
+   "tags": [],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50822726": {
+   "id": "hackernews:50822726",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Entity MCP for AI agents",
+   "url": "https://github.com/yourappspace/yourappspace-mcp",
+   "description": "Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL.",
+   "published": "2026-12-09T14:05:34.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50822260": {
+   "id": "hackernews:50822260",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A modeling kernel for architecture based on paper surfaces, built solo",
+   "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+   "description": "A modeling kernel for architecture based on paper surfaces, built solo. Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the brows",
+   "published": "2026-12-09T13:21:22.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 4
+   },
+   "tags": [],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "",
+    "summary": "",
+    "customer": "",
+    "businessModel": "",
+    "category": "Other",
+    "geography": "",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.2
+   }
+  },
+  "ycombinator:valkai": {
+   "id": "ycombinator:valkai",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Valkai",
+   "url": "https://www.valkai.com/",
+   "description": "Valkai is an AI-powered workspace designed for life sciences teams. Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies.",
+   "published": "2026-12-09T23:25:58.000Z",
+   "signals": {
+    "ycBatch": "Winter 2025",
+    "teamSize": 17
+   },
+   "tags": [
+    "Healthcare",
+    "Medical Devices",
+    "Biotech"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
+   "id": "techcrunch:/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "description": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "published": "2026-12-10T16:39:55.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "ai agent",
+    "instinct"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Instinct AI Agent",
+    "summary": "AI assistant integrated into Google Messages via RCS.",
+    "customer": "Mobile phone users",
+    "businessModel": "Subscription and platform fees",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 3,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Billions of messaging users.",
+     "competition": "Dominated by big tech.",
+     "buildability": "Requires deep telecom partnerships.",
+     "local": "RCS adoption is low in Uzbekistan.",
+     "monetization": "Subscription model."
+    },
+    "localIdea": "Not suitable for a small startup to copy directly."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 8,
+     "competition": 3,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 4.9
+   }
+  },
+  "techcrunch:/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place": {
+   "id": "techcrunch:/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "description": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "published": "2026-12-10T15:20:13.000Z",
+   "signals": {
+    "fundingUsd": 4200000
+   },
+   "tags": [
+    "AI",
+    "Apps",
+    "Startups",
+    "email"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Sunflower AI",
+    "summary": "AI-powered email management and drafting app.",
+    "customer": "Professionals",
+    "businessModel": "Monthly subscription",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Millions of office workers globally.",
+     "competition": "Growing AI email tools market.",
+     "buildability": "Can use existing LLM APIs.",
+     "local": "Useful for international businesses in Uzbekistan.",
+     "monetization": "SaaS subscription."
+    },
+    "localIdea": "Build an AI assistant tailored for local corporate email in Russian and Uzbek."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 7,
+     "competition": 5,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "techcrunch"
+   ]
+  },
+  "techcrunch:/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
+   "id": "techcrunch:/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "description": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "published": "2026-12-10T13:00:00.000Z",
+   "signals": {
+    "fundingUsd": 1350000000
+   },
+   "tags": [
+    "Startups",
+    "AI",
+    "Index Ventures",
+    "Palantir",
+    "Exclusive",
+    "ICONIQ"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Conduct",
+    "summary": "AI-driven software modernization for enterprises.",
+    "customer": "Large enterprises",
+    "businessModel": "Enterprise software license",
+    "category": "AI",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Large enterprise IT budgets.",
+     "competition": "High tech complexity.",
+     "buildability": "Needs elite engineering talent.",
+     "local": "Small enterprise market in Uzbekistan.",
+     "monetization": "Large annual contracts."
+    },
+    "localIdea": "Too advanced and enterprise-focused for the local market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 8,
+     "competition": 7,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 9
+    },
+    "total": 7
+   }
+  },
+  "techcrunch:/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months": {
+   "id": "techcrunch:/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "description": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+   "published": "2026-12-09T19:11:23.000Z",
+   "signals": {
+    "fundingUsd": 500000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "TC",
+    "AI",
+    "Exa Labs"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
+   "id": "techcrunch:/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+   "published": "2026-12-09T17:00:00.000Z",
+   "signals": {
+    "fundingUsd": 41000000
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "a16z",
+    "Exclusive",
+    "fig",
+    "General Catalyst",
+    "vibe coding"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards": {
+   "id": "techcrunch:/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+   "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+   "description": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+   "published": "2026-12-09T16:44:28.000Z",
+   "signals": {
+    "fundingUsd": 50000000
+   },
+   "tags": [
+    "Fintech",
+    "Startups",
+    "credit cards"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
+   "id": "techcrunch:/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "published": "2026-12-09T15:25:26.000Z",
+   "signals": {
+    "fundingUsd": 4500000
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "agents",
+    "Exclusive"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6596771144": {
+   "id": "appstore:6596771144",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "status - sims but social media",
+   "url": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "description": "iPhone app by WishRoll Inc.. Category: Entertainment. Now #35 in US top free apps.",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 35
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Status Social",
+    "summary": "Social network focused on status updates and media sharing.",
+    "customer": "Teens and young adults",
+    "businessModel": "In-app purchases and ads",
+    "category": "Entertainment",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Large youth demographic in Uzbekistan.",
+     "competition": "Moderate competition from Instagram and Telegram.",
+     "buildability": "Standard mobile app to build.",
+     "local": "Fits well with local youth culture.",
+     "monetization": "Ads and virtual goods."
+    },
+    "localIdea": "Adapt for local youth by integrating with Telegram login and popular local payment apps."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.3,
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6744257048": {
+   "id": "appstore:6744257048",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Tesla Robotaxi",
+   "url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048",
+   "description": "iPhone app by Tesla, Inc.. Category: Travel, Utilities. Now #74 in US top free apps.",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 74
+   },
+   "tags": [
+    "Travel",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Tesla Robotaxi",
+    "summary": "Autonomous ride-hailing app.",
+    "customer": "Passengers",
+    "businessModel": "Ride fares",
+    "category": "Travel",
+    "geography": "USA",
+    "scores": {
+     "market": 9,
+     "competition": 9,
+     "buildability": 0,
+     "local": 1,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global transport market.",
+     "competition": "Few competitors in autonomous driving.",
+     "buildability": "Requires advanced hardware and software.",
+     "local": "Not ready for Uzbekistan infrastructure.",
+     "monetization": "Per-ride fees."
+    },
+    "localIdea": "Not viable for Uzbekistan due to infrastructure limits."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 9,
+     "competition": 9,
+     "buildability": 0,
+     "local": 1,
+     "monetization": 8
+    },
+    "total": 5.7
+   }
+  },
+  "appstore:6768593043": {
+   "id": "appstore:6768593043",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "BlinkDrama - HD Short Dramas",
+   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
+   "description": "iPhone app by Atlas Ventures Culture & Technology Limited. Category: Entertainment. Now #79 in US top free apps.",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 79
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "BlinkDrama",
+    "summary": "App for streaming short vertical drama videos.",
+    "customer": "Mobile entertainment users",
+    "businessModel": "Pay-per-episode and subscription",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge demand for mobile video content.",
+     "competition": "Some TikTok and YouTube competition.",
+     "buildability": "Easy video streaming app to build.",
+     "local": "Very popular format among Uzbek youth.",
+     "monetization": "In-app purchases via Click and Payme."
+    },
+    "localIdea": "Produce short drama series in Uzbek and Russian languages about local family and romance stories."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.1,
+     "market": 8,
+     "competition": 5,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6745274862": {
+   "id": "appstore:6745274862",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "DealSeek: Coupons & Discounts",
+   "url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
+   "description": "iPhone app by DealSeek LLC. Category: Shopping. Now #80 in US top free apps.",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 80
+   },
+   "tags": [
+    "Shopping"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "DealSeek",
+    "summary": "Aggregator for coupons and local discounts.",
+    "customer": "Shoppers and local merchants",
+    "businessModel": "Merchant commissions and featured deals",
+    "category": "Shopping",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing retail market in Tashkent.",
+     "competition": "Few dedicated coupon apps exist.",
+     "buildability": "Simple marketplace app.",
+     "local": "High demand for discounts given price sensitivity.",
+     "monetization": "Commission on sales and ads."
+    },
+    "localIdea": "Partner with restaurants and clothing stores in Tashkent to offer daily digital coupons via Telegram."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.1,
+     "market": 7,
+     "competition": 6,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:967040652": {
+   "id": "appstore:967040652",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Affirm: Buy now, pay over time",
+   "url": "https://apps.apple.com/us/app/affirm-buy-now-pay-over-time/id967040652",
+   "description": "iPhone app by Affirm, Inc.. Category: Shopping, Finance. Now #98 in US top free apps.",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "tags": [
+    "Shopping",
+    "Finance"
+   ],
+   "firstSeen": "2026-12-10T16:55:30.259Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Affirm",
+    "summary": "Buy now pay later consumer financing app.",
+    "customer": "Online shoppers",
+    "businessModel": "Merchant fees and interest",
+    "category": "Finance",
+    "geography": "USA",
+    "scores": {
+     "market": 9,
+     "competition": 4,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive e-commerce growth.",
+     "competition": "Existing local installments like Uzum Nasia.",
+     "buildability": "Requires financial licenses and capital.",
+     "local": "Must comply with local banking regulations.",
+     "monetization": "Fees from merchants and late charges."
+    },
+    "localIdea": "Partner with local microfinance institutions to offer compliant BNPL for online electronics."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 9,
+     "competition": 4,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }

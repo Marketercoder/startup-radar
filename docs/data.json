@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:58:07.934Z",
+ "updated": "2026-12-10T16:56:30.431Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 38
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 16
+   "count": 19
   },
   "appstore": {
    "ok": true,
-   "count": 8
+   "count": 11
   },
   "producthunt": {
    "ok": true,
@@ -79,6 +79,51 @@
     "buildability": 8,
     "local": 7,
     "monetization": 7
+   },
+   "total": 8.1
+  },
+  {
+   "id": "techcrunch:/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "published": "2026-12-08T18:00:00.000Z",
+   "signals": {
+    "fundingUsd": 125000000
+   },
+   "isOpportunity": true,
+   "name": "Mottu Clone",
+   "summary": "Motorcycle rental platform for delivery workers.",
+   "customer": "Delivery couriers and gig workers.",
+   "businessModel": "Daily or weekly bike rental fees.",
+   "category": "Transportation",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Huge demand from growing food delivery services.",
+    "competition": "Few structured rental options exist.",
+    "buildability": "Requires buying physical bikes and managing maintenance.",
+    "local": "Fits the booming delivery market in Tashkent.",
+    "monetization": "Steady recurring rental income from workers."
+   },
+   "localIdea": "Partner with local delivery apps like Yandex and Uzum to rent bikes directly to couriers using Click and Payme.",
+   "parts": {
+    "momentum": 9.3,
+    "market": 8,
+    "competition": 8,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 9
    },
    "total": 8.1
   },
@@ -779,8 +824,8 @@
    "url": "https://helsinki.catjam.fi/",
    "published": "2026-12-07T09:06:16.000Z",
    "signals": {
-    "points": 152,
-    "comments": 49
+    "points": 154,
+    "comments": 50
    },
    "isOpportunity": true,
    "name": "Tashkent City 3D Map",
@@ -805,7 +850,7 @@
    },
    "localIdea": "Partner with Tashkent city transport authorities to build a 3D transit tracker app with local language support.",
    "parts": {
-    "momentum": 9.2,
+    "momentum": 9.3,
     "market": 7,
     "competition": 9,
     "buildability": 6,
@@ -1594,6 +1639,51 @@
    "total": 7.5
   },
   {
+   "id": "appstore:932493382",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Revolut: send, spend, and save",
+   "url": "https://apps.apple.com/us/app/revolut-send-spend-and-save/id932493382",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 24
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Neobank",
+   "summary": "Digital-first mobile banking and multi-currency travel card.",
+   "customer": "Tech-savvy citizens and travelers.",
+   "businessModel": "Interchange fees, subscription plans, and FX markup.",
+   "category": "Fintech",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "High smartphone penetration and growing digital finance usage.",
+    "competition": "Traditional banks are slow, but fintech apps are growing.",
+    "buildability": "Requires heavy regulatory approvals and banking licenses.",
+    "local": "Must integrate tightly with Humo, Uzcard, Click, and Payme.",
+    "monetization": "Commissions on transactions and card subscriptions."
+   },
+   "localIdea": "Build a sleek financial super-app offering virtual cards, easy money transfers, and high-yield savings in local currency.",
+   "parts": {
+    "momentum": 8.9,
+    "market": 9,
+    "competition": 6,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 9
+   },
+   "total": 7.5
+  },
+  {
    "id": "hackernews:50561199",
    "source": "hackernews",
    "seenIn": [
@@ -2089,6 +2179,98 @@
     "competition": 7,
     "buildability": 8,
     "local": 9,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
+   "id": "hackernews:50803342",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Postbird",
+   "url": "https://postbirdapp.com/",
+   "published": "2026-12-08T01:55:52.000Z",
+   "signals": {
+    "points": 82,
+    "comments": 22
+   },
+   "isOpportunity": true,
+   "name": "Postbird Local",
+   "summary": "Lightweight Postgres database GUI for developers.",
+   "customer": "Software developers and database admins.",
+   "businessModel": "Paid desktop license or open-source donations.",
+   "category": "Developer Tools",
+   "geography": "Central Asia",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing IT sector and software outsourcing in Tashkent.",
+    "competition": "Few lightweight desktop tools tailored for regional devs.",
+    "buildability": "Easy MVP for a small engineering team in weeks.",
+    "local": "Great fit for local tech hubs and outsourcing companies.",
+    "monetization": "One-time software license fee via Click or Payme."
+   },
+   "localIdea": "Market directly to local IT outsourcing companies and coding bootcamps in Uzbekistan.",
+   "parts": {
+    "momentum": 7.9,
+    "market": 6,
+    "competition": 8,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 7.4
+  },
+  {
+   "id": "hackernews:50802246",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Frostbyte",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "published": "2026-12-07T23:38:36.000Z",
+   "signals": {
+    "points": 57,
+    "comments": 39
+   },
+   "isOpportunity": true,
+   "name": "TaskFlow AI",
+   "summary": "Project management tool integrated with AI coding agents.",
+   "customer": "Local software development teams and startups.",
+   "businessModel": "SaaS subscription per user.",
+   "category": "Productivity",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Many software startups launching in Central Asia.",
+    "competition": "Linear is too complex, Trello is too basic.",
+    "buildability": "Can build a web-based board in weeks.",
+    "local": "Localized support and pricing for Uzbek tech companies.",
+    "monetization": "Monthly SaaS subscription paid in local currency."
+   },
+   "localIdea": "Build a simplified project tracker with Telegram bot notifications for task updates, highly popular in Uzbekistan.",
+   "parts": {
+    "momentum": 7.4,
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
     "monetization": 8
    },
    "total": 7.4
@@ -3004,6 +3186,51 @@
     "buildability": 6,
     "local": 6,
     "monetization": 7
+   },
+   "total": 7.3
+  },
+  {
+   "id": "appstore:500003565",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Ticketmaster－Buy, Sell Tickets",
+   "url": "https://apps.apple.com/us/app/ticketmaster-buy-sell-tickets/id500003565",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 70
+   },
+   "isOpportunity": true,
+   "name": "Central Asia Event Ticketing",
+   "summary": "Platform to buy and sell tickets for concerts and sports.",
+   "customer": "Event goers and concert fans.",
+   "businessModel": "Service fee per ticket sold.",
+   "category": "Entertainment",
+   "geography": "Uzbekistan and Kazakhstan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Increasing number of concerts and cultural events in Tashkent.",
+    "competition": "Dominated by traditional offline ticket booths.",
+    "buildability": "Standard marketplace and QR code generation.",
+    "local": "Integration with local payment gateways is essential.",
+    "monetization": "Commission fee on every ticket sold."
+   },
+   "localIdea": "Digitize event ticketing for concerts and football matches in Tashkent with instant Click/Payme checkout.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7.3
   },
@@ -4429,6 +4656,51 @@
    "total": 7.1
   },
   {
+   "id": "appstore:1593779280",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "ReciMe: Recipes & Meal Planner",
+   "url": "https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "isOpportunity": true,
+   "name": "UzbekRecipes",
+   "summary": "Recipe sharing and meal planning mobile app.",
+   "customer": "Urban families and busy parents in Tashkent.",
+   "businessModel": "Subscriptions for premium diet plans and grocery store ads.",
+   "category": "Food & Drink",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large population with deep cooking traditions.",
+    "competition": "Few localized meal planning apps exist.",
+    "buildability": "Simple mobile app to build quickly.",
+    "local": "Fits local food culture and uses local payment methods.",
+    "monetization": "Easy to charge for premium recipes or partner with supermarkets."
+   },
+   "localIdea": "Focus on traditional Uzbek dishes like plov and manti, add local grocery delivery integration via Uzum Market.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 6
+   },
+   "total": 7.1
+  },
+  {
    "id": "hackernews:50581403",
    "source": "hackernews",
    "seenIn": [
@@ -5348,6 +5620,51 @@
    "total": 7
   },
   {
+   "id": "appstore:6762023973",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "7 Brew Coffee",
+   "url": "https://apps.apple.com/us/app/7-brew-coffee/id6762023973",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 81
+   },
+   "isOpportunity": true,
+   "name": "Coffee Shop App",
+   "summary": "Mobile app for ordering and loyalty in coffee shop chains.",
+   "customer": "Coffee drinkers",
+   "businessModel": "In-app food sales",
+   "category": "Food & Drink",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Coffee shop culture is growing fast in Tashkent.",
+    "competition": "Few local coffee chains have good custom apps.",
+    "buildability": "Standard ordering templates make it easy to build.",
+    "local": "Coffee chains are booming in major Uzbek cities.",
+    "monetization": "Sales of coffee and pastries."
+   },
+   "localIdea": "Partner with a growing Tashkent coffee chain to launch a white-label mobile ordering and loyalty app with Payme.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50763534",
    "source": "hackernews",
    "seenIn": [
@@ -5433,51 +5750,6 @@
     "market": 9,
     "competition": 6,
     "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7
-  },
-  {
-   "id": "appstore:500003565",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Ticketmaster－Buy, Sell Tickets",
-   "url": "https://apps.apple.com/us/app/ticketmaster-buy-sell-tickets/id500003565",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 97
-   },
-   "isOpportunity": true,
-   "name": "Central Asia Event Ticketing",
-   "summary": "Platform to buy and sell tickets for concerts and sports.",
-   "customer": "Event goers and concert fans.",
-   "businessModel": "Service fee per ticket sold.",
-   "category": "Entertainment",
-   "geography": "Uzbekistan and Kazakhstan",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Increasing number of concerts and cultural events in Tashkent.",
-    "competition": "Dominated by traditional offline ticket booths.",
-    "buildability": "Standard marketplace and QR code generation.",
-    "local": "Integration with local payment gateways is essential.",
-    "monetization": "Commission fee on every ticket sold."
-   },
-   "localIdea": "Digitize event ticketing for concerts and football matches in Tashkent with instant Click/Payme checkout.",
-   "parts": {
-    "momentum": 5.2,
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
     "local": 9,
     "monetization": 8
    },
@@ -6265,51 +6537,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:6762023973",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "7 Brew Coffee",
-   "url": "https://apps.apple.com/us/app/7-brew-coffee/id6762023973",
-   "published": "2026-12-04T03:14:55.269Z",
-   "signals": {
-    "chartRank": 83
-   },
-   "isOpportunity": true,
-   "name": "Coffee Shop App",
-   "summary": "Mobile app for ordering and loyalty in coffee shop chains.",
-   "customer": "Coffee drinkers",
-   "businessModel": "In-app food sales",
-   "category": "Food & Drink",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Coffee shop culture is growing fast in Tashkent.",
-    "competition": "Few local coffee chains have good custom apps.",
-    "buildability": "Standard ordering templates make it easy to build.",
-    "local": "Coffee chains are booming in major Uzbek cities.",
-    "monetization": "Sales of coffee and pastries."
-   },
-   "localIdea": "Partner with a growing Tashkent coffee chain to launch a white-label mobile ordering and loyalty app with Payme.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 7,
-    "competition": 8,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
-   },
-   "total": 6.9
-  },
-  {
    "id": "ycombinator:mogura",
    "source": "ycombinator",
    "seenIn": [
@@ -6457,7 +6684,7 @@
    "published": "2026-12-06T17:20:26.000Z",
    "signals": {
     "points": 33,
-    "comments": 21
+    "comments": 22
    },
    "isOpportunity": true,
    "name": "SSH Linux AI Assistant",
@@ -6502,8 +6729,8 @@
    "url": "https://wheretoretire.app",
    "published": "2026-12-07T18:50:29.000Z",
    "signals": {
-    "points": 125,
-    "comments": 98
+    "points": 129,
+    "comments": 101
    },
    "isOpportunity": true,
    "name": "Nomad Cost of Living Map",
@@ -6528,12 +6755,102 @@
    },
    "localIdea": "Adapt it for domestic migrants inside Uzbekistan moving to Tashkent, comparing rent and living costs across different districts.",
    "parts": {
-    "momentum": 9.4,
+    "momentum": 9.5,
     "market": 6,
     "competition": 7,
     "buildability": 8,
     "local": 4,
     "monetization": 5
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6768593043",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "BlinkDrama - HD Short Dramas",
+   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 79
+   },
+   "isOpportunity": true,
+   "name": "BlinkDrama",
+   "summary": "App for streaming short vertical drama videos.",
+   "customer": "Mobile entertainment users",
+   "businessModel": "Pay-per-episode and subscription",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for mobile video content.",
+    "competition": "Some TikTok and YouTube competition.",
+    "buildability": "Easy video streaming app to build.",
+    "local": "Very popular format among Uzbek youth.",
+    "monetization": "In-app purchases via Click and Payme."
+   },
+   "localIdea": "Produce short drama series in Uzbek and Russian languages about local family and romance stories.",
+   "parts": {
+    "momentum": 6.1,
+    "market": 8,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6745274862",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DealSeek: Coupons & Discounts",
+   "url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 80
+   },
+   "isOpportunity": true,
+   "name": "DealSeek",
+   "summary": "Aggregator for coupons and local discounts.",
+   "customer": "Shoppers and local merchants",
+   "businessModel": "Merchant commissions and featured deals",
+   "category": "Shopping",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing retail market in Tashkent.",
+    "competition": "Few dedicated coupon apps exist.",
+    "buildability": "Simple marketplace app.",
+    "local": "High demand for discounts given price sensitivity.",
+    "monetization": "Commission on sales and ads."
+   },
+   "localIdea": "Partner with restaurants and clothing stores in Tashkent to offer daily digital coupons via Telegram.",
+   "parts": {
+    "momentum": 6.1,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.9
   },
@@ -9073,7 +9390,7 @@
    "published": "2026-12-07T14:51:24.000Z",
    "signals": {
     "points": 21,
-    "comments": 8
+    "comments": 9
    },
    "isOpportunity": true,
    "name": "Ad Vocabulary Replacement",
@@ -9098,12 +9415,103 @@
    },
    "localIdea": "Target Uzbek speakers learning English by replacing ad spaces with useful English-Uzbek vocabulary flashcards.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.5,
     "market": 7,
     "competition": 8,
     "buildability": 8,
     "local": 6,
     "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50807502",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Minimail",
+   "url": "https://github.com/riseandignite/minimail",
+   "published": "2026-12-08T12:47:36.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 34
+   },
+   "isOpportunity": true,
+   "name": "UzMail AI",
+   "summary": "Local email client with AI features and unified inbox.",
+   "customer": "Local office workers and freelancers.",
+   "businessModel": "Freemium desktop app with pro features.",
+   "category": "Productivity",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing white-collar workforce in Tashkent.",
+    "competition": "Low competition for desktop email clients.",
+    "buildability": "Can be built quickly using open-source mail libraries.",
+    "local": "Useful for Russian and Uzbek speakers.",
+    "monetization": "Paid upgrade for advanced AI automation tools."
+   },
+   "localIdea": "Add support for local mail providers and Yandex, and integrate local AI translation for English and Russian emails.",
+   "parts": {
+    "momentum": 7.3,
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:6596771144",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "status - sims but social media",
+   "url": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 35
+   },
+   "isOpportunity": true,
+   "name": "Status Social",
+   "summary": "Social network focused on status updates and media sharing.",
+   "customer": "Teens and young adults",
+   "businessModel": "In-app purchases and ads",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Large youth demographic in Uzbekistan.",
+    "competition": "Moderate competition from Instagram and Telegram.",
+    "buildability": "Standard mobile app to build.",
+    "local": "Fits well with local youth culture.",
+    "monetization": "Ads and virtual goods."
+   },
+   "localIdea": "Adapt for local youth by integrating with Telegram login and popular local payment apps.",
+   "parts": {
+    "momentum": 8.3,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 5
    },
    "total": 6.7
   },
@@ -11690,8 +12098,8 @@
    "url": "https://www.whatupsf.com/",
    "published": "2026-12-07T00:32:19.000Z",
    "signals": {
-    "points": 15,
-    "comments": 0
+    "points": 16,
+    "comments": 1
    },
    "isOpportunity": true,
    "name": "Tashkent Nightlife Radio",
@@ -11716,7 +12124,7 @@
    },
    "localIdea": "Launch a web app featuring indie bands playing in Tashkent cafes, integrated with local ticket booking bots.",
    "parts": {
-    "momentum": 4.8,
+    "momentum": 4.9,
     "market": 5,
     "competition": 10,
     "buildability": 9,
@@ -13699,6 +14107,98 @@
    "total": 6.3
   },
   {
+   "id": "ycombinator:sisyphus-labs",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Sisyphus Labs",
+   "url": "https://sisyphuslabs.ai",
+   "published": "2026-12-04T07:25:47.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 1
+   },
+   "isOpportunity": true,
+   "name": "Dori AI",
+   "summary": "AI super-agent that works like a human.",
+   "customer": "B2B software companies",
+   "businessModel": "SaaS subscription",
+   "category": "AI Assistant",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Huge demand for AI productivity tools globally.",
+    "competition": "Many AI agents exist, but super-agents are emerging.",
+    "buildability": "Requires advanced AI research and engineering.",
+    "local": "Can be used by local IT outstaffing companies.",
+    "monetization": "Monthly subscription per active user."
+   },
+   "localIdea": "Adapt the AI to support Uzbek and Russian languages for local customer support and software development automation.",
+   "parts": {
+    "momentum": 6,
+    "market": 9,
+    "competition": 6,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 9
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50831784",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Canaryfile. Post-quantum E2EE file sending",
+   "url": "https://canaryfile.com",
+   "published": "2026-12-10T00:56:54.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "Canaryfile",
+   "summary": "Post-quantum encrypted file sharing tool.",
+   "customer": "Privacy-conscious users and businesses",
+   "businessModel": "Freemium subscription",
+   "category": "Security",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing demand for data security.",
+    "competition": "Few local encrypted sharing tools.",
+    "buildability": "Can build with open-source crypto libraries.",
+    "local": "Useful for local legal and financial firms.",
+    "monetization": "Paid tiers for larger files."
+   },
+   "localIdea": "Offer secure file transfer for local banks and law firms needing high data privacy.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
    "id": "hackernews:50633531",
    "source": "hackernews",
    "seenIn": [
@@ -15216,6 +15716,51 @@
    "total": 6.1
   },
   {
+   "id": "techcrunch:/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "published": "2026-12-10T15:20:13.000Z",
+   "signals": {
+    "fundingUsd": 4200000
+   },
+   "isOpportunity": true,
+   "name": "Sunflower AI",
+   "summary": "AI-powered email management and drafting app.",
+   "customer": "Professionals",
+   "businessModel": "Monthly subscription",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Millions of office workers globally.",
+    "competition": "Growing AI email tools market.",
+    "buildability": "Can use existing LLM APIs.",
+    "local": "Useful for international businesses in Uzbekistan.",
+    "monetization": "SaaS subscription."
+   },
+   "localIdea": "Build an AI assistant tailored for local corporate email in Russian and Uzbek.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.1
+  },
+  {
    "id": "hackernews:50675517",
    "source": "hackernews",
    "seenIn": [
@@ -16404,6 +16949,51 @@
     "buildability": 8,
     "local": 3,
     "monetization": 6
+   },
+   "total": 6
+  },
+  {
+   "id": "appstore:967040652",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Affirm: Buy now, pay over time",
+   "url": "https://apps.apple.com/us/app/affirm-buy-now-pay-over-time/id967040652",
+   "published": "2026-12-10T16:55:30.150Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "isOpportunity": true,
+   "name": "Affirm",
+   "summary": "Buy now pay later consumer financing app.",
+   "customer": "Online shoppers",
+   "businessModel": "Merchant fees and interest",
+   "category": "Finance",
+   "geography": "USA",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive e-commerce growth.",
+    "competition": "Existing local installments like Uzum Nasia.",
+    "buildability": "Requires financial licenses and capital.",
+    "local": "Must comply with local banking regulations.",
+    "monetization": "Fees from merchants and late charges."
+   },
+   "localIdea": "Partner with local microfinance institutions to offer compliant BNPL for online electronics.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 9,
+    "competition": 4,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 8
    },
    "total": 6
   },
@@ -19482,6 +20072,52 @@
    "total": 5.3
   },
   {
+   "id": "hackernews:50767278",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dex by SuperDurable",
+   "url": "https://superdurable.io/",
+   "published": "2026-12-04T21:39:40.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 12
+   },
+   "isOpportunity": true,
+   "name": "Dex Durable Execution Engine",
+   "summary": "A lightweight workflow execution engine built in Rust with zero dependencies.",
+   "customer": "Software developers and engineering teams",
+   "businessModel": "Open source with enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing need for reliable backend systems",
+    "competition": "Few lightweight alternatives",
+    "buildability": "Requires deep systems programming expertise",
+    "local": "Can be sold to local IT outsourcing companies",
+    "monetization": "Enterprise licenses and support"
+   },
+   "localIdea": "Offer cloud infrastructure reliability consulting in Tashkent using lightweight open-source tools for local fintechs.",
+   "parts": {
+    "momentum": 5,
+    "market": 6,
+    "competition": 6,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 5.3
+  },
+  {
    "id": "ycombinator:reconero",
    "source": "ycombinator",
    "seenIn": [
@@ -19524,52 +20160,6 @@
     "buildability": 5,
     "local": 3,
     "monetization": 5
-   },
-   "total": 5.2
-  },
-  {
-   "id": "hackernews:50767278",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Dex by SuperDurable",
-   "url": "https://superdurable.io/",
-   "published": "2026-12-04T21:39:40.000Z",
-   "signals": {
-    "points": 15,
-    "comments": 12
-   },
-   "isOpportunity": true,
-   "name": "Dex Durable Execution Engine",
-   "summary": "A lightweight workflow execution engine built in Rust with zero dependencies.",
-   "customer": "Software developers and engineering teams",
-   "businessModel": "Open source with enterprise support",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 6,
-    "buildability": 3,
-    "local": 5,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing need for reliable backend systems",
-    "competition": "Few lightweight alternatives",
-    "buildability": "Requires deep systems programming expertise",
-    "local": "Can be sold to local IT outsourcing companies",
-    "monetization": "Enterprise licenses and support"
-   },
-   "localIdea": "Offer cloud infrastructure reliability consulting in Tashkent using lightweight open-source tools for local fintechs.",
-   "parts": {
-    "momentum": 4.9,
-    "market": 6,
-    "competition": 6,
-    "buildability": 3,
-    "local": 5,
-    "monetization": 7
    },
    "total": 5.2
   },
