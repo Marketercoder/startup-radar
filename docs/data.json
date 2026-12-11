@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:56:30.431Z",
+ "updated": "2026-12-11T18:16:30.667Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 38
+   "count": 40
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 19
+   "count": 17
   },
   "appstore": {
    "ok": true,
-   "count": 11
+   "count": 6
   },
   "producthunt": {
    "ok": true,
@@ -824,8 +824,8 @@
    "url": "https://helsinki.catjam.fi/",
    "published": "2026-12-07T09:06:16.000Z",
    "signals": {
-    "points": 154,
-    "comments": 50
+    "points": 156,
+    "comments": 52
    },
    "isOpportunity": true,
    "name": "Tashkent City 3D Map",
@@ -3922,6 +3922,51 @@
    "total": 7.2
   },
   {
+   "id": "techcrunch:/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "published": "2026-12-09T17:00:00.000Z",
+   "signals": {
+    "fundingUsd": 41000000
+   },
+   "isOpportunity": true,
+   "name": "Hercules",
+   "summary": "Build custom business apps using AI.",
+   "customer": "Small and medium businesses.",
+   "businessModel": "SaaS subscription and custom setup fees.",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for business automation.",
+    "competition": "Low competition for local business AI tools.",
+    "buildability": "Requires building wrapper around advanced LLMs.",
+    "local": "Local businesses are actively digitizing operations (CRM/ERP).",
+    "monetization": "Monthly SaaS subscription paid via local gateways."
+   },
+   "localIdea": "Build an Uzbek-first AI tool to create simple inventory and CRM apps for local retail shops using Telegram bots.",
+   "parts": {
+    "momentum": 7.8,
+    "market": 8,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 7.2
+  },
+  {
    "id": "hackernews:50429144",
    "source": "hackernews",
    "seenIn": [
@@ -5756,6 +5801,52 @@
    "total": 7
   },
   {
+   "id": "hackernews:50837739",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Muscle.fyi",
+   "url": "https://muscle.fyi/",
+   "published": "2026-12-10T13:10:02.000Z",
+   "signals": {
+    "points": 53,
+    "comments": 18
+   },
+   "isOpportunity": true,
+   "name": "Muscle.fyi",
+   "summary": "3D atlas of muscles and matching exercises.",
+   "customer": "Fitness trainers and gym-goers.",
+   "businessModel": "Subscription for advanced exercise plans.",
+   "category": "Fitness",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing fitness trend in urban areas.",
+    "competition": "Few localized 3D fitness tools in Russian or Uzbek.",
+    "buildability": "Needs 3D assets and exercise database.",
+    "local": "Easily translated into Uzbek and Russian.",
+    "monetization": "Monthly app subscriptions via Click and Payme."
+   },
+   "localIdea": "Translate into Uzbek and Russian. Partner with local gym chains in Tashkent for promotion and content.",
+   "parts": {
+    "momentum": 7.1,
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50667726",
    "source": "hackernews",
    "seenIn": [
@@ -6729,7 +6820,7 @@
    "url": "https://wheretoretire.app",
    "published": "2026-12-07T18:50:29.000Z",
    "signals": {
-    "points": 129,
+    "points": 133,
     "comments": 101
    },
    "isOpportunity": true,
@@ -6761,6 +6852,51 @@
     "buildability": 8,
     "local": 4,
     "monetization": 5
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6754301136",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Swerve: AI Chat & Stories",
+   "url": "https://apps.apple.com/us/app/swerve-ai-chat-stories/id6754301136",
+   "published": "2026-12-09T14:56:45.822Z",
+   "signals": {
+    "chartRank": 73
+   },
+   "isOpportunity": true,
+   "name": "Swerve",
+   "summary": "AI chat and interactive stories app.",
+   "customer": "Mobile app users and teenagers.",
+   "businessModel": "In-app purchases and subscriptions.",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Massive consumer entertainment market.",
+    "competition": "Many AI chat apps exist globally.",
+    "buildability": "Easy wrapper around existing LLM APIs.",
+    "local": "High smartphone penetration and youth population in Uzbekistan.",
+    "monetization": "In-app purchases via App Store and Google Play."
+   },
+   "localIdea": "Create a localized AI storytelling app featuring historical Uzbek figures and folklore in the Uzbek language.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 8,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
    },
    "total": 6.9
   },
@@ -8189,6 +8325,97 @@
    "total": 6.8
   },
   {
+   "id": "hackernews:50807502",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Minimail",
+   "url": "https://github.com/riseandignite/minimail",
+   "published": "2026-12-08T12:47:36.000Z",
+   "signals": {
+    "points": 58,
+    "comments": 36
+   },
+   "isOpportunity": true,
+   "name": "UzMail AI",
+   "summary": "Local email client with AI features and unified inbox.",
+   "customer": "Local office workers and freelancers.",
+   "businessModel": "Freemium desktop app with pro features.",
+   "category": "Productivity",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing white-collar workforce in Tashkent.",
+    "competition": "Low competition for desktop email clients.",
+    "buildability": "Can be built quickly using open-source mail libraries.",
+    "local": "Useful for Russian and Uzbek speakers.",
+    "monetization": "Paid upgrade for advanced AI automation tools."
+   },
+   "localIdea": "Add support for local mail providers and Yandex, and integrate local AI translation for English and Russian emails.",
+   "parts": {
+    "momentum": 7.4,
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.8
+  },
+  {
+   "id": "appstore:6758488675",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "EMOCHI World: AI Story Chat",
+   "url": "https://apps.apple.com/us/app/emochi-world-ai-story-chat/id6758488675",
+   "published": "2026-12-09T14:56:45.822Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "EMOCHI World",
+   "summary": "AI story chat entertainment app.",
+   "customer": "Young mobile users.",
+   "businessModel": "Subscriptions and coin purchases.",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High demand for casual mobile entertainment.",
+    "competition": "Crowded market globally.",
+    "buildability": "Can launch MVP in weeks using open-source templates.",
+    "local": "Russian and Uzbek languages easily supported.",
+    "monetization": "App store microtransactions."
+   },
+   "localIdea": "Launch an anime-style AI chat companion app tailored for Central Asian youth culture, supporting Russian and Uzbek.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.8
+  },
+  {
    "id": "hackernews:50471281",
    "source": "hackernews",
    "seenIn": [
@@ -9390,7 +9617,7 @@
    "published": "2026-12-07T14:51:24.000Z",
    "signals": {
     "points": 21,
-    "comments": 9
+    "comments": 10
    },
    "isOpportunity": true,
    "name": "Ad Vocabulary Replacement",
@@ -9425,48 +9652,48 @@
    "total": 6.7
   },
   {
-   "id": "hackernews:50807502",
+   "id": "hackernews:50822726",
    "source": "hackernews",
    "seenIn": [
     "hackernews"
    ],
    "kind": "startup",
-   "title": "Minimail",
-   "url": "https://github.com/riseandignite/minimail",
-   "published": "2026-12-08T12:47:36.000Z",
+   "title": "Entity MCP for AI agents",
+   "url": "https://github.com/yourappspace/yourappspace-mcp",
+   "published": "2026-12-09T14:05:34.000Z",
    "signals": {
-    "points": 54,
-    "comments": 34
+    "points": 15,
+    "comments": 1
    },
    "isOpportunity": true,
-   "name": "UzMail AI",
-   "summary": "Local email client with AI features and unified inbox.",
-   "customer": "Local office workers and freelancers.",
-   "businessModel": "Freemium desktop app with pro features.",
-   "category": "Productivity",
-   "geography": "Uzbekistan",
+   "name": "Entity MCP",
+   "summary": "Schema and UI layer for AI agents without raw SQL.",
+   "customer": "Software developers",
+   "businessModel": "Subscription per developer seat",
+   "category": "Developer Tools",
+   "geography": "Global",
    "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 7,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
     "local": 6,
-    "monetization": 7
+    "monetization": 8
    },
    "reasons": {
-    "market": "Growing white-collar workforce in Tashkent.",
-    "competition": "Low competition for desktop email clients.",
-    "buildability": "Can be built quickly using open-source mail libraries.",
-    "local": "Useful for Russian and Uzbek speakers.",
-    "monetization": "Paid upgrade for advanced AI automation tools."
+    "market": "Growing global demand for AI agent tools.",
+    "competition": "Early market with few direct tools.",
+    "buildability": "Small team can build an MVP quickly.",
+    "local": "Can be sold remotely from Uzbekistan globally.",
+    "monetization": "Standard SaaS monthly subscription model."
    },
-   "localIdea": "Add support for local mail providers and Yandex, and integrate local AI translation for English and Russian emails.",
+   "localIdea": "Build a remote software team in Tashkent to serve global tech companies building AI agents.",
    "parts": {
-    "momentum": 7.3,
-    "market": 6,
-    "competition": 7,
-    "buildability": 7,
+    "momentum": 4.8,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
     "local": 6,
-    "monetization": 7
+    "monetization": 8
    },
    "total": 6.7
   },
@@ -10752,51 +10979,6 @@
     "buildability": 8,
     "local": 8,
     "monetization": 6
-   },
-   "total": 6.6
-  },
-  {
-   "id": "appstore:6670430706",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DramaWave - Dramas & Reels",
-   "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 72
-   },
-   "isOpportunity": true,
-   "name": "DramaWave",
-   "summary": "Short-form vertical drama videos and reels app.",
-   "customer": "Mobile entertainment consumers",
-   "businessModel": "In-app purchases and coin unlocks per episode",
-   "category": "Entertainment",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 4,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Massive global demand for short mobile video content.",
-    "competition": "Crowded market with many TikTok-style apps.",
-    "buildability": "Requires content licensing and custom video streaming app.",
-    "local": "High smartphone penetration and love for video in Uzbekistan.",
-    "monetization": "Pay-per-episode microtransactions work well via local wallets."
-   },
-   "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments.",
-   "parts": {
-    "momentum": 6.5,
-    "market": 9,
-    "competition": 4,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 8
    },
    "total": 6.6
   },
@@ -12088,6 +12270,51 @@
    "total": 6.5
   },
   {
+   "id": "appstore:6670430706",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DramaWave - Dramas & Reels",
+   "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 78
+   },
+   "isOpportunity": true,
+   "name": "DramaWave",
+   "summary": "Short-form vertical drama videos and reels app.",
+   "customer": "Mobile entertainment consumers",
+   "businessModel": "In-app purchases and coin unlocks per episode",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global demand for short mobile video content.",
+    "competition": "Crowded market with many TikTok-style apps.",
+    "buildability": "Requires content licensing and custom video streaming app.",
+    "local": "High smartphone penetration and love for video in Uzbekistan.",
+    "monetization": "Pay-per-episode microtransactions work well via local wallets."
+   },
+   "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:50789458",
    "source": "hackernews",
    "seenIn": [
@@ -12130,6 +12357,98 @@
     "buildability": 9,
     "local": 7,
     "monetization": 4
+   },
+   "total": 6.5
+  },
+  {
+   "id": "hackernews:50829555",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "NearAuth",
+   "url": "https://nearauth.ai/continuous-authentication",
+   "published": "2026-12-09T21:57:34.000Z",
+   "signals": {
+    "points": 40,
+    "comments": 51
+   },
+   "isOpportunity": true,
+   "name": "NearAuth",
+   "summary": "Two-factor authentication using phone proximity to laptop.",
+   "customer": "Remote workers and tech companies.",
+   "businessModel": "B2B software licensing or freemium app.",
+   "category": "Cybersecurity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing remote work and security needs.",
+    "competition": "Niche concept with low direct competition.",
+    "buildability": "Can be built quickly with Bluetooth APIs.",
+    "local": "Low local awareness of advanced 2FA, mostly SMS-based.",
+    "monetization": "SaaS subscription per user."
+   },
+   "localIdea": "Target local IT outsourcing companies in Tashkent who need secure developer access to client servers.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 6.5
+  },
+  {
+   "id": "hackernews:50823019",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "The Sticker Kitchen",
+   "url": "https://thestickerkitchen.com",
+   "published": "2026-12-09T14:30:26.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 22
+   },
+   "isOpportunity": true,
+   "name": "The Sticker Kitchen",
+   "summary": "Custom physical vinyl stickers from photos.",
+   "customer": "Pet owners and consumers wanting personalized merch.",
+   "businessModel": "Per-order e-commerce sales.",
+   "category": "E-commerce",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Steady demand for personalized gifts.",
+    "competition": "Few custom sticker brands in Uzbekistan.",
+    "buildability": "Needs a sticker printer and simple web upload form.",
+    "local": "Low-cost local manufacturing and fast delivery via Yandex Go.",
+    "monetization": "Direct payment per sticker sheet."
+   },
+   "localIdea": "Launch an Instagram-first custom sticker brand in Tashkent, using local printing shops and Yandex delivery.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 6,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.5
   },
@@ -14163,8 +14482,8 @@
    "url": "https://canaryfile.com",
    "published": "2026-12-10T00:56:54.000Z",
    "signals": {
-    "points": 33,
-    "comments": 10
+    "points": 34,
+    "comments": 13
    },
    "isOpportunity": true,
    "name": "Canaryfile",
@@ -14189,7 +14508,7 @@
    },
    "localIdea": "Offer secure file transfer for local banks and law firms needing high data privacy.",
    "parts": {
-    "momentum": 6.2,
+    "momentum": 6.3,
     "market": 6,
     "competition": 7,
     "buildability": 6,
@@ -17690,7 +18009,8 @@
    "id": "ycombinator:ravenphone",
    "source": "ycombinator",
    "seenIn": [
-    "ycombinator"
+    "ycombinator",
+    "techcrunch"
    ],
    "kind": "startup",
    "title": "Raven",

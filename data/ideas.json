@@ -25749,7 +25749,8 @@
     "total": 5.9
    },
    "seenIn": [
-    "ycombinator"
+    "ycombinator",
+    "techcrunch"
    ]
   },
   "ycombinator:pomerado": {
@@ -43599,7 +43600,7 @@
    "description": "iPhone app by ROKU INC. Category: Entertainment, Utilities. Now #59 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 59
+    "chartRank": 99
    },
    "tags": [
     "Entertainment",
@@ -43632,14 +43633,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 5.1,
      "market": 3,
      "competition": 4,
      "buildability": 8,
      "local": 1,
      "monetization": 1
     },
-    "total": 4.4
+    "total": 3.9
    }
   },
   "appstore:1256027729": {
@@ -43703,7 +43704,7 @@
    "description": "iPhone app by Lyft, Inc.. Category: Travel, Navigation. Now #63 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 63
+    "chartRank": 95
    },
    "tags": [
     "Travel",
@@ -43736,14 +43737,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.9,
+     "momentum": 5.3,
      "market": 9,
      "competition": 2,
      "buildability": 3,
      "local": 2,
      "monetization": 8
     },
-    "total": 5.4
+    "total": 5
    }
   },
   "appstore:1116186798": {
@@ -43858,7 +43859,7 @@
    "description": "iPhone app by Waymo LLC. Category: Travel. Now #71 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 71
+    "chartRank": 68
    },
    "tags": [
     "Travel"
@@ -43890,14 +43891,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.5,
+     "momentum": 6.7,
      "market": 8,
      "competition": 4,
      "buildability": 0,
      "local": 0,
      "monetization": 8
     },
-    "total": 4.6
+    "total": 4.7
    }
   },
   "appstore:6472232952": {
@@ -45144,7 +45145,7 @@
    "description": "German Enigma Machine Walkthrough.",
    "published": "2026-12-06T21:36:50.000Z",
    "signals": {
-    "points": 175,
+    "points": 176,
     "comments": 20
    },
    "tags": [],
@@ -45509,7 +45510,7 @@
    "description": "iPhone app by SKYWORK AI PTE LTD. Category: Entertainment. Now #72 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 72
+    "chartRank": 78
    },
    "tags": [
     "Entertainment"
@@ -45541,14 +45542,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.5,
+     "momentum": 6.2,
      "market": 9,
      "competition": 4,
      "buildability": 5,
      "local": 7,
      "monetization": 8
     },
-    "total": 6.6
+    "total": 6.5
    },
    "seenIn": [
     "appstore"
@@ -45990,8 +45991,8 @@
    "description": "I found a dead Microsoft URL on a $3 shirt and registered it.",
    "published": "2026-12-07T19:11:24.000Z",
    "signals": {
-    "points": 544,
-    "comments": 110
+    "points": 548,
+    "comments": 113
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46040,7 +46041,7 @@
    "description": "A map of where your savings would last a lifetime.",
    "published": "2026-12-07T18:50:29.000Z",
    "signals": {
-    "points": 129,
+    "points": 133,
     "comments": 101
    },
    "tags": [],
@@ -46094,7 +46095,7 @@
    "published": "2026-12-07T14:51:24.000Z",
    "signals": {
     "points": 21,
-    "comments": 9
+    "comments": 10
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46199,8 +46200,8 @@
    "description": "Low-Poly Version of Helsinki. After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely available data stream of real-time pub",
    "published": "2026-12-07T09:06:16.000Z",
    "signals": {
-    "points": 154,
-    "comments": 50
+    "points": 156,
+    "comments": 52
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46977,8 +46978,8 @@
    "description": "Minimail – A Gmail client for multiple accounts and AI agents. I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and ope",
    "published": "2026-12-08T12:47:36.000Z",
    "signals": {
-    "points": 54,
-    "comments": 34
+    "points": 58,
+    "comments": 36
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -47008,14 +47009,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 7.4,
      "market": 6,
      "competition": 7,
      "buildability": 7,
      "local": 6,
      "monetization": 7
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "hackernews"
@@ -47080,7 +47081,7 @@
    "description": "Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite. Hi all, Clx 0.6.0 is out. It's an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries. The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across ",
    "published": "2026-12-06T11:01:42.000Z",
    "signals": {
-    "points": 99,
+    "points": 100,
     "comments": 33
    },
    "tags": [],
@@ -47131,7 +47132,7 @@
    "published": "2026-12-06T00:54:13.000Z",
    "signals": {
     "points": 26,
-    "comments": 9
+    "comments": 10
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -47181,7 +47182,7 @@
    "published": "2026-12-05T20:37:56.000Z",
    "signals": {
     "points": 59,
-    "comments": 28
+    "comments": 29
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -47519,8 +47520,44 @@
     "Entertainment"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Swerve",
+    "summary": "AI chat and interactive stories app.",
+    "customer": "Mobile app users and teenagers.",
+    "businessModel": "In-app purchases and subscriptions.",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Massive consumer entertainment market.",
+     "competition": "Many AI chat apps exist globally.",
+     "buildability": "Easy wrapper around existing LLM APIs.",
+     "local": "High smartphone penetration and youth population in Uzbekistan.",
+     "monetization": "In-app purchases via App Store and Google Play."
+    },
+    "localIdea": "Create a localized AI storytelling app featuring historical Uzbek figures and folklore in the Uzbek language."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 8,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "appstore:6758488675": {
    "id": "appstore:6758488675",
@@ -47537,8 +47574,44 @@
     "Entertainment"
    ],
    "firstSeen": "2026-12-09T14:56:45.901Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "EMOCHI World",
+    "summary": "AI story chat entertainment app.",
+    "customer": "Young mobile users.",
+    "businessModel": "Subscriptions and coin purchases.",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High demand for casual mobile entertainment.",
+     "competition": "Crowded market globally.",
+     "buildability": "Can launch MVP in weeks using open-source templates.",
+     "local": "Russian and Uzbek languages easily supported.",
+     "monetization": "App store microtransactions."
+    },
+    "localIdea": "Launch an anime-style AI chat companion app tailored for Central Asian youth culture, supporting Russian and Uzbek."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 8,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
   },
   "hackernews:50833907": {
    "id": "hackernews:50833907",
@@ -47549,8 +47622,8 @@
    "description": "Ultra-wideband pt. 1 – how it works. an introduction to magical technology known as ultra-wideband(uwb).",
    "published": "2026-12-10T05:26:16.000Z",
    "signals": {
-    "points": 55,
-    "comments": 17
+    "points": 67,
+    "comments": 19
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
@@ -47580,14 +47653,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.5,
      "market": 2,
      "competition": 5,
      "buildability": 9,
      "local": 5,
      "monetization": 1
     },
-    "total": 5.1
+    "total": 5.2
    }
   },
   "hackernews:50831784": {
@@ -47599,8 +47672,8 @@
    "description": "Canaryfile. Post-quantum E2EE file sending. For the curious and the paranoid. Encrypted on your device with AES-256-GCM. Hybrid ML-KEM + X25519 protects the file key.",
    "published": "2026-12-10T00:56:54.000Z",
    "signals": {
-    "points": 33,
-    "comments": 10
+    "points": 34,
+    "comments": 13
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
@@ -47630,7 +47703,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 6.3,
      "market": 6,
      "competition": 7,
      "buildability": 6,
@@ -47652,13 +47725,49 @@
    "description": "NearAuth – Your phone being next to your laptop is the second factor.",
    "published": "2026-12-09T21:57:34.000Z",
    "signals": {
-    "points": 37,
-    "comments": 47
+    "points": 40,
+    "comments": 51
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "NearAuth",
+    "summary": "Two-factor authentication using phone proximity to laptop.",
+    "customer": "Remote workers and tech companies.",
+    "businessModel": "B2B software licensing or freemium app.",
+    "category": "Cybersecurity",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing remote work and security needs.",
+     "competition": "Niche concept with low direct competition.",
+     "buildability": "Can be built quickly with Bluetooth APIs.",
+     "local": "Low local awareness of advanced 2FA, mostly SMS-based.",
+     "monetization": "SaaS subscription per user."
+    },
+    "localIdea": "Target local IT outsourcing companies in Tashkent who need secure developer access to client servers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7,
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50823019": {
    "id": "hackernews:50823019",
@@ -47666,16 +47775,52 @@
    "kind": "startup",
    "name": "The Sticker Kitchen",
    "url": "https://thestickerkitchen.com",
-   "description": "The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers. Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We've just received our first sample batches from the printer and we were surprised how much we loved them!! People have been commenting on them and asking how they can get them too. They definitely add some fun to our house. Feedback on any part of the experience will be so welcome! We want this to be a fun, wholesome and easy experience. The main problem we have so far is likeness on the photographic style (we provide 4 distinct styles, and were considering removing photographic but when it gets it right it works very well). We have a flow for adding extra photos of the person to improve the likeness but it's limited in how well it works. Would love if someone had ideas on this. US only for now. We can't guarantee that the sheets will come before Christmas, but our printing partner gives 5-8 days for delivery and we aim to have a This is related to what I built last year (custom coloring books - https://news.ycombinator.com/item?id=43791992 ), except I've made it way leaner and better. People only now have to upload one photo, it's much much cheaper, and it's much easier to mail. I also think it's more fun. Thanks for taking a look!",
+   "description": "The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers. Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We've just received our first",
    "published": "2026-12-09T14:30:26.000Z",
    "signals": {
     "points": 17,
-    "comments": 20
+    "comments": 22
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "The Sticker Kitchen",
+    "summary": "Custom physical vinyl stickers from photos.",
+    "customer": "Pet owners and consumers wanting personalized merch.",
+    "businessModel": "Per-order e-commerce sales.",
+    "category": "E-commerce",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Steady demand for personalized gifts.",
+     "competition": "Few custom sticker brands in Uzbekistan.",
+     "buildability": "Needs a sticker printer and simple web upload form.",
+     "local": "Low-cost local manufacturing and fast delivery via Yandex Go.",
+     "monetization": "Direct payment per sticker sheet."
+    },
+    "localIdea": "Launch an Instagram-first custom sticker brand in Tashkent, using local printing shops and Yandex delivery."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 6,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50822726": {
    "id": "hackernews:50822726",
@@ -47691,8 +47836,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Entity MCP",
+    "summary": "Schema and UI layer for AI agents without raw SQL.",
+    "customer": "Software developers",
+    "businessModel": "Subscription per developer seat",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing global demand for AI agent tools.",
+     "competition": "Early market with few direct tools.",
+     "buildability": "Small team can build an MVP quickly.",
+     "local": "Can be sold remotely from Uzbekistan globally.",
+     "monetization": "Standard SaaS monthly subscription model."
+    },
+    "localIdea": "Build a remote software team in Tashkent to serve global tech companies building AI agents."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 7,
+     "competition": 8,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50822260": {
    "id": "hackernews:50822260",
@@ -47703,8 +47884,8 @@
    "description": "A modeling kernel for architecture based on paper surfaces, built solo. Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the brows",
    "published": "2026-12-09T13:21:22.000Z",
    "signals": {
-    "points": 15,
-    "comments": 4
+    "points": 16,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
@@ -47734,14 +47915,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.9,
+     "momentum": 5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.2
+    "total": 1.3
    }
   },
   "ycombinator:valkai": {
@@ -47762,8 +47943,41 @@
     "Biotech"
    ],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Valkai",
+    "summary": "AI workspace for pharma and biotech companies.",
+    "customer": "Large pharmaceutical corporations.",
+    "businessModel": "Enterprise SaaS licensing.",
+    "category": "Healthcare",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Very small market of pharma enterprise clients in Central Asia.",
+     "competition": "Few local AI players.",
+     "buildability": "Requires deep biotech domain expertise and years of development.",
+     "local": "Low demand from local pharmaceutical companies.",
+     "monetization": "High-ticket B2B enterprise contracts."
+    },
+    "localIdea": "Not recommended for Uzbekistan due to the lack of a mature biotech enterprise market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 3,
+     "competition": 8,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 8
+    },
+    "total": 4.7
+   }
   },
   "techcrunch:/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
    "id": "techcrunch:/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
@@ -47951,8 +48165,41 @@
     "Exa Labs"
    ],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Exa",
+    "summary": "AI search engine startup fundraising news.",
+    "customer": "Developers and enterprise AI builders.",
+    "businessModel": "API usage fees.",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "General company news, not an actionable product.",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Skip this news item as it is not a direct business opportunity."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
   },
   "techcrunch:/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
    "id": "techcrunch:/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
@@ -47975,8 +48222,44 @@
     "vibe coding"
    ],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Hercules",
+    "summary": "Build custom business apps using AI.",
+    "customer": "Small and medium businesses.",
+    "businessModel": "SaaS subscription and custom setup fees.",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge demand for business automation.",
+     "competition": "Low competition for local business AI tools.",
+     "buildability": "Requires building wrapper around advanced LLMs.",
+     "local": "Local businesses are actively digitizing operations (CRM/ERP).",
+     "monetization": "Monthly SaaS subscription paid via local gateways."
+    },
+    "localIdea": "Build an Uzbek-first AI tool to create simple inventory and CRM apps for local retail shops using Telegram bots."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 8,
+     "competition": 7,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 7.2
+   },
+   "seenIn": [
+    "techcrunch"
+   ]
   },
   "techcrunch:/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards": {
    "id": "techcrunch:/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards",
@@ -47995,8 +48278,41 @@
     "credit cards"
    ],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Karta",
+    "summary": "Fintech helping foreigners use US credit cards.",
+    "customer": "Wealthy international travelers and expats.",
+    "businessModel": "Card issuance fees and transaction commissions.",
+    "category": "Fintech",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "General funding announcement, not a copyable product for local founders.",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Skip this news item as it relates strictly to US banking infrastructure."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.1,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2
+   }
   },
   "techcrunch:/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
    "id": "techcrunch:/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
@@ -48016,8 +48332,42 @@
     "Exclusive"
    ],
    "firstSeen": "2026-12-10T16:55:30.259Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "AgentPhone",
+    "summary": "Assigns phone numbers to AI agents.",
+    "customer": "AI developers and automation agencies.",
+    "businessModel": "Pay-per-number and messaging usage fees.",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Emerging market for autonomous AI agents.",
+     "competition": "Very early stage globally.",
+     "buildability": "Requires telecom API integrations.",
+     "local": "Local telecom regulations make virtual number issuance complex.",
+     "monetization": "Usage-based billing."
+    },
+    "localIdea": "Partner with local Uzbek telecom providers to offer API-driven virtual numbers for customer support bots."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 7
+    },
+    "total": 5.8
+   },
+   "dupOf": "ycombinator:ravenphone"
   },
   "appstore:6596771144": {
    "id": "appstore:6596771144",
@@ -48287,6 +48637,244 @@
    "seenIn": [
     "appstore"
    ]
+  },
+  "hackernews:50854266": {
+   "id": "hackernews:50854266",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "GitHub Unwrapped",
+   "url": "https://github-unwrapped.netlify.app",
+   "description": "GitHub Unwrapped – any GitHub profile as an animated story, no login.",
+   "published": "2026-12-11T15:19:34.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50848651": {
+   "id": "hackernews:50848651",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Underlay, Arch Linux full screen on a Mac without dual booting",
+   "url": "https://seg6.space/underlay/",
+   "description": "Underlay, Arch Linux full screen on a Mac without dual booting.",
+   "published": "2026-12-11T04:39:47.000Z",
+   "signals": {
+    "points": 91,
+    "comments": 51
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50843268": {
+   "id": "hackernews:50843268",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "pistograph",
+   "url": "https://pistograph.com",
+   "description": "pistograph - Design and 3D print a pyramid relief.",
+   "published": "2026-12-10T19:46:33.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50840628": {
+   "id": "hackernews:50840628",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Cekura",
+   "url": "https://news.ycombinator.com/item?id=50840628",
+   "description": "Cekura – Benchmarking emotional intelligence in voice AI. Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ). When trying to categorise what people really care about from their voice AI systems it can be safely concluded to: * Task Completion - Does the voice agent complete the task it's designed for. Tau-Voice is the first and arguably the most popular one here. We have CK-Task ( https://benchmarks.cekura.ai/speech-to-speech/real-calls ) measuring this and we improve upon tau by using real recordings instead of synthetic. * Naturalness/EQ - How human is their agent while completing these tasks. CK-EQ is designed specifically to measure this. We put leading voice models under stressful scenarios executed by real callers (no simulations for this). We then get human annotators to judge the conversations on a rubric designed to measure Emotional Intelligence of these models. And the results turned out as exciting as the process of building this bench. CK-EQ Methodology: * We started with a standard prompt and tools for all 7 speech agents - one for each industry - financial services support, healthcare support, sales",
+   "published": "2026-12-10T16:47:56.000Z",
+   "signals": {
+    "points": 79,
+    "comments": 44
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50839235": {
+   "id": "hackernews:50839235",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Danish public transport isochrones computed in the browser",
+   "url": "https://www.isochrone.dk/",
+   "description": "Danish public transport isochrones computed in the browser. After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a day worth of timetable data and runs the Raptor algorithm locally, which enables more interesting viz that if you had to ping a server every time.",
+   "published": "2026-12-10T15:10:29.000Z",
+   "signals": {
+    "points": 39,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:50837739": {
+   "id": "hackernews:50837739",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Muscle.fyi",
+   "url": "https://muscle.fyi/",
+   "description": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them.",
+   "published": "2026-12-10T13:10:02.000Z",
+   "signals": {
+    "points": 53,
+    "comments": 18
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Muscle.fyi",
+    "summary": "3D atlas of muscles and matching exercises.",
+    "customer": "Fitness trainers and gym-goers.",
+    "businessModel": "Subscription for advanced exercise plans.",
+    "category": "Fitness",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing fitness trend in urban areas.",
+     "competition": "Few localized 3D fitness tools in Russian or Uzbek.",
+     "buildability": "Needs 3D assets and exercise database.",
+     "local": "Easily translated into Uzbek and Russian.",
+     "monetization": "Monthly app subscriptions via Click and Payme."
+    },
+    "localIdea": "Translate into Uzbek and Russian. Partner with local gym chains in Tashkent for promotion and content."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.1,
+     "market": 7,
+     "competition": 7,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "techcrunch:/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4": {
+   "id": "techcrunch:/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+   "description": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+   "published": "2026-12-10T22:56:36.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Venture",
+    "gideon yu",
+    "Astro Teller",
+    "StrictlyVC",
+    "StrictlyVC Mountain View"
+   ],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman": {
+   "id": "techcrunch:/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "description": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+   "published": "2026-12-10T22:26:15.000Z",
+   "signals": {
+    "fundingUsd": 90000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "ICONIQ",
+    "Mustafa Suleyman",
+    "Satya Nadella"
+   ],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise": {
+   "id": "techcrunch:/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "description": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+   "published": "2026-12-10T21:09:57.000Z",
+   "signals": {
+    "fundingUsd": 3750000000
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "Funding",
+    "In Brief"
+   ],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6803276000": {
+   "id": "appstore:6803276000",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Claude Duet by Anthropic",
+   "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
+   "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
+   "published": "2026-12-11T18:15:45.710Z",
+   "signals": {
+    "chartRank": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6484505984": {
+   "id": "appstore:6484505984",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Whee - TikTok Chat",
+   "url": "https://apps.apple.com/us/app/whee-tiktok-chat/id6484505984",
+   "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
+   "published": "2026-12-11T18:15:45.710Z",
+   "signals": {
+    "chartRank": 35
+   },
+   "tags": [
+    "Social Networking"
+   ],
+   "firstSeen": "2026-12-11T18:15:45.780Z",
+   "ai": null,
+   "score": null
   }
  }
 }
