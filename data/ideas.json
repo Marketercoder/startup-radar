@@ -3147,7 +3147,7 @@
    "published": "2026-11-12T20:55:28.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
-    "teamSize": 3
+    "teamSize": 4
    },
    "tags": [
     "B2B",
@@ -5111,7 +5111,7 @@
    "published": "2026-11-02T02:50:44.000Z",
    "signals": {
     "ycBatch": "Fall 2026",
-    "teamSize": 0
+    "teamSize": 1
    },
    "tags": [
     "Industrials",
@@ -41105,7 +41105,7 @@
    "description": "iPhone app by Meta Platforms, Inc.. Category: Social Networking, Productivity. Now #95 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 82
+    "chartRank": 83
    },
    "tags": [
     "Social Networking",
@@ -41138,7 +41138,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 5.9,
      "market": 10,
      "competition": 0,
      "buildability": 0,
@@ -43652,7 +43652,7 @@
    "description": "iPhone app by Bath & Body Works Brand Management, Inc.. Category: Shopping, Lifestyle. Now #62 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 62
+    "chartRank": 94
    },
    "tags": [
     "Shopping",
@@ -43685,14 +43685,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 5.4,
      "market": 6,
      "competition": 3,
      "buildability": 5,
      "local": 3,
      "monetization": 8
     },
-    "total": 5.4
+    "total": 5
    }
   },
   "appstore:529379082": {
@@ -43808,7 +43808,7 @@
    "description": "iPhone app by Disney. Category: Entertainment. Now #70 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 70
+    "chartRank": 84
    },
    "tags": [
     "Entertainment"
@@ -43840,14 +43840,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 5.9,
      "market": 9,
      "competition": 1,
      "buildability": 2,
      "local": 3,
      "monetization": 8
     },
-    "total": 5.1
+    "total": 5
    }
   },
   "appstore:1343524838": {
@@ -44074,7 +44074,7 @@
    "description": "iPhone app by Uber Technologies, Inc.. Category: Food & Drink, Lifestyle. Now #86 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 86
+    "chartRank": 99
    },
    "tags": [
     "Food & Drink",
@@ -44107,14 +44107,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 5.1,
      "market": 9,
      "competition": 6,
      "buildability": 5,
      "local": 9,
      "monetization": 8
     },
-    "total": 7
+    "total": 6.9
    },
    "seenIn": [
     "appstore"
@@ -45991,8 +45991,8 @@
    "description": "I found a dead Microsoft URL on a $3 shirt and registered it.",
    "published": "2026-12-07T19:11:24.000Z",
    "signals": {
-    "points": 548,
-    "comments": 113
+    "points": 552,
+    "comments": 114
    },
    "tags": [],
    "firstSeen": "2026-12-08T13:17:13.564Z",
@@ -46827,7 +46827,7 @@
    "description": "iPhone app by Google. Category: Photo & Video. Now #100 in US top free apps.",
    "published": "2026-12-08T13:17:13.352Z",
    "signals": {
-    "chartRank": 100
+    "chartRank": 90
    },
    "tags": [
     "Photo & Video"
@@ -46859,14 +46859,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.6,
      "market": 10,
      "competition": 1,
      "buildability": 1,
      "local": 5,
      "monetization": 1
     },
-    "total": 4.4
+    "total": 4.5
    }
   },
   "hackernews:50820622": {
@@ -46878,7 +46878,7 @@
    "description": "Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine.",
    "published": "2026-12-09T09:55:27.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 2
    },
    "tags": [],
@@ -46928,7 +46928,7 @@
    "description": "Gaussian Splat of a Blue Morpho Didius. Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.a",
    "published": "2026-12-08T12:47:49.000Z",
    "signals": {
-    "points": 196,
+    "points": 197,
     "comments": 33
    },
    "tags": [],
@@ -47032,7 +47032,7 @@
    "published": "2026-12-08T12:38:05.000Z",
    "signals": {
     "points": 15,
-    "comments": 3
+    "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -47062,7 +47062,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.8,
+     "momentum": 4.9,
      "market": 2,
      "competition": 2,
      "buildability": 1,
@@ -47182,7 +47182,7 @@
    "published": "2026-12-05T20:37:56.000Z",
    "signals": {
     "points": 59,
-    "comments": 29
+    "comments": 30
    },
    "tags": [],
    "firstSeen": "2026-12-09T14:56:45.901Z",
@@ -47622,7 +47622,7 @@
    "description": "Ultra-wideband pt. 1 – how it works. an introduction to magical technology known as ultra-wideband(uwb).",
    "published": "2026-12-10T05:26:16.000Z",
    "signals": {
-    "points": 67,
+    "points": 69,
     "comments": 19
    },
    "tags": [],
@@ -47653,7 +47653,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 7.6,
      "market": 2,
      "competition": 5,
      "buildability": 9,
@@ -47726,7 +47726,7 @@
    "published": "2026-12-09T21:57:34.000Z",
    "signals": {
     "points": 40,
-    "comments": 51
+    "comments": 52
    },
    "tags": [],
    "firstSeen": "2026-12-10T16:55:30.259Z",
@@ -48647,13 +48647,49 @@
    "description": "GitHub Unwrapped – any GitHub profile as an animated story, no login.",
    "published": "2026-12-11T15:19:34.000Z",
    "signals": {
-    "points": 17,
-    "comments": 6
+    "points": 57,
+    "comments": 35
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "DevProfile Stories",
+    "summary": "Generate shareable animated summary stories from GitHub profiles.",
+    "customer": "Software developers and tech recruiters",
+    "businessModel": "Freemium with premium templates and branding features",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 6,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Niche market focused only on software developers.",
+     "competition": "Few direct competitors for animated story formats.",
+     "buildability": "Can be built quickly using web animations and GitHub API.",
+     "local": "Popular among growing IT communities in Tashkent.",
+     "monetization": "Hard to charge developers for simple profile summaries."
+    },
+    "localIdea": "Adapt for local platforms like Uzum or IT Park residents, letting local devs showcase their achievements in Russian and Uzbek on Telegram."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 4,
+     "competition": 6,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 3
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50848651": {
    "id": "hackernews:50848651",
@@ -48664,13 +48700,49 @@
    "description": "Underlay, Arch Linux full screen on a Mac without dual booting.",
    "published": "2026-12-11T04:39:47.000Z",
    "signals": {
-    "points": 91,
-    "comments": 51
+    "points": 104,
+    "comments": 54
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Underlay Mac Tool",
+    "summary": "Tool to run Arch Linux full screen on macOS without dual booting.",
+    "customer": "Mac-using software developers and power users",
+    "businessModel": "One-time software purchase or subscription",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 7,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Very niche audience of Linux enthusiasts using MacBooks.",
+     "competition": "Few tools solve this exact workflow gap cleanly.",
+     "buildability": "Requires deep understanding of macOS virtualization and system architecture.",
+     "local": "Niche developer segment in Uzbekistan mostly uses standard tools.",
+     "monetization": "Small user base limits total revenue potential."
+    },
+    "localIdea": "Build localized developer utilities or terminal enhancements popular among local IT students."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.6,
+     "market": 3,
+     "competition": 7,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 5.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50843268": {
    "id": "hackernews:50843268",
@@ -48686,8 +48758,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Pistograph 3D",
+    "summary": "Tool to design and 3D print pyramid reliefs from images.",
+    "customer": "3D printing hobbyists and creators",
+    "businessModel": "Paid software tool or digital template marketplace",
+    "category": "E-commerce & Design",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche hobbyist market for 3D printing enthusiasts.",
+     "competition": "Few dedicated tools specifically for pyramid photo reliefs.",
+     "buildability": "Simple web app using canvas and STL generation libraries.",
+     "local": "Growing 3D printing maker community in Tashkent.",
+     "monetization": "Small market size limits recurring revenue."
+    },
+    "localIdea": "Launch a localized service for custom 3D-printed photo reliefs and souvenirs, accepting payments via Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 3,
+     "competition": 8,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 5.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50840628": {
    "id": "hackernews:50840628",
@@ -48695,16 +48803,52 @@
    "kind": "startup",
    "name": "Cekura",
    "url": "https://news.ycombinator.com/item?id=50840628",
-   "description": "Cekura – Benchmarking emotional intelligence in voice AI. Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ). When trying to categorise what people really care about from their voice AI systems it can be safely concluded to: * Task Completion - Does the voice agent complete the task it's designed for. Tau-Voice is the first and arguably the most popular one here. We have CK-Task ( https://benchmarks.cekura.ai/speech-to-speech/real-calls ) measuring this and we improve upon tau by using real recordings instead of synthetic. * Naturalness/EQ - How human is their agent while completing these tasks. CK-EQ is designed specifically to measure this. We put leading voice models under stressful scenarios executed by real callers (no simulations for this). We then get human annotators to judge the conversations on a rubric designed to measure Emotional Intelligence of these models. And the results turned out as exciting as the process of building this bench. CK-EQ Methodology: * We started with a standard prompt and tools for all 7 speech agents - one for each industry - financial services support, healthcare support, sales",
+   "description": "Cekura – Benchmarking emotional intelligence in voice AI. Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest questio",
    "published": "2026-12-10T16:47:56.000Z",
    "signals": {
-    "points": 79,
-    "comments": 44
+    "points": 81,
+    "comments": 46
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Voice AI Benchmark",
+    "summary": "Benchmarking platform for task completion and emotional intelligence in voice AI.",
+    "customer": "AI developers and enterprise customer service teams",
+    "businessModel": "SaaS subscription for testing and evaluation tools",
+    "category": "Artificial Intelligence",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 5,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing demand as companies adopt voice bots for support.",
+     "competition": "Early stage market with few specialized voice evaluation tools.",
+     "buildability": "Requires audio processing pipelines and AI evaluation frameworks.",
+     "local": "High relevance for local call centers automating Uzbek voice interactions.",
+     "monetization": "Clear B2B SaaS pricing for enterprise tech teams."
+    },
+    "localIdea": "Build a benchmarking tool to evaluate Uzbek and Russian speech-to-text and voice bot accuracy for local call centers and banks."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.1,
+     "market": 7,
+     "competition": 7,
+     "buildability": 5,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:50839235": {
    "id": "hackernews:50839235",
@@ -48712,16 +48856,49 @@
    "kind": "startup",
    "name": "Danish public transport isochrones computed in the browser",
    "url": "https://www.isochrone.dk/",
-   "description": "Danish public transport isochrones computed in the browser. After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a day worth of timetable data and runs the Raptor algorithm locally, which enables more interesting viz that if you had to ping a server every time.",
+   "description": "Danish public transport isochrones computed in the browser. After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact rep",
    "published": "2026-12-10T15:10:29.000Z",
    "signals": {
-    "points": 39,
-    "comments": 6
+    "points": 61,
+    "comments": 9
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Browser Transit Isochrones",
+    "summary": "Browser-based public transport isochrones and transit routing tool.",
+    "customer": "Municipalities",
+    "businessModel": "SaaS licensing",
+    "category": "Transit Tech",
+    "geography": "Denmark",
+    "scores": {
+     "market": 3,
+     "competition": 6,
+     "buildability": 5,
+     "local": 2,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Small market in Uzbekistan",
+     "competition": "Few local players",
+     "buildability": "Hard to get transit data",
+     "local": "No open GTFS data in Tashkent",
+     "monetization": "Hard to sell to government"
+    },
+    "localIdea": "Build a route planner for Tashkent buses using crowdsourced data."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.3,
+     "market": 3,
+     "competition": 6,
+     "buildability": 5,
+     "local": 2,
+     "monetization": 2
+    },
+    "total": 4.6
+   }
   },
   "hackernews:50837739": {
    "id": "hackernews:50837739",
@@ -48732,7 +48909,7 @@
    "description": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them.",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 53,
+    "points": 56,
     "comments": 18
    },
    "tags": [],
@@ -48763,14 +48940,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 7.2,
      "market": 7,
      "competition": 7,
      "buildability": 6,
      "local": 8,
      "monetization": 7
     },
-    "total": 7
+    "total": 7.1
    },
    "seenIn": [
     "hackernews"
@@ -48796,8 +48973,41 @@
     "StrictlyVC Mountain View"
    ],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "StrictlyVC Event",
+    "summary": "Venture capital event series featuring industry leaders.",
+    "customer": "Startup founders and investors",
+    "businessModel": "Ticket sales and corporate sponsorships",
+    "category": "Media & Events",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News article about an event, not a startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not a startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
   },
   "techcrunch:/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman": {
    "id": "techcrunch:/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
@@ -48818,8 +49028,41 @@
     "Satya Nadella"
    ],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Runlayer Funding",
+    "summary": "AI startup funding announcement.",
+    "customer": "Investors",
+    "businessModel": "Not applicable",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "General tech news article, not a startup opportunity.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not a startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.2
+   }
   },
   "techcrunch:/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise": {
    "id": "techcrunch:/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
@@ -48839,8 +49082,41 @@
     "In Brief"
    ],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Rogo Funding",
+    "summary": "AI fintech company funding round news.",
+    "customer": "Investment banks",
+    "businessModel": "B2B SaaS",
+    "category": "Fintech",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News about an existing mega-round startup, not an actionable idea.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not a startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
   },
   "appstore:6803276000": {
    "id": "appstore:6803276000",
@@ -48851,12 +49127,45 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 3
+    "chartRank": 4
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Claude Duet",
+    "summary": "AI assistant mobile app",
+    "customer": "General public",
+    "businessModel": "Subscription",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "n/a",
+     "competition": "n/a",
+     "buildability": "n/a",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
   },
   "appstore:6484505984": {
    "id": "appstore:6484505984",
@@ -48867,14 +49176,731 @@
    "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 35
+    "chartRank": 48
    },
    "tags": [
     "Social Networking"
    ],
    "firstSeen": "2026-12-11T18:15:45.780Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Whee - TikTok Chat",
+    "summary": "Social chat app by TikTok",
+    "customer": "Teens",
+    "businessModel": "Ads",
+    "category": "Social",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "n/a",
+     "competition": "n/a",
+     "buildability": "n/a",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.9
+   }
+  },
+  "hackernews:50865651": {
+   "id": "hackernews:50865651",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Egron, an open-source macOS firewall in the spirit of Little Snitch",
+   "url": "https://github.com/Azzurriii/egron",
+   "description": "Egron, an open-source macOS firewall in the spirit of Little Snitch.",
+   "published": "2026-12-12T14:06:24.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Egron Firewall",
+    "summary": "Open-source macOS firewall",
+    "customer": "Mac users",
+    "businessModel": "Open source / Donations",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Niche market for macOS power users.",
+     "competition": "Few open-source alternatives.",
+     "buildability": "Small team can build an MVP quickly.",
+     "local": "Low relevance to average local users.",
+     "monetization": "Hard to monetize open-source firewall."
+    },
+    "localIdea": "Create a simple network monitor for Windows/Mac tailored for local IT professionals in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 3
+    },
+    "total": 5.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50864434": {
+   "id": "hackernews:50864434",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Building a Peer to Peer \"Internet\"",
+   "url": "https://github.com/plainprince/pwb",
+   "description": "Building a Peer to Peer \"Internet\".",
+   "published": "2026-12-12T10:35:10.000Z",
+   "signals": {
+    "points": 113,
+    "comments": 65
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "P2P Internet",
+    "summary": "Building a peer-to-peer internet network",
+    "customer": "Tech enthusiasts",
+    "businessModel": "Open source",
+    "category": "Infrastructure",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "n/a",
+     "competition": "n/a",
+     "buildability": "n/a",
+     "local": "n/a",
+     "monetization": "n/a"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.2
+   }
+  },
+  "hackernews:50863119": {
+   "id": "hackernews:50863119",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Turning an old iPad into an always-on wall dashboard",
+   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "description": "Turning an old iPad into an always-on wall dashboard. Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so i",
+   "published": "2026-12-12T06:23:05.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 9
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Old Tablet Dashboard",
+    "summary": "Turn old iPads into wall displays for photos and calendar",
+    "customer": "Smart home owners",
+    "businessModel": "One-time app purchase",
+    "category": "Smart Home",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing smart home market.",
+     "competition": "Few dedicated apps for old tablets.",
+     "buildability": "Can be built as a web app quickly.",
+     "local": "Affordable way to reuse old tech in local households.",
+     "monetization": "Paid app download."
+    },
+    "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50862399": {
+   "id": "hackernews:50862399",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "RDUI",
+   "url": "https://rdui.app",
+   "description": "RDUI – Reaction Diffusion Sandbox (WebGPU). I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying arou",
+   "published": "2026-12-12T03:38:42.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "RDUI",
+    "summary": "Reaction-diffusion UI sandbox toolkit",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Design",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "n/a",
+     "competition": "n/a",
+     "buildability": "n/a",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.3
+   }
+  },
+  "hackernews:50861666": {
+   "id": "hackernews:50861666",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "AI Era",
+   "url": "https://eraofai.org/",
+   "description": "AI Era: an open timeline of artificial intelligence since 1700.",
+   "published": "2026-12-12T01:34:36.000Z",
+   "signals": {
+    "points": 88,
+    "comments": 32
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "AI Era",
+    "summary": "Open timeline of artificial intelligence",
+    "customer": "AI enthusiasts",
+    "businessModel": "None",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "n/a",
+     "competition": "n/a",
+     "buildability": "n/a",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.1,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2
+   }
+  },
+  "hackernews:50852850": {
+   "id": "hackernews:50852850",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I rebuilt Haraka, my programmable mail server, as a full mail suite",
+   "url": "https://harakamail.com",
+   "description": "I rebuilt Haraka, my programmable mail server, as a full mail suite. I'm Matt Sergeant the author of Haraka. I just release v4 to npm. For those who don't know the project, Haraka is an SMTP (email) server that I wrote to try and solve performance problems I was having with my spamtrap SMTP server w",
+   "published": "2026-12-11T13:41:53.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "OpenMail Suite",
+    "summary": "Full programmable mail server and suite with webmail, calendar, and post-quantum encryption.",
+    "customer": "Enterprise IT teams and businesses",
+    "businessModel": "Enterprise licensing and managed hosting fees",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 2,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Every business needs reliable email infrastructure.",
+     "competition": "Competes with established giants like Google Workspace and Microsoft 365.",
+     "buildability": "Extremely complex email suite requiring years of engineering.",
+     "local": "Local banks and government prefer on-premise secure email solutions.",
+     "monetization": "Clear B2B SaaS subscription model."
+    },
+    "localIdea": "Sell as a secure, localized on-premise email and calendar suite for Uzbek banks and government agencies requiring data sovereignty."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 7,
+     "competition": 5,
+     "buildability": 2,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 5.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50843816": {
+   "id": "hackernews:50843816",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "My experiment in adapting HackerTube's model to other fields",
+   "url": "https://producertube.org/",
+   "description": "My experiment in adapting HackerTube's model to other fields. Personally, I find ‘commercial’ recommendation engines and content discovery apps really s̶u̶c̶k̶ frustrating. HackerTube ( https://news.ycombinator.com/item?id=50319510 ) showed the experience can be better. So why can't this approach wo",
+   "published": "2026-12-10T20:19:53.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Niche Curated Tube",
+    "summary": "Curated video content discovery platform based on community saved playlists.",
+    "customer": "Lifelong learners and enthusiasts",
+    "businessModel": "Sponsorships and premium niche content channels",
+    "category": "Content & Media",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Large audience looking for quality educational content without algorithm spam.",
+     "competition": "Low competition for niche community-curated video hubs.",
+     "buildability": "Easy to build MVP using YouTube API and simple curation tools.",
+     "local": "Great for gathering Uzbek language tutorials and programming courses.",
+     "monetization": "Hard to monetize pure curation traffic directly."
+    },
+    "localIdea": "Create a curated video platform for learning programming, design, and business in the Uzbek language, filtering out low-quality clickbait."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 4
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50838363": {
+   "id": "hackernews:50838363",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I built a retro game console for my kids",
+   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+   "description": "I built a retro game console for my kids. Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
+   "published": "2026-12-10T14:04:33.000Z",
+   "signals": {
+    "points": 341,
+    "comments": 88
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "NFC Retro Console",
+    "summary": "DIY retro game console with NFC token login for kids.",
+    "customer": "Parents",
+    "businessModel": "Direct product sales",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 8,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche hobbyist market",
+     "competition": "Low direct competition",
+     "buildability": "Requires 3D printing and hardware",
+     "local": "Low purchasing power for toys",
+     "monetization": "One-time hardware sales"
+    },
+    "localIdea": "Sell DIY electronics kits for kids in Tashkent tech clubs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 2,
+     "competition": 8,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 4
+    },
+    "total": 5.4
+   }
+  },
+  "hackernews:50807740": {
+   "id": "hackernews:50807740",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Trained a 2B LLM for multilingual grammar checking",
+   "url": "https://github.com/arnaudsm/Relecture",
+   "description": "Trained a 2B LLM for multilingual grammar checking. Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative. I trained a 2B LLM based on Qwen3.5 for context-aware grammar and spell checking, and",
+   "published": "2026-12-08T13:09:46.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Offline Grammar AI",
+    "summary": "On-device LLM for multilingual grammar and spell checking.",
+    "customer": "Students and writers",
+    "businessModel": "Subscription software",
+    "category": "AI Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 4,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Large student and remote worker base",
+     "competition": "Few offline local tools",
+     "buildability": "Needs strong AI engineering skills",
+     "local": "High demand for Uzbek and Russian grammar tools",
+     "monetization": "Monthly app subscriptions via Click or Payme"
+    },
+    "localIdea": "Train a small model specifically for Uzbek and Russian grammar correction, targeting local universities and copywriters."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 8,
+     "competition": 7,
+     "buildability": 4,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "ycombinator:before-health": {
+   "id": "ycombinator:before-health",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Before Health",
+   "url": "https://before.co",
+   "description": "Building the last wearable..",
+   "published": "2026-12-12T01:18:39.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "tags": [
+    "Healthcare",
+    "Consumer Health Services",
+    "Biotech",
+    "Digital Health",
+    "Women's Health"
+   ],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Before Health",
+    "summary": "Wearable health tracker for women",
+    "customer": "Women",
+    "businessModel": "Hardware and subscription",
+    "category": "Healthcare",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global health and wellness market.",
+     "competition": "Fewer specialized women-first hardware devices.",
+     "buildability": "Requires complex hardware manufacturing.",
+     "local": "Low initial purchasing power for expensive hardware in Uzbekistan.",
+     "monetization": "Device sales plus premium app features."
+    },
+    "localIdea": "Launch a software-only women's health and cycle tracking app localized in Uzbek, partnering with local clinics."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 7,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "techcrunch:/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters": {
+   "id": "techcrunch:/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+   "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+   "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+   "published": "2026-12-11T06:13:00.000Z",
+   "signals": {
+    "fundingUsd": 24500000
+   },
+   "tags": [
+    "Hardware",
+    "Startups",
+    "firefighting"
+   ],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Prime Minute",
+    "summary": "Startup using military veterans to drop water canisters on wildfires.",
+    "customer": "Governments and forestry departments",
+    "businessModel": "Government contracts and disaster response services",
+    "category": "Climate Tech",
+    "geography": "USA",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High-budget government defense and disaster contracts.",
+     "competition": "Specialized defense tech sector with few early players.",
+     "buildability": "Requires heavy hardware, aerospace engineering, and military licenses.",
+     "local": "Irrelevant for typical Uzbek startup ecosystem due to heavy regulations.",
+     "monetization": "High-value B2G procurement deals."
+    },
+    "localIdea": "Not suitable for local implementation due to hardware complexity and regulatory barriers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 5,
+     "competition": 8,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 7
+    },
+    "total": 5.1
+   }
+  },
+  "appstore:1054033219": {
+   "id": "appstore:1054033219",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "VIZIO Remote (Official)",
+   "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219",
+   "description": "iPhone app by VIZIO. Category: Entertainment, Utilities. Now #72 in US top free apps.",
+   "published": "2026-12-12T16:56:21.382Z",
+   "signals": {
+    "chartRank": 72
+   },
+   "tags": [
+    "Entertainment",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "VIZIO Remote",
+    "summary": "Official TV remote app for VIZIO devices",
+    "customer": "TV owners",
+    "businessModel": "Free utility",
+    "category": "Utilities",
+    "geography": "US",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "n/a",
+     "competition": "n/a",
+     "buildability": "n/a",
+     "local": "n/a",
+     "monetization": "n/a"
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.5,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.6
+   }
+  },
+  "appstore:6480136315": {
+   "id": "appstore:6480136315",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Suno - AI Songs & Music Maker",
+   "url": "https://apps.apple.com/us/app/suno-ai-songs-music-maker/id6480136315",
+   "description": "iPhone app by Suno, Inc.. Category: Music, Entertainment. Now #98 in US top free apps.",
+   "published": "2026-12-12T16:56:21.382Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "tags": [
+    "Music",
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-12T16:56:21.483Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "AI Music Generator",
+    "summary": "Generate custom songs and music using AI",
+    "customer": "Content creators and music lovers",
+    "businessModel": "Freemium subscription",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large global demand for easy music creation tools.",
+     "competition": "Suno and Udio dominate globally, but local is open.",
+     "buildability": "Requires wrapping existing AI APIs or models.",
+     "local": "Can create localized Uzbek folk or pop AI music.",
+     "monetization": "Monthly subscription via Click or Payme."
+    },
+    "localIdea": "Build an app focused on generating traditional Uzbek wedding or pop songs with AI, integrated with local payment systems."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 8,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }

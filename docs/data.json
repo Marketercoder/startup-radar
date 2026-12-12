@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:16:30.667Z",
+ "updated": "2026-12-12T16:56:50.944Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 40
+   "count": 43
   },
   "ycombinator": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "appstore": {
    "ok": true,
-   "count": 6
+   "count": 9
   },
   "producthunt": {
    "ok": true,
@@ -4746,6 +4746,52 @@
    "total": 7.1
   },
   {
+   "id": "hackernews:50837739",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Muscle.fyi",
+   "url": "https://muscle.fyi/",
+   "published": "2026-12-10T13:10:02.000Z",
+   "signals": {
+    "points": 56,
+    "comments": 18
+   },
+   "isOpportunity": true,
+   "name": "Muscle.fyi",
+   "summary": "3D atlas of muscles and matching exercises.",
+   "customer": "Fitness trainers and gym-goers.",
+   "businessModel": "Subscription for advanced exercise plans.",
+   "category": "Fitness",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing fitness trend in urban areas.",
+    "competition": "Few localized 3D fitness tools in Russian or Uzbek.",
+    "buildability": "Needs 3D assets and exercise database.",
+    "local": "Easily translated into Uzbek and Russian.",
+    "monetization": "Monthly app subscriptions via Click and Payme."
+   },
+   "localIdea": "Translate into Uzbek and Russian. Partner with local gym chains in Tashkent for promotion and content.",
+   "parts": {
+    "momentum": 7.2,
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.1
+  },
+  {
    "id": "hackernews:50581403",
    "source": "hackernews",
    "seenIn": [
@@ -5756,97 +5802,6 @@
    "total": 7
   },
   {
-   "id": "appstore:1058959277",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Uber Eats: Food & Groceries",
-   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 86
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Quick Commerce",
-   "summary": "On-demand delivery of groceries and restaurant meals.",
-   "customer": "Busy city dwellers.",
-   "businessModel": "Delivery fees and supplier commissions.",
-   "category": "Food & Drink",
-   "geography": "Major Uzbek cities",
-   "scores": {
-    "market": 9,
-    "competition": 6,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing middle class in Tashkent and Samarkand.",
-    "competition": "Established players present, but market is still expanding.",
-    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
-    "local": "High smartphone penetration and reliance on mobile payments.",
-    "monetization": "Markup on goods and delivery fees."
-   },
-   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
-   "parts": {
-    "momentum": 5.8,
-    "market": 9,
-    "competition": 6,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7
-  },
-  {
-   "id": "hackernews:50837739",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Muscle.fyi",
-   "url": "https://muscle.fyi/",
-   "published": "2026-12-10T13:10:02.000Z",
-   "signals": {
-    "points": 53,
-    "comments": 18
-   },
-   "isOpportunity": true,
-   "name": "Muscle.fyi",
-   "summary": "3D atlas of muscles and matching exercises.",
-   "customer": "Fitness trainers and gym-goers.",
-   "businessModel": "Subscription for advanced exercise plans.",
-   "category": "Fitness",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing fitness trend in urban areas.",
-    "competition": "Few localized 3D fitness tools in Russian or Uzbek.",
-    "buildability": "Needs 3D assets and exercise database.",
-    "local": "Easily translated into Uzbek and Russian.",
-    "monetization": "Monthly app subscriptions via Click and Payme."
-   },
-   "localIdea": "Translate into Uzbek and Russian. Partner with local gym chains in Tashkent for promotion and content.",
-   "parts": {
-    "momentum": 7.1,
-    "market": 7,
-    "competition": 7,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7
-  },
-  {
    "id": "hackernews:50667726",
    "source": "hackernews",
    "seenIn": [
@@ -6719,6 +6674,51 @@
    "total": 6.9
   },
   {
+   "id": "appstore:1058959277",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Uber Eats: Food & Groceries",
+   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Quick Commerce",
+   "summary": "On-demand delivery of groceries and restaurant meals.",
+   "customer": "Busy city dwellers.",
+   "businessModel": "Delivery fees and supplier commissions.",
+   "category": "Food & Drink",
+   "geography": "Major Uzbek cities",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing middle class in Tashkent and Samarkand.",
+    "competition": "Established players present, but market is still expanding.",
+    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
+    "local": "High smartphone penetration and reliance on mobile payments.",
+    "monetization": "Markup on goods and delivery fees."
+   },
+   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
    "id": "appstore:436491861",
    "source": "appstore",
    "seenIn": [
@@ -7048,7 +7048,7 @@
    "published": "2026-11-12T20:55:28.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
-    "teamSize": 3
+    "teamSize": 4
    },
    "isOpportunity": true,
    "name": "Render",
@@ -8416,6 +8416,52 @@
    "total": 6.8
   },
   {
+   "id": "hackernews:50840628",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Cekura",
+   "url": "https://news.ycombinator.com/item?id=50840628",
+   "published": "2026-12-10T16:47:56.000Z",
+   "signals": {
+    "points": 81,
+    "comments": 46
+   },
+   "isOpportunity": true,
+   "name": "Voice AI Benchmark",
+   "summary": "Benchmarking platform for task completion and emotional intelligence in voice AI.",
+   "customer": "AI developers and enterprise customer service teams",
+   "businessModel": "SaaS subscription for testing and evaluation tools",
+   "category": "Artificial Intelligence",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing demand as companies adopt voice bots for support.",
+    "competition": "Early stage market with few specialized voice evaluation tools.",
+    "buildability": "Requires audio processing pipelines and AI evaluation frameworks.",
+    "local": "High relevance for local call centers automating Uzbek voice interactions.",
+    "monetization": "Clear B2B SaaS pricing for enterprise tech teams."
+   },
+   "localIdea": "Build a benchmarking tool to evaluate Uzbek and Russian speech-to-text and voice bot accuracy for local call centers and banks.",
+   "parts": {
+    "momentum": 8.1,
+    "market": 7,
+    "competition": 7,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.8
+  },
+  {
    "id": "hackernews:50471281",
    "source": "hackernews",
    "seenIn": [
@@ -9739,6 +9785,52 @@
     "buildability": 6,
     "local": 7,
     "monetization": 5
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50807740",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Trained a 2B LLM for multilingual grammar checking",
+   "url": "https://github.com/arnaudsm/Relecture",
+   "published": "2026-12-08T13:09:46.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "Offline Grammar AI",
+   "summary": "On-device LLM for multilingual grammar and spell checking.",
+   "customer": "Students and writers",
+   "businessModel": "Subscription software",
+   "category": "AI Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large student and remote worker base",
+    "competition": "Few offline local tools",
+    "buildability": "Needs strong AI engineering skills",
+    "local": "High demand for Uzbek and Russian grammar tools",
+    "monetization": "Monthly app subscriptions via Click or Payme"
+   },
+   "localIdea": "Train a small model specifically for Uzbek and Russian grammar correction, targeting local universities and copywriters.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 9,
+    "monetization": 7
    },
    "total": 6.7
   },
@@ -12372,7 +12464,7 @@
    "published": "2026-12-09T21:57:34.000Z",
    "signals": {
     "points": 40,
-    "comments": 51
+    "comments": 52
    },
    "isOpportunity": true,
    "name": "NearAuth",
@@ -13508,6 +13600,97 @@
    "total": 6.4
   },
   {
+   "id": "hackernews:50863119",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Turning an old iPad into an always-on wall dashboard",
+   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "published": "2026-12-12T06:23:05.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 9
+   },
+   "isOpportunity": true,
+   "name": "Old Tablet Dashboard",
+   "summary": "Turn old iPads into wall displays for photos and calendar",
+   "customer": "Smart home owners",
+   "businessModel": "One-time app purchase",
+   "category": "Smart Home",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing smart home market.",
+    "competition": "Few dedicated apps for old tablets.",
+    "buildability": "Can be built as a web app quickly.",
+    "local": "Affordable way to reuse old tech in local households.",
+    "monetization": "Paid app download."
+   },
+   "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.4
+  },
+  {
+   "id": "appstore:6480136315",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Suno - AI Songs & Music Maker",
+   "url": "https://apps.apple.com/us/app/suno-ai-songs-music-maker/id6480136315",
+   "published": "2026-12-12T16:56:21.382Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "isOpportunity": true,
+   "name": "AI Music Generator",
+   "summary": "Generate custom songs and music using AI",
+   "customer": "Content creators and music lovers",
+   "businessModel": "Freemium subscription",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large global demand for easy music creation tools.",
+    "competition": "Suno and Udio dominate globally, but local is open.",
+    "buildability": "Requires wrapping existing AI APIs or models.",
+    "local": "Can create localized Uzbek folk or pop AI music.",
+    "monetization": "Monthly subscription via Click or Payme."
+   },
+   "localIdea": "Build an app focused on generating traditional Uzbek wedding or pop songs with AI, integrated with local payment systems.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -14514,6 +14697,52 @@
     "buildability": 6,
     "local": 6,
     "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50854266",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "GitHub Unwrapped",
+   "url": "https://github-unwrapped.netlify.app",
+   "published": "2026-12-11T15:19:34.000Z",
+   "signals": {
+    "points": 57,
+    "comments": 35
+   },
+   "isOpportunity": true,
+   "name": "DevProfile Stories",
+   "summary": "Generate shareable animated summary stories from GitHub profiles.",
+   "customer": "Software developers and tech recruiters",
+   "businessModel": "Freemium with premium templates and branding features",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Niche market focused only on software developers.",
+    "competition": "Few direct competitors for animated story formats.",
+    "buildability": "Can be built quickly using web animations and GitHub API.",
+    "local": "Popular among growing IT communities in Tashkent.",
+    "monetization": "Hard to charge developers for simple profile summaries."
+   },
+   "localIdea": "Adapt for local platforms like Uzum or IT Park residents, letting local devs showcase their achievements in Russian and Uzbek on Telegram.",
+   "parts": {
+    "momentum": 7.4,
+    "market": 4,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 3
    },
    "total": 6.3
   },
@@ -16076,6 +16305,52 @@
     "buildability": 7,
     "local": 6,
     "monetization": 8
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:50843816",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "My experiment in adapting HackerTube's model to other fields",
+   "url": "https://producertube.org/",
+   "published": "2026-12-10T20:19:53.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "Niche Curated Tube",
+   "summary": "Curated video content discovery platform based on community saved playlists.",
+   "customer": "Lifelong learners and enthusiasts",
+   "businessModel": "Sponsorships and premium niche content channels",
+   "category": "Content & Media",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Large audience looking for quality educational content without algorithm spam.",
+    "competition": "Low competition for niche community-curated video hubs.",
+    "buildability": "Easy to build MVP using YouTube API and simple curation tools.",
+    "local": "Great for gathering Uzbek language tutorials and programming courses.",
+    "monetization": "Hard to monetize pure curation traffic directly."
+   },
+   "localIdea": "Create a curated video platform for learning programming, design, and business in the Uzbek language, filtering out low-quality clickbait.",
+   "parts": {
+    "momentum": 5,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
    },
    "total": 6.1
   },
@@ -18374,6 +18649,52 @@
    "total": 5.9
   },
   {
+   "id": "ycombinator:before-health",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Before Health",
+   "url": "https://before.co",
+   "published": "2026-12-12T01:18:39.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Before Health",
+   "summary": "Wearable health tracker for women",
+   "customer": "Women",
+   "businessModel": "Hardware and subscription",
+   "category": "Healthcare",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge global health and wellness market.",
+    "competition": "Fewer specialized women-first hardware devices.",
+    "buildability": "Requires complex hardware manufacturing.",
+    "local": "Low initial purchasing power for expensive hardware in Uzbekistan.",
+    "monetization": "Device sales plus premium app features."
+   },
+   "localIdea": "Launch a software-only women's health and cycle tracking app localized in Uzbek, partnering with local clinics.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -19154,6 +19475,52 @@
    "total": 5.7
   },
   {
+   "id": "hackernews:50848651",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Underlay, Arch Linux full screen on a Mac without dual booting",
+   "url": "https://seg6.space/underlay/",
+   "published": "2026-12-11T04:39:47.000Z",
+   "signals": {
+    "points": 104,
+    "comments": 54
+   },
+   "isOpportunity": true,
+   "name": "Underlay Mac Tool",
+   "summary": "Tool to run Arch Linux full screen on macOS without dual booting.",
+   "customer": "Mac-using software developers and power users",
+   "businessModel": "One-time software purchase or subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 3,
+    "competition": 7,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Very niche audience of Linux enthusiasts using MacBooks.",
+    "competition": "Few tools solve this exact workflow gap cleanly.",
+    "buildability": "Requires deep understanding of macOS virtualization and system architecture.",
+    "local": "Niche developer segment in Uzbekistan mostly uses standard tools.",
+    "monetization": "Small user base limits total revenue potential."
+   },
+   "localIdea": "Build localized developer utilities or terminal enhancements popular among local IT students.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 3,
+    "competition": 7,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 5
+   },
+   "total": 5.7
+  },
+  {
    "id": "hackernews:50064840",
    "source": "hackernews",
    "seenIn": [
@@ -19517,6 +19884,52 @@
     "buildability": 2,
     "local": 4,
     "monetization": 9
+   },
+   "total": 5.6
+  },
+  {
+   "id": "hackernews:50865651",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Egron, an open-source macOS firewall in the spirit of Little Snitch",
+   "url": "https://github.com/Azzurriii/egron",
+   "published": "2026-12-12T14:06:24.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "Egron Firewall",
+   "summary": "Open-source macOS firewall",
+   "customer": "Mac users",
+   "businessModel": "Open source / Donations",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Niche market for macOS power users.",
+    "competition": "Few open-source alternatives.",
+    "buildability": "Small team can build an MVP quickly.",
+    "local": "Low relevance to average local users.",
+    "monetization": "Hard to monetize open-source firewall."
+   },
+   "localIdea": "Create a simple network monitor for Windows/Mac tailored for local IT professionals in Uzbekistan.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 4,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 3
    },
    "total": 5.6
   },
@@ -19888,6 +20301,52 @@
    "total": 5.5
   },
   {
+   "id": "hackernews:50843268",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "pistograph",
+   "url": "https://pistograph.com",
+   "published": "2026-12-10T19:46:33.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "Pistograph 3D",
+   "summary": "Tool to design and 3D print pyramid reliefs from images.",
+   "customer": "3D printing hobbyists and creators",
+   "businessModel": "Paid software tool or digital template marketplace",
+   "category": "E-commerce & Design",
+   "geography": "Global",
+   "scores": {
+    "market": 3,
+    "competition": 8,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche hobbyist market for 3D printing enthusiasts.",
+    "competition": "Few dedicated tools specifically for pyramid photo reliefs.",
+    "buildability": "Simple web app using canvas and STL generation libraries.",
+    "local": "Growing 3D printing maker community in Tashkent.",
+    "monetization": "Small market size limits recurring revenue."
+   },
+   "localIdea": "Launch a localized service for custom 3D-printed photo reliefs and souvenirs, accepting payments via Click and Payme.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 3,
+    "competition": 8,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 5
+   },
+   "total": 5.5
+  },
+  {
    "id": "ycombinator:orikata-bio-pbc",
    "source": "ycombinator",
    "seenIn": [
@@ -20112,6 +20571,52 @@
     "competition": 6,
     "buildability": 6,
     "local": 4,
+    "monetization": 8
+   },
+   "total": 5.4
+  },
+  {
+   "id": "hackernews:50852850",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I rebuilt Haraka, my programmable mail server, as a full mail suite",
+   "url": "https://harakamail.com",
+   "published": "2026-12-11T13:41:53.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "OpenMail Suite",
+   "summary": "Full programmable mail server and suite with webmail, calendar, and post-quantum encryption.",
+   "customer": "Enterprise IT teams and businesses",
+   "businessModel": "Enterprise licensing and managed hosting fees",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 2,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every business needs reliable email infrastructure.",
+    "competition": "Competes with established giants like Google Workspace and Microsoft 365.",
+    "buildability": "Extremely complex email suite requiring years of engineering.",
+    "local": "Local banks and government prefer on-premise secure email solutions.",
+    "monetization": "Clear B2B SaaS subscription model."
+   },
+   "localIdea": "Sell as a secure, localized on-premise email and calendar suite for Uzbek banks and government agencies requiring data sovereignty.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 5,
+    "buildability": 2,
+    "local": 6,
     "monetization": 8
    },
    "total": 5.4
