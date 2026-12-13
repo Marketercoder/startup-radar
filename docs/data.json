@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:56:50.944Z",
+ "updated": "2026-12-13T16:02:46.100Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 43
+   "count": 45
   },
   "ycombinator": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "appstore": {
    "ok": true,
-   "count": 9
+   "count": 12
   },
   "producthunt": {
    "ok": true,
@@ -36,6 +36,52 @@
   }
  },
  "items": [
+  {
+   "id": "hackernews:50865101",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "No Slop UI",
+   "url": "https://no-slop-ui.dev/",
+   "published": "2026-12-12T12:34:40.000Z",
+   "signals": {
+    "points": 188,
+    "comments": 129
+   },
+   "isOpportunity": true,
+   "name": "No Slop UI",
+   "summary": "A design skill and guide to fix messy AI-generated user interfaces.",
+   "customer": "Web developers and startup founders",
+   "businessModel": "One-time purchase",
+   "category": "Design Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 9,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing market of AI developers.",
+    "competition": "Very few direct competitors.",
+    "buildability": "Fast to build as a digital product.",
+    "local": "Useful for local software agencies.",
+    "monetization": "Easy digital sales."
+   },
+   "localIdea": "Target local software outsourcing agencies in Tashkent who build apps for foreign clients.",
+   "parts": {
+    "momentum": 10,
+    "market": 6,
+    "competition": 9,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 8.3
+  },
   {
    "id": "hackernews:50137950",
    "source": "hackernews",
@@ -596,7 +642,7 @@
    "url": "https://apps.apple.com/us/app/dicks-sporting-goods/id556653197",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 44
+    "chartRank": 43
    },
    "isOpportunity": true,
    "name": "Sporting Goods Marketplace",
@@ -2240,7 +2286,7 @@
    "url": "https://getfrostbyte.dev/?via=hn",
    "published": "2026-12-07T23:38:36.000Z",
    "signals": {
-    "points": 57,
+    "points": 58,
     "comments": 39
    },
    "isOpportunity": true,
@@ -2266,7 +2312,7 @@
    },
    "localIdea": "Build a simplified project tracker with Telegram bot notifications for task updates, highly popular in Uzbekistan.",
    "parts": {
-    "momentum": 7.4,
+    "momentum": 7.5,
     "market": 7,
     "competition": 7,
     "buildability": 7,
@@ -3235,6 +3281,52 @@
    "total": 7.3
   },
   {
+   "id": "hackernews:50865776",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Offidia",
+   "url": "https://github.com/cr545l/offidia",
+   "published": "2026-12-12T14:21:34.000Z",
+   "signals": {
+    "points": 29,
+    "comments": 7
+   },
+   "isOpportunity": true,
+   "name": "Offidia",
+   "summary": "Offline Notion alternative in a single HTML file.",
+   "customer": "Individual professionals and students",
+   "businessModel": "Paid downloads",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large market for notes.",
+    "competition": "Few offline-first web apps.",
+    "buildability": "Easy for a small team.",
+    "local": "Works well with slow internet.",
+    "monetization": "Direct purchase model."
+   },
+   "localIdea": "Translate to Uzbek and Russian. Sell via local cards like Uzcard and Humo for students.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50429636",
    "source": "hackernews",
    "seenIn": [
@@ -3963,6 +4055,52 @@
     "buildability": 5,
     "local": 7,
     "monetization": 8
+   },
+   "total": 7.2
+  },
+  {
+   "id": "hackernews:50863119",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Turning an old iPad into an always-on wall dashboard",
+   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "published": "2026-12-12T06:23:05.000Z",
+   "signals": {
+    "points": 102,
+    "comments": 50
+   },
+   "isOpportunity": true,
+   "name": "Old Tablet Dashboard",
+   "summary": "Turn old iPads into wall displays for photos and calendar",
+   "customer": "Smart home owners",
+   "businessModel": "One-time app purchase",
+   "category": "Smart Home",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing smart home market.",
+    "competition": "Few dedicated apps for old tablets.",
+    "buildability": "Can be built as a web app quickly.",
+    "local": "Affordable way to reuse old tech in local households.",
+    "monetization": "Paid app download."
+   },
+   "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
    },
    "total": 7.2
   },
@@ -4788,6 +4926,51 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7.1
+  },
+  {
+   "id": "appstore:6445905219",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DramaBox - Stream Drama Shorts",
+   "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 86
+   },
+   "isOpportunity": true,
+   "name": "Short Drama App Uzbekistan",
+   "summary": "App for watching very short vertical drama episodes.",
+   "customer": "Mobile users",
+   "businessModel": "In-app purchases and ads",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large youth population loves mobile video.",
+    "competition": "Few local players in this exact niche.",
+    "buildability": "Can use existing video app templates.",
+    "local": "Dub short dramas into Uzbek and Russian.",
+    "monetization": "Paid coins for unlocking new episodes."
+   },
+   "localIdea": "Translate viral Chinese vertical dramas into Uzbek and Russian. Integrate local payments like Click and Payme for coin purchases.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7.1
   },
@@ -6719,51 +6902,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:436491861",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Domino's Pizza USA",
-   "url": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 90
-   },
-   "isOpportunity": true,
-   "name": "Local Pizza Franchise App",
-   "summary": "Mobile app for ordering pizza and tracking delivery.",
-   "customer": "Pizza lovers in major cities.",
-   "businessModel": "Direct sales of food items.",
-   "category": "Food & Drink",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Fast food consumption is growing rapidly in urban centers.",
-    "competition": "Fewer branded pizza delivery apps compared to US.",
-    "buildability": "Simple e-commerce and delivery tracking setup.",
-    "local": "High demand for western-style fast food among youth.",
-    "monetization": "Direct profit margin on food sales."
-   },
-   "localIdea": "Launch a localized pizza chain in Tashkent with unique local toppings like local cheese and meat.",
-   "parts": {
-    "momentum": 5.6,
-    "market": 7,
-    "competition": 7,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 8
-   },
-   "total": 6.9
-  },
-  {
    "id": "hackernews:50785564",
    "source": "hackernews",
    "seenIn": [
@@ -6821,7 +6959,7 @@
    "published": "2026-12-07T18:50:29.000Z",
    "signals": {
     "points": 133,
-    "comments": 101
+    "comments": 102
    },
    "isOpportunity": true,
    "name": "Nomad Cost of Living Map",
@@ -6987,6 +7125,51 @@
     "buildability": 8,
     "local": 8,
     "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6514312894",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "FlickReels - AI Story & Drama",
+   "url": "https://apps.apple.com/us/app/flickreels-ai-story-drama/id6514312894",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "AI Short Drama Platform",
+   "summary": "AI-assisted short video drama platform.",
+   "customer": "Viewers",
+   "businessModel": "Subscriptions",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for fast mobile entertainment.",
+    "competition": "New format with low local competition.",
+    "buildability": "Requires video streaming and AI integration.",
+    "local": "High smartphone penetration in Tashkent.",
+    "monetization": "Monthly subscription or coin packs."
+   },
+   "localIdea": "Use AI voiceovers in Uzbek to quickly localize foreign short drama content.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 8,
+    "competition": 7,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
    },
    "total": 6.9
   },
@@ -8325,6 +8508,51 @@
    "total": 6.8
   },
   {
+   "id": "appstore:436491861",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Domino's Pizza USA",
+   "url": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "isOpportunity": true,
+   "name": "Local Pizza Franchise App",
+   "summary": "Mobile app for ordering pizza and tracking delivery.",
+   "customer": "Pizza lovers in major cities.",
+   "businessModel": "Direct sales of food items.",
+   "category": "Food & Drink",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Fast food consumption is growing rapidly in urban centers.",
+    "competition": "Fewer branded pizza delivery apps compared to US.",
+    "buildability": "Simple e-commerce and delivery tracking setup.",
+    "local": "High demand for western-style fast food among youth.",
+    "monetization": "Direct profit margin on food sales."
+   },
+   "localIdea": "Launch a localized pizza chain in Tashkent with unique local toppings like local cheese and meat.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
    "id": "hackernews:50807502",
    "source": "hackernews",
    "seenIn": [
@@ -8427,7 +8655,7 @@
    "published": "2026-12-10T16:47:56.000Z",
    "signals": {
     "points": 81,
-    "comments": 46
+    "comments": 50
    },
    "isOpportunity": true,
    "name": "Voice AI Benchmark",
@@ -8452,11 +8680,56 @@
    },
    "localIdea": "Build a benchmarking tool to evaluate Uzbek and Russian speech-to-text and voice bot accuracy for local call centers and banks.",
    "parts": {
-    "momentum": 8.1,
+    "momentum": 8.2,
     "market": 7,
     "competition": 7,
     "buildability": 5,
     "local": 6,
+    "monetization": 7
+   },
+   "total": 6.8
+  },
+  {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
     "monetization": 7
    },
    "total": 6.8
@@ -9652,6 +9925,51 @@
    "total": 6.7
   },
   {
+   "id": "appstore:1539090879",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "TV Remote - Universal Control",
+   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "isOpportunity": true,
+   "name": "Universal Smart TV Remote",
+   "summary": "Phone app to control home appliances and TVs.",
+   "customer": "Smartphone users",
+   "businessModel": "In-app ads and premium features",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Almost everyone has a smartphone and a TV.",
+    "competition": "Many generic apps, few localized ones.",
+    "buildability": "Easy to build using standard IR blaster or Wi-Fi APIs.",
+    "local": "Works well with various imported TV brands in local homes.",
+    "monetization": "Display ads or remove ads for a small fee via Click."
+   },
+   "localIdea": "Translate fully to Uzbek and Russian, support popular cheap TV brands sold in local bazaars.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
    "id": "hackernews:50795896",
    "source": "hackernews",
    "seenIn": [
@@ -9799,8 +10117,8 @@
    "url": "https://github.com/arnaudsm/Relecture",
    "published": "2026-12-08T13:09:46.000Z",
    "signals": {
-    "points": 23,
-    "comments": 6
+    "points": 25,
+    "comments": 8
    },
    "isOpportunity": true,
    "name": "Offline Grammar AI",
@@ -9825,7 +10143,7 @@
    },
    "localIdea": "Train a small model specifically for Uzbek and Russian grammar correction, targeting local universities and copywriters.",
    "parts": {
-    "momentum": 5.6,
+    "momentum": 5.7,
     "market": 8,
     "competition": 7,
     "buildability": 4,
@@ -11026,51 +11344,6 @@
     "buildability": 7,
     "local": 8,
     "monetization": 5
-   },
-   "total": 6.6
-  },
-  {
-   "id": "appstore:1539090879",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "TV Remote - Universal Control",
-   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
-   "published": "2026-12-06T10:26:26.790Z",
-   "signals": {
-    "chartRank": 95
-   },
-   "isOpportunity": true,
-   "name": "Universal Smart TV Remote",
-   "summary": "Phone app to control home appliances and TVs.",
-   "customer": "Smartphone users",
-   "businessModel": "In-app ads and premium features",
-   "category": "Utilities",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 6,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Almost everyone has a smartphone and a TV.",
-    "competition": "Many generic apps, few localized ones.",
-    "buildability": "Easy to build using standard IR blaster or Wi-Fi APIs.",
-    "local": "Works well with various imported TV brands in local homes.",
-    "monetization": "Display ads or remove ads for a small fee via Click."
-   },
-   "localIdea": "Translate fully to Uzbek and Russian, support popular cheap TV brands sold in local bazaars.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 7,
-    "competition": 6,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 6
    },
    "total": 6.6
   },
@@ -12510,7 +12783,7 @@
    "published": "2026-12-09T14:30:26.000Z",
    "signals": {
     "points": 17,
-    "comments": 22
+    "comments": 21
    },
    "isOpportunity": true,
    "name": "The Sticker Kitchen",
@@ -13600,52 +13873,6 @@
    "total": 6.4
   },
   {
-   "id": "hackernews:50863119",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Turning an old iPad into an always-on wall dashboard",
-   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-   "published": "2026-12-12T06:23:05.000Z",
-   "signals": {
-    "points": 19,
-    "comments": 9
-   },
-   "isOpportunity": true,
-   "name": "Old Tablet Dashboard",
-   "summary": "Turn old iPads into wall displays for photos and calendar",
-   "customer": "Smart home owners",
-   "businessModel": "One-time app purchase",
-   "category": "Smart Home",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing smart home market.",
-    "competition": "Few dedicated apps for old tablets.",
-    "buildability": "Can be built as a web app quickly.",
-    "local": "Affordable way to reuse old tech in local households.",
-    "monetization": "Paid app download."
-   },
-   "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 7
-   },
-   "total": 6.4
-  },
-  {
    "id": "appstore:6480136315",
    "source": "appstore",
    "seenIn": [
@@ -14711,8 +14938,8 @@
    "url": "https://github-unwrapped.netlify.app",
    "published": "2026-12-11T15:19:34.000Z",
    "signals": {
-    "points": 57,
-    "comments": 35
+    "points": 59,
+    "comments": 38
    },
    "isOpportunity": true,
    "name": "DevProfile Stories",
@@ -14737,7 +14964,7 @@
    },
    "localIdea": "Adapt for local platforms like Uzum or IT Park residents, letting local devs showcase their achievements in Russian and Uzbek on Telegram.",
    "parts": {
-    "momentum": 7.4,
+    "momentum": 7.5,
     "market": 4,
     "competition": 6,
     "buildability": 9,
@@ -15528,6 +15755,98 @@
    "total": 6.2
   },
   {
+   "id": "hackernews:50865651",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Egron, an open-source macOS firewall in the spirit of Little Snitch",
+   "url": "https://github.com/Azzurriii/egron",
+   "published": "2026-12-12T14:06:24.000Z",
+   "signals": {
+    "points": 95,
+    "comments": 36
+   },
+   "isOpportunity": true,
+   "name": "Egron Firewall",
+   "summary": "Open-source macOS firewall",
+   "customer": "Mac users",
+   "businessModel": "Open source / Donations",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Niche market for macOS power users.",
+    "competition": "Few open-source alternatives.",
+    "buildability": "Small team can build an MVP quickly.",
+    "local": "Low relevance to average local users.",
+    "monetization": "Hard to monetize open-source firewall."
+   },
+   "localIdea": "Create a simple network monitor for Windows/Mac tailored for local IT professionals in Uzbekistan.",
+   "parts": {
+    "momentum": 8.3,
+    "market": 4,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 3
+   },
+   "total": 6.2
+  },
+  {
+   "id": "hackernews:50843816",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "My experiment in adapting HackerTube's model to other fields",
+   "url": "https://producertube.org/",
+   "published": "2026-12-10T20:19:53.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "Niche Curated Tube",
+   "summary": "Curated video content discovery platform based on community saved playlists.",
+   "customer": "Lifelong learners and enthusiasts",
+   "businessModel": "Sponsorships and premium niche content channels",
+   "category": "Content & Media",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Large audience looking for quality educational content without algorithm spam.",
+    "competition": "Low competition for niche community-curated video hubs.",
+    "buildability": "Easy to build MVP using YouTube API and simple curation tools.",
+    "local": "Great for gathering Uzbek language tutorials and programming courses.",
+    "monetization": "Hard to monetize pure curation traffic directly."
+   },
+   "localIdea": "Create a curated video platform for learning programming, design, and business in the Uzbek language, filtering out low-quality clickbait.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 4
+   },
+   "total": 6.2
+  },
+  {
    "id": "hackernews:50631791",
    "source": "hackernews",
    "seenIn": [
@@ -16309,48 +16628,48 @@
    "total": 6.1
   },
   {
-   "id": "hackernews:50843816",
+   "id": "hackernews:50867755",
    "source": "hackernews",
    "seenIn": [
     "hackernews"
    ],
    "kind": "startup",
-   "title": "My experiment in adapting HackerTube's model to other fields",
-   "url": "https://producertube.org/",
-   "published": "2026-12-10T20:19:53.000Z",
+   "title": "Hacker News Power Tools",
+   "url": "https://veeragoni.github.io/hackernews-powertools/",
+   "published": "2026-12-12T17:58:30.000Z",
    "signals": {
-    "points": 16,
-    "comments": 5
+    "points": 39,
+    "comments": 22
    },
    "isOpportunity": true,
-   "name": "Niche Curated Tube",
-   "summary": "Curated video content discovery platform based on community saved playlists.",
-   "customer": "Lifelong learners and enthusiasts",
-   "businessModel": "Sponsorships and premium niche content channels",
-   "category": "Content & Media",
+   "name": "Hacker News Power Tools",
+   "summary": "Browser extension adding features to Hacker News",
+   "customer": "Tech professionals",
+   "businessModel": "Freemium",
+   "category": "Productivity",
    "geography": "Global",
    "scores": {
-    "market": 6,
+    "market": 4,
     "competition": 7,
     "buildability": 8,
-    "local": 7,
-    "monetization": 4
+    "local": 6,
+    "monetization": 5
    },
    "reasons": {
-    "market": "Large audience looking for quality educational content without algorithm spam.",
-    "competition": "Low competition for niche community-curated video hubs.",
-    "buildability": "Easy to build MVP using YouTube API and simple curation tools.",
-    "local": "Great for gathering Uzbek language tutorials and programming courses.",
-    "monetization": "Hard to monetize pure curation traffic directly."
+    "market": "Niche tech worker market.",
+    "competition": "Few extensions for this specific site.",
+    "buildability": "Easy browser extension to build.",
+    "local": "Can be used by local tech hubs like IT Park.",
+    "monetization": "Donations or paid Pro features."
    },
-   "localIdea": "Create a curated video platform for learning programming, design, and business in the Uzbek language, filtering out low-quality clickbait.",
+   "localIdea": "Adapt the concept for local platforms like Kun.uz or Uzdev community to enhance reading experience.",
    "parts": {
-    "momentum": 5,
-    "market": 6,
+    "momentum": 6.6,
+    "market": 4,
     "competition": 7,
     "buildability": 8,
-    "local": 7,
-    "monetization": 4
+    "local": 6,
+    "monetization": 5
    },
    "total": 6.1
   },
@@ -19063,6 +19382,52 @@
    "total": 5.8
   },
   {
+   "id": "hackernews:50805363",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I built a Simulink alternative that runs in the browser",
+   "url": "https://modeloop.app/",
+   "published": "2026-12-08T07:40:02.000Z",
+   "signals": {
+    "points": 39,
+    "comments": 17
+   },
+   "isOpportunity": true,
+   "name": "Modeloop",
+   "summary": "Browser-based alternative to Simulink for model-based design.",
+   "customer": "Engineers and university students",
+   "businessModel": "SaaS subscription",
+   "category": "Engineering Software",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 2,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Steady engineering market.",
+    "competition": "Dominated by old desktop tools.",
+    "buildability": "Takes years to build.",
+    "local": "Good for local technical universities.",
+    "monetization": "B2B and educational subscriptions."
+   },
+   "localIdea": "Partner with Tashkent technical universities to replace old desktop software with this browser tool.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 2,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 5.8
+  },
+  {
    "id": "hackernews:50064438",
    "source": "hackernews",
    "seenIn": [
@@ -19485,7 +19850,7 @@
    "url": "https://seg6.space/underlay/",
    "published": "2026-12-11T04:39:47.000Z",
    "signals": {
-    "points": 104,
+    "points": 107,
     "comments": 54
    },
    "isOpportunity": true,
@@ -19511,7 +19876,7 @@
    },
    "localIdea": "Build localized developer utilities or terminal enhancements popular among local IT students.",
    "parts": {
-    "momentum": 8.6,
+    "momentum": 8.7,
     "market": 3,
     "competition": 7,
     "buildability": 4,
@@ -19884,52 +20249,6 @@
     "buildability": 2,
     "local": 4,
     "monetization": 9
-   },
-   "total": 5.6
-  },
-  {
-   "id": "hackernews:50865651",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Egron, an open-source macOS firewall in the spirit of Little Snitch",
-   "url": "https://github.com/Azzurriii/egron",
-   "published": "2026-12-12T14:06:24.000Z",
-   "signals": {
-    "points": 28,
-    "comments": 10
-   },
-   "isOpportunity": true,
-   "name": "Egron Firewall",
-   "summary": "Open-source macOS firewall",
-   "customer": "Mac users",
-   "businessModel": "Open source / Donations",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 7,
-    "buildability": 8,
-    "local": 5,
-    "monetization": 3
-   },
-   "reasons": {
-    "market": "Niche market for macOS power users.",
-    "competition": "Few open-source alternatives.",
-    "buildability": "Small team can build an MVP quickly.",
-    "local": "Low relevance to average local users.",
-    "monetization": "Hard to monetize open-source firewall."
-   },
-   "localIdea": "Create a simple network monitor for Windows/Mac tailored for local IT professionals in Uzbekistan.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 4,
-    "competition": 7,
-    "buildability": 8,
-    "local": 5,
-    "monetization": 3
    },
    "total": 5.6
   },
@@ -20586,8 +20905,8 @@
    "url": "https://harakamail.com",
    "published": "2026-12-11T13:41:53.000Z",
    "signals": {
-    "points": 17,
-    "comments": 3
+    "points": 18,
+    "comments": 7
    },
    "isOpportunity": true,
    "name": "OpenMail Suite",
@@ -20612,7 +20931,7 @@
    },
    "localIdea": "Sell as a secure, localized on-premise email and calendar suite for Uzbek banks and government agencies requiring data sovereignty.",
    "parts": {
-    "momentum": 5.1,
+    "momentum": 5.2,
     "market": 7,
     "competition": 5,
     "buildability": 2,
