@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:02:46.100Z",
+ "updated": "2026-12-14T17:31:17.370Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 46
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 17
+   "count": 16
   },
   "appstore": {
    "ok": true,
-   "count": 12
+   "count": 16
   },
   "producthunt": {
    "ok": true,
@@ -47,8 +47,8 @@
    "url": "https://no-slop-ui.dev/",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 188,
-    "comments": 129
+    "points": 207,
+    "comments": 135
    },
    "isOpportunity": true,
    "name": "No Slop UI",
@@ -902,6 +902,52 @@
     "buildability": 6,
     "local": 8,
     "monetization": 5
+   },
+   "total": 7.7
+  },
+  {
+   "id": "hackernews:50854572",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A logic puzzle game where you guide lasers with mirrors and portals",
+   "url": "https://lasergrid.app/?from=rd-hn2",
+   "published": "2026-12-11T15:41:03.000Z",
+   "signals": {
+    "points": 158,
+    "comments": 102
+   },
+   "isOpportunity": true,
+   "name": "Laser Puzzle Game",
+   "summary": "A mobile logic puzzle game guiding lasers with mirrors and portals.",
+   "customer": "Mobile gamers",
+   "businessModel": "In-app ads and purchases",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Huge global mobile gaming audience.",
+    "competition": "Many puzzle games exist, but gameplay is unique.",
+    "buildability": "Can be built quickly with Unity or Godot.",
+    "local": "Easy to localize into Uzbek and Russian.",
+    "monetization": "Ad revenue and cosmetic purchases."
+   },
+   "localIdea": "Launch on Telegram Mini Apps with local Uzum payments for hints and remove-ads features.",
+   "parts": {
+    "momentum": 9.8,
+    "market": 8,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 6
    },
    "total": 7.7
   },
@@ -2050,51 +2096,6 @@
    "total": 7.4
   },
   {
-   "id": "appstore:309735670",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Indeed Job Search",
-   "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670",
-   "published": "2026-11-30T11:41:09.916Z",
-   "signals": {
-    "chartRank": 84
-   },
-   "isOpportunity": true,
-   "name": "Local Job Portal",
-   "summary": "Job search platform for blue-collar and white-collar workers.",
-   "customer": "Employers",
-   "businessModel": "Job posting fees",
-   "category": "HRTech",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 5,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge demand for employment and labor migration.",
-    "competition": "A few players like OLX exist, but room for specialization.",
-    "buildability": "Standard marketplace tech stack.",
-    "local": "High demand for local jobs and Russia migration info.",
-    "monetization": "B2B subscription for employers."
-   },
-   "localIdea": "Focus on verified local jobs and integration with SMS notifications.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 9,
-    "competition": 5,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.4
-  },
-  {
    "id": "appstore:1545013661",
    "source": "appstore",
    "seenIn": [
@@ -2240,7 +2241,7 @@
    "url": "https://postbirdapp.com/",
    "published": "2026-12-08T01:55:52.000Z",
    "signals": {
-    "points": 82,
+    "points": 84,
     "comments": 22
    },
    "isOpportunity": true,
@@ -2318,6 +2319,52 @@
     "buildability": 7,
     "local": 8,
     "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
+   "id": "hackernews:50865776",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Offidia",
+   "url": "https://github.com/cr545l/offidia",
+   "published": "2026-12-12T14:21:34.000Z",
+   "signals": {
+    "points": 30,
+    "comments": 9
+   },
+   "isOpportunity": true,
+   "name": "Offidia",
+   "summary": "Offline Notion alternative in a single HTML file.",
+   "customer": "Individual professionals and students",
+   "businessModel": "Paid downloads",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large market for notes.",
+    "competition": "Few offline-first web apps.",
+    "buildability": "Easy for a small team.",
+    "local": "Works well with slow internet.",
+    "monetization": "Direct purchase model."
+   },
+   "localIdea": "Translate to Uzbek and Russian. Sell via local cards like Uzcard and Humo for students.",
+   "parts": {
+    "momentum": 6.1,
+    "market": 7,
+    "competition": 8,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 7
    },
    "total": 7.4
   },
@@ -2964,6 +3011,51 @@
    "total": 7.3
   },
   {
+   "id": "appstore:309735670",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Indeed Job Search",
+   "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 90
+   },
+   "isOpportunity": true,
+   "name": "Local Job Portal",
+   "summary": "Job search platform for blue-collar and white-collar workers.",
+   "customer": "Employers",
+   "businessModel": "Job posting fees",
+   "category": "HRTech",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for employment and labor migration.",
+    "competition": "A few players like OLX exist, but room for specialization.",
+    "buildability": "Standard marketplace tech stack.",
+    "local": "High demand for local jobs and Russia migration info.",
+    "monetization": "B2B subscription for employers."
+   },
+   "localIdea": "Focus on verified local jobs and integration with SMS notifications.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 9,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
    "id": "appstore:1370293473",
    "source": "appstore",
    "seenIn": [
@@ -3277,52 +3369,6 @@
     "buildability": 6,
     "local": 9,
     "monetization": 8
-   },
-   "total": 7.3
-  },
-  {
-   "id": "hackernews:50865776",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Offidia",
-   "url": "https://github.com/cr545l/offidia",
-   "published": "2026-12-12T14:21:34.000Z",
-   "signals": {
-    "points": 29,
-    "comments": 7
-   },
-   "isOpportunity": true,
-   "name": "Offidia",
-   "summary": "Offline Notion alternative in a single HTML file.",
-   "customer": "Individual professionals and students",
-   "businessModel": "Paid downloads",
-   "category": "Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 9,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Large market for notes.",
-    "competition": "Few offline-first web apps.",
-    "buildability": "Easy for a small team.",
-    "local": "Works well with slow internet.",
-    "monetization": "Direct purchase model."
-   },
-   "localIdea": "Translate to Uzbek and Russian. Sell via local cards like Uzcard and Humo for students.",
-   "parts": {
-    "momentum": 6,
-    "market": 7,
-    "competition": 8,
-    "buildability": 9,
-    "local": 8,
-    "monetization": 7
    },
    "total": 7.3
   },
@@ -4069,8 +4115,8 @@
    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 102,
-    "comments": 50
+    "points": 113,
+    "comments": 56
    },
    "isOpportunity": true,
    "name": "Old Tablet Dashboard",
@@ -4095,7 +4141,7 @@
    },
    "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
    "parts": {
-    "momentum": 8.6,
+    "momentum": 8.8,
     "market": 6,
     "competition": 8,
     "buildability": 7,
@@ -4894,8 +4940,8 @@
    "url": "https://muscle.fyi/",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 56,
-    "comments": 18
+    "points": 57,
+    "comments": 19
    },
    "isOpportunity": true,
    "name": "Muscle.fyi",
@@ -5981,6 +6027,97 @@
     "buildability": 7,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7
+  },
+  {
+   "id": "hackernews:50888820",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Clackety",
+   "url": "https://clackety.hunvreus.workers.dev/",
+   "published": "2026-12-14T12:19:32.000Z",
+   "signals": {
+    "points": 42,
+    "comments": 17
+   },
+   "isOpportunity": true,
+   "name": "Clackety",
+   "summary": "Mechanical keyboard sounds for the web",
+   "customer": "Writers and developers",
+   "businessModel": "Freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche but passionate users.",
+    "competition": "Low competition.",
+    "buildability": "Very easy to build MVP.",
+    "local": "Fun side project for local developers.",
+    "monetization": "Donations or paid sound packs."
+   },
+   "localIdea": "Add local funny meme sounds popular in Uzbekistan.",
+   "parts": {
+    "momentum": 6.7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:6743733488",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Vasol Blood Pressure-Info&Log",
+   "url": "https://apps.apple.com/us/app/vasol-blood-pressure-info-log/id6743733488",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 51
+   },
+   "isOpportunity": true,
+   "name": "Vasol Blood Pressure Log",
+   "summary": "Blood pressure tracking app",
+   "customer": "Patients",
+   "businessModel": "Subscriptions",
+   "category": "Health",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Many people track health.",
+    "competition": "Few local health trackers.",
+    "buildability": "Easy to build app.",
+    "local": "Useful for aging population.",
+    "monetization": "In-app subscriptions."
+   },
+   "localIdea": "Translate to Uzbek and Russian, integrate with local pharmacies for medicine delivery.",
+   "parts": {
+    "momentum": 7.5,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 7
   },
@@ -7129,6 +7266,51 @@
    "total": 6.9
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
    "id": "appstore:6514312894",
    "source": "appstore",
    "seenIn": [
@@ -7169,6 +7351,51 @@
     "competition": 7,
     "buildability": 5,
     "local": 9,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6758667154",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "VibeShort: AI Short Dramas",
+   "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 58
+   },
+   "isOpportunity": true,
+   "name": "VibeShort",
+   "summary": "AI short dramas app",
+   "customer": "Mobile users",
+   "businessModel": "Pay-per-episode",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for mobile video.",
+    "competition": "Growing niche.",
+    "buildability": "Needs content and app wrapper.",
+    "local": "Very popular format in Central Asia.",
+    "monetization": "Microtransactions via Click and Payme."
+   },
+   "localIdea": "Produce short drama series in Uzbek and Russian with local actors.",
+   "parts": {
+    "momentum": 7.2,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
     "monetization": 8
    },
    "total": 6.9
@@ -8654,7 +8881,7 @@
    "url": "https://news.ycombinator.com/item?id=50840628",
    "published": "2026-12-10T16:47:56.000Z",
    "signals": {
-    "points": 81,
+    "points": 82,
     "comments": 50
    },
    "isOpportunity": true,
@@ -8690,46 +8917,47 @@
    "total": 6.8
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
+   "id": "hackernews:50807740",
+   "source": "hackernews",
    "seenIn": [
-    "appstore"
+    "hackernews"
    ],
    "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
+   "title": "Trained a 2B LLM for multilingual grammar checking",
+   "url": "https://github.com/arnaudsm/Relecture",
+   "published": "2026-12-08T13:09:46.000Z",
    "signals": {
-    "chartRank": 91
+    "points": 26,
+    "comments": 8
    },
    "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
+   "name": "Offline Grammar AI",
+   "summary": "On-device LLM for multilingual grammar and spell checking.",
+   "customer": "Students and writers",
+   "businessModel": "Subscription software",
+   "category": "AI Productivity",
    "geography": "Global",
    "scores": {
     "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 9,
     "monetization": 7
    },
    "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
+    "market": "Large student and remote worker base",
+    "competition": "Few offline local tools",
+    "buildability": "Needs strong AI engineering skills",
+    "local": "High demand for Uzbek and Russian grammar tools",
+    "monetization": "Monthly app subscriptions via Click or Payme"
    },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "localIdea": "Train a small model specifically for Uzbek and Russian grammar correction, targeting local universities and copywriters.",
    "parts": {
-    "momentum": 5.5,
+    "momentum": 5.8,
     "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
+    "competition": 7,
+    "buildability": 4,
+    "local": 9,
     "monetization": 7
    },
    "total": 6.8
@@ -10103,52 +10331,6 @@
     "buildability": 6,
     "local": 7,
     "monetization": 5
-   },
-   "total": 6.7
-  },
-  {
-   "id": "hackernews:50807740",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Trained a 2B LLM for multilingual grammar checking",
-   "url": "https://github.com/arnaudsm/Relecture",
-   "published": "2026-12-08T13:09:46.000Z",
-   "signals": {
-    "points": 25,
-    "comments": 8
-   },
-   "isOpportunity": true,
-   "name": "Offline Grammar AI",
-   "summary": "On-device LLM for multilingual grammar and spell checking.",
-   "customer": "Students and writers",
-   "businessModel": "Subscription software",
-   "category": "AI Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 4,
-    "local": 9,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Large student and remote worker base",
-    "competition": "Few offline local tools",
-    "buildability": "Needs strong AI engineering skills",
-    "local": "High demand for Uzbek and Russian grammar tools",
-    "monetization": "Monthly app subscriptions via Click or Payme"
-   },
-   "localIdea": "Train a small model specifically for Uzbek and Russian grammar correction, targeting local universities and copywriters.",
-   "parts": {
-    "momentum": 5.7,
-    "market": 8,
-    "competition": 7,
-    "buildability": 4,
-    "local": 9,
-    "monetization": 7
    },
    "total": 6.7
   },
@@ -12782,7 +12964,7 @@
    "url": "https://thestickerkitchen.com",
    "published": "2026-12-09T14:30:26.000Z",
    "signals": {
-    "points": 17,
+    "points": 18,
     "comments": 21
    },
    "isOpportunity": true,
@@ -12808,7 +12990,7 @@
    },
    "localIdea": "Launch an Instagram-first custom sticker brand in Tashkent, using local printing shops and Yandex delivery.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.3,
     "market": 6,
     "competition": 7,
     "buildability": 7,
@@ -13823,51 +14005,6 @@
     "competition": 3,
     "buildability": 7,
     "local": 8,
-    "monetization": 8
-   },
-   "total": 6.4
-  },
-  {
-   "id": "appstore:6479529917",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "BitePal: Food Calorie Tracker",
-   "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 77
-   },
-   "isOpportunity": true,
-   "name": "BitePal",
-   "summary": "AI-powered food and calorie tracking app.",
-   "customer": "Health-conscious individuals and dieters",
-   "businessModel": "In-app subscription",
-   "category": "Health & Fitness",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 6,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge global market for weight loss and fitness.",
-    "competition": "Extremely crowded with MyFitnessPal and giants.",
-    "buildability": "Standard mobile app using third-party AI image APIs.",
-    "local": "Growing urban fitness trend in Tashkent.",
-    "monetization": "Standard monthly or yearly subscription model."
-   },
-   "localIdea": "Train the AI model to recognize traditional Central Asian dishes like Plov, Manti, and Samsa for accurate calorie counting.",
-   "parts": {
-    "momentum": 6.2,
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 6,
     "monetization": 8
    },
    "total": 6.4
@@ -14974,6 +15111,97 @@
    "total": 6.3
   },
   {
+   "id": "hackernews:50890206",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "TabRetake",
+   "url": "https://github.com/gnawbit/tabretake",
+   "published": "2026-12-14T14:10:09.000Z",
+   "signals": {
+    "points": 22,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "TabRetake",
+   "summary": "Automated web app demo recorder",
+   "customer": "SaaS founders",
+   "businessModel": "Open source / SaaS",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many software companies need marketing videos.",
+    "competition": "Few automated tools.",
+    "buildability": "Can be built quickly with open source libraries.",
+    "local": "Can sell globally from Uzbekistan.",
+    "monetization": "Paid cloud rendering or features."
+   },
+   "localIdea": "Build a localized version for Central Asian IT outsourcing companies marketing abroad.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
+   "id": "appstore:6788947658",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Latent: Focus Timelapse",
+   "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 70
+   },
+   "isOpportunity": true,
+   "name": "Latent Focus Timelapse",
+   "summary": "Productivity and focus timer app",
+   "customer": "Students and professionals",
+   "businessModel": "Freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing student population.",
+    "competition": "Standard timer apps exist.",
+    "buildability": "Simple mobile app.",
+    "local": "Good fit for young tech-savvy locals.",
+    "monetization": "Premium features."
+   },
+   "localIdea": "Add local gamification and study groups for Uzbek universities.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 6,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
+   },
+   "total": 6.3
+  },
+  {
    "id": "hackernews:50633531",
    "source": "hackernews",
    "seenIn": [
@@ -15755,6 +15983,51 @@
    "total": 6.2
   },
   {
+   "id": "appstore:6479529917",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "BitePal: Food Calorie Tracker",
+   "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 87
+   },
+   "isOpportunity": true,
+   "name": "BitePal",
+   "summary": "AI-powered food and calorie tracking app.",
+   "customer": "Health-conscious individuals and dieters",
+   "businessModel": "In-app subscription",
+   "category": "Health & Fitness",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge global market for weight loss and fitness.",
+    "competition": "Extremely crowded with MyFitnessPal and giants.",
+    "buildability": "Standard mobile app using third-party AI image APIs.",
+    "local": "Growing urban fitness trend in Tashkent.",
+    "monetization": "Standard monthly or yearly subscription model."
+   },
+   "localIdea": "Train the AI model to recognize traditional Central Asian dishes like Plov, Manti, and Samsa for accurate calorie counting.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.2
+  },
+  {
    "id": "hackernews:50865651",
    "source": "hackernews",
    "seenIn": [
@@ -15765,8 +16038,8 @@
    "url": "https://github.com/Azzurriii/egron",
    "published": "2026-12-12T14:06:24.000Z",
    "signals": {
-    "points": 95,
-    "comments": 36
+    "points": 100,
+    "comments": 41
    },
    "isOpportunity": true,
    "name": "Egron Firewall",
@@ -15791,7 +16064,7 @@
    },
    "localIdea": "Create a simple network monitor for Windows/Mac tailored for local IT professionals in Uzbekistan.",
    "parts": {
-    "momentum": 8.3,
+    "momentum": 8.4,
     "market": 4,
     "competition": 7,
     "buildability": 8,
@@ -15812,7 +16085,7 @@
    "published": "2026-12-10T20:19:53.000Z",
    "signals": {
     "points": 18,
-    "comments": 5
+    "comments": 7
    },
    "isOpportunity": true,
    "name": "Niche Curated Tube",
@@ -15843,6 +16116,52 @@
     "buildability": 8,
     "local": 7,
     "monetization": 4
+   },
+   "total": 6.2
+  },
+  {
+   "id": "hackernews:50885345",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Just Dashboard",
+   "url": "https://github.com/JustDashboard/Just-Dashboard",
+   "published": "2026-12-14T04:45:40.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "Just Dashboard",
+   "summary": "A self-hosted control panel for a single Linux server.",
+   "customer": "Developers and system administrators",
+   "businessModel": "Open-source with paid enterprise tier",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 4,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Many developers manage Linux servers globally.",
+    "competition": "Crowded with tools like cPanel and Cockpit.",
+    "buildability": "A small team can build an MVP quickly.",
+    "local": "Great for local IT companies and system admins.",
+    "monetization": "Paid add-ons for businesses."
+   },
+   "localIdea": "Target local software agencies in Tashkent managing client servers with a simple Russian UI.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 6,
+    "competition": 4,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 6.2
   },
@@ -16638,8 +16957,8 @@
    "url": "https://veeragoni.github.io/hackernews-powertools/",
    "published": "2026-12-12T17:58:30.000Z",
    "signals": {
-    "points": 39,
-    "comments": 22
+    "points": 41,
+    "comments": 23
    },
    "isOpportunity": true,
    "name": "Hacker News Power Tools",
@@ -16664,12 +16983,58 @@
    },
    "localIdea": "Adapt the concept for local platforms like Kun.uz or Uzdev community to enhance reading experience.",
    "parts": {
-    "momentum": 6.6,
+    "momentum": 6.7,
     "market": 4,
     "competition": 7,
     "buildability": 8,
     "local": 6,
     "monetization": 5
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:50854081",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Factorio-Like with Unreliable Components",
+   "url": "https://think-twice.me/public/rely/beta/",
+   "published": "2026-12-11T15:08:53.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "Unreliable Factory Game",
+   "summary": "A factory building simulation game featuring unreliable components.",
+   "customer": "Simulation and strategy gamers",
+   "businessModel": "Game sales on Steam",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Strong niche for Factorio-style automation games.",
+    "competition": "Factorio and Satisfactory dominate.",
+    "buildability": "Takes months or years of solo or small-team development.",
+    "local": "Can be easily translated into Russian for CIS gamers.",
+    "monetization": "Direct game sales."
+   },
+   "localIdea": "Build a localized version focusing on local industrial themes and market it via Russian Steam communities.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 7,
+    "competition": 6,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
    },
    "total": 6.1
   },
@@ -19392,8 +19757,8 @@
    "url": "https://modeloop.app/",
    "published": "2026-12-08T07:40:02.000Z",
    "signals": {
-    "points": 39,
-    "comments": 17
+    "points": 43,
+    "comments": 18
    },
    "isOpportunity": true,
    "name": "Modeloop",
@@ -19418,7 +19783,7 @@
    },
    "localIdea": "Partner with Tashkent technical universities to replace old desktop software with this browser tool.",
    "parts": {
-    "momentum": 6.6,
+    "momentum": 6.8,
     "market": 6,
     "competition": 7,
     "buildability": 2,
@@ -20666,6 +21031,52 @@
    "total": 5.5
   },
   {
+   "id": "hackernews:50852850",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I rebuilt Haraka, my programmable mail server, as a full mail suite",
+   "url": "https://harakamail.com",
+   "published": "2026-12-11T13:41:53.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 7
+   },
+   "isOpportunity": true,
+   "name": "OpenMail Suite",
+   "summary": "Full programmable mail server and suite with webmail, calendar, and post-quantum encryption.",
+   "customer": "Enterprise IT teams and businesses",
+   "businessModel": "Enterprise licensing and managed hosting fees",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 2,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every business needs reliable email infrastructure.",
+    "competition": "Competes with established giants like Google Workspace and Microsoft 365.",
+    "buildability": "Extremely complex email suite requiring years of engineering.",
+    "local": "Local banks and government prefer on-premise secure email solutions.",
+    "monetization": "Clear B2B SaaS subscription model."
+   },
+   "localIdea": "Sell as a secure, localized on-premise email and calendar suite for Uzbek banks and government agencies requiring data sovereignty.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 7,
+    "competition": 5,
+    "buildability": 2,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 5.5
+  },
+  {
    "id": "ycombinator:orikata-bio-pbc",
    "source": "ycombinator",
    "seenIn": [
@@ -20890,52 +21301,6 @@
     "competition": 6,
     "buildability": 6,
     "local": 4,
-    "monetization": 8
-   },
-   "total": 5.4
-  },
-  {
-   "id": "hackernews:50852850",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "I rebuilt Haraka, my programmable mail server, as a full mail suite",
-   "url": "https://harakamail.com",
-   "published": "2026-12-11T13:41:53.000Z",
-   "signals": {
-    "points": 18,
-    "comments": 7
-   },
-   "isOpportunity": true,
-   "name": "OpenMail Suite",
-   "summary": "Full programmable mail server and suite with webmail, calendar, and post-quantum encryption.",
-   "customer": "Enterprise IT teams and businesses",
-   "businessModel": "Enterprise licensing and managed hosting fees",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 5,
-    "buildability": 2,
-    "local": 6,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Every business needs reliable email infrastructure.",
-    "competition": "Competes with established giants like Google Workspace and Microsoft 365.",
-    "buildability": "Extremely complex email suite requiring years of engineering.",
-    "local": "Local banks and government prefer on-premise secure email solutions.",
-    "monetization": "Clear B2B SaaS subscription model."
-   },
-   "localIdea": "Sell as a secure, localized on-premise email and calendar suite for Uzbek banks and government agencies requiring data sovereignty.",
-   "parts": {
-    "momentum": 5.2,
-    "market": 7,
-    "competition": 5,
-    "buildability": 2,
-    "local": 6,
     "monetization": 8
    },
    "total": 5.4

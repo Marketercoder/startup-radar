@@ -37415,7 +37415,7 @@
    "description": "iPhone app by Indeed Inc.. Category: Business, Utilities. Now #84 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 84
+    "chartRank": 90
    },
    "tags": [
     "Business",
@@ -37448,14 +37448,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 5.6,
      "market": 9,
      "competition": 5,
      "buildability": 8,
      "local": 9,
      "monetization": 8
     },
-    "total": 7.4
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -37525,7 +37525,7 @@
    "description": "iPhone app by Canva. Category: Photo & Video, Productivity. Now #98 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 84
+    "chartRank": 91
    },
    "tags": [
     "Photo & Video",
@@ -37558,14 +37558,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 5.5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 1.4
    }
   },
   "appstore:6444946155": {
@@ -38818,7 +38818,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity, Utilities. Now #22 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 29
+    "chartRank": 59
    },
    "tags": [
     "Productivity",
@@ -38851,14 +38851,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.6,
+     "momentum": 7.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.2
+    "total": 1.8
    }
   },
   "appstore:1454725763": {
@@ -39088,7 +39088,7 @@
    "description": "iPhone app by Google. Category: Productivity. Now #81 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 79
    },
    "tags": [
     "Productivity"
@@ -39120,14 +39120,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 6.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.3
+    "total": 1.5
    }
   },
   "appstore:1545013661": {
@@ -41105,7 +41105,7 @@
    "description": "iPhone app by Meta Platforms, Inc.. Category: Social Networking, Productivity. Now #95 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 83
+    "chartRank": 82
    },
    "tags": [
     "Social Networking",
@@ -41138,7 +41138,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6,
      "market": 10,
      "competition": 0,
      "buildability": 0,
@@ -45564,7 +45564,7 @@
    "description": "iPhone app by Reface Lithuania UAB. Category: Health & Fitness. Now #77 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 77
+    "chartRank": 87
    },
    "tags": [
     "Health & Fitness"
@@ -45596,14 +45596,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 5.7,
      "market": 8,
      "competition": 4,
      "buildability": 6,
      "local": 6,
      "monetization": 8
     },
-    "total": 6.4
+    "total": 6.2
    },
    "seenIn": [
     "appstore"
@@ -45673,7 +45673,7 @@
    "description": "iPhone app by Peacock TV LLC. Category: Entertainment. Now #82 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 82
+    "chartRank": 60
    },
    "tags": [
     "Entertainment"
@@ -45705,14 +45705,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 7.1,
      "market": 9,
      "competition": 1,
      "buildability": 0,
      "local": 1,
      "monetization": 8
     },
-    "total": 4.4
+    "total": 4.7
    }
   },
   "appstore:530168168": {
@@ -45885,7 +45885,7 @@
    "description": "Postbird – Lightweight Postgres GUI for Mac, Linux and Windows.",
    "published": "2026-12-08T01:55:52.000Z",
    "signals": {
-    "points": 82,
+    "points": 84,
     "comments": 22
    },
    "tags": [],
@@ -45991,7 +45991,7 @@
    "description": "I found a dead Microsoft URL on a $3 shirt and registered it.",
    "published": "2026-12-07T19:11:24.000Z",
    "signals": {
-    "points": 553,
+    "points": 554,
     "comments": 114
    },
    "tags": [],
@@ -46827,7 +46827,7 @@
    "description": "iPhone app by Google. Category: Photo & Video. Now #100 in US top free apps.",
    "published": "2026-12-08T13:17:13.352Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 88
    },
    "tags": [
     "Photo & Video"
@@ -46859,14 +46859,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.7,
      "market": 10,
      "competition": 1,
      "buildability": 1,
      "local": 5,
      "monetization": 1
     },
-    "total": 4.5
+    "total": 4.6
    }
   },
   "hackernews:50820622": {
@@ -47622,7 +47622,7 @@
    "description": "Ultra-wideband pt. 1 – how it works. an introduction to magical technology known as ultra-wideband(uwb).",
    "published": "2026-12-10T05:26:16.000Z",
    "signals": {
-    "points": 69,
+    "points": 71,
     "comments": 19
    },
    "tags": [],
@@ -47660,7 +47660,7 @@
      "local": 5,
      "monetization": 1
     },
-    "total": 5.2
+    "total": 5.3
    }
   },
   "hackernews:50831784": {
@@ -47778,7 +47778,7 @@
    "description": "The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers. Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We've just received our first",
    "published": "2026-12-09T14:30:26.000Z",
    "signals": {
-    "points": 17,
+    "points": 18,
     "comments": 21
    },
    "tags": [],
@@ -47809,7 +47809,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.3,
      "market": 6,
      "competition": 7,
      "buildability": 7,
@@ -48806,7 +48806,7 @@
    "description": "Cekura – Benchmarking emotional intelligence in voice AI. Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest questio",
    "published": "2026-12-10T16:47:56.000Z",
    "signals": {
-    "points": 81,
+    "points": 82,
     "comments": 50
    },
    "tags": [],
@@ -48859,8 +48859,8 @@
    "description": "Danish public transport isochrones computed in the browser. After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact rep",
    "published": "2026-12-10T15:10:29.000Z",
    "signals": {
-    "points": 64,
-    "comments": 8
+    "points": 65,
+    "comments": 9
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -48890,7 +48890,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 7.4,
      "market": 3,
      "competition": 6,
      "buildability": 5,
@@ -48909,8 +48909,8 @@
    "description": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them.",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 56,
-    "comments": 18
+    "points": 57,
+    "comments": 19
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49127,7 +49127,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 8
+    "chartRank": 14
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49157,14 +49157,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.7,
+     "momentum": 9.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.4
+    "total": 2.3
    }
   },
   "appstore:6484505984": {
@@ -49176,7 +49176,7 @@
    "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 41
+    "chartRank": 64
    },
    "tags": [
     "Social Networking"
@@ -49208,14 +49208,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8,
+     "momentum": 6.9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2
+    "total": 1.7
    }
   },
   "hackernews:50865651": {
@@ -49227,8 +49227,8 @@
    "description": "Egron, an open-source macOS firewall in the spirit of Little Snitch.",
    "published": "2026-12-12T14:06:24.000Z",
    "signals": {
-    "points": 95,
-    "comments": 36
+    "points": 100,
+    "comments": 41
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49258,7 +49258,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.3,
+     "momentum": 8.4,
      "market": 4,
      "competition": 7,
      "buildability": 8,
@@ -49280,8 +49280,8 @@
    "description": "Building a Peer to Peer \"Internet\".",
    "published": "2026-12-12T10:35:10.000Z",
    "signals": {
-    "points": 229,
-    "comments": 140
+    "points": 234,
+    "comments": 143
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49330,8 +49330,8 @@
    "description": "Turning an old iPad into an always-on wall dashboard. Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so i",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 102,
-    "comments": 50
+    "points": 113,
+    "comments": 56
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49361,7 +49361,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.6,
+     "momentum": 8.8,
      "market": 6,
      "competition": 8,
      "buildability": 7,
@@ -49383,7 +49383,7 @@
    "description": "RDUI – Reaction Diffusion Sandbox (WebGPU). I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying arou",
    "published": "2026-12-12T03:38:42.000Z",
    "signals": {
-    "points": 23,
+    "points": 25,
     "comments": 3
    },
    "tags": [],
@@ -49414,7 +49414,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -49433,8 +49433,8 @@
    "description": "AI Era: an open timeline of artificial intelligence since 1700.",
    "published": "2026-12-12T01:34:36.000Z",
    "signals": {
-    "points": 98,
-    "comments": 41
+    "points": 100,
+    "comments": 42
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49483,7 +49483,7 @@
    "description": "I rebuilt Haraka, my programmable mail server, as a full mail suite. I'm Matt Sergeant the author of Haraka. I just release v4 to npm. For those who don't know the project, Haraka is an SMTP (email) server that I wrote to try and solve performance problems I was having with my spamtrap SMTP server w",
    "published": "2026-12-11T13:41:53.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 7
    },
    "tags": [],
@@ -49514,14 +49514,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.3,
      "market": 7,
      "competition": 5,
      "buildability": 2,
      "local": 6,
      "monetization": 8
     },
-    "total": 5.4
+    "total": 5.5
    },
    "seenIn": [
     "hackernews"
@@ -49537,7 +49537,7 @@
    "published": "2026-12-10T20:19:53.000Z",
    "signals": {
     "points": 18,
-    "comments": 5
+    "comments": 7
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49589,8 +49589,8 @@
    "description": "I built a retro game console for my kids. Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
    "published": "2026-12-10T14:04:33.000Z",
    "signals": {
-    "points": 401,
-    "comments": 107
+    "points": 408,
+    "comments": 110
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49639,7 +49639,7 @@
    "description": "Trained a 2B LLM for multilingual grammar checking. Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative. I trained a 2B LLM based on Qwen3.5 for context-aware grammar and spell checking, and",
    "published": "2026-12-08T13:09:46.000Z",
    "signals": {
-    "points": 25,
+    "points": 26,
     "comments": 8
    },
    "tags": [],
@@ -49670,14 +49670,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.8,
      "market": 8,
      "competition": 7,
      "buildability": 4,
      "local": 9,
      "monetization": 7
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "hackernews"
@@ -49911,8 +49911,8 @@
    "description": "Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js.",
    "published": "2026-12-12T19:38:48.000Z",
    "signals": {
-    "points": 41,
-    "comments": 7
+    "points": 53,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -49942,14 +49942,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 7,
      "market": 3,
      "competition": 5,
      "buildability": 6,
      "local": 4,
      "monetization": 2
     },
-    "total": 4.7
+    "total": 4.8
    }
   },
   "hackernews:50868442": {
@@ -50011,8 +50011,8 @@
    "description": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus.",
    "published": "2026-12-12T18:35:46.000Z",
    "signals": {
-    "points": 112,
-    "comments": 46
+    "points": 132,
+    "comments": 50
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50042,14 +50042,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.7,
+     "momentum": 9,
      "market": 2,
      "competition": 5,
      "buildability": 3,
      "local": 3,
      "monetization": 1
     },
-    "total": 4.3
+    "total": 4.4
    }
   },
   "hackernews:50867755": {
@@ -50061,8 +50061,8 @@
    "description": "Hacker News Power Tools. I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and ",
    "published": "2026-12-12T17:58:30.000Z",
    "signals": {
-    "points": 39,
-    "comments": 22
+    "points": 41,
+    "comments": 23
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50092,7 +50092,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 6.7,
      "market": 4,
      "competition": 7,
      "buildability": 8,
@@ -50114,7 +50114,7 @@
    "description": "I left AI agents running for 15 days to build a video codec.",
    "published": "2026-12-12T16:36:49.000Z",
    "signals": {
-    "points": 21,
+    "points": 22,
     "comments": 3
    },
    "tags": [],
@@ -50145,7 +50145,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.5,
      "market": 5,
      "competition": 5,
      "buildability": 1,
@@ -50164,8 +50164,8 @@
    "description": "Offidia – Offline Notion alternative in a single HTML file.",
    "published": "2026-12-12T14:21:34.000Z",
    "signals": {
-    "points": 29,
-    "comments": 7
+    "points": 30,
+    "comments": 9
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50195,14 +50195,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 6.1,
      "market": 7,
      "competition": 8,
      "buildability": 9,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.3
+    "total": 7.4
    },
    "seenIn": [
     "hackernews"
@@ -50217,8 +50217,8 @@
    "description": "No Slop UI. My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 188,
-    "comments": 129
+    "points": 207,
+    "comments": 135
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50270,8 +50270,8 @@
    "description": "A mashup between array-oriented lang and Korean Hangul.",
    "published": "2026-12-08T14:44:02.000Z",
    "signals": {
-    "points": 35,
-    "comments": 5
+    "points": 113,
+    "comments": 42
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50301,14 +50301,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 8.6,
      "market": 2,
      "competition": 9,
      "buildability": 3,
      "local": 2,
      "monetization": 1
     },
-    "total": 4.2
+    "total": 4.8
    }
   },
   "hackernews:50805363": {
@@ -50320,8 +50320,8 @@
    "description": "I built a Simulink alternative that runs in the browser. Hi HN! Luca here, founder of Modeloop. I’d like to share a new model-based design environment with anyone interested in trying it out. It’s free and you can start modeling in the browser without installing any desktop software. I've spent some",
    "published": "2026-12-08T07:40:02.000Z",
    "signals": {
-    "points": 39,
-    "comments": 17
+    "points": 43,
+    "comments": 18
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50351,7 +50351,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 6.8,
      "market": 6,
      "competition": 7,
      "buildability": 2,
@@ -50478,7 +50478,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 84
    },
    "tags": [
     "Entertainment",
@@ -50511,14 +50511,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.9,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.8
+    "total": 6.9
    },
    "seenIn": [
     "appstore"
@@ -50679,6 +50679,794 @@
      "monetization": 9
     },
     "total": 4.7
+   }
+  },
+  "hackernews:50891170": {
+   "id": "hackernews:50891170",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Pomar",
+   "url": "https://bbodi.github.io/pomarlang/",
+   "description": "Pomar – Small, fast compiling, system programming language. Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy ",
+   "published": "2026-12-14T15:18:16.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 27
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Pomar",
+    "summary": "System programming language",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Too technical and niche for a regional startup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 5,
+     "competition": 5,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:50890206": {
+   "id": "hackernews:50890206",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "TabRetake",
+   "url": "https://github.com/gnawbit/tabretake",
+   "description": "TabRetake – Re-record app demos from JSON using Playwright and FFmpeg. TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo",
+   "published": "2026-12-14T14:10:09.000Z",
+   "signals": {
+    "points": 22,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "TabRetake",
+    "summary": "Automated web app demo recorder",
+    "customer": "SaaS founders",
+    "businessModel": "Open source / SaaS",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Many software companies need marketing videos.",
+     "competition": "Few automated tools.",
+     "buildability": "Can be built quickly with open source libraries.",
+     "local": "Can sell globally from Uzbekistan.",
+     "monetization": "Paid cloud rendering or features."
+    },
+    "localIdea": "Build a localized version for Central Asian IT outsourcing companies marketing abroad."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50889337": {
+   "id": "hackernews:50889337",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "An open-source linter for SKILL.md where every rule quotes the docs",
+   "url": "https://github.com/skillland-io/skill-validator",
+   "description": "An open-source linter for SKILL.md where every rule quotes the docs. Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator",
+   "published": "2026-12-14T13:06:50.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "SKILL.md linter",
+    "summary": "Open source linter for AI agent skills",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Developer tool with no direct local monetization."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.7
+   }
+  },
+  "hackernews:50888820": {
+   "id": "hackernews:50888820",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Clackety",
+   "url": "https://clackety.hunvreus.workers.dev/",
+   "description": "Clackety – Mechanical keyboard sounds for the web. I used this in https://classy.md initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing.",
+   "published": "2026-12-14T12:19:32.000Z",
+   "signals": {
+    "points": 42,
+    "comments": 17
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Clackety",
+    "summary": "Mechanical keyboard sounds for the web",
+    "customer": "Writers and developers",
+    "businessModel": "Freemium",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche but passionate users.",
+     "competition": "Low competition.",
+     "buildability": "Very easy to build MVP.",
+     "local": "Fun side project for local developers.",
+     "monetization": "Donations or paid sound packs."
+    },
+    "localIdea": "Add local funny meme sounds popular in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 6,
+     "competition": 7,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50885345": {
+   "id": "hackernews:50885345",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Just Dashboard",
+   "url": "https://github.com/JustDashboard/Just-Dashboard",
+   "description": "Just Dashboard – a self-hosted control panel for a single Linux server.",
+   "published": "2026-12-14T04:45:40.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 11
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Just Dashboard",
+    "summary": "A self-hosted control panel for a single Linux server.",
+    "customer": "Developers and system administrators",
+    "businessModel": "Open-source with paid enterprise tier",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 4,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Many developers manage Linux servers globally.",
+     "competition": "Crowded with tools like cPanel and Cockpit.",
+     "buildability": "A small team can build an MVP quickly.",
+     "local": "Great for local IT companies and system admins.",
+     "monetization": "Paid add-ons for businesses."
+    },
+    "localIdea": "Target local software agencies in Tashkent managing client servers with a simple Russian UI."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 6,
+     "competition": 4,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50884028": {
+   "id": "hackernews:50884028",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A robot that physically operate an iPhone",
+   "url": "https://github.com/physiclaw/PhysiClaw",
+   "description": "A robot that physically operate an iPhone.",
+   "published": "2026-12-14T01:54:29.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "iPhone Robot",
+    "summary": "A hardware robot that physically operates an iPhone.",
+    "customer": "QA testing companies",
+    "businessModel": "Hardware sales and subscriptions",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 8,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche automated testing market.",
+     "competition": "Very few physical robot alternatives.",
+     "buildability": "Requires complex hardware engineering and manufacturing.",
+     "local": "Hard to import hardware components to Uzbekistan.",
+     "monetization": "Expensive hardware units."
+    },
+    "localIdea": "Not suitable for local development due to hardware manufacturing constraints."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 4,
+     "competition": 8,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 7
+    },
+    "total": 4.5
+   }
+  },
+  "hackernews:50854572": {
+   "id": "hackernews:50854572",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A logic puzzle game where you guide lasers with mirrors and portals",
+   "url": "https://lasergrid.app/?from=rd-hn2",
+   "description": "A logic puzzle game where you guide lasers with mirrors and portals. The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that",
+   "published": "2026-12-11T15:41:03.000Z",
+   "signals": {
+    "points": 158,
+    "comments": 102
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Laser Puzzle Game",
+    "summary": "A mobile logic puzzle game guiding lasers with mirrors and portals.",
+    "customer": "Mobile gamers",
+    "businessModel": "In-app ads and purchases",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Huge global mobile gaming audience.",
+     "competition": "Many puzzle games exist, but gameplay is unique.",
+     "buildability": "Can be built quickly with Unity or Godot.",
+     "local": "Easy to localize into Uzbek and Russian.",
+     "monetization": "Ad revenue and cosmetic purchases."
+    },
+    "localIdea": "Launch on Telegram Mini Apps with local Uzum payments for hints and remove-ads features."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.8,
+     "market": 8,
+     "competition": 5,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 7.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50854081": {
+   "id": "hackernews:50854081",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Factorio-Like with Unreliable Components",
+   "url": "https://think-twice.me/public/rely/beta/",
+   "description": "Factorio-Like with Unreliable Components. I've been building this for a few months and think it's quite fun. Please enjoy the full game in exchange for feedback.",
+   "published": "2026-12-11T15:08:53.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 11
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.345Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Unreliable Factory Game",
+    "summary": "A factory building simulation game featuring unreliable components.",
+    "customer": "Simulation and strategy gamers",
+    "businessModel": "Game sales on Steam",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Strong niche for Factorio-style automation games.",
+     "competition": "Factorio and Satisfactory dominate.",
+     "buildability": "Takes months or years of solo or small-team development.",
+     "local": "Can be easily translated into Russian for CIS gamers.",
+     "monetization": "Direct game sales."
+    },
+    "localIdea": "Build a localized version focusing on local industrial themes and market it via Russian Steam communities."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 7,
+     "competition": 6,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "ycombinator:sculpta": {
+   "id": "ycombinator:sculpta",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Sculpta",
+   "url": "https://sculpta.bio/",
+   "description": "Ground truth biological training data.",
+   "published": "2026-12-14T05:38:27.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "Healthcare",
+    "AI-powered Drug Discovery",
+    "Biotech",
+    "Data Science"
+   ],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Sculpta",
+    "summary": "Ground truth biological training data for AI drug discovery.",
+    "customer": "Biotech and pharma companies",
+    "businessModel": "Data subscriptions",
+    "category": "Biotech",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche global market with very few buyers.",
+     "competition": "High scientific barriers.",
+     "buildability": "Requires deep biotech labs and years of research.",
+     "local": "Zero relevance to Uzbekistan healthcare infrastructure.",
+     "monetization": "High-value sales to large pharma."
+    },
+    "localIdea": "Not viable for Uzbekistan due to lack of biotech lab infrastructure and specialized talent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 2,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 5
+    },
+    "total": 3.5
+   }
+  },
+  "techcrunch:/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds": {
+   "id": "techcrunch:/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "description": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving other",
+   "published": "2026-12-14T17:00:00.000Z",
+   "signals": {
+    "fundingUsd": 8199999.999999999
+   },
+   "tags": [
+    "Startups",
+    "chips",
+    "data centers",
+    "AI"
+   ],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Kara",
+    "summary": "Lab-grown diamond AI chip cooling",
+    "customer": "Data centers",
+    "businessModel": "Hardware sales",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Requires deep tech hardware R&D, not feasible for local setup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 5,
+     "competition": 5,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 5
+    },
+    "total": 4
+   }
+  },
+  "appstore:6836433658": {
+   "id": "appstore:6836433658",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Teens",
+   "url": "https://apps.apple.com/us/app/teens/id6836433658",
+   "description": "iPhone app by IVY APPS. Category: . Now #1 in US top free apps.",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Teens",
+    "summary": "iPhone app by IVY APPS",
+    "customer": "Teens",
+    "businessModel": "In-app purchases",
+    "category": "Social",
+    "geography": "US",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not relevant for local adaptation."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 6.3
+   }
+  },
+  "appstore:6743733488": {
+   "id": "appstore:6743733488",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Vasol Blood Pressure-Info&Log",
+   "url": "https://apps.apple.com/us/app/vasol-blood-pressure-info-log/id6743733488",
+   "description": "iPhone app by Running River Network Technology Limited. Category: Health & Fitness. Now #51 in US top free apps.",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 51
+   },
+   "tags": [
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Vasol Blood Pressure Log",
+    "summary": "Blood pressure tracking app",
+    "customer": "Patients",
+    "businessModel": "Subscriptions",
+    "category": "Health",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Many people track health.",
+     "competition": "Few local health trackers.",
+     "buildability": "Easy to build app.",
+     "local": "Useful for aging population.",
+     "monetization": "In-app subscriptions."
+    },
+    "localIdea": "Translate to Uzbek and Russian, integrate with local pharmacies for medicine delivery."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.5,
+     "market": 7,
+     "competition": 6,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6758667154": {
+   "id": "appstore:6758667154",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "VibeShort: AI Short Dramas",
+   "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154",
+   "description": "iPhone app by AGILE QUADRANT MEDIA LIMITED. Category: Entertainment. Now #58 in US top free apps.",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 58
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "VibeShort",
+    "summary": "AI short dramas app",
+    "customer": "Mobile users",
+    "businessModel": "Pay-per-episode",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for mobile video.",
+     "competition": "Growing niche.",
+     "buildability": "Needs content and app wrapper.",
+     "local": "Very popular format in Central Asia.",
+     "monetization": "Microtransactions via Click and Payme."
+    },
+    "localIdea": "Produce short drama series in Uzbek and Russian with local actors."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6788947658": {
+   "id": "appstore:6788947658",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Latent: Focus Timelapse",
+   "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658",
+   "description": "iPhone app by Weaive, Inc.. Category: Productivity, Lifestyle. Now #70 in US top free apps.",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 70
+   },
+   "tags": [
+    "Productivity",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Latent Focus Timelapse",
+    "summary": "Productivity and focus timer app",
+    "customer": "Students and professionals",
+    "businessModel": "Freemium",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 5,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing student population.",
+     "competition": "Standard timer apps exist.",
+     "buildability": "Simple mobile app.",
+     "local": "Good fit for young tech-savvy locals.",
+     "monetization": "Premium features."
+    },
+    "localIdea": "Add local gamification and study groups for Uzbek universities."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.6,
+     "market": 6,
+     "competition": 5,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6810490991": {
+   "id": "appstore:6810490991",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "OrbiScope",
+   "url": "https://apps.apple.com/us/app/orbiscope/id6810490991",
+   "description": "iPhone app by Beya Network Technology Limited. Category: Travel, Utilities. Now #99 in US top free apps.",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "tags": [
+    "Travel",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-14T17:30:22.346Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "OrbiScope",
+    "summary": "Travel and utilities app",
+    "customer": "Tourists",
+    "businessModel": "In-app purchases",
+    "category": "Travel",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not suitable for local market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 5
    }
   }
  }
