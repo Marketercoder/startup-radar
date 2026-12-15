@@ -38981,7 +38981,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Business, Productivity. Now #61 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 80
+    "chartRank": 37
    },
    "tags": [
     "Business",
@@ -39014,14 +39014,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 8.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 2.1
    }
   },
   "appstore:1056813463": {
@@ -39195,7 +39195,7 @@
    "description": "iPhone app by Google. Category: Productivity, Business. Now #88 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 69
+    "chartRank": 73
    },
    "tags": [
     "Productivity",
@@ -39228,14 +39228,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 6.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.7
+    "total": 1.6
    }
   },
   "appstore:382952264": {
@@ -39247,7 +39247,7 @@
    "description": "iPhone app by Epic. Category: Medical. Now #89 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 87
+    "chartRank": 63
    },
    "tags": [
     "Medical"
@@ -39279,14 +39279,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 6.9,
      "market": 8,
      "competition": 7,
      "buildability": 6,
      "local": 9,
      "monetization": 8
     },
-    "total": 7.1
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -39301,7 +39301,7 @@
    "description": "iPhone app by Google. Category: Utilities. Now #92 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 69
    },
    "tags": [
     "Utilities"
@@ -39333,14 +39333,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 6.6,
      "market": 7,
      "competition": 3,
      "buildability": 6,
      "local": 8,
      "monetization": 7
     },
-    "total": 6
+    "total": 6.3
    },
    "seenIn": [
     "appstore"
@@ -39355,7 +39355,7 @@
    "description": "iPhone app by Lastbrand Inc. Category: Shopping, Lifestyle. Now #93 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 99
    },
    "tags": [
     "Shopping",
@@ -39388,7 +39388,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.1,
      "market": 8,
      "competition": 5,
      "buildability": 4,
@@ -39465,7 +39465,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity, Business. Now #95 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 85
    },
    "tags": [
     "Productivity",
@@ -39498,14 +39498,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.8,
      "market": 9,
      "competition": 1,
      "buildability": 1,
      "local": 5,
      "monetization": 9
     },
-    "total": 5
+    "total": 5.2
    }
   },
   "appstore:1451754591": {
@@ -39517,7 +39517,7 @@
    "description": "iPhone app by DoorDash, Inc.. Category: Business. Now #99 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 83
    },
    "tags": [
     "Business"
@@ -39549,14 +39549,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.9,
      "market": 8,
      "competition": 4,
      "buildability": 6,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.3
+    "total": 6.5
    },
    "seenIn": [
     "appstore"
@@ -40578,7 +40578,7 @@
    "description": "iPhone app by Zoom Communications, Inc.. Category: Business, Productivity. Now #54 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 79
+    "chartRank": 76
    },
    "tags": [
     "Business",
@@ -40611,14 +40611,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 6.3,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 1.6
    }
   },
   "appstore:298867247": {
@@ -45510,7 +45510,7 @@
    "description": "iPhone app by SKYWORK AI PTE LTD. Category: Entertainment. Now #72 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 78
+    "chartRank": 84
    },
    "tags": [
     "Entertainment"
@@ -45542,7 +45542,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 5.9,
      "market": 9,
      "competition": 4,
      "buildability": 5,
@@ -45830,7 +45830,7 @@
    "description": "iPhone app by Airbnb, Inc.. Category: Travel, Lifestyle. Now #90 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 98
    },
    "tags": [
     "Travel",
@@ -45863,14 +45863,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.2,
      "market": 8,
      "competition": 7,
      "buildability": 8,
      "local": 9,
      "monetization": 8
     },
-    "total": 7.4
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -46671,7 +46671,7 @@
    "description": "iPhone app by T-Mobile. Category: Lifestyle, Utilities. Now #92 in US top free apps.",
    "published": "2026-12-08T13:17:13.352Z",
    "signals": {
-    "chartRank": 92
+    "chartRank": 70
    },
    "tags": [
     "Lifestyle",
@@ -46704,14 +46704,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 6.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.4
+    "total": 1.6
    }
   },
   "appstore:1593779280": {
@@ -48598,7 +48598,7 @@
    "description": "iPhone app by Affirm, Inc.. Category: Shopping, Finance. Now #98 in US top free apps.",
    "published": "2026-12-10T16:55:30.150Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 95
    },
    "tags": [
     "Shopping",
@@ -48631,7 +48631,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.3,
      "market": 9,
      "competition": 4,
      "buildability": 4,
@@ -48706,7 +48706,7 @@
    "description": "Underlay, Arch Linux full screen on a Mac without dual booting.",
    "published": "2026-12-11T04:39:47.000Z",
    "signals": {
-    "points": 107,
+    "points": 108,
     "comments": 54
    },
    "tags": [],
@@ -48915,7 +48915,7 @@
    "description": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them.",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 57,
+    "points": 60,
     "comments": 19
    },
    "tags": [],
@@ -48946,7 +48946,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.3,
      "market": 7,
      "competition": 7,
      "buildability": 6,
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 14
+    "chartRank": 15
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,7 +49163,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.4,
+     "momentum": 9.3,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -49233,7 +49233,7 @@
    "description": "Egron, an open-source macOS firewall in the spirit of Little Snitch.",
    "published": "2026-12-12T14:06:24.000Z",
    "signals": {
-    "points": 100,
+    "points": 103,
     "comments": 41
    },
    "tags": [],
@@ -49264,7 +49264,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.4,
+     "momentum": 8.5,
      "market": 4,
      "competition": 7,
      "buildability": 8,
@@ -49286,8 +49286,8 @@
    "description": "Building a Peer to Peer \"Internet\".",
    "published": "2026-12-12T10:35:10.000Z",
    "signals": {
-    "points": 234,
-    "comments": 143
+    "points": 236,
+    "comments": 144
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49336,8 +49336,8 @@
    "description": "Turning an old iPad into an always-on wall dashboard. Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so i",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 113,
-    "comments": 56
+    "points": 115,
+    "comments": 58
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49374,7 +49374,7 @@
      "local": 6,
      "monetization": 7
     },
-    "total": 7.2
+    "total": 7.3
    },
    "seenIn": [
     "hackernews"
@@ -49391,7 +49391,7 @@
    "published": "2026-12-12T03:38:42.000Z",
    "signals": {
     "points": 25,
-    "comments": 3
+    "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49440,7 +49440,7 @@
    "description": "AI Era: an open timeline of artificial intelligence since 1700.",
    "published": "2026-12-12T01:34:36.000Z",
    "signals": {
-    "points": 100,
+    "points": 102,
     "comments": 42
    },
    "tags": [],
@@ -49471,7 +49471,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.4,
+     "momentum": 8.5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -49543,7 +49543,7 @@
    "description": "My experiment in adapting HackerTube's model to other fields. Personally, I find ‘commercial’ recommendation engines and content discovery apps really s̶u̶c̶k̶ frustrating. HackerTube ( https://news.ycombinator.com/item?id=50319510 ) showed the experience can be better. So why can't this approach wo",
    "published": "2026-12-10T20:19:53.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 7
    },
    "tags": [],
@@ -49574,7 +49574,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.3,
      "market": 6,
      "competition": 7,
      "buildability": 8,
@@ -49596,8 +49596,8 @@
    "description": "I built a retro game console for my kids. Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
    "published": "2026-12-10T14:04:33.000Z",
    "signals": {
-    "points": 408,
-    "comments": 110
+    "points": 410,
+    "comments": 111
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -50018,8 +50018,8 @@
    "description": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus.",
    "published": "2026-12-12T18:35:46.000Z",
    "signals": {
-    "points": 132,
-    "comments": 50
+    "points": 137,
+    "comments": 51
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50049,7 +50049,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 9.1,
      "market": 2,
      "competition": 5,
      "buildability": 3,
@@ -50069,7 +50069,7 @@
    "published": "2026-12-12T17:58:30.000Z",
    "signals": {
     "points": 41,
-    "comments": 23
+    "comments": 24
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50171,8 +50171,8 @@
    "description": "Offidia – Offline Notion alternative in a single HTML file.",
    "published": "2026-12-12T14:21:34.000Z",
    "signals": {
-    "points": 30,
-    "comments": 9
+    "points": 31,
+    "comments": 10
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50225,8 +50225,8 @@
    "description": "No Slop UI. My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 207,
-    "comments": 135
+    "points": 216,
+    "comments": 144
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50647,7 +50647,7 @@
    "description": "iPhone app by Costco Wholesale Corporation. Category: Shopping, Lifestyle. Now #100 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 100
+    "chartRank": 94
    },
    "tags": [
     "Shopping",
@@ -50680,14 +50680,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.4,
      "market": 9,
      "competition": 2,
      "buildability": 2,
      "local": 1,
      "monetization": 9
     },
-    "total": 4.7
+    "total": 4.8
    }
   },
   "hackernews:50891170": {
@@ -50699,8 +50699,8 @@
    "description": "Pomar – Small, fast compiling, system programming language. Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy ",
    "published": "2026-12-14T15:18:16.000Z",
    "signals": {
-    "points": 16,
-    "comments": 27
+    "points": 64,
+    "comments": 76
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50730,14 +50730,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 8,
      "market": 5,
      "competition": 5,
      "buildability": 2,
      "local": 5,
      "monetization": 1
     },
-    "total": 4.2
+    "total": 4.9
    }
   },
   "hackernews:50890206": {
@@ -50749,7 +50749,7 @@
    "description": "TabRetake – Re-record app demos from JSON using Playwright and FFmpeg. TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo",
    "published": "2026-12-14T14:10:09.000Z",
    "signals": {
-    "points": 22,
+    "points": 53,
     "comments": 1
    },
    "tags": [],
@@ -50780,14 +50780,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 6.9,
      "market": 6,
      "competition": 8,
      "buildability": 7,
      "local": 5,
      "monetization": 7
     },
-    "total": 6.3
+    "total": 6.6
    },
    "seenIn": [
     "hackernews"
@@ -50802,8 +50802,8 @@
    "description": "An open-source linter for SKILL.md where every rule quotes the docs. Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator",
    "published": "2026-12-14T13:06:50.000Z",
    "signals": {
-    "points": 19,
-    "comments": 2
+    "points": 34,
+    "comments": 3
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50833,14 +50833,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 6.2,
      "market": 5,
      "competition": 5,
      "buildability": 5,
      "local": 5,
      "monetization": 1
     },
-    "total": 4.7
+    "total": 4.9
    }
   },
   "hackernews:50888820": {
@@ -50852,8 +50852,8 @@
    "description": "Clackety – Mechanical keyboard sounds for the web. I used this in https://classy.md initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing.",
    "published": "2026-12-14T12:19:32.000Z",
    "signals": {
-    "points": 42,
-    "comments": 17
+    "points": 49,
+    "comments": 25
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50883,14 +50883,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.7,
+     "momentum": 7,
      "market": 6,
      "competition": 7,
      "buildability": 9,
      "local": 8,
      "monetization": 5
     },
-    "total": 7
+    "total": 7.1
    },
    "seenIn": [
     "hackernews"
@@ -50905,8 +50905,8 @@
    "description": "Just Dashboard – a self-hosted control panel for a single Linux server.",
    "published": "2026-12-14T04:45:40.000Z",
    "signals": {
-    "points": 32,
-    "comments": 11
+    "points": 40,
+    "comments": 13
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50936,14 +50936,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 6.6,
      "market": 6,
      "competition": 4,
      "buildability": 8,
      "local": 7,
      "monetization": 6
     },
-    "total": 6.2
+    "total": 6.3
    },
    "seenIn": [
     "hackernews"
@@ -50958,7 +50958,7 @@
    "description": "A robot that physically operate an iPhone.",
    "published": "2026-12-14T01:54:29.000Z",
    "signals": {
-    "points": 19,
+    "points": 21,
     "comments": 10
    },
    "tags": [],
@@ -50989,7 +50989,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 5.5,
      "market": 4,
      "competition": 8,
      "buildability": 1,
@@ -51008,8 +51008,8 @@
    "description": "A logic puzzle game where you guide lasers with mirrors and portals. The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that",
    "published": "2026-12-11T15:41:03.000Z",
    "signals": {
-    "points": 158,
-    "comments": 102
+    "points": 182,
+    "comments": 110
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -51039,7 +51039,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.8,
+     "momentum": 10,
      "market": 8,
      "competition": 5,
      "buildability": 7,
@@ -51062,8 +51062,8 @@
    "description": "Factorio-Like with Unreliable Components. I've been building this for a few months and think it's quite fun. Please enjoy the full game in exchange for feedback.",
    "published": "2026-12-11T15:08:53.000Z",
    "signals": {
-    "points": 23,
-    "comments": 11
+    "points": 27,
+    "comments": 15
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -51093,7 +51093,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.9,
      "market": 7,
      "competition": 6,
      "buildability": 4,
@@ -51381,7 +51381,7 @@
    "description": "iPhone app by Weaive, Inc.. Category: Productivity, Lifestyle. Now #70 in US top free apps.",
    "published": "2026-12-14T17:30:22.318Z",
    "signals": {
-    "chartRank": 70
+    "chartRank": 47
    },
    "tags": [
     "Productivity",
@@ -51414,14 +51414,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 7.7,
      "market": 6,
      "competition": 5,
      "buildability": 8,
      "local": 6,
      "monetization": 6
     },
-    "total": 6.3
+    "total": 6.6
    },
    "seenIn": [
     "appstore"
@@ -51478,6 +51478,813 @@
     },
     "total": 5
    }
+  },
+  "hackernews:50906026": {
+   "id": "hackernews:50906026",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "AMDA",
+   "url": "https://github.com/cleett/amda",
+   "description": "AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust).",
+   "published": "2026-12-15T15:21:50.000Z",
+   "signals": {
+    "points": 41,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "CUDA on AMD",
+    "summary": "Tool to run CUDA binaries on AMD GPUs",
+    "customer": "AI developers",
+    "businessModel": "Open source donations or enterprise support",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche technical audience.",
+     "competition": "Few alternatives exist.",
+     "buildability": "Requires deep systems engineering.",
+     "local": "Few local AI devs need this.",
+     "monetization": "Hard to monetize open source."
+    },
+    "localIdea": "Provide local AI infrastructure consulting using cheaper AMD hardware for Uzbek tech companies."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.6,
+     "market": 6,
+     "competition": 7,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 5.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50905886": {
+   "id": "hackernews:50905886",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Dedalus Machines",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "description": "Dedalus Machines – Putting the E back in EC2. When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can ru",
+   "published": "2026-12-15T15:10:39.000Z",
+   "signals": {
+    "points": 37,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "SimpleEC2",
+    "summary": "Simplified cloud server hosting alternative to AWS",
+    "customer": "Developers",
+    "businessModel": "Usage-based billing",
+    "category": "Cloud Hosting",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 3,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Every developer needs servers.",
+     "competition": "AWS and DigitalOcean are huge.",
+     "buildability": "Requires complex backend architecture.",
+     "local": "Local dev teams want cheaper cloud.",
+     "monetization": "Direct pay-per-use billing."
+    },
+    "localIdea": "Launch a simplified local cloud provider in Uzbekistan with Payme and Click billing."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 8,
+     "competition": 6,
+     "buildability": 3,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50905062": {
+   "id": "hackernews:50905062",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "description": "DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive.",
+   "published": "2026-12-15T14:07:37.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "DeskDive",
+    "summary": "Lightweight open-source system monitoring tool",
+    "customer": "DevOps engineers",
+    "businessModel": "Enterprise support",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 6,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Small niche of DevOps users.",
+     "competition": "Many monitoring tools exist.",
+     "buildability": "Rust project easy for small team.",
+     "local": "Low local demand.",
+     "monetization": "Support and hosted versions."
+    },
+    "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 5,
+     "competition": 6,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 5.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50896787": {
+   "id": "hackernews:50896787",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "SVG that boots Linux",
+   "url": "https://svglinux.pages.dev",
+   "description": "SVG that boots Linux.",
+   "published": "2026-12-14T20:42:31.000Z",
+   "signals": {
+    "points": 29,
+    "comments": 22
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "SVG Linux Boot",
+    "summary": "Experimental SVG file that boots Linux",
+    "customer": "Tech hobbyists",
+    "businessModel": "None",
+    "category": "Hobby",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Purely experimental project.",
+     "competition": "None.",
+     "buildability": "None.",
+     "local": "None.",
+     "monetization": "No monetization."
+    },
+    "localIdea": "Not applicable for a commercial startup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.1,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "hackernews:50893397": {
+   "id": "hackernews:50893397",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Grad",
+   "url": "https://github.com/gradiated/grad",
+   "description": "Grad – open-source post-training stack for developers. for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces",
+   "published": "2026-12-14T17:25:06.000Z",
+   "signals": {
+    "points": 219,
+    "comments": 27
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Grad",
+    "summary": "Open-source post-training stack for developers to train small AI models on production traces.",
+    "customer": "AI developers and tech companies",
+    "businessModel": "Open-source with paid enterprise support and cloud features",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing demand for custom AI training.",
+     "competition": "Few direct open-source post-training stacks.",
+     "buildability": "Requires deep AI and ML infrastructure expertise.",
+     "local": "Useful for local tech hubs building custom Uzbek LLMs.",
+     "monetization": "Enterprise support and managed cloud services."
+    },
+    "localIdea": "Build a localized platform helping Uzbek tech startups fine-tune open-source LLMs on Uzbek language data."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.6,
+     "market": 7,
+     "competition": 7,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50889315": {
+   "id": "hackernews:50889315",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "LionSQL, SQL Server and PostgreSQL compatible single binary server",
+   "url": "https://lionsql.com/",
+   "description": "LionSQL, SQL Server and PostgreSQL compatible single binary server.",
+   "published": "2026-12-14T13:04:46.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 4
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "LionSQL",
+    "summary": "SQL Server and PostgreSQL compatible single binary database server.",
+    "customer": "Software developers and database administrators",
+    "businessModel": "Open-source core with commercial licenses for enterprises",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Large market for database infrastructure.",
+     "competition": "Niche compatibility angle reduces direct competition.",
+     "buildability": "Building a robust database engine takes years.",
+     "local": "Easily deployed by local IT companies needing light databases.",
+     "monetization": "Enterprise licensing and support."
+    },
+    "localIdea": "Offer LionSQL to local banks and government agencies as a lightweight, compliant database alternative."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 8,
+     "competition": 6,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 5.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50888309": {
+   "id": "hackernews:50888309",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Polyhedron nets, rearrange and fold in SVG+JS",
+   "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+   "description": "Polyhedron nets, rearrange and fold in SVG+JS.",
+   "published": "2026-12-14T11:12:09.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 9
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "PolyFold",
+    "summary": "Tool to rearrange and fold polyhedron nets in SVG and JavaScript.",
+    "customer": "Designers, educators, and hobbyists",
+    "businessModel": "Freemium web tool with paid export features",
+    "category": "Design Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche audience of educators and designers.",
+     "competition": "Very few web-based interactive net folders.",
+     "buildability": "Can be built by a small team in weeks.",
+     "local": "Can be used in local schools for geometry learning.",
+     "monetization": "Paid downloads for print-ready templates."
+    },
+    "localIdea": "Translate into Uzbek and partner with local schools to teach geometry interactively."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.1,
+     "market": 4,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 4
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50869744": {
+   "id": "hackernews:50869744",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Luciferin, high-performance ambient lighting for PCs, TVs and consoles",
+   "url": "https://github.com/sblantipodi/firefly_luciferin",
+   "description": "Luciferin, high-performance ambient lighting for PCs, TVs and consoles.",
+   "published": "2026-12-12T21:20:04.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "AmbientLight",
+    "summary": "High-performance ambient lighting software for PCs, TVs, and gaming consoles.",
+    "customer": "Gamers and home entertainment enthusiasts",
+    "businessModel": "One-time software purchase and hardware kits",
+    "category": "Hardware Accessories",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 5,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing gaming and PC setup culture.",
+     "competition": "Competes with established LED brands like Philips Hue.",
+     "buildability": "Requires software and hardware integration.",
+     "local": "Appeal to rising youth gaming cafes in Tashkent.",
+     "monetization": "Direct hardware and software sales."
+    },
+    "localIdea": "Import cheap LED hardware from China, bundle with this software, and sell via Instagram in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 6,
+     "competition": 5,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 5.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50867706": {
+   "id": "hackernews:50867706",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "QR Torture Lab",
+   "url": "https://threedollarqrcode.com/qr-print-lab/",
+   "description": "QR Torture Lab – 112 simulated QR code stress tests. I built a tool for \"stress-testing\" QR codes. You upload a QR code and it runs 112 simulated tests across 7 stress conditions (blur, glare, darkness, perspective distortion, folds, scratches, and obstruction.) As an engineer, what I found particul",
+   "published": "2026-12-12T17:53:55.000Z",
+   "signals": {
+    "points": 44,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "QRFactor",
+    "summary": "Tool for stress-testing QR codes against blur, glare, and damage conditions.",
+    "customer": "Marketing agencies and product packaging teams",
+    "businessModel": "SaaS subscription with monthly scan limits",
+    "category": "Marketing Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Every business using QR codes needs reliability.",
+     "competition": "Few dedicated QR stress-testing tools exist.",
+     "buildability": "Can be built quickly using existing decoders.",
+     "local": "High local usage of QR codes for payments and menus.",
+     "monetization": "Monthly SaaS subscription for brands and printers."
+    },
+    "localIdea": "Market this to Uzbek restaurants and payment apps whose printed QR codes get scratched or faded."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 6,
+     "competition": 8,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "techcrunch:/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools": {
+   "id": "techcrunch:/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+   "published": "2026-12-15T14:00:00.000Z",
+   "signals": {
+    "fundingUsd": 15000000
+   },
+   "tags": [
+    "AI",
+    "Apps",
+    "Fundraising",
+    "Startups",
+    "developers",
+    "coding",
+    "ai apps"
+   ],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "FreeAI Tools",
+    "summary": "Ad-supported free AI tools for developers",
+    "customer": "Advertisers and users",
+    "businessModel": "Ad revenue",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Massive demand for free AI.",
+     "competition": "Many AI wrappers exist.",
+     "buildability": "Easy API integration.",
+     "local": "High demand in Uzbekistan for free AI.",
+     "monetization": "Ad networks and sponsorships."
+    },
+    "localIdea": "Build an ad-supported AI assistant platform tailored for the Uzbek language and local students."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.5,
+     "market": 9,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "techcrunch"
+   ]
+  },
+  "techcrunch:/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs": {
+   "id": "techcrunch:/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+   "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+   "description": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+   "published": "2026-12-14T19:20:57.000Z",
+   "signals": {
+    "fundingUsd": 500000000
+   },
+   "tags": [
+    "Startups",
+    "Fundraising",
+    "ClickHouse",
+    "In Brief"
+   ],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "ClickHouse Funding",
+    "summary": "Database company raises massive funding round",
+    "customer": "Investors",
+    "businessModel": "Enterprise software",
+    "category": "Database",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News about an existing large company.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable as a new startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
+  },
+  "techcrunch:/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund": {
+   "id": "techcrunch:/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "description": "The fund will value Stripe at $159 billion.",
+   "published": "2026-12-15T18:44:04.000Z",
+   "signals": {
+    "fundingUsd": 159000000000
+   },
+   "tags": [
+    "TC",
+    "Venture",
+    "Sequoia",
+    "stripe"
+   ],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Stripe Fund",
+    "summary": "Large venture capital fund for Stripe",
+    "customer": "Investors",
+    "businessModel": "Fund management fees",
+    "category": "Venture Capital",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable for a local startup launch."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
+  },
+  "appstore:6446202561": {
+   "id": "appstore:6446202561",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "KICK - Live Streaming",
+   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
+   "description": "iPhone app by Kick Streaming. Category: Photo & Video, Entertainment. Now #12 in US top free apps.",
+   "published": "2026-12-15T21:44:58.696Z",
+   "signals": {
+    "chartRank": 12
+   },
+   "tags": [
+    "Photo & Video",
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "LiveStream Pro",
+    "summary": "Live streaming platform for gamers and creators",
+    "customer": "Viewers and creators",
+    "businessModel": "Subscriptions and virtual gifts",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 4,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global and regional gaming market.",
+     "competition": "Twitch and YouTube are dominant.",
+     "buildability": "Needs heavy video infrastructure.",
+     "local": "High demand among Uzbek youth.",
+     "monetization": "Ads and creator tips work well."
+    },
+    "localIdea": "Launch a local live streaming platform for Uzbek gamers, integrated with Uzum or Click for donations."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.5,
+     "market": 9,
+     "competition": 4,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 7.2
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6760799374": {
+   "id": "appstore:6760799374",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Sharespot: Social Journal",
+   "url": "https://apps.apple.com/us/app/sharespot-social-journal/id6760799374",
+   "description": "iPhone app by Romeo Hazel. Category: Social Networking, Photo & Video. Now #74 in US top free apps.",
+   "published": "2026-12-15T21:44:58.696Z",
+   "signals": {
+    "chartRank": 74
+   },
+   "tags": [
+    "Social Networking",
+    "Photo & Video"
+   ],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Social Journal",
+    "summary": "App for shared photo journals with friends",
+    "customer": "Gen Z users",
+    "businessModel": "In-app purchases",
+    "category": "Social",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Large youth demographic loves social apps.",
+     "competition": "Instagram and Telegram exist.",
+     "buildability": "Easy for a small team to build.",
+     "local": "Popular among students in Tashkent.",
+     "monetization": "Hard to monetize early on."
+    },
+    "localIdea": "Create a photo-sharing app focused on local university students with Uzbek language support."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 7,
+     "competition": 5,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6752552771": {
+   "id": "appstore:6752552771",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "GovAuctions.com - Shop Surplus",
+   "url": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771",
+   "description": "iPhone app by Auctions. Category: Shopping, Entertainment. Now #93 in US top free apps.",
+   "published": "2026-12-15T21:44:58.696Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "tags": [
+    "Shopping",
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-15T21:44:59.157Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "GovSurplus UZ",
+    "summary": "Marketplace for government surplus and seized goods",
+    "customer": "Bargain hunters and resellers",
+    "businessModel": "Auction commission",
+    "category": "Shopping",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche market for discounted goods.",
+     "competition": "No direct online competitor here.",
+     "buildability": "Simple marketplace app.",
+     "local": "Fits local privatization and auction trends.",
+     "monetization": "Commission on each sale."
+    },
+    "localIdea": "Build a digital platform partnering with state agencies to auction government surplus items in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }

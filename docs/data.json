@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:31:17.370Z",
+ "updated": "2026-12-15T21:45:27.172Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 46
+   "count": 45
   },
   "ycombinator": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "appstore": {
    "ok": true,
-   "count": 16
+   "count": 18
   },
   "producthunt": {
    "ok": true,
@@ -47,8 +47,8 @@
    "url": "https://no-slop-ui.dev/",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 207,
-    "comments": 135
+    "points": 216,
+    "comments": 144
    },
    "isOpportunity": true,
    "name": "No Slop UI",
@@ -916,8 +916,8 @@
    "url": "https://lasergrid.app/?from=rd-hn2",
    "published": "2026-12-11T15:41:03.000Z",
    "signals": {
-    "points": 158,
-    "comments": 102
+    "points": 182,
+    "comments": 110
    },
    "isOpportunity": true,
    "name": "Laser Puzzle Game",
@@ -942,7 +942,7 @@
    },
    "localIdea": "Launch on Telegram Mini Apps with local Uzum payments for hints and remove-ads features.",
    "parts": {
-    "momentum": 9.8,
+    "momentum": 10,
     "market": 8,
     "competition": 5,
     "buildability": 7,
@@ -2141,6 +2141,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:382952264",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "MyChart",
+   "url": "https://apps.apple.com/us/app/mychart/id382952264",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 63
+   },
+   "isOpportunity": true,
+   "name": "Private Clinic Booking App",
+   "summary": "App to book appointments with doctors and view medical records.",
+   "customer": "Patients and clinics",
+   "businessModel": "SaaS for clinics and booking commissions",
+   "category": "Medical",
+   "geography": "Tashkent",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Private healthcare is growing rapidly.",
+    "competition": "Fragmented clinic booking systems.",
+    "buildability": "Needs scheduling software and database.",
+    "local": "High demand for trusted private doctors.",
+    "monetization": "Subscription fees for clinics and per-booking fees."
+   },
+   "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app.",
+   "parts": {
+    "momentum": 6.9,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
    "id": "appstore:1636235979",
    "source": "appstore",
    "seenIn": [
@@ -2180,51 +2225,6 @@
     "market": 8,
     "competition": 7,
     "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.4
-  },
-  {
-   "id": "appstore:401626263",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Airbnb",
-   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 90
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Home Stay",
-   "summary": "Platform for renting local homes and apartments to tourists",
-   "customer": "Travelers and tourists",
-   "businessModel": "Commission on bookings",
-   "category": "Travel",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
-    "competition": "Few local platforms specialize in unique local home stays.",
-    "buildability": "Standard marketplace app can be built quickly.",
-    "local": "High demand for local lodging with Click and Payme payments.",
-    "monetization": "Charging a small fee per booking is very reliable."
-   },
-   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
-   "parts": {
-    "momentum": 5.6,
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
     "local": 9,
     "monetization": 8
    },
@@ -2333,8 +2333,8 @@
    "url": "https://github.com/cr545l/offidia",
    "published": "2026-12-12T14:21:34.000Z",
    "signals": {
-    "points": 30,
-    "comments": 9
+    "points": 31,
+    "comments": 10
    },
    "isOpportunity": true,
    "name": "Offidia",
@@ -3373,6 +3373,97 @@
    "total": 7.3
   },
   {
+   "id": "appstore:401626263",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Airbnb",
+   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Home Stay",
+   "summary": "Platform for renting local homes and apartments to tourists",
+   "customer": "Travelers and tourists",
+   "businessModel": "Commission on bookings",
+   "category": "Travel",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
+    "competition": "Few local platforms specialize in unique local home stays.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "High demand for local lodging with Click and Payme payments.",
+    "monetization": "Charging a small fee per booking is very reliable."
+   },
+   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
+   "id": "hackernews:50863119",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Turning an old iPad into an always-on wall dashboard",
+   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "published": "2026-12-12T06:23:05.000Z",
+   "signals": {
+    "points": 115,
+    "comments": 58
+   },
+   "isOpportunity": true,
+   "name": "Old Tablet Dashboard",
+   "summary": "Turn old iPads into wall displays for photos and calendar",
+   "customer": "Smart home owners",
+   "businessModel": "One-time app purchase",
+   "category": "Smart Home",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing smart home market.",
+    "competition": "Few dedicated apps for old tablets.",
+    "buildability": "Can be built as a web app quickly.",
+    "local": "Affordable way to reuse old tech in local households.",
+    "monetization": "Paid app download."
+   },
+   "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
+   "parts": {
+    "momentum": 8.8,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50429636",
    "source": "hackernews",
    "seenIn": [
@@ -4105,48 +4196,47 @@
    "total": 7.2
   },
   {
-   "id": "hackernews:50863119",
-   "source": "hackernews",
+   "id": "appstore:6446202561",
+   "source": "appstore",
    "seenIn": [
-    "hackernews"
+    "appstore"
    ],
    "kind": "startup",
-   "title": "Turning an old iPad into an always-on wall dashboard",
-   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-   "published": "2026-12-12T06:23:05.000Z",
+   "title": "KICK - Live Streaming",
+   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
+   "published": "2026-12-15T21:44:58.696Z",
    "signals": {
-    "points": 113,
-    "comments": 56
+    "chartRank": 12
    },
    "isOpportunity": true,
-   "name": "Old Tablet Dashboard",
-   "summary": "Turn old iPads into wall displays for photos and calendar",
-   "customer": "Smart home owners",
-   "businessModel": "One-time app purchase",
-   "category": "Smart Home",
+   "name": "LiveStream Pro",
+   "summary": "Live streaming platform for gamers and creators",
+   "customer": "Viewers and creators",
+   "businessModel": "Subscriptions and virtual gifts",
+   "category": "Entertainment",
    "geography": "Global",
    "scores": {
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 7
+    "market": 9,
+    "competition": 4,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 8
    },
    "reasons": {
-    "market": "Growing smart home market.",
-    "competition": "Few dedicated apps for old tablets.",
-    "buildability": "Can be built as a web app quickly.",
-    "local": "Affordable way to reuse old tech in local households.",
-    "monetization": "Paid app download."
+    "market": "Huge global and regional gaming market.",
+    "competition": "Twitch and YouTube are dominant.",
+    "buildability": "Needs heavy video infrastructure.",
+    "local": "High demand among Uzbek youth.",
+    "monetization": "Ads and creator tips work well."
    },
-   "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
+   "localIdea": "Launch a local live streaming platform for Uzbek gamers, integrated with Uzum or Click for donations.",
    "parts": {
-    "momentum": 8.8,
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 7
+    "momentum": 9.5,
+    "market": 9,
+    "competition": 4,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 8
    },
    "total": 7.2
   },
@@ -4795,51 +4885,6 @@
    "total": 7.1
   },
   {
-   "id": "appstore:382952264",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "MyChart",
-   "url": "https://apps.apple.com/us/app/mychart/id382952264",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 87
-   },
-   "isOpportunity": true,
-   "name": "Private Clinic Booking App",
-   "summary": "App to book appointments with doctors and view medical records.",
-   "customer": "Patients and clinics",
-   "businessModel": "SaaS for clinics and booking commissions",
-   "category": "Medical",
-   "geography": "Tashkent",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Private healthcare is growing rapidly.",
-    "competition": "Fragmented clinic booking systems.",
-    "buildability": "Needs scheduling software and database.",
-    "local": "High demand for trusted private doctors.",
-    "monetization": "Subscription fees for clinics and per-booking fees."
-   },
-   "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app.",
-   "parts": {
-    "momentum": 5.7,
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.1
-  },
-  {
    "id": "appstore:477128284",
    "source": "appstore",
    "seenIn": [
@@ -4940,7 +4985,7 @@
    "url": "https://muscle.fyi/",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 57,
+    "points": 60,
     "comments": 19
    },
    "isOpportunity": true,
@@ -4966,7 +5011,7 @@
    },
    "localIdea": "Translate into Uzbek and Russian. Partner with local gym chains in Tashkent for promotion and content.",
    "parts": {
-    "momentum": 7.2,
+    "momentum": 7.3,
     "market": 7,
     "competition": 7,
     "buildability": 6,
@@ -5017,6 +5062,52 @@
     "buildability": 6,
     "local": 9,
     "monetization": 8
+   },
+   "total": 7.1
+  },
+  {
+   "id": "hackernews:50888820",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Clackety",
+   "url": "https://clackety.hunvreus.workers.dev/",
+   "published": "2026-12-14T12:19:32.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 25
+   },
+   "isOpportunity": true,
+   "name": "Clackety",
+   "summary": "Mechanical keyboard sounds for the web",
+   "customer": "Writers and developers",
+   "businessModel": "Freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche but passionate users.",
+    "competition": "Low competition.",
+    "buildability": "Very easy to build MVP.",
+    "local": "Fun side project for local developers.",
+    "monetization": "Donations or paid sound packs."
+   },
+   "localIdea": "Add local funny meme sounds popular in Uzbekistan.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
    },
    "total": 7.1
   },
@@ -6031,52 +6122,6 @@
    "total": 7
   },
   {
-   "id": "hackernews:50888820",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Clackety",
-   "url": "https://clackety.hunvreus.workers.dev/",
-   "published": "2026-12-14T12:19:32.000Z",
-   "signals": {
-    "points": 42,
-    "comments": 17
-   },
-   "isOpportunity": true,
-   "name": "Clackety",
-   "summary": "Mechanical keyboard sounds for the web",
-   "customer": "Writers and developers",
-   "businessModel": "Freemium",
-   "category": "Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 9,
-    "local": 8,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Niche but passionate users.",
-    "competition": "Low competition.",
-    "buildability": "Very easy to build MVP.",
-    "local": "Fun side project for local developers.",
-    "monetization": "Donations or paid sound packs."
-   },
-   "localIdea": "Add local funny meme sounds popular in Uzbekistan.",
-   "parts": {
-    "momentum": 6.7,
-    "market": 6,
-    "competition": 7,
-    "buildability": 9,
-    "local": 8,
-    "monetization": 5
-   },
-   "total": 7
-  },
-  {
    "id": "appstore:6743733488",
    "source": "appstore",
    "seenIn": [
@@ -6118,6 +6163,51 @@
     "buildability": 8,
     "local": 7,
     "monetization": 6
+   },
+   "total": 7
+  },
+  {
+   "id": "techcrunch:/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "published": "2026-12-15T14:00:00.000Z",
+   "signals": {
+    "fundingUsd": 15000000
+   },
+   "isOpportunity": true,
+   "name": "FreeAI Tools",
+   "summary": "Ad-supported free AI tools for developers",
+   "customer": "Advertisers and users",
+   "businessModel": "Ad revenue",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Massive demand for free AI.",
+    "competition": "Many AI wrappers exist.",
+    "buildability": "Easy API integration.",
+    "local": "High demand in Uzbekistan for free AI.",
+    "monetization": "Ad networks and sponsorships."
+   },
+   "localIdea": "Build an ad-supported AI assistant platform tailored for the Uzbek language and local students.",
+   "parts": {
+    "momentum": 6.5,
+    "market": 9,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
    },
    "total": 7
   },
@@ -7397,6 +7487,98 @@
     "buildability": 6,
     "local": 8,
     "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50893397",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Grad",
+   "url": "https://github.com/gradiated/grad",
+   "published": "2026-12-14T17:25:06.000Z",
+   "signals": {
+    "points": 219,
+    "comments": 27
+   },
+   "isOpportunity": true,
+   "name": "Grad",
+   "summary": "Open-source post-training stack for developers to train small AI models on production traces.",
+   "customer": "AI developers and tech companies",
+   "businessModel": "Open-source with paid enterprise support and cloud features",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing demand for custom AI training.",
+    "competition": "Few direct open-source post-training stacks.",
+    "buildability": "Requires deep AI and ML infrastructure expertise.",
+    "local": "Useful for local tech hubs building custom Uzbek LLMs.",
+    "monetization": "Enterprise support and managed cloud services."
+   },
+   "localIdea": "Build a localized platform helping Uzbek tech startups fine-tune open-source LLMs on Uzbek language data.",
+   "parts": {
+    "momentum": 9.6,
+    "market": 7,
+    "competition": 7,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50867706",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "QR Torture Lab",
+   "url": "https://threedollarqrcode.com/qr-print-lab/",
+   "published": "2026-12-12T17:53:55.000Z",
+   "signals": {
+    "points": 44,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "QRFactor",
+   "summary": "Tool for stress-testing QR codes against blur, glare, and damage conditions.",
+   "customer": "Marketing agencies and product packaging teams",
+   "businessModel": "SaaS subscription with monthly scan limits",
+   "category": "Marketing Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Every business using QR codes needs reliability.",
+    "competition": "Few dedicated QR stress-testing tools exist.",
+    "buildability": "Can be built quickly using existing decoders.",
+    "local": "High local usage of QR codes for payments and menus.",
+    "monetization": "Monthly SaaS subscription for brands and printers."
+   },
+   "localIdea": "Market this to Uzbek restaurants and payment apps whose printed QR codes get scratched or faded.",
+   "parts": {
+    "momentum": 6.7,
+    "market": 6,
+    "competition": 8,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
    },
    "total": 6.9
   },
@@ -10335,6 +10517,51 @@
    "total": 6.7
   },
   {
+   "id": "appstore:6752552771",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "GovAuctions.com - Shop Surplus",
+   "url": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771",
+   "published": "2026-12-15T21:44:58.696Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "GovSurplus UZ",
+   "summary": "Marketplace for government surplus and seized goods",
+   "customer": "Bargain hunters and resellers",
+   "businessModel": "Auction commission",
+   "category": "Shopping",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche market for discounted goods.",
+    "competition": "No direct online competitor here.",
+    "buildability": "Simple marketplace app.",
+    "local": "Fits local privatization and auction trends.",
+    "monetization": "Commission on each sale."
+   },
+   "localIdea": "Build a digital platform partnering with state agencies to auction government surplus items in Uzbekistan.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 6,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
    "id": "hackernews:50680411",
    "source": "hackernews",
    "seenIn": [
@@ -11526,6 +11753,97 @@
     "buildability": 7,
     "local": 8,
     "monetization": 5
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:50890206",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "TabRetake",
+   "url": "https://github.com/gnawbit/tabretake",
+   "published": "2026-12-14T14:10:09.000Z",
+   "signals": {
+    "points": 53,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "TabRetake",
+   "summary": "Automated web app demo recorder",
+   "customer": "SaaS founders",
+   "businessModel": "Open source / SaaS",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many software companies need marketing videos.",
+    "competition": "Few automated tools.",
+    "buildability": "Can be built quickly with open source libraries.",
+    "local": "Can sell globally from Uzbekistan.",
+    "monetization": "Paid cloud rendering or features."
+   },
+   "localIdea": "Build a localized version for Central Asian IT outsourcing companies marketing abroad.",
+   "parts": {
+    "momentum": 6.9,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.6
+  },
+  {
+   "id": "appstore:6788947658",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Latent: Focus Timelapse",
+   "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 47
+   },
+   "isOpportunity": true,
+   "name": "Latent Focus Timelapse",
+   "summary": "Productivity and focus timer app",
+   "customer": "Students and professionals",
+   "businessModel": "Freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing student population.",
+    "competition": "Standard timer apps exist.",
+    "buildability": "Simple mobile app.",
+    "local": "Good fit for young tech-savvy locals.",
+    "monetization": "Premium features."
+   },
+   "localIdea": "Add local gamification and study groups for Uzbek universities.",
+   "parts": {
+    "momentum": 7.7,
+    "market": 6,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
    },
    "total": 6.6
   },
@@ -12726,6 +13044,51 @@
    "total": 6.5
   },
   {
+   "id": "appstore:1451754591",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DoorDash - Dasher",
+   "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "isOpportunity": true,
+   "name": "ExpressUz Courier",
+   "summary": "App for delivery workers to manage orders and routes.",
+   "customer": "Courier workers",
+   "businessModel": "Commission on deliveries",
+   "category": "Logistics",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Delivery is growing fast.",
+    "competition": "Yandex and Uzum dominate.",
+    "buildability": "Standard marketplace app.",
+    "local": "High demand for logistics apps.",
+    "monetization": "Commission per delivery."
+   },
+   "localIdea": "Create a flexible gig-economy delivery app integrated with local payment wallets.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:50704833",
    "source": "hackernews",
    "seenIn": [
@@ -12827,7 +13190,7 @@
    "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 78
+    "chartRank": 84
    },
    "isOpportunity": true,
    "name": "DramaWave",
@@ -12852,7 +13215,7 @@
    },
    "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments.",
    "parts": {
-    "momentum": 6.2,
+    "momentum": 5.9,
     "market": 9,
     "competition": 4,
     "buildability": 5,
@@ -14055,6 +14418,52 @@
    "total": 6.4
   },
   {
+   "id": "hackernews:50905886",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dedalus Machines",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "published": "2026-12-15T15:10:39.000Z",
+   "signals": {
+    "points": 37,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "SimpleEC2",
+   "summary": "Simplified cloud server hosting alternative to AWS",
+   "customer": "Developers",
+   "businessModel": "Usage-based billing",
+   "category": "Cloud Hosting",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every developer needs servers.",
+    "competition": "AWS and DigitalOcean are huge.",
+    "buildability": "Requires complex backend architecture.",
+    "local": "Local dev teams want cheaper cloud.",
+    "monetization": "Direct pay-per-use billing."
+   },
+   "localIdea": "Launch a simplified local cloud provider in Uzbekistan with Payme and Click billing.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -14837,6 +15246,51 @@
    "total": 6.3
   },
   {
+   "id": "appstore:388497605",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Google Authenticator",
+   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 69
+   },
+   "isOpportunity": true,
+   "name": "AuthUz",
+   "summary": "Two-factor authentication app for secure logins.",
+   "customer": "Banks and IT companies",
+   "businessModel": "Enterprise licensing and support",
+   "category": "Cybersecurity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing demand for security.",
+    "competition": "Google and Apple dominate.",
+    "buildability": "Simple crypto app to build.",
+    "local": "Local banks need compliance.",
+    "monetization": "B2B security contracts."
+   },
+   "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 7,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
    "id": "appstore:6738967378",
    "source": "appstore",
    "seenIn": [
@@ -14878,51 +15332,6 @@
     "buildability": 5,
     "local": 9,
     "monetization": 8
-   },
-   "total": 6.3
-  },
-  {
-   "id": "appstore:1451754591",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DoorDash - Dasher",
-   "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 98
-   },
-   "isOpportunity": true,
-   "name": "ExpressUz Courier",
-   "summary": "App for delivery workers to manage orders and routes.",
-   "customer": "Courier workers",
-   "businessModel": "Commission on deliveries",
-   "category": "Logistics",
-   "geography": "USA",
-   "scores": {
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Delivery is growing fast.",
-    "competition": "Yandex and Uzum dominate.",
-    "buildability": "Standard marketplace app.",
-    "local": "High demand for logistics apps.",
-    "monetization": "Commission per delivery."
-   },
-   "localIdea": "Create a flexible gig-economy delivery app integrated with local payment wallets.",
-   "parts": {
-    "momentum": 5.2,
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
    },
    "total": 6.3
   },
@@ -15111,92 +15520,47 @@
    "total": 6.3
   },
   {
-   "id": "hackernews:50890206",
+   "id": "hackernews:50885345",
    "source": "hackernews",
    "seenIn": [
     "hackernews"
    ],
    "kind": "startup",
-   "title": "TabRetake",
-   "url": "https://github.com/gnawbit/tabretake",
-   "published": "2026-12-14T14:10:09.000Z",
+   "title": "Just Dashboard",
+   "url": "https://github.com/JustDashboard/Just-Dashboard",
+   "published": "2026-12-14T04:45:40.000Z",
    "signals": {
-    "points": 22,
-    "comments": 1
+    "points": 40,
+    "comments": 13
    },
    "isOpportunity": true,
-   "name": "TabRetake",
-   "summary": "Automated web app demo recorder",
-   "customer": "SaaS founders",
-   "businessModel": "Open source / SaaS",
+   "name": "Just Dashboard",
+   "summary": "A self-hosted control panel for a single Linux server.",
+   "customer": "Developers and system administrators",
+   "businessModel": "Open-source with paid enterprise tier",
    "category": "Developer Tools",
    "geography": "Global",
    "scores": {
     "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many software companies need marketing videos.",
-    "competition": "Few automated tools.",
-    "buildability": "Can be built quickly with open source libraries.",
-    "local": "Can sell globally from Uzbekistan.",
-    "monetization": "Paid cloud rendering or features."
-   },
-   "localIdea": "Build a localized version for Central Asian IT outsourcing companies marketing abroad.",
-   "parts": {
-    "momentum": 5.5,
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "total": 6.3
-  },
-  {
-   "id": "appstore:6788947658",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Latent: Focus Timelapse",
-   "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658",
-   "published": "2026-12-14T17:30:22.318Z",
-   "signals": {
-    "chartRank": 70
-   },
-   "isOpportunity": true,
-   "name": "Latent Focus Timelapse",
-   "summary": "Productivity and focus timer app",
-   "customer": "Students and professionals",
-   "businessModel": "Freemium",
-   "category": "Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 5,
+    "competition": 4,
     "buildability": 8,
-    "local": 6,
+    "local": 7,
     "monetization": 6
    },
    "reasons": {
-    "market": "Growing student population.",
-    "competition": "Standard timer apps exist.",
-    "buildability": "Simple mobile app.",
-    "local": "Good fit for young tech-savvy locals.",
-    "monetization": "Premium features."
+    "market": "Many developers manage Linux servers globally.",
+    "competition": "Crowded with tools like cPanel and Cockpit.",
+    "buildability": "A small team can build an MVP quickly.",
+    "local": "Great for local IT companies and system admins.",
+    "monetization": "Paid add-ons for businesses."
    },
-   "localIdea": "Add local gamification and study groups for Uzbek universities.",
+   "localIdea": "Target local software agencies in Tashkent managing client servers with a simple Russian UI.",
    "parts": {
     "momentum": 6.6,
     "market": 6,
-    "competition": 5,
+    "competition": 4,
     "buildability": 8,
-    "local": 6,
+    "local": 7,
     "monetization": 6
    },
    "total": 6.3
@@ -16038,7 +16402,7 @@
    "url": "https://github.com/Azzurriii/egron",
    "published": "2026-12-12T14:06:24.000Z",
    "signals": {
-    "points": 100,
+    "points": 103,
     "comments": 41
    },
    "isOpportunity": true,
@@ -16064,7 +16428,7 @@
    },
    "localIdea": "Create a simple network monitor for Windows/Mac tailored for local IT professionals in Uzbekistan.",
    "parts": {
-    "momentum": 8.4,
+    "momentum": 8.5,
     "market": 4,
     "competition": 7,
     "buildability": 8,
@@ -16084,7 +16448,7 @@
    "url": "https://producertube.org/",
    "published": "2026-12-10T20:19:53.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 7
    },
    "isOpportunity": true,
@@ -16110,7 +16474,7 @@
    },
    "localIdea": "Create a curated video platform for learning programming, design, and business in the Uzbek language, filtering out low-quality clickbait.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.3,
     "market": 6,
     "competition": 7,
     "buildability": 8,
@@ -16120,48 +16484,47 @@
    "total": 6.2
   },
   {
-   "id": "hackernews:50885345",
-   "source": "hackernews",
+   "id": "appstore:6760799374",
+   "source": "appstore",
    "seenIn": [
-    "hackernews"
+    "appstore"
    ],
    "kind": "startup",
-   "title": "Just Dashboard",
-   "url": "https://github.com/JustDashboard/Just-Dashboard",
-   "published": "2026-12-14T04:45:40.000Z",
+   "title": "Sharespot: Social Journal",
+   "url": "https://apps.apple.com/us/app/sharespot-social-journal/id6760799374",
+   "published": "2026-12-15T21:44:58.696Z",
    "signals": {
-    "points": 32,
-    "comments": 11
+    "chartRank": 74
    },
    "isOpportunity": true,
-   "name": "Just Dashboard",
-   "summary": "A self-hosted control panel for a single Linux server.",
-   "customer": "Developers and system administrators",
-   "businessModel": "Open-source with paid enterprise tier",
-   "category": "Developer Tools",
+   "name": "Social Journal",
+   "summary": "App for shared photo journals with friends",
+   "customer": "Gen Z users",
+   "businessModel": "In-app purchases",
+   "category": "Social",
    "geography": "Global",
    "scores": {
-    "market": 6,
-    "competition": 4,
-    "buildability": 8,
+    "market": 7,
+    "competition": 5,
+    "buildability": 6,
     "local": 7,
-    "monetization": 6
+    "monetization": 5
    },
    "reasons": {
-    "market": "Many developers manage Linux servers globally.",
-    "competition": "Crowded with tools like cPanel and Cockpit.",
-    "buildability": "A small team can build an MVP quickly.",
-    "local": "Great for local IT companies and system admins.",
-    "monetization": "Paid add-ons for businesses."
+    "market": "Large youth demographic loves social apps.",
+    "competition": "Instagram and Telegram exist.",
+    "buildability": "Easy for a small team to build.",
+    "local": "Popular among students in Tashkent.",
+    "monetization": "Hard to monetize early on."
    },
-   "localIdea": "Target local software agencies in Tashkent managing client servers with a simple Russian UI.",
+   "localIdea": "Create a photo-sharing app focused on local university students with Uzbek language support.",
    "parts": {
-    "momentum": 6.2,
-    "market": 6,
-    "competition": 4,
-    "buildability": 8,
+    "momentum": 6.4,
+    "market": 7,
+    "competition": 5,
+    "buildability": 6,
     "local": 7,
-    "monetization": 6
+    "monetization": 5
    },
    "total": 6.2
   },
@@ -16958,7 +17321,7 @@
    "published": "2026-12-12T17:58:30.000Z",
    "signals": {
     "points": 41,
-    "comments": 23
+    "comments": 24
    },
    "isOpportunity": true,
    "name": "Hacker News Power Tools",
@@ -17003,8 +17366,8 @@
    "url": "https://think-twice.me/public/rely/beta/",
    "published": "2026-12-11T15:08:53.000Z",
    "signals": {
-    "points": 23,
-    "comments": 11
+    "points": 27,
+    "comments": 15
    },
    "isOpportunity": true,
    "name": "Unreliable Factory Game",
@@ -17029,7 +17392,7 @@
    },
    "localIdea": "Build a localized version focusing on local industrial themes and market it via Russian Steam communities.",
    "parts": {
-    "momentum": 5.6,
+    "momentum": 5.9,
     "market": 7,
     "competition": 6,
     "buildability": 4,
@@ -17959,51 +18322,6 @@
    "total": 6
   },
   {
-   "id": "appstore:388497605",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Google Authenticator",
-   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 95
-   },
-   "isOpportunity": true,
-   "name": "AuthUz",
-   "summary": "Two-factor authentication app for secure logins.",
-   "customer": "Banks and IT companies",
-   "businessModel": "Enterprise licensing and support",
-   "category": "Cybersecurity",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 3,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing demand for security.",
-    "competition": "Google and Apple dominate.",
-    "buildability": "Simple crypto app to build.",
-    "local": "Local banks need compliance.",
-    "monetization": "B2B security contracts."
-   },
-   "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 7,
-    "competition": 3,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6
-  },
-  {
    "id": "appstore:6670251421",
    "source": "appstore",
    "seenIn": [
@@ -18014,7 +18332,7 @@
    "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 99
    },
    "isOpportunity": true,
    "name": "Tashkent Quince",
@@ -18039,7 +18357,7 @@
    },
    "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.1,
     "market": 8,
     "competition": 5,
     "buildability": 4,
@@ -18241,7 +18559,7 @@
    "url": "https://apps.apple.com/us/app/affirm-buy-now-pay-over-time/id967040652",
    "published": "2026-12-10T16:55:30.150Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 95
    },
    "isOpportunity": true,
    "name": "Affirm",
@@ -18266,12 +18584,58 @@
    },
    "localIdea": "Partner with local microfinance institutions to offer compliant BNPL for online electronics.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.3,
     "market": 9,
     "competition": 4,
     "buildability": 4,
     "local": 6,
     "monetization": 8
+   },
+   "total": 6
+  },
+  {
+   "id": "hackernews:50888309",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Polyhedron nets, rearrange and fold in SVG+JS",
+   "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+   "published": "2026-12-14T11:12:09.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 9
+   },
+   "isOpportunity": true,
+   "name": "PolyFold",
+   "summary": "Tool to rearrange and fold polyhedron nets in SVG and JavaScript.",
+   "customer": "Designers, educators, and hobbyists",
+   "businessModel": "Freemium web tool with paid export features",
+   "category": "Design Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche audience of educators and designers.",
+    "competition": "Very few web-based interactive net folders.",
+    "buildability": "Can be built by a small team in weeks.",
+    "local": "Can be used in local schools for geometry learning.",
+    "monetization": "Paid downloads for print-ready templates."
+   },
+   "localIdea": "Translate into Uzbek and partner with local schools to teach geometry interactively.",
+   "parts": {
+    "momentum": 7.1,
+    "market": 4,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 4
    },
    "total": 6
   },
@@ -19793,6 +20157,98 @@
    "total": 5.8
   },
   {
+   "id": "hackernews:50906026",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "AMDA",
+   "url": "https://github.com/cleett/amda",
+   "published": "2026-12-15T15:21:50.000Z",
+   "signals": {
+    "points": 41,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "CUDA on AMD",
+   "summary": "Tool to run CUDA binaries on AMD GPUs",
+   "customer": "AI developers",
+   "businessModel": "Open source donations or enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche technical audience.",
+    "competition": "Few alternatives exist.",
+    "buildability": "Requires deep systems engineering.",
+    "local": "Few local AI devs need this.",
+    "monetization": "Hard to monetize open source."
+   },
+   "localIdea": "Provide local AI infrastructure consulting using cheaper AMD hardware for Uzbek tech companies.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 5.8
+  },
+  {
+   "id": "hackernews:50889315",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "LionSQL, SQL Server and PostgreSQL compatible single binary server",
+   "url": "https://lionsql.com/",
+   "published": "2026-12-14T13:04:46.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 4
+   },
+   "isOpportunity": true,
+   "name": "LionSQL",
+   "summary": "SQL Server and PostgreSQL compatible single binary database server.",
+   "customer": "Software developers and database administrators",
+   "businessModel": "Open-source core with commercial licenses for enterprises",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large market for database infrastructure.",
+    "competition": "Niche compatibility angle reduces direct competition.",
+    "buildability": "Building a robust database engine takes years.",
+    "local": "Easily deployed by local IT companies needing light databases.",
+    "monetization": "Enterprise licensing and support."
+   },
+   "localIdea": "Offer LionSQL to local banks and government agencies as a lightweight, compliant database alternative.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 5.8
+  },
+  {
    "id": "hackernews:50064438",
    "source": "hackernews",
    "seenIn": [
@@ -20215,7 +20671,7 @@
    "url": "https://seg6.space/underlay/",
    "published": "2026-12-11T04:39:47.000Z",
    "signals": {
-    "points": 107,
+    "points": 108,
     "comments": 54
    },
    "isOpportunity": true,
@@ -21302,6 +21758,98 @@
     "buildability": 6,
     "local": 4,
     "monetization": 8
+   },
+   "total": 5.4
+  },
+  {
+   "id": "hackernews:50905062",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "published": "2026-12-15T14:07:37.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "DeskDive",
+   "summary": "Lightweight open-source system monitoring tool",
+   "customer": "DevOps engineers",
+   "businessModel": "Enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Small niche of DevOps users.",
+    "competition": "Many monitoring tools exist.",
+    "buildability": "Rust project easy for small team.",
+    "local": "Low local demand.",
+    "monetization": "Support and hosted versions."
+   },
+   "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 5,
+    "competition": 6,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 5
+   },
+   "total": 5.4
+  },
+  {
+   "id": "hackernews:50869744",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Luciferin, high-performance ambient lighting for PCs, TVs and consoles",
+   "url": "https://github.com/sblantipodi/firefly_luciferin",
+   "published": "2026-12-12T21:20:04.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "AmbientLight",
+   "summary": "High-performance ambient lighting software for PCs, TVs, and gaming consoles.",
+   "customer": "Gamers and home entertainment enthusiasts",
+   "businessModel": "One-time software purchase and hardware kits",
+   "category": "Hardware Accessories",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing gaming and PC setup culture.",
+    "competition": "Competes with established LED brands like Philips Hue.",
+    "buildability": "Requires software and hardware integration.",
+    "local": "Appeal to rising youth gaming cafes in Tashkent.",
+    "monetization": "Direct hardware and software sales."
+   },
+   "localIdea": "Import cheap LED hardware from China, bundle with this software, and sell via Instagram in Tashkent.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 6,
+    "competition": 5,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 6
    },
    "total": 5.4
   },
