@@ -37252,7 +37252,7 @@
    "description": "iPhone app by Walmart. Category: Business. Now #77 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 92
    },
    "tags": [
     "Business"
@@ -43964,7 +43964,7 @@
    "description": "iPhone app by Taco Bell. Category: Food & Drink, Lifestyle. Now #80 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 78
+    "chartRank": 95
    },
    "tags": [
     "Food & Drink",
@@ -43997,14 +43997,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 5.3,
      "market": 8,
      "competition": 5,
      "buildability": 6,
      "local": 9,
      "monetization": 8
     },
-    "total": 6.9
+    "total": 6.7
    },
    "seenIn": [
     "appstore"
@@ -44291,7 +44291,7 @@
    "description": "iPhone app by Cantina, Inc. Category: Photo & Video, Entertainment. Now #95 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 96
    },
    "tags": [
     "Photo & Video",
@@ -47627,7 +47627,7 @@
    "description": "Ultra-wideband pt. 1 – how it works. an introduction to magical technology known as ultra-wideband(uwb).",
    "published": "2026-12-10T05:26:16.000Z",
    "signals": {
-    "points": 71,
+    "points": 72,
     "comments": 19
    },
    "tags": [],
@@ -48915,7 +48915,7 @@
    "description": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them.",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 60,
+    "points": 61,
     "comments": 19
    },
    "tags": [],
@@ -48946,7 +48946,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 7.4,
      "market": 7,
      "competition": 7,
      "buildability": 6,
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 15
+    "chartRank": 17
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,7 +49163,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.3,
+     "momentum": 9.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -49336,8 +49336,8 @@
    "description": "Turning an old iPad into an always-on wall dashboard. Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so i",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 115,
-    "comments": 58
+    "points": 117,
+    "comments": 60
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49367,7 +49367,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.8,
+     "momentum": 8.9,
      "market": 6,
      "competition": 8,
      "buildability": 7,
@@ -49491,7 +49491,7 @@
    "published": "2026-12-11T13:41:53.000Z",
    "signals": {
     "points": 19,
-    "comments": 7
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -49596,8 +49596,8 @@
    "description": "I built a retro game console for my kids. Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
    "published": "2026-12-10T14:04:33.000Z",
    "signals": {
-    "points": 410,
-    "comments": 111
+    "points": 411,
+    "comments": 112
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -50019,7 +50019,7 @@
    "published": "2026-12-12T18:35:46.000Z",
    "signals": {
     "points": 137,
-    "comments": 51
+    "comments": 53
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50225,7 +50225,7 @@
    "description": "No Slop UI. My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 216,
+    "points": 219,
     "comments": 144
    },
    "tags": [],
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 84
+    "chartRank": 80
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6.1,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.9
+    "total": 7
    },
    "seenIn": [
     "appstore"
@@ -50700,7 +50700,7 @@
    "published": "2026-12-14T15:18:16.000Z",
    "signals": {
     "points": 64,
-    "comments": 76
+    "comments": 77
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50749,7 +50749,7 @@
    "description": "TabRetake – Re-record app demos from JSON using Playwright and FFmpeg. TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo",
    "published": "2026-12-14T14:10:09.000Z",
    "signals": {
-    "points": 53,
+    "points": 56,
     "comments": 1
    },
    "tags": [],
@@ -50780,14 +50780,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.9,
+     "momentum": 7,
      "market": 6,
      "competition": 8,
      "buildability": 7,
      "local": 5,
      "monetization": 7
     },
-    "total": 6.6
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -50905,7 +50905,7 @@
    "description": "Just Dashboard – a self-hosted control panel for a single Linux server.",
    "published": "2026-12-14T04:45:40.000Z",
    "signals": {
-    "points": 40,
+    "points": 41,
     "comments": 13
    },
    "tags": [],
@@ -51008,8 +51008,8 @@
    "description": "A logic puzzle game where you guide lasers with mirrors and portals. The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that",
    "published": "2026-12-11T15:41:03.000Z",
    "signals": {
-    "points": 182,
-    "comments": 110
+    "points": 185,
+    "comments": 113
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -51116,7 +51116,7 @@
    "published": "2026-12-14T05:38:27.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
-    "teamSize": 4
+    "teamSize": 5
    },
    "tags": [
     "Healthcare",
@@ -51488,8 +51488,8 @@
    "description": "AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust).",
    "published": "2026-12-15T15:21:50.000Z",
    "signals": {
-    "points": 41,
-    "comments": 6
+    "points": 181,
+    "comments": 53
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51519,14 +51519,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 9.6,
      "market": 6,
      "competition": 7,
      "buildability": 4,
      "local": 5,
      "monetization": 6
     },
-    "total": 5.8
+    "total": 6.6
    },
    "seenIn": [
     "hackernews"
@@ -51541,8 +51541,8 @@
    "description": "Dedalus Machines – Putting the E back in EC2. When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can ru",
    "published": "2026-12-15T15:10:39.000Z",
    "signals": {
-    "points": 37,
-    "comments": 10
+    "points": 125,
+    "comments": 58
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51572,14 +51572,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.4,
+     "momentum": 9,
      "market": 8,
      "competition": 6,
      "buildability": 3,
      "local": 7,
      "monetization": 8
     },
-    "total": 6.4
+    "total": 7
    },
    "seenIn": [
     "hackernews"
@@ -51594,8 +51594,8 @@
    "description": "DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive.",
    "published": "2026-12-15T14:07:37.000Z",
    "signals": {
-    "points": 16,
-    "comments": 1
+    "points": 30,
+    "comments": 6
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51625,14 +51625,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.9,
+     "momentum": 6,
      "market": 5,
      "competition": 6,
      "buildability": 7,
      "local": 5,
      "monetization": 5
     },
-    "total": 5.4
+    "total": 5.7
    },
    "seenIn": [
     "hackernews"
@@ -51697,8 +51697,8 @@
    "description": "Grad – open-source post-training stack for developers. for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 219,
-    "comments": 27
+    "points": 225,
+    "comments": 28
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51728,7 +51728,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.6,
+     "momentum": 9.7,
      "market": 7,
      "competition": 7,
      "buildability": 3,
@@ -51803,7 +51803,7 @@
    "description": "Polyhedron nets, rearrange and fold in SVG+JS.",
    "published": "2026-12-14T11:12:09.000Z",
    "signals": {
-    "points": 54,
+    "points": 61,
     "comments": 9
    },
    "tags": [],
@@ -51834,7 +51834,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 7.3,
      "market": 4,
      "competition": 8,
      "buildability": 7,
@@ -51856,7 +51856,7 @@
    "description": "Luciferin, high-performance ambient lighting for PCs, TVs and consoles.",
    "published": "2026-12-12T21:20:04.000Z",
    "signals": {
-    "points": 28,
+    "points": 30,
     "comments": 3
    },
    "tags": [],
@@ -51887,7 +51887,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6,
      "market": 6,
      "competition": 5,
      "buildability": 4,
@@ -51909,8 +51909,8 @@
    "description": "QR Torture Lab – 112 simulated QR code stress tests. I built a tool for \"stress-testing\" QR codes. You upload a QR code and it runs 112 simulated tests across 7 stress conditions (blur, glare, darkness, perspective distortion, folds, scratches, and obstruction.) As an engineer, what I found particul",
    "published": "2026-12-12T17:53:55.000Z",
    "signals": {
-    "points": 44,
-    "comments": 6
+    "points": 53,
+    "comments": 11
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51940,14 +51940,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.7,
+     "momentum": 7,
      "market": 6,
      "competition": 8,
      "buildability": 8,
      "local": 6,
      "monetization": 7
     },
-    "total": 6.9
+    "total": 7
    },
    "seenIn": [
     "hackernews"
@@ -52281,6 +52281,528 @@
      "monetization": 7
     },
     "total": 6.7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:50919111": {
+   "id": "hackernews:50919111",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I made a Gmail extension that finds out the person behind an email",
+   "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+   "description": "I made a Gmail extension that finds out the person behind an email. Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find O",
+   "published": "2026-12-16T13:10:15.000Z",
+   "signals": {
+    "points": 57,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "MailAccess",
+    "summary": "Gmail extension for email OSINT and lookup.",
+    "customer": "Security professionals",
+    "businessModel": "Freemium",
+    "category": "Security",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 3,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche audience of security analysts.",
+     "competition": "Some email lookup tools exist.",
+     "buildability": "Easy browser extension to build.",
+     "local": "Low demand in local market.",
+     "monetization": "Hard to charge for niche utility."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.1,
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 3,
+     "monetization": 4
+    },
+    "total": 5.7
+   }
+  },
+  "hackernews:50916764": {
+   "id": "hackernews:50916764",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "WikiTV",
+   "url": "https://television.wiki/",
+   "description": "WikiTV – Watch any Wikipedia article as a live-generated TV show. Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually b",
+   "published": "2026-12-16T08:57:42.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 12
+   },
+   "tags": [],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "WikiTV",
+    "summary": "Convert Wikipedia articles into live-generated video shows.",
+    "customer": "Viewers",
+    "businessModel": "Ads or subscription",
+    "category": "AI Video",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Novelty entertainment product.",
+     "competition": "Unique concept with few direct clones.",
+     "buildability": "High complexity using real-time video generation.",
+     "local": "Irrelevant for local cultural context.",
+     "monetization": "Unclear how to monetize video generation costs."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 5,
+     "competition": 8,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 3
+    },
+    "total": 4.5
+   }
+  },
+  "hackernews:50914988": {
+   "id": "hackernews:50914988",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Undertone",
+   "url": "https://sparkyniner.github.io/undertone/",
+   "description": "Undertone – Offline encrypted messaging using near-ultrasonic sound. hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardwar",
+   "published": "2026-12-16T04:43:43.000Z",
+   "signals": {
+    "points": 87,
+    "comments": 16
+   },
+   "tags": [],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Undertone",
+    "summary": "Offline encrypted messaging using ultrasonic sound waves.",
+    "customer": "Tech enthusiasts",
+    "businessModel": "Open source / free",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 9,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Very small niche of users needing sound-based chat.",
+     "competition": "No direct competitors for this exact tech.",
+     "buildability": "Web API implementation is straightforward.",
+     "local": "No local demand.",
+     "monetization": "Open source tool with no monetization."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.9,
+     "market": 3,
+     "competition": 9,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 1
+    },
+    "total": 5.5
+   }
+  },
+  "hackernews:50914919": {
+   "id": "hackernews:50914919",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "LocalGPT",
+   "url": "https://github.com/yazinsai/localgpt",
+   "description": "LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server.",
+   "published": "2026-12-16T04:35:52.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 9
+   },
+   "tags": [],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Local LLM Mobile App",
+    "summary": "Mobile app connecting users to custom self-hosted LLM servers.",
+    "customer": "Developers and tech users",
+    "businessModel": "App purchase or subscription",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing interest in AI tools globally.",
+     "competition": "Few mobile clients for self-hosted LLMs.",
+     "buildability": "API wrapper app, quick to build.",
+     "local": "Great for local developers who want cheap AI access.",
+     "monetization": "Paid app download or pro features."
+    },
+    "localIdea": "Create a Russian and Uzbek-friendly mobile interface for connecting to local AI servers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50896840": {
+   "id": "hackernews:50896840",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "IPv4 Explorer, every IPv4 address on one zoomable map",
+   "url": "https://ipv4.dev.sarl/",
+   "description": "IPv4 Explorer, every IPv4 address on one zoomable map.",
+   "published": "2026-12-14T20:46:02.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "IPv4 Explorer",
+    "summary": "Zoomable map showing every IPv4 address.",
+    "customer": "Network engineers",
+    "businessModel": "Ads",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 7,
+     "local": 4,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Extremely niche developer toy.",
+     "competition": "Few interactive IP maps exist.",
+     "buildability": "Can be built in a few weeks.",
+     "local": "No specific regional utility.",
+     "monetization": "Hard to monetize a map of IPs."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 3,
+     "competition": 8,
+     "buildability": 7,
+     "local": 4,
+     "monetization": 2
+    },
+    "total": 4.9
+   }
+  },
+  "techcrunch:/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew": {
+   "id": "techcrunch:/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+   "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+   "description": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+   "published": "2026-12-16T06:45:18.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Layoffs",
+    "Vanta"
+   ],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Vanta Layoffs News",
+    "summary": "News article about Vanta laying off 16% of staff.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a product or startup.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": {
+   "id": "techcrunch:/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "published": "2026-12-15T23:35:00.000Z",
+   "signals": {
+    "fundingUsd": 200000000
+   },
+   "tags": [
+    "AI",
+    "Fundraising",
+    "Startups",
+    "OpenAI"
+   ],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Goodfire Fundraising",
+    "summary": "News about OpenAI safety auditor Goodfire raising $200M.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "AI",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "General industry news.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.9,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
+  },
+  "techcrunch:/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders": {
+   "id": "techcrunch:/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+   "description": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+   "published": "2026-12-16T00:30:00.000Z",
+   "signals": {
+    "fundingUsd": 335000000
+   },
+   "tags": [
+    "Venture",
+    "Sequoia",
+    "Peak XV Partners"
+   ],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Sequoia India Fund Raise",
+    "summary": "News about former Sequoia investors raising $335M for Indian startups.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "Venture Capital",
+    "geography": "India",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
+  },
+  "appstore:6800382207": {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 46
+   },
+   "tags": [
+    "Finance"
+   ],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "DFAS myPay Clone",
+    "summary": "Finance app for military or government employee salary management.",
+    "customer": "Government workers",
+    "businessModel": "B2G software contract",
+    "category": "GovTech",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large government workforce in Uzbekistan.",
+     "competition": "Few specialized government HR apps.",
+     "buildability": "Requires strict security compliance.",
+     "local": "Needs integration with state systems.",
+     "monetization": "Direct government software sales."
+    },
+    "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 7,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 8
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1527063669": {
+   "id": "appstore:1527063669",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Four | Buy Now, Pay Later",
+   "url": "https://apps.apple.com/us/app/four-buy-now-pay-later/id1527063669",
+   "description": "iPhone app by Four Technologies, Inc. Category: Shopping, Finance. Now #84 in US top free apps.",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "tags": [
+    "Shopping",
+    "Finance"
+   ],
+   "firstSeen": "2026-12-16T13:30:18.490Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Uzbek BNPL App",
+    "summary": "Buy now, pay later platform for e-commerce shopping.",
+    "customer": "Online shoppers",
+    "businessModel": "Merchant commissions and late fees",
+    "category": "Fintech",
+    "geography": "USA",
+    "scores": {
+     "market": 9,
+     "competition": 6,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "E-commerce is booming in Uzbekistan.",
+     "competition": "Several players exist like ZoodPay, but room remains.",
+     "buildability": "Standard fintech app, fast to build MVP.",
+     "local": "Integrates easily with Uzcard, Humo, and Click.",
+     "monetization": "Fees charged to partner stores and interest."
+    },
+    "localIdea": "Launch a BNPL service integrated with Click and Payme for buying clothes and electronics online."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 9,
+     "competition": 6,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 9
+    },
+    "total": 7.5
    },
    "seenIn": [
     "appstore"

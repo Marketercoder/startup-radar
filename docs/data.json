@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:45:27.172Z",
+ "updated": "2026-12-16T13:30:30.784Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 48
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 16
+   "count": 18
   },
   "appstore": {
    "ok": true,
-   "count": 18
+   "count": 9
   },
   "producthunt": {
    "ok": true,
@@ -47,7 +47,7 @@
    "url": "https://no-slop-ui.dev/",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 216,
+    "points": 219,
     "comments": 144
    },
    "isOpportunity": true,
@@ -916,8 +916,8 @@
    "url": "https://lasergrid.app/?from=rd-hn2",
    "published": "2026-12-11T15:41:03.000Z",
    "signals": {
-    "points": 182,
-    "comments": 110
+    "points": 185,
+    "comments": 113
    },
    "isOpportunity": true,
    "name": "Laser Puzzle Game",
@@ -1771,6 +1771,51 @@
     "competition": 6,
     "buildability": 3,
     "local": 8,
+    "monetization": 9
+   },
+   "total": 7.5
+  },
+  {
+   "id": "appstore:1527063669",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Four | Buy Now, Pay Later",
+   "url": "https://apps.apple.com/us/app/four-buy-now-pay-later/id1527063669",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "Uzbek BNPL App",
+   "summary": "Buy now, pay later platform for e-commerce shopping.",
+   "customer": "Online shoppers",
+   "businessModel": "Merchant commissions and late fees",
+   "category": "Fintech",
+   "geography": "USA",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "E-commerce is booming in Uzbekistan.",
+    "competition": "Several players exist like ZoodPay, but room remains.",
+    "buildability": "Standard fintech app, fast to build MVP.",
+    "local": "Integrates easily with Uzcard, Humo, and Click.",
+    "monetization": "Fees charged to partner stores and interest."
+   },
+   "localIdea": "Launch a BNPL service integrated with Click and Payme for buying clothes and electronics online.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 9,
+    "competition": 6,
+    "buildability": 7,
+    "local": 9,
     "monetization": 9
    },
    "total": 7.5
@@ -3428,8 +3473,8 @@
    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 115,
-    "comments": 58
+    "points": 117,
+    "comments": 60
    },
    "isOpportunity": true,
    "name": "Old Tablet Dashboard",
@@ -3454,7 +3499,7 @@
    },
    "localIdea": "Adapt the dashboard to integrate with local services like prayer times and local weather widgets.",
    "parts": {
-    "momentum": 8.8,
+    "momentum": 8.9,
     "market": 6,
     "competition": 8,
     "buildability": 7,
@@ -4985,7 +5030,7 @@
    "url": "https://muscle.fyi/",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 60,
+    "points": 61,
     "comments": 19
    },
    "isOpportunity": true,
@@ -5011,7 +5056,7 @@
    },
    "localIdea": "Translate into Uzbek and Russian. Partner with local gym chains in Tashkent for promotion and content.",
    "parts": {
-    "momentum": 7.3,
+    "momentum": 7.4,
     "market": 7,
     "competition": 7,
     "buildability": 6,
@@ -6122,6 +6167,51 @@
    "total": 7
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 80
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 6.1,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7
+  },
+  {
    "id": "appstore:6743733488",
    "source": "appstore",
    "seenIn": [
@@ -6167,6 +6257,98 @@
    "total": 7
   },
   {
+   "id": "hackernews:50905886",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dedalus Machines",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "published": "2026-12-15T15:10:39.000Z",
+   "signals": {
+    "points": 125,
+    "comments": 58
+   },
+   "isOpportunity": true,
+   "name": "SimpleEC2",
+   "summary": "Simplified cloud server hosting alternative to AWS",
+   "customer": "Developers",
+   "businessModel": "Usage-based billing",
+   "category": "Cloud Hosting",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every developer needs servers.",
+    "competition": "AWS and DigitalOcean are huge.",
+    "buildability": "Requires complex backend architecture.",
+    "local": "Local dev teams want cheaper cloud.",
+    "monetization": "Direct pay-per-use billing."
+   },
+   "localIdea": "Launch a simplified local cloud provider in Uzbekistan with Payme and Click billing.",
+   "parts": {
+    "momentum": 9,
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
+   "id": "hackernews:50867706",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "QR Torture Lab",
+   "url": "https://threedollarqrcode.com/qr-print-lab/",
+   "published": "2026-12-12T17:53:55.000Z",
+   "signals": {
+    "points": 53,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "QRFactor",
+   "summary": "Tool for stress-testing QR codes against blur, glare, and damage conditions.",
+   "customer": "Marketing agencies and product packaging teams",
+   "businessModel": "SaaS subscription with monthly scan limits",
+   "category": "Marketing Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Every business using QR codes needs reliability.",
+    "competition": "Few dedicated QR stress-testing tools exist.",
+    "buildability": "Can be built quickly using existing decoders.",
+    "local": "High local usage of QR codes for payments and menus.",
+    "monetization": "Monthly SaaS subscription for brands and printers."
+   },
+   "localIdea": "Market this to Uzbek restaurants and payment apps whose printed QR codes get scratched or faded.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 8,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 7
+  },
+  {
    "id": "techcrunch:/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
    "source": "techcrunch",
    "seenIn": [
@@ -6208,6 +6390,51 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 46
+   },
+   "isOpportunity": true,
+   "name": "DFAS myPay Clone",
+   "summary": "Finance app for military or government employee salary management.",
+   "customer": "Government workers",
+   "businessModel": "B2G software contract",
+   "category": "GovTech",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large government workforce in Uzbekistan.",
+    "competition": "Few specialized government HR apps.",
+    "buildability": "Requires strict security compliance.",
+    "local": "Needs integration with state systems.",
+    "monetization": "Direct government software sales."
+   },
+   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "parts": {
+    "momentum": 7.8,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
    },
    "total": 7
   },
@@ -7039,51 +7266,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:497387361",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Taco Bell Fast Food & Delivery",
-   "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 78
-   },
-   "isOpportunity": true,
-   "name": "Tashkent Food Delivery",
-   "summary": "Fast food ordering and delivery mobile application.",
-   "customer": "Urban consumers and local restaurants.",
-   "businessModel": "Commission on each food order.",
-   "category": "Food & Drink",
-   "geography": "Tashkent, Uzbekistan",
-   "scores": {
-    "market": 8,
-    "competition": 5,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge demand for food delivery in Tashkent.",
-    "competition": "Yandex Eats exists, but room for niche players.",
-    "buildability": "Standard marketplace app can be built quickly.",
-    "local": "Integrates easily with local payment apps like Click and Payme.",
-    "monetization": "Commission per order and delivery fees."
-   },
-   "localIdea": "Partner with local fast-food chains and popular national cuisine spots in Tashkent. Integrate local payment methods.",
-   "parts": {
-    "momentum": 6.2,
-    "market": 8,
-    "competition": 5,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 6.9
-  },
-  {
    "id": "appstore:1058959277",
    "source": "appstore",
    "seenIn": [
@@ -7356,51 +7538,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 84
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6.9
-  },
-  {
    "id": "appstore:6514312894",
    "source": "appstore",
    "seenIn": [
@@ -7501,8 +7638,8 @@
    "url": "https://github.com/gradiated/grad",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 219,
-    "comments": 27
+    "points": 225,
+    "comments": 28
    },
    "isOpportunity": true,
    "name": "Grad",
@@ -7527,56 +7664,10 @@
    },
    "localIdea": "Build a localized platform helping Uzbek tech startups fine-tune open-source LLMs on Uzbek language data.",
    "parts": {
-    "momentum": 9.6,
+    "momentum": 9.7,
     "market": 7,
     "competition": 7,
     "buildability": 3,
-    "local": 6,
-    "monetization": 7
-   },
-   "total": 6.9
-  },
-  {
-   "id": "hackernews:50867706",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "QR Torture Lab",
-   "url": "https://threedollarqrcode.com/qr-print-lab/",
-   "published": "2026-12-12T17:53:55.000Z",
-   "signals": {
-    "points": 44,
-    "comments": 6
-   },
-   "isOpportunity": true,
-   "name": "QRFactor",
-   "summary": "Tool for stress-testing QR codes against blur, glare, and damage conditions.",
-   "customer": "Marketing agencies and product packaging teams",
-   "businessModel": "SaaS subscription with monthly scan limits",
-   "category": "Marketing Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 8,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Every business using QR codes needs reliability.",
-    "competition": "Few dedicated QR stress-testing tools exist.",
-    "buildability": "Can be built quickly using existing decoders.",
-    "local": "High local usage of QR codes for payments and menus.",
-    "monetization": "Monthly SaaS subscription for brands and printers."
-   },
-   "localIdea": "Market this to Uzbek restaurants and payment apps whose printed QR codes get scratched or faded.",
-   "parts": {
-    "momentum": 6.7,
-    "market": 6,
-    "competition": 8,
-    "buildability": 8,
     "local": 6,
     "monetization": 7
    },
@@ -10200,6 +10291,51 @@
    "total": 6.7
   },
   {
+   "id": "appstore:497387361",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Taco Bell Fast Food & Delivery",
+   "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "isOpportunity": true,
+   "name": "Tashkent Food Delivery",
+   "summary": "Fast food ordering and delivery mobile application.",
+   "customer": "Urban consumers and local restaurants.",
+   "businessModel": "Commission on each food order.",
+   "category": "Food & Drink",
+   "geography": "Tashkent, Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for food delivery in Tashkent.",
+    "competition": "Yandex Eats exists, but room for niche players.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "Integrates easily with local payment apps like Click and Payme.",
+    "monetization": "Commission per order and delivery fees."
+   },
+   "localIdea": "Partner with local fast-food chains and popular national cuisine spots in Tashkent. Integrate local payment methods.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 8,
+    "competition": 5,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 6.7
+  },
+  {
    "id": "appstore:6776180188",
    "source": "appstore",
    "seenIn": [
@@ -10517,6 +10653,52 @@
    "total": 6.7
   },
   {
+   "id": "hackernews:50890206",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "TabRetake",
+   "url": "https://github.com/gnawbit/tabretake",
+   "published": "2026-12-14T14:10:09.000Z",
+   "signals": {
+    "points": 56,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "TabRetake",
+   "summary": "Automated web app demo recorder",
+   "customer": "SaaS founders",
+   "businessModel": "Open source / SaaS",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many software companies need marketing videos.",
+    "competition": "Few automated tools.",
+    "buildability": "Can be built quickly with open source libraries.",
+    "local": "Can sell globally from Uzbekistan.",
+    "monetization": "Paid cloud rendering or features."
+   },
+   "localIdea": "Build a localized version for Central Asian IT outsourcing companies marketing abroad.",
+   "parts": {
+    "momentum": 7,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
    "id": "appstore:6752552771",
    "source": "appstore",
    "seenIn": [
@@ -10557,6 +10739,52 @@
     "competition": 8,
     "buildability": 6,
     "local": 9,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50914919",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "LocalGPT",
+   "url": "https://github.com/yazinsai/localgpt",
+   "published": "2026-12-16T04:35:52.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 9
+   },
+   "isOpportunity": true,
+   "name": "Local LLM Mobile App",
+   "summary": "Mobile app connecting users to custom self-hosted LLM servers.",
+   "customer": "Developers and tech users",
+   "businessModel": "App purchase or subscription",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing interest in AI tools globally.",
+    "competition": "Few mobile clients for self-hosted LLMs.",
+    "buildability": "API wrapper app, quick to build.",
+    "local": "Great for local developers who want cheap AI access.",
+    "monetization": "Paid app download or pro features."
+   },
+   "localIdea": "Create a Russian and Uzbek-friendly mobile interface for connecting to local AI servers.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
     "monetization": 7
    },
    "total": 6.7
@@ -11757,52 +11985,6 @@
    "total": 6.6
   },
   {
-   "id": "hackernews:50890206",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "TabRetake",
-   "url": "https://github.com/gnawbit/tabretake",
-   "published": "2026-12-14T14:10:09.000Z",
-   "signals": {
-    "points": 53,
-    "comments": 1
-   },
-   "isOpportunity": true,
-   "name": "TabRetake",
-   "summary": "Automated web app demo recorder",
-   "customer": "SaaS founders",
-   "businessModel": "Open source / SaaS",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many software companies need marketing videos.",
-    "competition": "Few automated tools.",
-    "buildability": "Can be built quickly with open source libraries.",
-    "local": "Can sell globally from Uzbekistan.",
-    "monetization": "Paid cloud rendering or features."
-   },
-   "localIdea": "Build a localized version for Central Asian IT outsourcing companies marketing abroad.",
-   "parts": {
-    "momentum": 6.9,
-    "market": 6,
-    "competition": 8,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 7
-   },
-   "total": 6.6
-  },
-  {
    "id": "appstore:6788947658",
    "source": "appstore",
    "seenIn": [
@@ -11843,6 +12025,52 @@
     "competition": 5,
     "buildability": 8,
     "local": 6,
+    "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:50906026",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "AMDA",
+   "url": "https://github.com/cleett/amda",
+   "published": "2026-12-15T15:21:50.000Z",
+   "signals": {
+    "points": 181,
+    "comments": 53
+   },
+   "isOpportunity": true,
+   "name": "CUDA on AMD",
+   "summary": "Tool to run CUDA binaries on AMD GPUs",
+   "customer": "AI developers",
+   "businessModel": "Open source donations or enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche technical audience.",
+    "competition": "Few alternatives exist.",
+    "buildability": "Requires deep systems engineering.",
+    "local": "Few local AI devs need this.",
+    "monetization": "Hard to monetize open source."
+   },
+   "localIdea": "Provide local AI infrastructure consulting using cheaper AMD hardware for Uzbek tech companies.",
+   "parts": {
+    "momentum": 9.6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 4,
+    "local": 5,
     "monetization": 6
    },
    "total": 6.6
@@ -14418,52 +14646,6 @@
    "total": 6.4
   },
   {
-   "id": "hackernews:50905886",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Dedalus Machines",
-   "url": "https://news.ycombinator.com/item?id=50905886",
-   "published": "2026-12-15T15:10:39.000Z",
-   "signals": {
-    "points": 37,
-    "comments": 10
-   },
-   "isOpportunity": true,
-   "name": "SimpleEC2",
-   "summary": "Simplified cloud server hosting alternative to AWS",
-   "customer": "Developers",
-   "businessModel": "Usage-based billing",
-   "category": "Cloud Hosting",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 3,
-    "local": 7,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Every developer needs servers.",
-    "competition": "AWS and DigitalOcean are huge.",
-    "buildability": "Requires complex backend architecture.",
-    "local": "Local dev teams want cheaper cloud.",
-    "monetization": "Direct pay-per-use billing."
-   },
-   "localIdea": "Launch a simplified local cloud provider in Uzbekistan with Payme and Click billing.",
-   "parts": {
-    "momentum": 6.4,
-    "market": 8,
-    "competition": 6,
-    "buildability": 3,
-    "local": 7,
-    "monetization": 8
-   },
-   "total": 6.4
-  },
-  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -15530,7 +15712,7 @@
    "url": "https://github.com/JustDashboard/Just-Dashboard",
    "published": "2026-12-14T04:45:40.000Z",
    "signals": {
-    "points": 40,
+    "points": 41,
     "comments": 13
    },
    "isOpportunity": true,
@@ -18604,7 +18786,7 @@
    "url": "https://erdos.dev/polyhedra/#cuboctahedron",
    "published": "2026-12-14T11:12:09.000Z",
    "signals": {
-    "points": 54,
+    "points": 61,
     "comments": 9
    },
    "isOpportunity": true,
@@ -18630,7 +18812,7 @@
    },
    "localIdea": "Translate into Uzbek and partner with local schools to teach geometry interactively.",
    "parts": {
-    "momentum": 7.1,
+    "momentum": 7.3,
     "market": 4,
     "competition": 8,
     "buildability": 7,
@@ -20157,52 +20339,6 @@
    "total": 5.8
   },
   {
-   "id": "hackernews:50906026",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "AMDA",
-   "url": "https://github.com/cleett/amda",
-   "published": "2026-12-15T15:21:50.000Z",
-   "signals": {
-    "points": 41,
-    "comments": 6
-   },
-   "isOpportunity": true,
-   "name": "CUDA on AMD",
-   "summary": "Tool to run CUDA binaries on AMD GPUs",
-   "customer": "AI developers",
-   "businessModel": "Open source donations or enterprise support",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 4,
-    "local": 5,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Niche technical audience.",
-    "competition": "Few alternatives exist.",
-    "buildability": "Requires deep systems engineering.",
-    "local": "Few local AI devs need this.",
-    "monetization": "Hard to monetize open source."
-   },
-   "localIdea": "Provide local AI infrastructure consulting using cheaper AMD hardware for Uzbek tech companies.",
-   "parts": {
-    "momentum": 6.6,
-    "market": 6,
-    "competition": 7,
-    "buildability": 4,
-    "local": 5,
-    "monetization": 6
-   },
-   "total": 5.8
-  },
-  {
    "id": "hackernews:50889315",
    "source": "hackernews",
    "seenIn": [
@@ -20701,6 +20837,52 @@
     "market": 3,
     "competition": 7,
     "buildability": 4,
+    "local": 5,
+    "monetization": 5
+   },
+   "total": 5.7
+  },
+  {
+   "id": "hackernews:50905062",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "published": "2026-12-15T14:07:37.000Z",
+   "signals": {
+    "points": 30,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "DeskDive",
+   "summary": "Lightweight open-source system monitoring tool",
+   "customer": "DevOps engineers",
+   "businessModel": "Enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Small niche of DevOps users.",
+    "competition": "Many monitoring tools exist.",
+    "buildability": "Rust project easy for small team.",
+    "local": "Low local demand.",
+    "monetization": "Support and hosted versions."
+   },
+   "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies.",
+   "parts": {
+    "momentum": 6,
+    "market": 5,
+    "competition": 6,
+    "buildability": 7,
     "local": 5,
     "monetization": 5
    },
@@ -21406,7 +21588,7 @@
    "url": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 96
    },
    "isOpportunity": true,
    "name": "AI Avatar Generator",
@@ -21498,7 +21680,7 @@
    "published": "2026-12-11T13:41:53.000Z",
    "signals": {
     "points": 19,
-    "comments": 7
+    "comments": 8
    },
    "isOpportunity": true,
    "name": "OpenMail Suite",
@@ -21762,52 +21944,6 @@
    "total": 5.4
   },
   {
-   "id": "hackernews:50905062",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "DeskDive",
-   "url": "https://github.com/lymvista/DeskDive",
-   "published": "2026-12-15T14:07:37.000Z",
-   "signals": {
-    "points": 16,
-    "comments": 1
-   },
-   "isOpportunity": true,
-   "name": "DeskDive",
-   "summary": "Lightweight open-source system monitoring tool",
-   "customer": "DevOps engineers",
-   "businessModel": "Enterprise support",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 5,
-    "competition": 6,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Small niche of DevOps users.",
-    "competition": "Many monitoring tools exist.",
-    "buildability": "Rust project easy for small team.",
-    "local": "Low local demand.",
-    "monetization": "Support and hosted versions."
-   },
-   "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies.",
-   "parts": {
-    "momentum": 4.9,
-    "market": 5,
-    "competition": 6,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 5
-   },
-   "total": 5.4
-  },
-  {
    "id": "hackernews:50869744",
    "source": "hackernews",
    "seenIn": [
@@ -21818,7 +21954,7 @@
    "url": "https://github.com/sblantipodi/firefly_luciferin",
    "published": "2026-12-12T21:20:04.000Z",
    "signals": {
-    "points": 28,
+    "points": 30,
     "comments": 3
    },
    "isOpportunity": true,
@@ -21844,7 +21980,7 @@
    },
    "localIdea": "Import cheap LED hardware from China, bundle with this software, and sell via Instagram in Tashkent.",
    "parts": {
-    "momentum": 5.9,
+    "momentum": 6,
     "market": 6,
     "competition": 5,
     "buildability": 4,
