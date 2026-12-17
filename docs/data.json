@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:30:30.784Z",
+ "updated": "2026-12-17T08:29:46.164Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 48
+   "count": 47
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 18
+   "count": 19
   },
   "appstore": {
    "ok": true,
-   "count": 9
+   "count": 12
   },
   "producthunt": {
    "ok": true,
@@ -47,8 +47,8 @@
    "url": "https://no-slop-ui.dev/",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 219,
-    "comments": 144
+    "points": 220,
+    "comments": 146
    },
    "isOpportunity": true,
    "name": "No Slop UI",
@@ -677,6 +677,52 @@
    "total": 7.8
   },
   {
+   "id": "hackernews:50927560",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "published": "2026-12-16T23:02:25.000Z",
+   "signals": {
+    "points": 269,
+    "comments": 59
+   },
+   "isOpportunity": true,
+   "name": "Wisdom AI Chat",
+   "summary": "Interactive AI platform simulating famous historical and philosophical figures.",
+   "customer": "Students, self-improvement seekers, book lovers",
+   "businessModel": "Freemium with paid premium philosophical boards",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche market interested in philosophy and self-reflection.",
+    "competition": "Very few direct competitors doing multi-persona AI panels.",
+    "buildability": "Simple wrapper around existing LLM APIs like Claude or OpenAI.",
+    "local": "Can include historical Central Asian scholars like Avicenna and Al-Khwarizmi.",
+    "monetization": "Hard to charge high prices for consumer chat apps."
+   },
+   "localIdea": "Create an educational app where students can chat with AI simulations of great Central Asian thinkers like Al-Bukhariy and Avicenna in Uzbek.",
+   "parts": {
+    "momentum": 10,
+    "market": 5,
+    "competition": 8,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "total": 7.8
+  },
+  {
    "id": "hackernews:50414117",
    "source": "hackernews",
    "seenIn": [
@@ -916,7 +962,7 @@
    "url": "https://lasergrid.app/?from=rd-hn2",
    "published": "2026-12-11T15:41:03.000Z",
    "signals": {
-    "points": 185,
+    "points": 189,
     "comments": 113
    },
    "isOpportunity": true,
@@ -1776,6 +1822,51 @@
    "total": 7.5
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 36
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 8.3,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.5
+  },
+  {
    "id": "appstore:1527063669",
    "source": "appstore",
    "seenIn": [
@@ -2096,51 +2187,6 @@
    "total": 7.4
   },
   {
-   "id": "appstore:1662982304",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Partiful: Party Invite Maker",
-   "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304",
-   "published": "2026-11-30T11:41:09.916Z",
-   "signals": {
-    "chartRank": 83
-   },
-   "isOpportunity": true,
-   "name": "Event Planner App",
-   "summary": "Modern party and event invitation and RSVP maker.",
-   "customer": "Event hosts",
-   "businessModel": "Paid premium features",
-   "category": "Social",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 9,
-    "buildability": 9,
-    "local": 8,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Growing urban middle class hosting events.",
-    "competition": "Almost no dedicated competitors in Tashkent.",
-    "buildability": "Simple CRUD app with messaging integration.",
-    "local": "Uzbeks love large weddings and parties.",
-    "monetization": "In-app purchases for custom designs."
-   },
-   "localIdea": "Integrate with Telegram bot for invitations, as Telegram is dominant in Uzbekistan.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 7,
-    "competition": 9,
-    "buildability": 9,
-    "local": 8,
-    "monetization": 6
-   },
-   "total": 7.4
-  },
-  {
    "id": "appstore:1545013661",
    "source": "appstore",
    "seenIn": [
@@ -2410,6 +2456,51 @@
     "buildability": 9,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 11
+   },
+   "isOpportunity": true,
+   "name": "DFAS myPay Clone",
+   "summary": "Finance app for military or government employee salary management.",
+   "customer": "Government workers",
+   "businessModel": "B2G software contract",
+   "category": "GovTech",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large government workforce in Uzbekistan.",
+    "competition": "Few specialized government HR apps.",
+    "buildability": "Requires strict security compliance.",
+    "local": "Needs integration with state systems.",
+    "monetization": "Direct government software sales."
+   },
+   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "parts": {
+    "momentum": 9.5,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
    },
    "total": 7.4
   },
@@ -3056,6 +3147,51 @@
    "total": 7.3
   },
   {
+   "id": "appstore:1662982304",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Partiful: Party Invite Maker",
+   "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "isOpportunity": true,
+   "name": "Event Planner App",
+   "summary": "Modern party and event invitation and RSVP maker.",
+   "customer": "Event hosts",
+   "businessModel": "Paid premium features",
+   "category": "Social",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing urban middle class hosting events.",
+    "competition": "Almost no dedicated competitors in Tashkent.",
+    "buildability": "Simple CRUD app with messaging integration.",
+    "local": "Uzbeks love large weddings and parties.",
+    "monetization": "In-app purchases for custom designs."
+   },
+   "localIdea": "Integrate with Telegram bot for invitations, as Telegram is dominant in Uzbekistan.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 7,
+    "competition": 9,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 7.3
+  },
+  {
    "id": "appstore:309735670",
    "source": "appstore",
    "seenIn": [
@@ -3473,7 +3609,7 @@
    "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 117,
+    "points": 119,
     "comments": 60
    },
    "isOpportunity": true,
@@ -5030,7 +5166,7 @@
    "url": "https://muscle.fyi/",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 61,
+    "points": 62,
     "comments": 19
    },
    "isOpportunity": true,
@@ -5121,7 +5257,7 @@
    "url": "https://clackety.hunvreus.workers.dev/",
    "published": "2026-12-14T12:19:32.000Z",
    "signals": {
-    "points": 49,
+    "points": 50,
     "comments": 25
    },
    "isOpportunity": true,
@@ -5147,12 +5283,58 @@
    },
    "localIdea": "Add local funny meme sounds popular in Uzbekistan.",
    "parts": {
-    "momentum": 7,
+    "momentum": 7.1,
     "market": 6,
     "competition": 7,
     "buildability": 9,
     "local": 8,
     "monetization": 5
+   },
+   "total": 7.1
+  },
+  {
+   "id": "hackernews:50905886",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dedalus Machines",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "published": "2026-12-15T15:10:39.000Z",
+   "signals": {
+    "points": 129,
+    "comments": 62
+   },
+   "isOpportunity": true,
+   "name": "SimpleEC2",
+   "summary": "Simplified cloud server hosting alternative to AWS",
+   "customer": "Developers",
+   "businessModel": "Usage-based billing",
+   "category": "Cloud Hosting",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every developer needs servers.",
+    "competition": "AWS and DigitalOcean are huge.",
+    "buildability": "Requires complex backend architecture.",
+    "local": "Local dev teams want cheaper cloud.",
+    "monetization": "Direct pay-per-use billing."
+   },
+   "localIdea": "Launch a simplified local cloud provider in Uzbekistan with Payme and Click billing.",
+   "parts": {
+    "momentum": 9.1,
+    "market": 8,
+    "competition": 6,
+    "buildability": 3,
+    "local": 7,
+    "monetization": 8
    },
    "total": 7.1
   },
@@ -6086,7 +6268,7 @@
    "url": "https://apps.apple.com/us/app/7-brew-coffee/id6762023973",
    "published": "2026-12-04T03:14:55.269Z",
    "signals": {
-    "chartRank": 81
+    "chartRank": 77
    },
    "isOpportunity": true,
    "name": "Coffee Shop App",
@@ -6111,7 +6293,7 @@
    },
    "localIdea": "Partner with a growing Tashkent coffee chain to launch a white-label mobile ordering and loyalty app with Payme.",
    "parts": {
-    "momentum": 6,
+    "momentum": 6.2,
     "market": 7,
     "competition": 8,
     "buildability": 8,
@@ -6167,51 +6349,6 @@
    "total": 7
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 80
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 6.1,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7
-  },
-  {
    "id": "appstore:6743733488",
    "source": "appstore",
    "seenIn": [
@@ -6257,52 +6394,6 @@
    "total": 7
   },
   {
-   "id": "hackernews:50905886",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Dedalus Machines",
-   "url": "https://news.ycombinator.com/item?id=50905886",
-   "published": "2026-12-15T15:10:39.000Z",
-   "signals": {
-    "points": 125,
-    "comments": 58
-   },
-   "isOpportunity": true,
-   "name": "SimpleEC2",
-   "summary": "Simplified cloud server hosting alternative to AWS",
-   "customer": "Developers",
-   "businessModel": "Usage-based billing",
-   "category": "Cloud Hosting",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 3,
-    "local": 7,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Every developer needs servers.",
-    "competition": "AWS and DigitalOcean are huge.",
-    "buildability": "Requires complex backend architecture.",
-    "local": "Local dev teams want cheaper cloud.",
-    "monetization": "Direct pay-per-use billing."
-   },
-   "localIdea": "Launch a simplified local cloud provider in Uzbekistan with Payme and Click billing.",
-   "parts": {
-    "momentum": 9,
-    "market": 8,
-    "competition": 6,
-    "buildability": 3,
-    "local": 7,
-    "monetization": 8
-   },
-   "total": 7
-  },
-  {
    "id": "hackernews:50867706",
    "source": "hackernews",
    "seenIn": [
@@ -6313,8 +6404,8 @@
    "url": "https://threedollarqrcode.com/qr-print-lab/",
    "published": "2026-12-12T17:53:55.000Z",
    "signals": {
-    "points": 53,
-    "comments": 11
+    "points": 55,
+    "comments": 16
    },
    "isOpportunity": true,
    "name": "QRFactor",
@@ -6339,7 +6430,7 @@
    },
    "localIdea": "Market this to Uzbek restaurants and payment apps whose printed QR codes get scratched or faded.",
    "parts": {
-    "momentum": 7,
+    "momentum": 7.2,
     "market": 6,
     "competition": 8,
     "buildability": 8,
@@ -6390,51 +6481,6 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
-   },
-   "total": 7
-  },
-  {
-   "id": "appstore:6800382207",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DFAS myPay",
-   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
-   "published": "2026-12-16T13:30:18.434Z",
-   "signals": {
-    "chartRank": 46
-   },
-   "isOpportunity": true,
-   "name": "DFAS myPay Clone",
-   "summary": "Finance app for military or government employee salary management.",
-   "customer": "Government workers",
-   "businessModel": "B2G software contract",
-   "category": "GovTech",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Large government workforce in Uzbekistan.",
-    "competition": "Few specialized government HR apps.",
-    "buildability": "Requires strict security compliance.",
-    "local": "Needs integration with state systems.",
-    "monetization": "Direct government software sales."
-   },
-   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
-   "parts": {
-    "momentum": 7.8,
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
    },
    "total": 7
   },
@@ -7638,7 +7684,7 @@
    "url": "https://github.com/gradiated/grad",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 225,
+    "points": 229,
     "comments": 28
    },
    "isOpportunity": true,
@@ -7669,6 +7715,52 @@
     "competition": 7,
     "buildability": 3,
     "local": 6,
+    "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:50914919",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "LocalGPT",
+   "url": "https://github.com/yazinsai/localgpt",
+   "published": "2026-12-16T04:35:52.000Z",
+   "signals": {
+    "points": 41,
+    "comments": 13
+   },
+   "isOpportunity": true,
+   "name": "Local LLM Mobile App",
+   "summary": "Mobile app connecting users to custom self-hosted LLM servers.",
+   "customer": "Developers and tech users",
+   "businessModel": "App purchase or subscription",
+   "category": "AI",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing interest in AI tools globally.",
+    "competition": "Few mobile clients for self-hosted LLMs.",
+    "buildability": "API wrapper app, quick to build.",
+    "local": "Great for local developers who want cheap AI access.",
+    "monetization": "Paid app download or pro features."
+   },
+   "localIdea": "Create a Russian and Uzbek-friendly mobile interface for connecting to local AI servers.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 7,
     "monetization": 7
    },
    "total": 6.9
@@ -9155,7 +9247,7 @@
    "published": "2026-12-10T16:47:56.000Z",
    "signals": {
     "points": 82,
-    "comments": 50
+    "comments": 51
    },
    "isOpportunity": true,
    "name": "Voice AI Benchmark",
@@ -10664,7 +10756,7 @@
    "published": "2026-12-14T14:10:09.000Z",
    "signals": {
     "points": 56,
-    "comments": 1
+    "comments": 2
    },
    "isOpportunity": true,
    "name": "TabRetake",
@@ -10739,52 +10831,6 @@
     "competition": 8,
     "buildability": 6,
     "local": 9,
-    "monetization": 7
-   },
-   "total": 6.7
-  },
-  {
-   "id": "hackernews:50914919",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "LocalGPT",
-   "url": "https://github.com/yazinsai/localgpt",
-   "published": "2026-12-16T04:35:52.000Z",
-   "signals": {
-    "points": 28,
-    "comments": 9
-   },
-   "isOpportunity": true,
-   "name": "Local LLM Mobile App",
-   "summary": "Mobile app connecting users to custom self-hosted LLM servers.",
-   "customer": "Developers and tech users",
-   "businessModel": "App purchase or subscription",
-   "category": "AI",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing interest in AI tools globally.",
-    "competition": "Few mobile clients for self-hosted LLMs.",
-    "buildability": "API wrapper app, quick to build.",
-    "local": "Great for local developers who want cheap AI access.",
-    "monetization": "Paid app download or pro features."
-   },
-   "localIdea": "Create a Russian and Uzbek-friendly mobile interface for connecting to local AI servers.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 6,
-    "competition": 7,
-    "buildability": 8,
-    "local": 7,
     "monetization": 7
    },
    "total": 6.7
@@ -11985,51 +12031,6 @@
    "total": 6.6
   },
   {
-   "id": "appstore:6788947658",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Latent: Focus Timelapse",
-   "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658",
-   "published": "2026-12-14T17:30:22.318Z",
-   "signals": {
-    "chartRank": 47
-   },
-   "isOpportunity": true,
-   "name": "Latent Focus Timelapse",
-   "summary": "Productivity and focus timer app",
-   "customer": "Students and professionals",
-   "businessModel": "Freemium",
-   "category": "Productivity",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 5,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Growing student population.",
-    "competition": "Standard timer apps exist.",
-    "buildability": "Simple mobile app.",
-    "local": "Good fit for young tech-savvy locals.",
-    "monetization": "Premium features."
-   },
-   "localIdea": "Add local gamification and study groups for Uzbek universities.",
-   "parts": {
-    "momentum": 7.7,
-    "market": 6,
-    "competition": 5,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 6
-   },
-   "total": 6.6
-  },
-  {
    "id": "hackernews:50906026",
    "source": "hackernews",
    "seenIn": [
@@ -12040,8 +12041,8 @@
    "url": "https://github.com/cleett/amda",
    "published": "2026-12-15T15:21:50.000Z",
    "signals": {
-    "points": 181,
-    "comments": 53
+    "points": 199,
+    "comments": 59
    },
    "isOpportunity": true,
    "name": "CUDA on AMD",
@@ -12066,7 +12067,7 @@
    },
    "localIdea": "Provide local AI infrastructure consulting using cheaper AMD hardware for Uzbek tech companies.",
    "parts": {
-    "momentum": 9.6,
+    "momentum": 9.8,
     "market": 6,
     "competition": 7,
     "buildability": 4,
@@ -14642,6 +14643,51 @@
     "buildability": 5,
     "local": 7,
     "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
+   "id": "appstore:6788947658",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Latent: Focus Timelapse",
+   "url": "https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 60
+   },
+   "isOpportunity": true,
+   "name": "Latent Focus Timelapse",
+   "summary": "Productivity and focus timer app",
+   "customer": "Students and professionals",
+   "businessModel": "Freemium",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing student population.",
+    "competition": "Standard timer apps exist.",
+    "buildability": "Simple mobile app.",
+    "local": "Good fit for young tech-savvy locals.",
+    "monetization": "Premium features."
+   },
+   "localIdea": "Add local gamification and study groups for Uzbek universities.",
+   "parts": {
+    "momentum": 7.1,
+    "market": 6,
+    "competition": 5,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 6
    },
    "total": 6.4
   },
@@ -17401,6 +17447,51 @@
    "total": 6.1
   },
   {
+   "id": "appstore:6670251421",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Quince: Luxury Essentials",
+   "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 87
+   },
+   "isOpportunity": true,
+   "name": "Tashkent Quince",
+   "summary": "Direct-to-consumer luxury essentials at lower prices.",
+   "customer": "Middle-class shoppers",
+   "businessModel": "E-commerce retail markup",
+   "category": "E-commerce",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large retail market.",
+    "competition": "Many local brands exist.",
+    "buildability": "Requires supply chain and logistics.",
+    "local": "Growing middle class in Tashkent.",
+    "monetization": "Product sales profit margin."
+   },
+   "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 8,
+    "competition": 5,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.1
+  },
+  {
    "id": "hackernews:50771404",
    "source": "hackernews",
    "seenIn": [
@@ -18504,51 +18595,6 @@
    "total": 6
   },
   {
-   "id": "appstore:6670251421",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Quince: Luxury Essentials",
-   "url": "https://apps.apple.com/us/app/quince-luxury-essentials/id6670251421",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 99
-   },
-   "isOpportunity": true,
-   "name": "Tashkent Quince",
-   "summary": "Direct-to-consumer luxury essentials at lower prices.",
-   "customer": "Middle-class shoppers",
-   "businessModel": "E-commerce retail markup",
-   "category": "E-commerce",
-   "geography": "USA",
-   "scores": {
-    "market": 8,
-    "competition": 5,
-    "buildability": 4,
-    "local": 7,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Large retail market.",
-    "competition": "Many local brands exist.",
-    "buildability": "Requires supply chain and logistics.",
-    "local": "Growing middle class in Tashkent.",
-    "monetization": "Product sales profit margin."
-   },
-   "localIdea": "Source high-quality clothing from Uzbek textile factories and sell online without middlemen.",
-   "parts": {
-    "momentum": 5.1,
-    "market": 8,
-    "competition": 5,
-    "buildability": 4,
-    "local": 7,
-    "monetization": 7
-   },
-   "total": 6
-  },
-  {
    "id": "hackernews:50749041",
    "source": "hackernews",
    "seenIn": [
@@ -18786,7 +18832,7 @@
    "url": "https://erdos.dev/polyhedra/#cuboctahedron",
    "published": "2026-12-14T11:12:09.000Z",
    "signals": {
-    "points": 61,
+    "points": 63,
     "comments": 9
    },
    "isOpportunity": true,
@@ -18818,6 +18864,52 @@
     "buildability": 7,
     "local": 5,
     "monetization": 4
+   },
+   "total": 6
+  },
+  {
+   "id": "hackernews:50924255",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A relief map you can pour water on",
+   "url": "https://tactile.earth/cloudburst/",
+   "published": "2026-12-16T19:01:09.000Z",
+   "signals": {
+    "points": 81,
+    "comments": 13
+   },
+   "isOpportunity": true,
+   "name": "Interactive Relief Map",
+   "summary": "Physical relief map simulation where users pour water to see weather effects.",
+   "customer": "Schools, museums, geography enthusiasts",
+   "businessModel": "E-commerce hardware and software kits",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 9,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche educational toy and museum exhibit market.",
+    "competition": "Very few hardware-software mapping toys.",
+    "buildability": "Requires physical manufacturing and spatial sensors.",
+    "local": "Good for modernizing geography classes in Uzbek schools.",
+    "monetization": "One-time hardware sales limit recurring revenue."
+   },
+   "localIdea": "Create an interactive topography map kit of Uzbekistan's mountains and rivers for local schools to teach geography using augmented reality.",
+   "parts": {
+    "momentum": 7.8,
+    "market": 4,
+    "competition": 9,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 6
    },
    "total": 6
   },
@@ -19925,6 +20017,51 @@
    "total": 5.9
   },
   {
+   "id": "techcrunch:/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+   "published": "2026-12-16T20:40:08.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "isOpportunity": true,
+   "name": "Academic IP Protector",
+   "summary": "AI-friendly platform for academics to publish and protect research papers.",
+   "customer": "Universities, researchers, academic publishers",
+   "businessModel": "SaaS subscription for institutions",
+   "category": "PublishingTech",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Clear pain point for researchers in the age of AI scraping.",
+    "competition": "Low direct competition for academic IP protection tools.",
+    "buildability": "Standard document management and permissioning system.",
+    "local": "Local universities have weak digital publishing infrastructure.",
+    "monetization": "Institutional subscription sales can be slow but lucrative."
+   },
+   "localIdea": "Build a secure research publishing portal for Uzbek universities to track citations and protect local academic papers from unauthorized AI scraping.",
+   "parts": {
+    "momentum": 4,
+    "market": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -20335,6 +20472,52 @@
     "buildability": 2,
     "local": 6,
     "monetization": 7
+   },
+   "total": 5.8
+  },
+  {
+   "id": "hackernews:50905062",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "published": "2026-12-15T14:07:37.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 8
+   },
+   "isOpportunity": true,
+   "name": "DeskDive",
+   "summary": "Lightweight open-source system monitoring tool",
+   "customer": "DevOps engineers",
+   "businessModel": "Enterprise support",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Small niche of DevOps users.",
+    "competition": "Many monitoring tools exist.",
+    "buildability": "Rust project easy for small team.",
+    "local": "Low local demand.",
+    "monetization": "Support and hosted versions."
+   },
+   "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 5,
+    "competition": 6,
+    "buildability": 7,
+    "local": 5,
+    "monetization": 5
    },
    "total": 5.8
   },
@@ -20843,48 +21026,48 @@
    "total": 5.7
   },
   {
-   "id": "hackernews:50905062",
-   "source": "hackernews",
+   "id": "ycombinator:calmea",
+   "source": "ycombinator",
    "seenIn": [
-    "hackernews"
+    "ycombinator"
    ],
    "kind": "startup",
-   "title": "DeskDive",
-   "url": "https://github.com/lymvista/DeskDive",
-   "published": "2026-12-15T14:07:37.000Z",
+   "title": "calmea",
+   "url": "https://www.calmea.com",
+   "published": "2026-12-16T14:43:10.000Z",
    "signals": {
-    "points": 30,
-    "comments": 6
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
    },
    "isOpportunity": true,
-   "name": "DeskDive",
-   "summary": "Lightweight open-source system monitoring tool",
-   "customer": "DevOps engineers",
-   "businessModel": "Enterprise support",
-   "category": "Developer Tools",
+   "name": "Calmea Health Bed",
+   "summary": "Contactless health and sleep monitoring sensor modules for mattress makers.",
+   "customer": "Bed manufacturers, healthcare providers",
+   "businessModel": "B2B hardware supply and software subscription",
+   "category": "HealthTech",
    "geography": "Global",
    "scores": {
-    "market": 5,
-    "competition": 6,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 5
+    "market": 7,
+    "competition": 8,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 7
    },
    "reasons": {
-    "market": "Small niche of DevOps users.",
-    "competition": "Many monitoring tools exist.",
-    "buildability": "Rust project easy for small team.",
-    "local": "Low local demand.",
-    "monetization": "Support and hosted versions."
+    "market": "Growing interest in sleep tracking and preventive health.",
+    "competition": "Few embedded mattress sensor companies.",
+    "buildability": "Involves complex hardware engineering and manufacturing.",
+    "local": "Low local demand for premium smart mattress tech in Uzbekistan.",
+    "monetization": "B2B partnerships with mattress brands provide good margins."
    },
-   "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies.",
+   "localIdea": "Partner with local furniture and mattress factories in Tashkent to add simple sleep tracking IoT pads to mid-market beds.",
    "parts": {
     "momentum": 6,
-    "market": 5,
-    "competition": 6,
-    "buildability": 7,
-    "local": 5,
-    "monetization": 5
+    "market": 7,
+    "competition": 8,
+    "buildability": 2,
+    "local": 4,
+    "monetization": 7
    },
    "total": 5.7
   },
@@ -21954,7 +22137,7 @@
    "url": "https://github.com/sblantipodi/firefly_luciferin",
    "published": "2026-12-12T21:20:04.000Z",
    "signals": {
-    "points": 30,
+    "points": 31,
     "comments": 3
    },
    "isOpportunity": true,
@@ -21980,12 +22163,57 @@
    },
    "localIdea": "Import cheap LED hardware from China, bundle with this software, and sell via Instagram in Tashkent.",
    "parts": {
-    "momentum": 6,
+    "momentum": 6.1,
     "market": 6,
     "competition": 5,
     "buildability": 4,
     "local": 5,
     "monetization": 6
+   },
+   "total": 5.4
+  },
+  {
+   "id": "techcrunch:/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+   "source": "techcrunch",
+   "seenIn": [
+    "techcrunch"
+   ],
+   "kind": "startup",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "published": "2026-12-17T04:53:24.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "isOpportunity": true,
+   "name": "Higgsfield AI clone",
+   "summary": "AI video generation and editing platform for creators and marketers.",
+   "customer": "Content creators, marketing agencies, e-commerce sellers",
+   "businessModel": "Subscription fee with credits for video generation",
+   "category": "Artificial Intelligence",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 2,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for video content across social media globally and locally.",
+    "competition": "Strong global players like Runway and Higgsfield already exist.",
+    "buildability": "Requires deep AI research and high GPU compute costs.",
+    "local": "Great fit for local brands needing cheap video ads in Uzbek.",
+    "monetization": "SaaS subscription model works well via local payment gateways."
+   },
+   "localIdea": "Build a localized mobile app for Uzbek small businesses to generate short promotional video ads using AI, supporting Uzbek language and local payment systems like Click.",
+   "parts": {
+    "momentum": 4,
+    "market": 8,
+    "competition": 4,
+    "buildability": 2,
+    "local": 7,
+    "monetization": 8
    },
    "total": 5.4
   },
@@ -22399,6 +22627,52 @@
     "buildability": 3,
     "local": 2,
     "monetization": 7
+   },
+   "total": 5.1
+  },
+  {
+   "id": "hackernews:50906318",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Note, a free, open-source musical instrument for Mac",
+   "url": "https://prvctice.com/",
+   "published": "2026-12-15T15:43:46.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "Note Music Instrument",
+   "summary": "Open-source musical instrument and software for Mac.",
+   "customer": "Musicians, hobbyists, producers",
+   "businessModel": "Free open-source with optional paid expansions",
+   "category": "Creator Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 5,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Decent market among indie musicians and desktop users.",
+    "competition": "Competes with established digital audio workstations.",
+    "buildability": "Can be built by a skilled developer using Rust.",
+    "local": "Usable by local beatmakers and musicians in Tashkent.",
+    "monetization": "Difficult to monetize open-source desktop music apps."
+   },
+   "localIdea": "Build a simple, mobile-first beatmaking app tailored for local Uzbek pop and traditional instrument sounds, monetizing via premium sound packs.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 5,
+    "competition": 5,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 4
    },
    "total": 5.1
   },

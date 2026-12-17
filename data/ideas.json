@@ -37359,7 +37359,7 @@
    "description": "iPhone app by Partiful. Category: Lifestyle, Social Networking. Now #83 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 83
+    "chartRank": 88
    },
    "tags": [
     "Lifestyle",
@@ -37392,14 +37392,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 5.7,
      "market": 7,
      "competition": 9,
      "buildability": 9,
      "local": 8,
      "monetization": 6
     },
-    "total": 7.4
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -39355,7 +39355,7 @@
    "description": "iPhone app by Lastbrand Inc. Category: Shopping, Lifestyle. Now #93 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 87
    },
    "tags": [
     "Shopping",
@@ -39388,14 +39388,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.7,
      "market": 8,
      "competition": 5,
      "buildability": 4,
      "local": 7,
      "monetization": 7
     },
-    "total": 6
+    "total": 6.1
    },
    "seenIn": [
     "appstore"
@@ -40630,7 +40630,7 @@
    "description": "iPhone app by JPMorgan Chase & Co.. Category: Finance, Productivity. Now #78 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 78
+    "chartRank": 99
    },
    "tags": [
     "Finance",
@@ -40663,14 +40663,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 5.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 1.3
    }
   },
   "appstore:1510944943": {
@@ -40737,7 +40737,7 @@
    "description": "iPhone app by UPS. Category: Business, Productivity. Now #83 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 83
+    "chartRank": 94
    },
    "tags": [
     "Business",
@@ -40770,14 +40770,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 5.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.5
+    "total": 1.3
    }
   },
   "appstore:586447913": {
@@ -40892,7 +40892,7 @@
    "description": "iPhone app by ADP, Inc. Category: Business, Finance. Now #87 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 87
+    "chartRank": 98
    },
    "tags": [
     "Business",
@@ -40925,14 +40925,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.4
+    "total": 1.3
    }
   },
   "appstore:490179405": {
@@ -41314,7 +41314,7 @@
    "description": "iPhone app by Chick-fil-A, Inc.. Category: Food & Drink, Lifestyle. Now #99 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 89
+    "chartRank": 91
    },
    "tags": [
     "Food & Drink",
@@ -41347,14 +41347,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.5,
      "market": 9,
      "competition": 1,
      "buildability": 3,
      "local": 3,
      "monetization": 8
     },
-    "total": 5.1
+    "total": 5
    }
   },
   "appstore:1638253339": {
@@ -42493,7 +42493,7 @@
    "description": "iPhone app by Brew Culture, LLC. Category: Food & Drink. Now #83 in US top free apps.",
    "published": "2026-12-04T03:14:55.269Z",
    "signals": {
-    "chartRank": 81
+    "chartRank": 77
    },
    "tags": [
     "Food & Drink"
@@ -42525,7 +42525,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 6.2,
      "market": 7,
      "competition": 8,
      "buildability": 8,
@@ -43859,7 +43859,7 @@
    "description": "iPhone app by Waymo LLC. Category: Travel. Now #71 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 68
+    "chartRank": 90
    },
    "tags": [
     "Travel"
@@ -43891,14 +43891,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.7,
+     "momentum": 5.6,
      "market": 8,
      "competition": 4,
      "buildability": 0,
      "local": 0,
      "monetization": 8
     },
-    "total": 4.7
+    "total": 4.4
    }
   },
   "appstore:6472232952": {
@@ -48813,7 +48813,7 @@
    "published": "2026-12-10T16:47:56.000Z",
    "signals": {
     "points": 82,
-    "comments": 50
+    "comments": 51
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -48915,7 +48915,7 @@
    "description": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them.",
    "published": "2026-12-10T13:10:02.000Z",
    "signals": {
-    "points": 61,
+    "points": 62,
     "comments": 19
    },
    "tags": [],
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 17
+    "chartRank": 26
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,14 +49163,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 8.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.3
+    "total": 2.2
    }
   },
   "appstore:6484505984": {
@@ -49336,7 +49336,7 @@
    "description": "Turning an old iPad into an always-on wall dashboard. Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so i",
    "published": "2026-12-12T06:23:05.000Z",
    "signals": {
-    "points": 117,
+    "points": 119,
     "comments": 60
    },
    "tags": [],
@@ -49596,8 +49596,8 @@
    "description": "I built a retro game console for my kids. Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
    "published": "2026-12-10T14:04:33.000Z",
    "signals": {
-    "points": 411,
-    "comments": 112
+    "points": 414,
+    "comments": 114
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -50225,8 +50225,8 @@
    "description": "No Slop UI. My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 219,
-    "comments": 144
+    "points": 220,
+    "comments": 146
    },
    "tags": [],
    "firstSeen": "2026-12-13T16:02:27.012Z",
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 80
+    "chartRank": 36
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 8.3,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7
+    "total": 7.5
    },
    "seenIn": [
     "appstore"
@@ -50699,8 +50699,8 @@
    "description": "Pomar – Small, fast compiling, system programming language. Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy ",
    "published": "2026-12-14T15:18:16.000Z",
    "signals": {
-    "points": 64,
-    "comments": 77
+    "points": 67,
+    "comments": 78
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50730,7 +50730,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8,
+     "momentum": 8.1,
      "market": 5,
      "competition": 5,
      "buildability": 2,
@@ -50750,7 +50750,7 @@
    "published": "2026-12-14T14:10:09.000Z",
    "signals": {
     "points": 56,
-    "comments": 1
+    "comments": 2
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50852,7 +50852,7 @@
    "description": "Clackety – Mechanical keyboard sounds for the web. I used this in https://classy.md initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing.",
    "published": "2026-12-14T12:19:32.000Z",
    "signals": {
-    "points": 49,
+    "points": 50,
     "comments": 25
    },
    "tags": [],
@@ -50883,7 +50883,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 7.1,
      "market": 6,
      "competition": 7,
      "buildability": 9,
@@ -51008,7 +51008,7 @@
    "description": "A logic puzzle game where you guide lasers with mirrors and portals. The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that",
    "published": "2026-12-11T15:41:03.000Z",
    "signals": {
-    "points": 185,
+    "points": 189,
     "comments": 113
    },
    "tags": [],
@@ -51381,7 +51381,7 @@
    "description": "iPhone app by Weaive, Inc.. Category: Productivity, Lifestyle. Now #70 in US top free apps.",
    "published": "2026-12-14T17:30:22.318Z",
    "signals": {
-    "chartRank": 47
+    "chartRank": 60
    },
    "tags": [
     "Productivity",
@@ -51414,14 +51414,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.7,
+     "momentum": 7.1,
      "market": 6,
      "competition": 5,
      "buildability": 8,
      "local": 6,
      "monetization": 6
     },
-    "total": 6.6
+    "total": 6.4
    },
    "seenIn": [
     "appstore"
@@ -51488,8 +51488,8 @@
    "description": "AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust).",
    "published": "2026-12-15T15:21:50.000Z",
    "signals": {
-    "points": 181,
-    "comments": 53
+    "points": 199,
+    "comments": 59
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51519,7 +51519,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.6,
+     "momentum": 9.8,
      "market": 6,
      "competition": 7,
      "buildability": 4,
@@ -51541,8 +51541,8 @@
    "description": "Dedalus Machines – Putting the E back in EC2. When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can ru",
    "published": "2026-12-15T15:10:39.000Z",
    "signals": {
-    "points": 125,
-    "comments": 58
+    "points": 129,
+    "comments": 62
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51572,14 +51572,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 9.1,
      "market": 8,
      "competition": 6,
      "buildability": 3,
      "local": 7,
      "monetization": 8
     },
-    "total": 7
+    "total": 7.1
    },
    "seenIn": [
     "hackernews"
@@ -51594,8 +51594,8 @@
    "description": "DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive.",
    "published": "2026-12-15T14:07:37.000Z",
    "signals": {
-    "points": 30,
-    "comments": 6
+    "points": 33,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51625,14 +51625,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 6.2,
      "market": 5,
      "competition": 6,
      "buildability": 7,
      "local": 5,
      "monetization": 5
     },
-    "total": 5.7
+    "total": 5.8
    },
    "seenIn": [
     "hackernews"
@@ -51697,7 +51697,7 @@
    "description": "Grad – open-source post-training stack for developers. for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 225,
+    "points": 229,
     "comments": 28
    },
    "tags": [],
@@ -51803,7 +51803,7 @@
    "description": "Polyhedron nets, rearrange and fold in SVG+JS.",
    "published": "2026-12-14T11:12:09.000Z",
    "signals": {
-    "points": 61,
+    "points": 63,
     "comments": 9
    },
    "tags": [],
@@ -51856,7 +51856,7 @@
    "description": "Luciferin, high-performance ambient lighting for PCs, TVs and consoles.",
    "published": "2026-12-12T21:20:04.000Z",
    "signals": {
-    "points": 30,
+    "points": 31,
     "comments": 3
    },
    "tags": [],
@@ -51887,7 +51887,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 6.1,
      "market": 6,
      "competition": 5,
      "buildability": 4,
@@ -51909,8 +51909,8 @@
    "description": "QR Torture Lab – 112 simulated QR code stress tests. I built a tool for \"stress-testing\" QR codes. You upload a QR code and it runs 112 simulated tests across 7 stress conditions (blur, glare, darkness, perspective distortion, folds, scratches, and obstruction.) As an engineer, what I found particul",
    "published": "2026-12-12T17:53:55.000Z",
    "signals": {
-    "points": 53,
-    "comments": 11
+    "points": 55,
+    "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51940,7 +51940,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 7.2,
      "market": 6,
      "competition": 8,
      "buildability": 8,
@@ -52295,8 +52295,8 @@
    "description": "I made a Gmail extension that finds out the person behind an email. Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find O",
    "published": "2026-12-16T13:10:15.000Z",
    "signals": {
-    "points": 57,
-    "comments": 0
+    "points": 105,
+    "comments": 6
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52326,14 +52326,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 8.2,
      "market": 4,
      "competition": 7,
      "buildability": 8,
      "local": 3,
      "monetization": 4
     },
-    "total": 5.7
+    "total": 5.9
    }
   },
   "hackernews:50916764": {
@@ -52345,8 +52345,8 @@
    "description": "WikiTV – Watch any Wikipedia article as a live-generated TV show. Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually b",
    "published": "2026-12-16T08:57:42.000Z",
    "signals": {
-    "points": 15,
-    "comments": 12
+    "points": 17,
+    "comments": 17
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52376,7 +52376,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.9,
+     "momentum": 5.2,
      "market": 5,
      "competition": 8,
      "buildability": 3,
@@ -52395,8 +52395,8 @@
    "description": "Undertone – Offline encrypted messaging using near-ultrasonic sound. hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardwar",
    "published": "2026-12-16T04:43:43.000Z",
    "signals": {
-    "points": 87,
-    "comments": 16
+    "points": 122,
+    "comments": 33
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52426,14 +52426,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 8.7,
      "market": 3,
      "competition": 9,
      "buildability": 6,
      "local": 4,
      "monetization": 1
     },
-    "total": 5.5
+    "total": 5.7
    }
   },
   "hackernews:50914919": {
@@ -52445,8 +52445,8 @@
    "description": "LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server.",
    "published": "2026-12-16T04:35:52.000Z",
    "signals": {
-    "points": 28,
-    "comments": 9
+    "points": 41,
+    "comments": 13
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52476,14 +52476,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6.6,
      "market": 6,
      "competition": 7,
      "buildability": 8,
      "local": 7,
      "monetization": 7
     },
-    "total": 6.7
+    "total": 6.9
    },
    "seenIn": [
     "hackernews"
@@ -52708,7 +52708,7 @@
    "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
    "published": "2026-12-16T13:30:18.434Z",
    "signals": {
-    "chartRank": 46
+    "chartRank": 11
    },
    "tags": [
     "Finance"
@@ -52740,14 +52740,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 9.5,
      "market": 7,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 8
     },
-    "total": 7
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -52807,6 +52807,549 @@
    "seenIn": [
     "appstore"
    ]
+  },
+  "hackernews:50927560": {
+   "id": "hackernews:50927560",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "description": "I'm 80 and built a wisdom playground with AI. Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPa",
+   "published": "2026-12-16T23:02:25.000Z",
+   "signals": {
+    "points": 269,
+    "comments": 59
+   },
+   "tags": [],
+   "firstSeen": "2026-12-17T08:29:32.556Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Wisdom AI Chat",
+    "summary": "Interactive AI platform simulating famous historical and philosophical figures.",
+    "customer": "Students, self-improvement seekers, book lovers",
+    "businessModel": "Freemium with paid premium philosophical boards",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche market interested in philosophy and self-reflection.",
+     "competition": "Very few direct competitors doing multi-persona AI panels.",
+     "buildability": "Simple wrapper around existing LLM APIs like Claude or OpenAI.",
+     "local": "Can include historical Central Asian scholars like Avicenna and Al-Khwarizmi.",
+     "monetization": "Hard to charge high prices for consumer chat apps."
+    },
+    "localIdea": "Create an educational app where students can chat with AI simulations of great Central Asian thinkers like Al-Bukhariy and Avicenna in Uzbek."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 5,
+     "competition": 8,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 7.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50924255": {
+   "id": "hackernews:50924255",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A relief map you can pour water on",
+   "url": "https://tactile.earth/cloudburst/",
+   "description": "A relief map you can pour water on. Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
+   "published": "2026-12-16T19:01:09.000Z",
+   "signals": {
+    "points": 81,
+    "comments": 13
+   },
+   "tags": [],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Interactive Relief Map",
+    "summary": "Physical relief map simulation where users pour water to see weather effects.",
+    "customer": "Schools, museums, geography enthusiasts",
+    "businessModel": "E-commerce hardware and software kits",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 9,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche educational toy and museum exhibit market.",
+     "competition": "Very few hardware-software mapping toys.",
+     "buildability": "Requires physical manufacturing and spatial sensors.",
+     "local": "Good for modernizing geography classes in Uzbek schools.",
+     "monetization": "One-time hardware sales limit recurring revenue."
+    },
+    "localIdea": "Create an interactive topography map kit of Uzbekistan's mountains and rivers for local schools to teach geography using augmented reality."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 4,
+     "competition": 9,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50910147": {
+   "id": "hackernews:50910147",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Ocelot",
+   "url": "https://github.com/ocelotlang/ocelot",
+   "description": "Ocelot – Compiled programming language for modelling programs with FSP.",
+   "published": "2026-12-15T20:18:04.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Ocelot Programming Language",
+    "summary": "Compiled programming language for modelling programs with FSP.",
+    "customer": "Software developers and computer scientists",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 3,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Extremely niche developer tool.",
+     "competition": "Many established languages and modeling tools exist.",
+     "buildability": "Requires deep expertise in compiler design.",
+     "local": "Very small target audience of systems programmers in Uzbekistan.",
+     "monetization": "Open-source projects rarely monetize directly."
+    },
+    "localIdea": "Not a viable commercial startup for the local market due to extremely low adoption potential."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 2,
+     "competition": 3,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 3.2
+   }
+  },
+  "hackernews:50906318": {
+   "id": "hackernews:50906318",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Note, a free, open-source musical instrument for Mac",
+   "url": "https://prvctice.com/",
+   "description": "Note, a free, open-source musical instrument for Mac. I made NOTE as the instrument I always wanted: easy to use, open to a variety of playing styles, and something you can make your own. With 12 interactive scenes, 11 crafted instruments, and tools to build chords, sequence ideas, and never lose wh",
+   "published": "2026-12-15T15:43:46.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Note Music Instrument",
+    "summary": "Open-source musical instrument and software for Mac.",
+    "customer": "Musicians, hobbyists, producers",
+    "businessModel": "Free open-source with optional paid expansions",
+    "category": "Creator Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Decent market among indie musicians and desktop users.",
+     "competition": "Competes with established digital audio workstations.",
+     "buildability": "Can be built by a skilled developer using Rust.",
+     "local": "Usable by local beatmakers and musicians in Tashkent.",
+     "monetization": "Difficult to monetize open-source desktop music apps."
+    },
+    "localIdea": "Build a simple, mobile-first beatmaking app tailored for local Uzbek pop and traditional instrument sounds, monetizing via premium sound packs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 5,
+     "competition": 5,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 4
+    },
+    "total": 5.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "ycombinator:calmea": {
+   "id": "ycombinator:calmea",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "calmea",
+   "url": "https://www.calmea.com",
+   "description": "Making every bed on earth monitor your health.. calmea makes sensor and action modules for bed and mattress manufacturers. We seamlessly integrate our technology into their legacy products and enable them to offer contactless health monitoring and interacting with smart home devices to improve sleep",
+   "published": "2026-12-16T14:43:10.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "Healthcare",
+    "Hardware",
+    "Sleep Tech",
+    "Consumer",
+    "Healthcare"
+   ],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Calmea Health Bed",
+    "summary": "Contactless health and sleep monitoring sensor modules for mattress makers.",
+    "customer": "Bed manufacturers, healthcare providers",
+    "businessModel": "B2B hardware supply and software subscription",
+    "category": "HealthTech",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing interest in sleep tracking and preventive health.",
+     "competition": "Few embedded mattress sensor companies.",
+     "buildability": "Involves complex hardware engineering and manufacturing.",
+     "local": "Low local demand for premium smart mattress tech in Uzbekistan.",
+     "monetization": "B2B partnerships with mattress brands provide good margins."
+    },
+    "localIdea": "Partner with local furniture and mattress factories in Tashkent to add simple sleep tracking IoT pads to mid-market beds."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 8,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 7
+    },
+    "total": 5.7
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "techcrunch:/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video": {
+   "id": "techcrunch:/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "published": "2026-12-17T04:53:24.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "ai video",
+    "Higgsfield AI"
+   ],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Higgsfield AI clone",
+    "summary": "AI video generation and editing platform for creators and marketers.",
+    "customer": "Content creators, marketing agencies, e-commerce sellers",
+    "businessModel": "Subscription fee with credits for video generation",
+    "category": "Artificial Intelligence",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 2,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for video content across social media globally and locally.",
+     "competition": "Strong global players like Runway and Higgsfield already exist.",
+     "buildability": "Requires deep AI research and high GPU compute costs.",
+     "local": "Great fit for local brands needing cheap video ads in Uzbek.",
+     "monetization": "SaaS subscription model works well via local payment gateways."
+    },
+    "localIdea": "Build a localized mobile app for Uzbek small businesses to generate short promotional video ads using AI, supporting Uzbek language and local payment systems like Click."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 8,
+     "competition": 4,
+     "buildability": 2,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 5.4
+   },
+   "seenIn": [
+    "techcrunch"
+   ]
+  },
+  "techcrunch:/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x": {
+   "id": "techcrunch:/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+   "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+   "published": "2026-12-16T21:51:20.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Venture",
+    "Alphabet",
+    "Astro Teller",
+    "StrictlyVC Mountain View"
+   ],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "StrictlyVC Event",
+    "summary": "Venture capital conference and networking event in Silicon Valley.",
+    "customer": "Founders and investors",
+    "businessModel": "Ticket sales and sponsorships",
+    "category": "Media & Events",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a scalable tech startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable as this is news about a tech industry event in the US."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age": {
+   "id": "techcrunch:/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+   "description": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+   "published": "2026-12-16T20:40:08.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Fundraising",
+    "Startups"
+   ],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Academic IP Protector",
+    "summary": "AI-friendly platform for academics to publish and protect research papers.",
+    "customer": "Universities, researchers, academic publishers",
+    "businessModel": "SaaS subscription for institutions",
+    "category": "PublishingTech",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Clear pain point for researchers in the age of AI scraping.",
+     "competition": "Low direct competition for academic IP protection tools.",
+     "buildability": "Standard document management and permissioning system.",
+     "local": "Local universities have weak digital publishing infrastructure.",
+     "monetization": "Institutional subscription sales can be slow but lucrative."
+    },
+    "localIdea": "Build a secure research publishing portal for Uzbek universities to track citations and protect local academic papers from unauthorized AI scraping."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "techcrunch"
+   ]
+  },
+  "techcrunch:/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds": {
+   "id": "techcrunch:/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+   "published": "2026-12-16T22:40:04.000Z",
+   "signals": {
+    "fundingUsd": 1500000000
+   },
+   "tags": [
+    "Fintech",
+    "Venture",
+    "Fundraising",
+    "Exclusive",
+    "Ribbit Capital"
+   ],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Ribbit Capital Fund",
+    "summary": "Venture capital fund raising new money for fintech investments.",
+    "customer": "LPs and startups",
+    "businessModel": "Management fees and carried interest",
+    "category": "Venture Capital",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a product or startup.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable as this is a news article about a venture capital fund raising money."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.5
+   }
+  },
+  "techcrunch:/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital": {
+   "id": "techcrunch:/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Orange Collective has a new playbook for AI-native venture capital",
+   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+   "description": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+   "published": "2026-12-16T15:15:05.000Z",
+   "signals": {
+    "fundingUsd": 56000000
+   },
+   "tags": [
+    "Venture",
+    "venture capital",
+    "venture funds"
+   ],
+   "firstSeen": "2026-12-17T08:29:32.557Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Orange Collective Fund",
+    "summary": "AI-native venture capital firm announcing a new fund.",
+    "customer": "Startups",
+    "businessModel": "Venture capital",
+    "category": "Venture Capital",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not applicable as this is a venture capital fund announcement."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.2,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.1
+   }
   }
  }
 }
