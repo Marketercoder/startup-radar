@@ -40682,7 +40682,7 @@
    "description": "iPhone app by CODEWAY TECHNOLOGIES - FZCO. Category: Utilities, Photo & Video. Now #82 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 82
+    "chartRank": 95
    },
    "tags": [
     "Utilities",
@@ -40715,14 +40715,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 5.3,
      "market": 8,
      "competition": 6,
      "buildability": 8,
      "local": 9,
      "monetization": 8
     },
-    "total": 7.3
+    "total": 7.2
    },
    "seenIn": [
     "appstore"
@@ -43704,7 +43704,7 @@
    "description": "iPhone app by Lyft, Inc.. Category: Travel, Navigation. Now #63 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 94
    },
    "tags": [
     "Travel",
@@ -43737,7 +43737,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 5.4,
      "market": 9,
      "competition": 2,
      "buildability": 3,
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 26
+    "chartRank": 29
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,7 +49163,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.8,
+     "momentum": 8.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -49182,7 +49182,7 @@
    "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 64
+    "chartRank": 78
    },
    "tags": [
     "Social Networking"
@@ -49214,14 +49214,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.9,
+     "momentum": 6.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.7
+    "total": 1.5
    }
   },
   "hackernews:50865651": {
@@ -49287,7 +49287,7 @@
    "published": "2026-12-12T10:35:10.000Z",
    "signals": {
     "points": 236,
-    "comments": 144
+    "comments": 145
    },
    "tags": [],
    "firstSeen": "2026-12-12T16:56:21.483Z",
@@ -50121,7 +50121,7 @@
    "description": "I left AI agents running for 15 days to build a video codec.",
    "published": "2026-12-12T16:36:49.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 3
    },
    "tags": [],
@@ -50152,7 +50152,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.6,
      "market": 5,
      "competition": 5,
      "buildability": 1,
@@ -50225,7 +50225,7 @@
    "description": "No Slop UI. My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a",
    "published": "2026-12-12T12:34:40.000Z",
    "signals": {
-    "points": 220,
+    "points": 221,
     "comments": 146
    },
    "tags": [],
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 36
+    "chartRank": 41
    },
    "tags": [
     "Entertainment",
@@ -50520,7 +50520,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.3,
+     "momentum": 8,
      "market": 8,
      "competition": 6,
      "buildability": 7,
@@ -50596,7 +50596,7 @@
    "description": "iPhone app by TownTalk Labs LLC. Category: News. Now #98 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 97
    },
    "tags": [
     "News"
@@ -50750,7 +50750,7 @@
    "published": "2026-12-14T14:10:09.000Z",
    "signals": {
     "points": 56,
-    "comments": 2
+    "comments": 3
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -50780,7 +50780,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7,
+     "momentum": 7.1,
      "market": 6,
      "competition": 8,
      "buildability": 7,
@@ -50803,7 +50803,7 @@
    "published": "2026-12-14T13:06:50.000Z",
    "signals": {
     "points": 34,
-    "comments": 3
+    "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-14T17:30:22.345Z",
@@ -51488,7 +51488,7 @@
    "description": "AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust).",
    "published": "2026-12-15T15:21:50.000Z",
    "signals": {
-    "points": 199,
+    "points": 200,
     "comments": 59
    },
    "tags": [],
@@ -51526,7 +51526,7 @@
      "local": 5,
      "monetization": 6
     },
-    "total": 6.6
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -51594,7 +51594,7 @@
    "description": "DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive.",
    "published": "2026-12-15T14:07:37.000Z",
    "signals": {
-    "points": 33,
+    "points": 34,
     "comments": 8
    },
    "tags": [],
@@ -51625,7 +51625,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 6.3,
      "market": 5,
      "competition": 6,
      "buildability": 7,
@@ -51648,7 +51648,7 @@
    "published": "2026-12-14T20:42:31.000Z",
    "signals": {
     "points": 29,
-    "comments": 22
+    "comments": 23
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51697,7 +51697,7 @@
    "description": "Grad – open-source post-training stack for developers. for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 229,
+    "points": 231,
     "comments": 28
    },
    "tags": [],
@@ -51803,7 +51803,7 @@
    "description": "Polyhedron nets, rearrange and fold in SVG+JS.",
    "published": "2026-12-14T11:12:09.000Z",
    "signals": {
-    "points": 63,
+    "points": 65,
     "comments": 9
    },
    "tags": [],
@@ -51834,7 +51834,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 7.4,
      "market": 4,
      "competition": 8,
      "buildability": 7,
@@ -52346,7 +52346,7 @@
    "published": "2026-12-16T08:57:42.000Z",
    "signals": {
     "points": 17,
-    "comments": 17
+    "comments": 19
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52383,7 +52383,7 @@
      "local": 2,
      "monetization": 3
     },
-    "total": 4.5
+    "total": 4.6
    }
   },
   "hackernews:50914988": {
@@ -52395,8 +52395,8 @@
    "description": "Undertone – Offline encrypted messaging using near-ultrasonic sound. hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardwar",
    "published": "2026-12-16T04:43:43.000Z",
    "signals": {
-    "points": 122,
-    "comments": 33
+    "points": 123,
+    "comments": 34
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52446,7 +52446,7 @@
    "published": "2026-12-16T04:35:52.000Z",
    "signals": {
     "points": 41,
-    "comments": 13
+    "comments": 14
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52708,7 +52708,7 @@
    "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
    "published": "2026-12-16T13:30:18.434Z",
    "signals": {
-    "chartRank": 11
+    "chartRank": 25
    },
    "tags": [
     "Finance"
@@ -52740,14 +52740,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 8.8,
      "market": 7,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 8
     },
-    "total": 7.4
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -52817,8 +52817,8 @@
    "description": "I'm 80 and built a wisdom playground with AI. Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPa",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 269,
-    "comments": 59
+    "points": 488,
+    "comments": 146
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.556Z",
@@ -52870,8 +52870,8 @@
    "description": "A relief map you can pour water on. Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
    "published": "2026-12-16T19:01:09.000Z",
    "signals": {
-    "points": 81,
-    "comments": 13
+    "points": 96,
+    "comments": 14
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.557Z",
@@ -52901,14 +52901,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 8.1,
      "market": 4,
      "competition": 9,
      "buildability": 3,
      "local": 6,
      "monetization": 6
     },
-    "total": 6
+    "total": 6.1
    },
    "seenIn": [
     "hackernews"
@@ -52974,7 +52974,7 @@
    "published": "2026-12-15T15:43:46.000Z",
    "signals": {
     "points": 19,
-    "comments": 3
+    "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.557Z",
@@ -53350,6 +53350,637 @@
     },
     "total": 2.1
    }
+  },
+  "hackernews:50944081": {
+   "id": "hackernews:50944081",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Kitten Red",
+   "url": "https://github.com/FedNazar/KittenRed",
+   "description": "Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed.",
+   "published": "2026-12-17T22:46:15.000Z",
+   "signals": {
+    "points": 66,
+    "comments": 20
+   },
+   "tags": [],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Kitten Red Compression",
+    "summary": "Open source compression tool with zlib-like ratios and fast speed.",
+    "customer": "Developers",
+    "businessModel": "Open source, free",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 4,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche developer tool market.",
+     "competition": "Many compression libraries already exist.",
+     "buildability": "Requires deep systems programming expertise.",
+     "local": "Can be used globally by anyone.",
+     "monetization": "Hard to monetize open source compression libraries directly."
+    },
+    "localIdea": "Not a viable standalone business model for local execution."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.5,
+     "market": 4,
+     "competition": 4,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.9
+   }
+  },
+  "hackernews:50943885": {
+   "id": "hackernews:50943885",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "My DeepSeek Harness Plugins",
+   "url": "https://lukstei.com/dsh-plugins/",
+   "description": "My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows.",
+   "published": "2026-12-17T22:30:17.000Z",
+   "signals": {
+    "points": 64,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "DeepSeek Harness Plugins",
+    "summary": "Collection of plugins for AI development workflows.",
+    "customer": "Software developers",
+    "businessModel": "Open source or free plugins",
+    "category": "AI Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Developers using AI workflows are a growing segment.",
+     "competition": "Many similar AI coding extensions exist.",
+     "buildability": "Easy for a developer to build in a few weeks.",
+     "local": "Can be used anywhere via global developer platforms.",
+     "monetization": "Difficult to charge directly for niche developer plugins."
+    },
+    "localIdea": "Use these plugins internally to boost local dev team efficiency instead of selling them."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 5,
+     "competition": 5,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 2
+    },
+    "total": 5.9
+   }
+  },
+  "hackernews:50941287": {
+   "id": "hackernews:50941287",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Whiteboard (YC W26)",
+   "url": "https://whiteboard.build/",
+   "description": "Whiteboard (YC W26) – code review for the 10k-line PR. Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software ",
+   "published": "2026-12-17T19:35:30.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 19
+   },
+   "tags": [],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Whiteboard Code Review",
+    "summary": "Tool to turn pull requests into interactive visual architecture diagrams.",
+    "customer": "Software engineering teams",
+    "businessModel": "SaaS subscription per developer",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 3,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Every software company needs better code reviews.",
+     "competition": "Competing with established giants and YC peers.",
+     "buildability": "Complex visualization tool requiring deep technical effort.",
+     "local": "English-only developer tool, limited local market in Uzbekistan.",
+     "monetization": "Clear B2B SaaS per-seat subscription model."
+    },
+    "localIdea": "Too complex and globally crowded for a local startup team to copy quickly."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7,
+     "market": 6,
+     "competition": 3,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 5.3
+   }
+  },
+  "hackernews:50936869": {
+   "id": "hackernews:50936869",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "We built an ML engineer agent that topped OpenAI's MLE-bench",
+   "url": "https://www.impulselabs.ai/",
+   "description": "We built an ML engineer agent that topped OpenAI's MLE-bench. Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains w",
+   "published": "2026-12-17T15:08:05.000Z",
+   "signals": {
+    "points": 29,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Impulse AI MLE-bench Agent",
+    "summary": "Autonomous ML engineer agent that handles data prep and model training.",
+    "customer": "Data science teams",
+    "businessModel": "API usage fees or SaaS",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 2,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for automated machine learning solutions.",
+     "competition": "Fierce global competition from top AI labs.",
+     "buildability": "Requires elite machine learning research and engineering.",
+     "local": "Advanced AI product requiring specialized global talent.",
+     "monetization": "Usage-based API pricing or monthly enterprise software fees."
+    },
+    "localIdea": "Too advanced and hardware-heavy for a quick MVP in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 7,
+     "competition": 2,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 4.9
+   }
+  },
+  "hackernews:50936289": {
+   "id": "hackernews:50936289",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "url": "https://openii.gs/",
+   "description": "99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM. This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The gener",
+   "published": "2026-12-17T14:31:16.000Z",
+   "signals": {
+    "points": 58,
+    "comments": 18
+   },
+   "tags": [],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Apple IIe ROM Cleanroom",
+    "summary": "Cleanroom implementation of Apple IIe ROM.",
+    "customer": "Retro computing enthusiasts",
+    "businessModel": "Open source, free",
+    "category": "Retro Tech",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Extremely niche hobbyist market.",
+     "competition": "Very few people care about Apple IIe emulation.",
+     "buildability": "Requires specialized legacy hardware knowledge.",
+     "local": "No local relevance in Central Asia.",
+     "monetization": "Virtually impossible to monetize."
+    },
+    "localIdea": "Not relevant for the Uzbek market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.3,
+     "market": 1,
+     "competition": 5,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:50932503": {
+   "id": "hackernews:50932503",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Math 3.0",
+   "url": "https://math3.tamnd.com/",
+   "description": "Math 3.0 – Math textbooks with Lean.",
+   "published": "2026-12-17T08:01:56.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Math 3.0",
+    "summary": "Math textbooks using Lean programming language.",
+    "customer": "Students",
+    "businessModel": "Book sales",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche audience of advanced math students.",
+     "competition": "Few direct competitors in formal math tools.",
+     "buildability": "Requires deep academic and technical expertise.",
+     "local": "Low demand for English Lean textbooks locally.",
+     "monetization": "Direct sales of digital or physical books."
+    },
+    "localIdea": "Translate and adapt basic coding and math logic for local universities using Russian."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 3,
+     "competition": 8,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 4.6
+   }
+  },
+  "ycombinator:pancake": {
+   "id": "ycombinator:pancake",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Pancake",
+   "url": "https://pancake.ai",
+   "description": "The GTM data warehouse for agents. Pancake is the only infrastructure you need to handle revenue work from your own agents.\r\n- A data warehouse that unifies all your GTM data in one single place.\r\n- A revenue brain that detects patterns and learnings from your campaigns\r\n- Cloud execution to run all",
+   "published": "2026-12-17T13:57:12.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 3
+   },
+   "tags": [
+    "B2B",
+    "Sales",
+    "Marketing",
+    "Infrastructure",
+    "AI",
+    "Databases"
+   ],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Pancake GTM Data Warehouse",
+    "summary": "Revenue data warehouse and execution infrastructure for AI agents.",
+    "customer": "B2B sales and marketing teams",
+    "businessModel": "SaaS subscription",
+    "category": "B2B SaaS",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 4,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing B2B sales automation market.",
+     "competition": "Competing with established data warehouse and sales tech tools.",
+     "buildability": "Complex backend infrastructure requiring substantial engineering time.",
+     "local": "Built for Western B2B sales stacks, low local adoption.",
+     "monetization": "Monthly SaaS subscription for businesses."
+    },
+    "localIdea": "Not a good fit for Uzbekistan due to the lack of mature local B2B SaaS buyers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 6,
+     "competition": 4,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 5.2
+   }
+  },
+  "ycombinator:phase-robotics": {
+   "id": "ycombinator:phase-robotics",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Phase Robotics",
+   "url": "https://phaserobotics.cc",
+   "description": "Small precision actuators for robot hands. Phase Robotics makes small precision actuators for robot hands. Hands are one of the hardest problems in robotics, and the actuators are a big reason why: they have to be tiny, strong and precise. We design and wind our own motors, build the driver boards a",
+   "published": "2026-11-11T03:53:43.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "tags": [
+    "Industrials",
+    "Hardware",
+    "Robotics",
+    "Supply Chain"
+   ],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Phase Robotics",
+    "summary": "Small precision actuators for robot hands.",
+    "customer": "Robot manufacturers",
+    "businessModel": "Hardware sales",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 9,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing demand in industrial automation.",
+     "competition": "Very few companies build custom tiny actuators.",
+     "buildability": "Extremely hard hardware development requiring factories.",
+     "local": "No local robotics manufacturing ecosystem in Uzbekistan.",
+     "monetization": "High-margin B2B hardware sales."
+    },
+    "localIdea": "Not suitable for Uzbekistan due to heavy hardware and lack of local industrial robotics."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 6,
+     "competition": 9,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 8
+    },
+    "total": 5.2
+   }
+  },
+  "techcrunch:/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite": {
+   "id": "techcrunch:/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "published": "2026-12-18T01:02:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "deep tech"
+   ],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "India Deep Tech VC Report",
+    "summary": "News article about funding struggles for Indian deep tech startups.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "India",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not applicable.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not an actionable business opportunity for Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident": {
+   "id": "techcrunch:/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "published": "2026-12-17T20:58:38.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "Anthropic",
+    "Google",
+    "Mercor",
+    "OpenAI"
+   ],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Mercor Security News",
+    "summary": "News article about AI recruitment startup Mercor pausing projects.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not applicable.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not an opportunity."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:509199715": {
+   "id": "appstore:509199715",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "AMC Theatres: Movies & More",
+   "url": "https://apps.apple.com/us/app/amc-theatres-movies-more/id509199715",
+   "description": "iPhone app by American Multi-Cinema, Inc. Category: Entertainment, Lifestyle. Now #70 in US top free apps.",
+   "published": "2026-12-18T08:20:53.835Z",
+   "signals": {
+    "chartRank": 70
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Kinogo Cinema App",
+    "summary": "Movie ticket booking and entertainment app for cinemas.",
+    "customer": "Movie goers",
+    "businessModel": "Commission per ticket sold",
+    "category": "Entertainment",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing urban middle class loves going to modern cinemas.",
+     "competition": "A few local apps exist, but user experience can be improved.",
+     "buildability": "Standard mobile app with API integrations for cinema booking systems.",
+     "local": "Integrates easily with local payment systems like Click and Payme.",
+     "monetization": "Taking a small fee on every movie ticket sold online."
+    },
+    "localIdea": "Build a sleek app for Tashkent cinemas with integrated Uzbek/Russian language support and instant Click/Payme checkout."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.6,
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1060683933": {
+   "id": "appstore:1060683933",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Too Good To Go: End Food Waste",
+   "url": "https://apps.apple.com/us/app/too-good-to-go-end-food-waste/id1060683933",
+   "description": "iPhone app by Too Good To Go. Category: Food & Drink, Lifestyle. Now #77 in US top free apps.",
+   "published": "2026-12-18T08:20:53.835Z",
+   "signals": {
+    "chartRank": 77
+   },
+   "tags": [
+    "Food & Drink",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-18T08:20:53.857Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "EatSave Tashkent",
+    "summary": "App to buy surplus food from cafes and restaurants at a discount.",
+    "customer": "Budget-conscious consumers and students",
+    "businessModel": "Commission on surplus food bags sold",
+    "category": "Food & Drink",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Many cafes and restaurants waste fresh food daily.",
+     "competition": "No major players doing surplus food rescue in Uzbekistan yet.",
+     "buildability": "Simple two-sided marketplace app with basic map and checkout.",
+     "local": "Fits local culture of valuing affordable food, integrated with Click/Payme.",
+     "monetization": "Taking a commission percentage on every discounted meal sold."
+    },
+    "localIdea": "Partner with popular cafe chains in Tashkent to sell end-of-day pastries and meals at half price."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 7,
+     "competition": 9,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }
