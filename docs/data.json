@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:21:13.011Z",
+ "updated": "2026-12-19T07:57:41.839Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,7 +11,7 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 46
+   "count": 44
   },
   "ycombinator": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 14
+   "count": 17
   },
   "appstore": {
    "ok": true,
-   "count": 9
+   "count": 13
   },
   "producthunt": {
    "ok": true,
@@ -687,8 +687,8 @@
    "url": "https://wisdomtable.ai/",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 488,
-    "comments": 146
+    "points": 504,
+    "comments": 152
    },
    "isOpportunity": true,
    "name": "Wisdom AI Chat",
@@ -1832,7 +1832,7 @@
    "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 41
+    "chartRank": 40
    },
    "isOpportunity": true,
    "name": "Mobile Detective Puzzle Game",
@@ -1857,7 +1857,7 @@
    },
    "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
    "parts": {
-    "momentum": 8,
+    "momentum": 8.1,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -2277,51 +2277,6 @@
    "total": 7.4
   },
   {
-   "id": "appstore:1636235979",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "ReelShort - Stream Drama & TV",
-   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
-   "published": "2026-12-04T03:14:55.269Z",
-   "signals": {
-    "chartRank": 64
-   },
-   "isOpportunity": true,
-   "name": "Vertical Short Drama App",
-   "summary": "Streaming platform for ultra-short vertical fiction dramas.",
-   "customer": "Mobile entertainment consumers",
-   "businessModel": "Pay-per-episode and subscriptions",
-   "category": "Entertainment",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge demand for quick mobile entertainment.",
-    "competition": "Few local players doing vertical drama series.",
-    "buildability": "Requires video streaming tech and content production.",
-    "local": "Local soap operas are extremely popular in Uzbekistan.",
-    "monetization": "Users pay small amounts to unlock the next episode."
-   },
-   "localIdea": "Produce cheap 1-minute emotional drama series in Uzbek and Russian, and sell episodes via Telegram bots.",
-   "parts": {
-    "momentum": 6.9,
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.4
-  },
-  {
    "id": "hackernews:50803342",
    "source": "hackernews",
    "seenIn": [
@@ -2460,6 +2415,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 14
+   },
+   "isOpportunity": true,
+   "name": "DFAS myPay Clone",
+   "summary": "Finance app for military or government employee salary management.",
+   "customer": "Government workers",
+   "businessModel": "B2G software contract",
+   "category": "GovTech",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large government workforce in Uzbekistan.",
+    "competition": "Few specialized government HR apps.",
+    "buildability": "Requires strict security compliance.",
+    "local": "Needs integration with state systems.",
+    "monetization": "Direct government software sales."
+   },
+   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "parts": {
+    "momentum": 9.4,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
    "id": "appstore:1060683933",
    "source": "appstore",
    "seenIn": [
@@ -2498,6 +2498,51 @@
     "momentum": 6.2,
     "market": 7,
     "competition": 9,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:6839538233",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Playout: Get Rewarded",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 55
+   },
+   "isOpportunity": true,
+   "name": "Loyalty App for Local Stores",
+   "summary": "Rewards app for users who buy things at local shops.",
+   "customer": "Retail stores and shoppers",
+   "businessModel": "Monthly subscription for stores",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many local shops want repeat buyers.",
+    "competition": "Few digital loyalty apps in Uzbekistan.",
+    "buildability": "Simple mobile app to build fast.",
+    "local": "Fits local retail growth and smartphone use.",
+    "monetization": "Stores pay a monthly fee for the tool."
+   },
+   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
+   "parts": {
+    "momentum": 7.3,
+    "market": 7,
+    "competition": 7,
     "buildability": 8,
     "local": 8,
     "monetization": 7
@@ -3600,51 +3645,6 @@
    "total": 7.3
   },
   {
-   "id": "appstore:6800382207",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DFAS myPay",
-   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
-   "published": "2026-12-16T13:30:18.434Z",
-   "signals": {
-    "chartRank": 25
-   },
-   "isOpportunity": true,
-   "name": "DFAS myPay Clone",
-   "summary": "Finance app for military or government employee salary management.",
-   "customer": "Government workers",
-   "businessModel": "B2G software contract",
-   "category": "GovTech",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Large government workforce in Uzbekistan.",
-    "competition": "Few specialized government HR apps.",
-    "buildability": "Requires strict security compliance.",
-    "local": "Needs integration with state systems.",
-    "monetization": "Direct government software sales."
-   },
-   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
-   "parts": {
-    "momentum": 8.8,
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
-   },
-   "total": 7.3
-  },
-  {
    "id": "hackernews:50429636",
    "source": "hackernews",
    "seenIn": [
@@ -4235,6 +4235,51 @@
     "market": 8,
     "competition": 6,
     "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.2
+  },
+  {
+   "id": "appstore:1636235979",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "ReelShort - Stream Drama & TV",
+   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "published": "2026-12-04T03:14:55.269Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "isOpportunity": true,
+   "name": "Vertical Short Drama App",
+   "summary": "Streaming platform for ultra-short vertical fiction dramas.",
+   "customer": "Mobile entertainment consumers",
+   "businessModel": "Pay-per-episode and subscriptions",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for quick mobile entertainment.",
+    "competition": "Few local players doing vertical drama series.",
+    "buildability": "Requires video streaming tech and content production.",
+    "local": "Local soap operas are extremely popular in Uzbekistan.",
+    "monetization": "Users pay small amounts to unlock the next episode."
+   },
+   "localIdea": "Produce cheap 1-minute emotional drama series in Uzbek and Russian, and sell episodes via Telegram bots.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
     "local": 9,
     "monetization": 8
    },
@@ -5257,7 +5302,7 @@
    "url": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 86
+    "chartRank": 87
    },
    "isOpportunity": true,
    "name": "Short Drama App Uzbekistan",
@@ -5282,7 +5327,7 @@
    },
    "localIdea": "Translate viral Chinese vertical dramas into Uzbek and Russian. Integrate local payments like Click and Payme for coin purchases.",
    "parts": {
-    "momentum": 5.8,
+    "momentum": 5.7,
     "market": 8,
     "competition": 7,
     "buildability": 6,
@@ -5302,7 +5347,7 @@
    "url": "https://clackety.hunvreus.workers.dev/",
    "published": "2026-12-14T12:19:32.000Z",
    "signals": {
-    "points": 50,
+    "points": 51,
     "comments": 25
    },
    "isOpportunity": true,
@@ -5348,7 +5393,7 @@
    "url": "https://news.ycombinator.com/item?id=50905886",
    "published": "2026-12-15T15:10:39.000Z",
    "signals": {
-    "points": 129,
+    "points": 130,
     "comments": 62
    },
    "isOpportunity": true,
@@ -6439,6 +6484,51 @@
    "total": 7
   },
   {
+   "id": "appstore:1058959277",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Uber Eats: Food & Groceries",
+   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Quick Commerce",
+   "summary": "On-demand delivery of groceries and restaurant meals.",
+   "customer": "Busy city dwellers.",
+   "businessModel": "Delivery fees and supplier commissions.",
+   "category": "Food & Drink",
+   "geography": "Major Uzbek cities",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing middle class in Tashkent and Samarkand.",
+    "competition": "Established players present, but market is still expanding.",
+    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
+    "local": "High smartphone penetration and reliance on mobile payments.",
+    "monetization": "Markup on goods and delivery fees."
+   },
+   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
    "id": "appstore:6743733488",
    "source": "appstore",
    "seenIn": [
@@ -6571,6 +6661,96 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:502912815",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Regal: Movie Tickets Made Easy",
+   "url": "https://apps.apple.com/us/app/regal-movie-tickets-made-easy/id502912815",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "isOpportunity": true,
+   "name": "Cinema Ticket Booking App",
+   "summary": "App for booking movie tickets online easily.",
+   "customer": "Moviegoers and cinemas",
+   "businessModel": "Commission per ticket sold",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing urban middle class loves movies.",
+    "competition": "Few modern apps for regional cinemas.",
+    "buildability": "Standard booking flow with payment gateway.",
+    "local": "High demand in Tashkent and regional hubs.",
+    "monetization": "Take a small fee on every ticket sold."
+   },
+   "localIdea": "Launch a movie ticket app for cinemas across Uzbekistan with Uzcard and Humo payments.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:561930308",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Ulta Beauty: Makeup & Skincare",
+   "url": "https://apps.apple.com/us/app/ulta-beauty-makeup-skincare/id561930308",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 86
+   },
+   "isOpportunity": true,
+   "name": "Beauty Products Marketplace",
+   "summary": "E-commerce app for makeup and skincare shopping.",
+   "customer": "Cosmetics buyers",
+   "businessModel": "Commission on product sales",
+   "category": "Shopping",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Beauty and skincare demand is rising fast.",
+    "competition": "Few specialized beauty marketplaces exist locally.",
+    "buildability": "E-commerce templates are easy to launch.",
+    "local": "Very popular among young urban consumers.",
+    "monetization": "Commission from brands and direct retail margin."
+   },
+   "localIdea": "Launch an online beauty store app offering delivery across Tashkent with local payment options.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 8,
+    "competition": 6,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7
   },
@@ -7402,51 +7582,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:1058959277",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Uber Eats: Food & Groceries",
-   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 99
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Quick Commerce",
-   "summary": "On-demand delivery of groceries and restaurant meals.",
-   "customer": "Busy city dwellers.",
-   "businessModel": "Delivery fees and supplier commissions.",
-   "category": "Food & Drink",
-   "geography": "Major Uzbek cities",
-   "scores": {
-    "market": 9,
-    "competition": 6,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing middle class in Tashkent and Samarkand.",
-    "competition": "Established players present, but market is still expanding.",
-    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
-    "local": "High smartphone penetration and reliance on mobile payments.",
-    "monetization": "Markup on goods and delivery fees."
-   },
-   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
-   "parts": {
-    "momentum": 5.1,
-    "market": 9,
-    "competition": 6,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 6.9
-  },
-  {
    "id": "hackernews:50785564",
    "source": "hackernews",
    "seenIn": [
@@ -7775,7 +7910,7 @@
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
     "points": 231,
-    "comments": 28
+    "comments": 29
    },
    "isOpportunity": true,
    "name": "Grad",
@@ -7800,7 +7935,7 @@
    },
    "localIdea": "Build a localized platform helping Uzbek tech startups fine-tune open-source LLMs on Uzbek language data.",
    "parts": {
-    "momentum": 9.7,
+    "momentum": 9.8,
     "market": 7,
     "competition": 7,
     "buildability": 3,
@@ -7820,7 +7955,7 @@
    "url": "https://github.com/yazinsai/localgpt",
    "published": "2026-12-16T04:35:52.000Z",
    "signals": {
-    "points": 41,
+    "points": 42,
     "comments": 14
    },
    "isOpportunity": true,
@@ -7846,7 +7981,7 @@
    },
    "localIdea": "Create a Russian and Uzbek-friendly mobile interface for connecting to local AI servers.",
    "parts": {
-    "momentum": 6.6,
+    "momentum": 6.7,
     "market": 6,
     "competition": 7,
     "buildability": 8,
@@ -7913,7 +8048,7 @@
    "published": "2026-11-12T20:55:28.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
-    "teamSize": 4
+    "teamSize": 5
    },
    "isOpportunity": true,
    "name": "Render",
@@ -10891,8 +11026,8 @@
    "url": "https://github.com/cleett/amda",
    "published": "2026-12-15T15:21:50.000Z",
    "signals": {
-    "points": 200,
-    "comments": 59
+    "points": 202,
+    "comments": 60
    },
    "isOpportunity": true,
    "name": "CUDA on AMD",
@@ -14702,7 +14837,7 @@
    "url": "https://apps.apple.com/us/app/suno-ai-songs-music-maker/id6480136315",
    "published": "2026-12-12T16:56:21.382Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 95
    },
    "isOpportunity": true,
    "name": "AI Music Generator",
@@ -14727,7 +14862,7 @@
    },
    "localIdea": "Build an app focused on generating traditional Uzbek wedding or pop songs with AI, integrated with local payment systems.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.3,
     "market": 8,
     "competition": 6,
     "buildability": 5,
@@ -15880,6 +16015,52 @@
     "buildability": 8,
     "local": 7,
     "monetization": 6
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50944071",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dotplane, SQL editor with built-in data analysis",
+   "url": "https://dotplane.ai/app",
+   "published": "2026-12-17T22:45:21.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 12
+   },
+   "isOpportunity": true,
+   "name": "Dotplane",
+   "summary": "SQL editor with built-in data analysis.",
+   "customer": "Data analysts and software engineers",
+   "businessModel": "SaaS subscription per user",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 4,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Every company using databases needs better querying tools.",
+    "competition": "Crowded market with many established SQL editors.",
+    "buildability": "A small team can build a basic MVP quickly.",
+    "local": "Great fit for tech teams in Uzbekistan using PostgreSQL and ClickHouse.",
+    "monetization": "Freemium or monthly per-user subscription."
+   },
+   "localIdea": "Build a localized SQL tool integrated with local cloud databases and popular Uzbek payment systems for billing.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 7,
+    "competition": 4,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.3
   },
@@ -17775,8 +17956,8 @@
    "url": "https://tactile.earth/cloudburst/",
    "published": "2026-12-16T19:01:09.000Z",
    "signals": {
-    "points": 96,
-    "comments": 14
+    "points": 98,
+    "comments": 17
    },
    "isOpportunity": true,
    "name": "Interactive Relief Map",
@@ -17801,7 +17982,7 @@
    },
    "localIdea": "Create an interactive topography map kit of Uzbekistan's mountains and rivers for local schools to teach geography using augmented reality.",
    "parts": {
-    "momentum": 8.1,
+    "momentum": 8.2,
     "market": 4,
     "competition": 9,
     "buildability": 3,
@@ -20576,7 +20757,7 @@
    "url": "https://github.com/lymvista/DeskDive",
    "published": "2026-12-15T14:07:37.000Z",
    "signals": {
-    "points": 34,
+    "points": 36,
     "comments": 8
    },
    "isOpportunity": true,
@@ -20602,7 +20783,7 @@
    },
    "localIdea": "Create localized IT infrastructure monitoring for Uzbek banks and telecom companies.",
    "parts": {
-    "momentum": 6.3,
+    "momentum": 6.4,
     "market": 5,
     "competition": 6,
     "buildability": 7,
@@ -20654,6 +20835,52 @@
     "buildability": 3,
     "local": 6,
     "monetization": 7
+   },
+   "total": 5.8
+  },
+  {
+   "id": "ycombinator:brookset",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Brookset",
+   "url": "https://brookset.com",
+   "published": "2026-12-18T04:37:08.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 1
+   },
+   "isOpportunity": true,
+   "name": "Brookset",
+   "summary": "Infrastructure for business hedging on regulated exchanges.",
+   "customer": "Medium to large businesses",
+   "businessModel": "SaaS subscription and transaction fees",
+   "category": "Fintech",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 2,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Corporate risk is a large global market.",
+    "competition": "Very few automated hedging tools for SMBs.",
+    "buildability": "Requires complex financial integrations and deep regulatory compliance.",
+    "local": "Uzbekistan lacks advanced commodity exchanges and derivatives markets.",
+    "monetization": "High-value B2B SaaS and fees per hedge."
+   },
+   "localIdea": "Adapt for Uzbek agricultural exporters to hedge against currency and commodity price swings using local banking APIs.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 2,
+    "monetization": 8
    },
    "total": 5.8
   },
@@ -22731,7 +22958,7 @@
    "url": "https://prvctice.com/",
    "published": "2026-12-15T15:43:46.000Z",
    "signals": {
-    "points": 19,
+    "points": 20,
     "comments": 4
    },
    "isOpportunity": true,
@@ -22757,7 +22984,7 @@
    },
    "localIdea": "Build a simple, mobile-first beatmaking app tailored for local Uzbek pop and traditional instrument sounds, monetizing via premium sound packs.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.3,
     "market": 5,
     "competition": 5,
     "buildability": 6,
