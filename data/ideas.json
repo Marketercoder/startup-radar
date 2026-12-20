@@ -44019,7 +44019,7 @@
    "description": "iPhone app by Local AI, Inc.. Category: Entertainment, Social Networking. Now #84 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 84
+    "chartRank": 99
    },
    "tags": [
     "Entertainment",
@@ -44052,14 +44052,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 5.1,
      "market": 7,
      "competition": 7,
      "buildability": 5,
      "local": 8,
      "monetization": 6
     },
-    "total": 6.5
+    "total": 6.3
    },
    "seenIn": [
     "appstore"
@@ -44180,7 +44180,7 @@
    "description": "iPhone app by Domino's Pizza LLC. Category: Food & Drink, Lifestyle. Now #90 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 96
    },
    "tags": [
     "Food & Drink",
@@ -44213,7 +44213,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.3,
      "market": 7,
      "competition": 7,
      "buildability": 7,
@@ -44455,7 +44455,7 @@
    "description": "iPhone app by Alibaba. Category: Shopping, Lifestyle. Now #100 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 100
+    "chartRank": 97
    },
    "tags": [
     "Shopping",
@@ -44488,14 +44488,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 9,
      "competition": 6,
      "buildability": 4,
      "local": 9,
      "monetization": 8
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "appstore"
@@ -44984,7 +44984,7 @@
    "description": "iPhone app by EVOLLY.APP. Category: Utilities, Productivity. Now #95 in US top free apps.",
    "published": "2026-12-06T10:26:26.790Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 90
    },
    "tags": [
     "Utilities",
@@ -45017,7 +45017,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.6,
      "market": 7,
      "competition": 6,
      "buildability": 8,
@@ -45724,7 +45724,7 @@
    "description": "iPhone app by CBS Interactive. Category: Entertainment. Now #87 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 10
+    "chartRank": 37
    },
    "tags": [
     "Entertainment"
@@ -45756,14 +45756,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.6,
+     "momentum": 8.2,
      "market": 9,
      "competition": 2,
      "buildability": 0,
      "local": 2,
      "monetization": 8
     },
-    "total": 5.6
+    "total": 5.3
    }
   },
   "appstore:503451073": {
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 29
+    "chartRank": 55
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,14 +49163,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.6,
+     "momentum": 7.3,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.2
+    "total": 1.8
    }
   },
   "appstore:6484505984": {
@@ -49182,7 +49182,7 @@
    "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 24
+    "chartRank": 39
    },
    "tags": [
     "Social Networking"
@@ -49214,14 +49214,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.9,
+     "momentum": 8.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.2
+    "total": 2
    }
   },
   "hackernews:50865651": {
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 40
+    "chartRank": 11
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 9.5,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.5
+    "total": 7.8
    },
    "seenIn": [
     "appstore"
@@ -50699,7 +50699,7 @@
    "description": "Pomar – Small, fast compiling, system programming language. Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy ",
    "published": "2026-12-14T15:18:16.000Z",
    "signals": {
-    "points": 67,
+    "points": 68,
     "comments": 79
    },
    "tags": [],
@@ -51488,7 +51488,7 @@
    "description": "AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust).",
    "published": "2026-12-15T15:21:50.000Z",
    "signals": {
-    "points": 202,
+    "points": 204,
     "comments": 60
    },
    "tags": [],
@@ -51541,7 +51541,7 @@
    "description": "Dedalus Machines – Putting the E back in EC2. When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can ru",
    "published": "2026-12-15T15:10:39.000Z",
    "signals": {
-    "points": 130,
+    "points": 131,
     "comments": 62
    },
    "tags": [],
@@ -52395,8 +52395,8 @@
    "description": "Undertone – Offline encrypted messaging using near-ultrasonic sound. hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardwar",
    "published": "2026-12-16T04:43:43.000Z",
    "signals": {
-    "points": 125,
-    "comments": 34
+    "points": 126,
+    "comments": 41
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52426,14 +52426,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.7,
+     "momentum": 8.8,
      "market": 3,
      "competition": 9,
      "buildability": 6,
      "local": 4,
      "monetization": 1
     },
-    "total": 5.7
+    "total": 5.8
    }
   },
   "hackernews:50914919": {
@@ -52708,7 +52708,7 @@
    "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
    "published": "2026-12-16T13:30:18.434Z",
    "signals": {
-    "chartRank": 14
+    "chartRank": 56
    },
    "tags": [
     "Finance"
@@ -52740,14 +52740,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.4,
+     "momentum": 7.3,
      "market": 7,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 8
     },
-    "total": 7.4
+    "total": 6.9
    },
    "seenIn": [
     "appstore"
@@ -52817,8 +52817,8 @@
    "description": "I'm 80 and built a wisdom playground with AI. Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPa",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 504,
-    "comments": 152
+    "points": 509,
+    "comments": 153
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.556Z",
@@ -52870,8 +52870,8 @@
    "description": "A relief map you can pour water on. Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
    "published": "2026-12-16T19:01:09.000Z",
    "signals": {
-    "points": 98,
-    "comments": 17
+    "points": 99,
+    "comments": 18
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.557Z",
@@ -53360,7 +53360,7 @@
    "description": "Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed.",
    "published": "2026-12-17T22:46:15.000Z",
    "signals": {
-    "points": 77,
+    "points": 81,
     "comments": 32
    },
    "tags": [],
@@ -53391,7 +53391,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 8,
      "market": 4,
      "competition": 4,
      "buildability": 5,
@@ -53410,7 +53410,7 @@
    "description": "My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows.",
    "published": "2026-12-17T22:30:17.000Z",
    "signals": {
-    "points": 81,
+    "points": 84,
     "comments": 15
    },
    "tags": [],
@@ -53441,7 +53441,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 7.9,
      "market": 5,
      "competition": 5,
      "buildability": 8,
@@ -53460,8 +53460,8 @@
    "description": "Whiteboard (YC W26) – code review for the 10k-line PR. Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software ",
    "published": "2026-12-17T19:35:30.000Z",
    "signals": {
-    "points": 62,
-    "comments": 33
+    "points": 67,
+    "comments": 36
    },
    "tags": [],
    "firstSeen": "2026-12-18T08:20:53.857Z",
@@ -53491,14 +53491,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 7.7,
      "market": 6,
      "competition": 3,
      "buildability": 3,
      "local": 5,
      "monetization": 7
     },
-    "total": 5.4
+    "total": 5.5
    }
   },
   "hackernews:50936869": {
@@ -53510,7 +53510,7 @@
    "description": "We built an ML engineer agent that topped OpenAI's MLE-bench. Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains w",
    "published": "2026-12-17T15:08:05.000Z",
    "signals": {
-    "points": 31,
+    "points": 32,
     "comments": 3
    },
    "tags": [],
@@ -53610,7 +53610,7 @@
    "description": "Math 3.0 – Math textbooks with Lean.",
    "published": "2026-12-17T08:01:56.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 5
    },
    "tags": [],
@@ -53641,14 +53641,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.3,
      "market": 3,
      "competition": 8,
      "buildability": 4,
      "local": 3,
      "monetization": 5
     },
-    "total": 4.6
+    "total": 4.7
    }
   },
   "ycombinator:pancake": {
@@ -53991,8 +53991,8 @@
    "description": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B).",
    "published": "2026-12-18T19:57:18.000Z",
    "signals": {
-    "points": 284,
-    "comments": 86
+    "points": 414,
+    "comments": 116
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54041,8 +54041,8 @@
    "description": "Femto – Pico CSS rewritten as vanilla CSS. femto is a rewrite of my beloved late Pico CSS 2.1.1 but as plain CSS, without Sass nor any build step. It uses modern vanilla features such as :has() and light-dark(). It targets Baseline Widely Available browsers (Chrome 125, Firefox 128, Safari 17.5). I'",
    "published": "2026-12-18T16:38:12.000Z",
    "signals": {
-    "points": 19,
-    "comments": 1
+    "points": 22,
+    "comments": 5
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54072,14 +54072,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.3
+    "total": 1.4
    }
   },
   "hackernews:50948678": {
@@ -54091,8 +54091,8 @@
    "description": "Fredrin.com – The Multiplayer Software Factory.",
    "published": "2026-12-18T08:48:20.000Z",
    "signals": {
-    "points": 48,
-    "comments": 35
+    "points": 50,
+    "comments": 37
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54122,7 +54122,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 7.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -54141,7 +54141,7 @@
    "description": "Dotplane, SQL editor with built-in data analysis.",
    "published": "2026-12-17T22:45:21.000Z",
    "signals": {
-    "points": 15,
+    "points": 17,
     "comments": 12
    },
    "tags": [],
@@ -54172,14 +54172,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.9,
+     "momentum": 5.1,
      "market": 7,
      "competition": 4,
      "buildability": 8,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.3
+    "total": 6.4
    },
    "seenIn": [
     "hackernews"
@@ -54464,7 +54464,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 55
+    "chartRank": 57
    },
    "tags": [
     "Entertainment"
@@ -54496,7 +54496,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 7.2,
      "market": 7,
      "competition": 7,
      "buildability": 8,
@@ -54666,6 +54666,478 @@
      "monetization": 8
     },
     "total": 7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:50972864": {
+   "id": "hackernews:50972864",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "url": "https://github.com/gianklug/esp-dect",
+   "description": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip.",
+   "published": "2026-12-20T02:43:03.000Z",
+   "signals": {
+    "points": 60,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "ESP-DECT",
+    "summary": "DECT base station on cheap ESP32 hardware.",
+    "customer": "Hardware engineers",
+    "businessModel": "Open source / hardware components",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 7,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Very niche developer market.",
+     "competition": "Low commercial competition.",
+     "buildability": "Requires deep electronics and firmware knowledge.",
+     "local": "Niche tech with little local demand.",
+     "monetization": "Hard to monetize directly."
+    },
+    "localIdea": "Not suitable for a standard software startup in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 3,
+     "competition": 7,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 2
+    },
+    "total": 4.4
+   }
+  },
+  "hackernews:50964416": {
+   "id": "hackernews:50964416",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A live map of what your agents are doing",
+   "url": "https://github.com/ktataa/patchbay",
+   "description": "A live map of what your agents are doing.",
+   "published": "2026-12-19T12:36:07.000Z",
+   "signals": {
+    "points": 26,
+    "comments": 8
+   },
+   "tags": [],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Agent Live Map",
+    "summary": "Live visualization map for AI agent activities.",
+    "customer": "AI developers",
+    "businessModel": "SaaS subscription",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 6,
+     "buildability": 6,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche developer tool.",
+     "competition": "Early stage market space.",
+     "buildability": "Can be built quickly as an MVP.",
+     "local": "Low local enterprise adoption of autonomous agents.",
+     "monetization": "Monthly software subscription."
+    },
+    "localIdea": "Too early for the local market; better suited for remote global sales."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 4,
+     "competition": 6,
+     "buildability": 6,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 5
+   }
+  },
+  "hackernews:50962553": {
+   "id": "hackernews:50962553",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "ML News",
+   "url": "https://mlnews.fyi/",
+   "description": "ML News – Hacker News for machine learning related content. I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML p",
+   "published": "2026-12-19T07:25:36.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 26
+   },
+   "tags": [],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "ML News",
+    "summary": "Aggregated news and summaries for machine learning.",
+    "customer": "AI learners",
+    "businessModel": "Ads or sponsorships",
+    "category": "Media",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 4,
+     "buildability": 8,
+     "local": 3,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Popular niche for tech enthusiasts.",
+     "competition": "Many AI newsletters and aggregators exist.",
+     "buildability": "Easy to build with AI scrapers.",
+     "local": "English-only content limits local appeal.",
+     "monetization": "Sponsorships and banner ads."
+    },
+    "localIdea": "Launch an AI and tech news aggregator in Uzbek and Russian to serve the growing local IT community."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 5,
+     "competition": 4,
+     "buildability": 8,
+     "local": 3,
+     "monetization": 4
+    },
+    "total": 5.2
+   }
+  },
+  "hackernews:50957838": {
+   "id": "hackernews:50957838",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Assert",
+   "url": "https://news.ycombinator.com/item?id=50957838",
+   "description": "Assert – A new way to review software. Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: ",
+   "published": "2026-12-18T21:51:21.000Z",
+   "signals": {
+    "points": 32,
+    "comments": 22
+   },
+   "tags": [],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Assert",
+    "summary": "Dedicated environment for reviewing AI coding agent output.",
+    "customer": "Software engineering teams",
+    "businessModel": "B2B SaaS subscription",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 5,
+     "buildability": 4,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing need as coding agents proliferate.",
+     "competition": "New category with emerging players.",
+     "buildability": "Requires deep integration with git workflows.",
+     "local": "Local engineering teams are still adopting basic AI tools.",
+     "monetization": "Per-seat SaaS pricing."
+    },
+    "localIdea": "Build local dev-shop productivity tools focusing on outsourcing teams in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 6,
+     "competition": 5,
+     "buildability": 4,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 5.5
+   }
+  },
+  "hackernews:50948957": {
+   "id": "hackernews:50948957",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "WiseTom, a personal tutor that helps you learn and remember anything",
+   "url": "https://wisetom.com/practice/",
+   "description": "WiseTom, a personal tutor that helps you learn and remember anything. Hi HN, I'm Tim, and I've been building WiseTom over this year. While the world races to make machines smarter, I've been thinking a lot about how we can make people more capable. Ask anything today and something will give you an a",
+   "published": "2026-12-18T09:22:35.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Bilib Tutor",
+    "summary": "AI-powered personal tutor for active learning and memory retention.",
+    "customer": "Students and professionals",
+    "businessModel": "Monthly subscription",
+    "category": "EdTech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge demand for test prep and language learning in Uzbekistan.",
+     "competition": "Few interactive AI tutors available locally.",
+     "buildability": "Can wrap LLM APIs with a spaced-repetition frontend.",
+     "local": "High demand for learning English, IT, and university entrance exams.",
+     "monetization": "In-app purchases via Click and Payme."
+    },
+    "localIdea": "Create an AI tutor specifically for passing university entrance tests (DTM) and learning English in the Uzbek language."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 9,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "ycombinator:microsandbox": {
+   "id": "ycombinator:microsandbox",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "microsandbox",
+   "url": "https://microsandbox.dev",
+   "description": "a computer for AI agents, wherever you need it.. microsandbox gives AI agents isolated, portable sandboxes behind one consistent API across macOS, Linux, Windows, browsers, mobile, our cloud, and self-hosted VPC or airgapped infrastructure.\r\n\r\nAs compute becomes a commodity, AI agents should use eve",
+   "published": "2026-12-19T13:29:32.000Z",
+   "signals": {
+    "ycBatch": "Spring 2027",
+    "teamSize": 3
+   },
+   "tags": [
+    "B2B",
+    "Developer Tools",
+    "Open Source",
+    "Infrastructure"
+   ],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Microsandbox",
+    "summary": "Isolated secure runtimes for AI agents.",
+    "customer": "Software developers",
+    "businessModel": "SaaS usage fees",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 5,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing B2B AI developer market.",
+     "competition": "Multiple infrastructure tools emerging.",
+     "buildability": "Complex low-level systems engineering.",
+     "local": "Few local companies building advanced AI agents yet.",
+     "monetization": "Usage-based cloud billing."
+    },
+    "localIdea": "Target local software outsourcing agencies building AI tools for foreign clients."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 6,
+     "competition": 5,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 7
+    },
+    "total": 5.2
+   }
+  },
+  "appstore:1666653815": {
+   "id": "appstore:1666653815",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "HBO Max: Stream Movies & TV",
+   "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
+   "description": "iPhone app by WarnerMedia Global Digital Services, LLC. Category: Entertainment, Lifestyle. Now #41 in US top free apps.",
+   "published": "2026-12-20T08:14:33.965Z",
+   "signals": {
+    "chartRank": 41
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "LocalStream",
+    "summary": "Subscription video streaming service for movies and TV shows.",
+    "customer": "Consumers",
+    "businessModel": "Monthly subscription fee via local payment apps.",
+    "category": "Entertainment",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 3,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large population loves movies and series.",
+     "competition": "Some Russian and global players, few local.",
+     "buildability": "Requires expensive content licensing and rights.",
+     "local": "Must feature Uzbek and Russian dubbing.",
+     "monetization": "Subscription model fits well."
+    },
+    "localIdea": "Partner with local studios to license popular Uzbek films and shows, integrating Click and Payme for easy billing."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8,
+     "market": 8,
+     "competition": 4,
+     "buildability": 3,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1193350206": {
+   "id": "appstore:1193350206",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "YouTube TV",
+   "url": "https://apps.apple.com/us/app/youtube-tv/id1193350206",
+   "description": "iPhone app by Google. Category: Entertainment. Now #74 in US top free apps.",
+   "published": "2026-12-20T08:14:33.965Z",
+   "signals": {
+    "chartRank": 74
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzTV Stream",
+    "summary": "Live television and catch-up streaming app for mobile and smart TVs.",
+    "customer": "TV viewers",
+    "businessModel": "Freemium with ads and paid premium channels.",
+    "category": "Entertainment",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 5,
+     "buildability": 4,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Everyone watches TV and live sports.",
+     "competition": "Telecoms offer some TV, but independent apps are rare.",
+     "buildability": "Streaming infrastructure requires technical setup and broadcasting licenses.",
+     "local": "High demand for local TV channels and sports.",
+     "monetization": "Ads and premium packages."
+    },
+    "localIdea": "Offer free access to national channels with ads, and charge a small fee for sports and movie channels via Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 9,
+     "competition": 5,
+     "buildability": 4,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:990062908": {
+   "id": "appstore:990062908",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Aura Frames",
+   "url": "https://apps.apple.com/us/app/aura-frames/id990062908",
+   "description": "iPhone app by Aura Home, Inc.. Category: Photo & Video, Lifestyle. Now #79 in US top free apps.",
+   "published": "2026-12-20T08:14:33.965Z",
+   "signals": {
+    "chartRank": 79
+   },
+   "tags": [
+    "Photo & Video",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-20T08:14:34.012Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "DigitalFrame UZ",
+    "summary": "Smart photo frame app connecting family photos to hardware frames.",
+    "customer": "Families",
+    "businessModel": "E-commerce hardware sales plus app subscription.",
+    "category": "Lifestyle",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche market for premium family gifts.",
+     "competition": "Almost zero direct competitors in Central Asia.",
+     "buildability": "Hardware import and software integration take time.",
+     "local": "Strong cultural tradition of family connectedness.",
+     "monetization": "Selling physical frames with app service."
+    },
+    "localIdea": "Import affordable smart frames and market them as ultimate wedding or family gifts, using Uzum for fast delivery."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.1,
+     "market": 5,
+     "competition": 8,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 5.9
    },
    "seenIn": [
     "appstore"
