@@ -45673,7 +45673,7 @@
    "description": "iPhone app by Peacock TV LLC. Category: Entertainment. Now #82 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 60
+    "chartRank": 98
    },
    "tags": [
     "Entertainment"
@@ -45705,14 +45705,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.1,
+     "momentum": 5.2,
      "market": 9,
      "competition": 1,
      "buildability": 0,
      "local": 1,
      "monetization": 8
     },
-    "total": 4.7
+    "total": 4.2
    }
   },
   "appstore:530168168": {
@@ -45775,7 +45775,7 @@
    "description": "iPhone app by ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.. Category: Shopping, Business. Now #88 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 91
    },
    "tags": [
     "Shopping",
@@ -45808,14 +45808,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.5,
      "market": 9,
      "competition": 3,
      "buildability": 2,
      "local": 8,
      "monetization": 8
     },
-    "total": 6
+    "total": 5.9
    },
    "seenIn": [
     "appstore"
@@ -45830,7 +45830,7 @@
    "description": "iPhone app by Airbnb, Inc.. Category: Travel, Lifestyle. Now #90 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 89
    },
    "tags": [
     "Travel",
@@ -45863,14 +45863,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.6,
      "market": 8,
      "competition": 7,
      "buildability": 8,
      "local": 9,
      "monetization": 8
     },
-    "total": 7.3
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 55
+    "chartRank": 73
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,14 +49163,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 6.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.8
+    "total": 1.6
    }
   },
   "appstore:6484505984": {
@@ -49182,7 +49182,7 @@
    "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 39
+    "chartRank": 58
    },
    "tags": [
     "Social Networking"
@@ -49214,14 +49214,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 7.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2
+    "total": 1.8
    }
   },
   "hackernews:50865651": {
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 11
+    "chartRank": 10
    },
    "tags": [
     "Entertainment",
@@ -50520,7 +50520,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 9.6,
      "market": 8,
      "competition": 6,
      "buildability": 7,
@@ -51542,7 +51542,7 @@
    "published": "2026-12-15T15:10:39.000Z",
    "signals": {
     "points": 131,
-    "comments": 62
+    "comments": 63
    },
    "tags": [],
    "firstSeen": "2026-12-15T21:44:59.157Z",
@@ -51697,7 +51697,7 @@
    "description": "Grad – open-source post-training stack for developers. for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 231,
+    "points": 232,
     "comments": 29
    },
    "tags": [],
@@ -52395,8 +52395,8 @@
    "description": "Undertone – Offline encrypted messaging using near-ultrasonic sound. hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardwar",
    "published": "2026-12-16T04:43:43.000Z",
    "signals": {
-    "points": 126,
-    "comments": 41
+    "points": 128,
+    "comments": 42
    },
    "tags": [],
    "firstSeen": "2026-12-16T13:30:18.490Z",
@@ -52426,7 +52426,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.8,
+     "momentum": 8.9,
      "market": 3,
      "competition": 9,
      "buildability": 6,
@@ -52817,8 +52817,8 @@
    "description": "I'm 80 and built a wisdom playground with AI. Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPa",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 509,
-    "comments": 153
+    "points": 510,
+    "comments": 155
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.556Z",
@@ -53360,7 +53360,7 @@
    "description": "Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed.",
    "published": "2026-12-17T22:46:15.000Z",
    "signals": {
-    "points": 81,
+    "points": 82,
     "comments": 32
    },
    "tags": [],
@@ -53411,7 +53411,7 @@
    "published": "2026-12-17T22:30:17.000Z",
    "signals": {
     "points": 84,
-    "comments": 15
+    "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-18T08:20:53.857Z",
@@ -53461,7 +53461,7 @@
    "published": "2026-12-17T19:35:30.000Z",
    "signals": {
     "points": 67,
-    "comments": 36
+    "comments": 38
    },
    "tags": [],
    "firstSeen": "2026-12-18T08:20:53.857Z",
@@ -53610,7 +53610,7 @@
    "description": "Math 3.0 – Math textbooks with Lean.",
    "published": "2026-12-17T08:01:56.000Z",
    "signals": {
-    "points": 19,
+    "points": 20,
     "comments": 5
    },
    "tags": [],
@@ -53991,8 +53991,8 @@
    "description": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B).",
    "published": "2026-12-18T19:57:18.000Z",
    "signals": {
-    "points": 414,
-    "comments": 116
+    "points": 421,
+    "comments": 119
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54041,7 +54041,7 @@
    "description": "Femto – Pico CSS rewritten as vanilla CSS. femto is a rewrite of my beloved late Pico CSS 2.1.1 but as plain CSS, without Sass nor any build step. It uses modern vanilla features such as :has() and light-dark(). It targets Baseline Widely Available browsers (Chrome 125, Firefox 128, Safari 17.5). I'",
    "published": "2026-12-18T16:38:12.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 5
    },
    "tags": [],
@@ -54072,7 +54072,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -54092,7 +54092,7 @@
    "published": "2026-12-18T08:48:20.000Z",
    "signals": {
     "points": 50,
-    "comments": 37
+    "comments": 40
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54464,7 +54464,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 57
+    "chartRank": 47
    },
    "tags": [
     "Entertainment"
@@ -54496,14 +54496,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.7,
      "market": 7,
      "competition": 7,
      "buildability": 8,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.4
+    "total": 7.5
    },
    "seenIn": [
     "appstore"
@@ -54680,8 +54680,8 @@
    "description": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip.",
    "published": "2026-12-20T02:43:03.000Z",
    "signals": {
-    "points": 60,
-    "comments": 10
+    "points": 151,
+    "comments": 52
    },
    "tags": [],
    "firstSeen": "2026-12-20T08:14:34.012Z",
@@ -54711,14 +54711,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 9.2,
      "market": 3,
      "competition": 7,
      "buildability": 2,
      "local": 3,
      "monetization": 2
     },
-    "total": 4.4
+    "total": 4.9
    }
   },
   "hackernews:50964416": {
@@ -54730,8 +54730,8 @@
    "description": "A live map of what your agents are doing.",
    "published": "2026-12-19T12:36:07.000Z",
    "signals": {
-    "points": 26,
-    "comments": 8
+    "points": 28,
+    "comments": 9
    },
    "tags": [],
    "firstSeen": "2026-12-20T08:14:34.012Z",
@@ -54761,7 +54761,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 5.9,
      "market": 4,
      "competition": 6,
      "buildability": 6,
@@ -54780,7 +54780,7 @@
    "description": "ML News – Hacker News for machine learning related content. I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML p",
    "published": "2026-12-19T07:25:36.000Z",
    "signals": {
-    "points": 33,
+    "points": 34,
     "comments": 26
    },
    "tags": [],
@@ -54818,7 +54818,7 @@
      "local": 3,
      "monetization": 4
     },
-    "total": 5.2
+    "total": 5.3
    }
   },
   "hackernews:50957838": {
@@ -54830,8 +54830,8 @@
    "description": "Assert – A new way to review software. Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: ",
    "published": "2026-12-18T21:51:21.000Z",
    "signals": {
-    "points": 32,
-    "comments": 22
+    "points": 37,
+    "comments": 23
    },
    "tags": [],
    "firstSeen": "2026-12-20T08:14:34.012Z",
@@ -54861,14 +54861,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.5,
      "market": 6,
      "competition": 5,
      "buildability": 4,
      "local": 4,
      "monetization": 8
     },
-    "total": 5.5
+    "total": 5.6
    }
   },
   "hackernews:50948957": {
@@ -54881,7 +54881,7 @@
    "published": "2026-12-18T09:22:35.000Z",
    "signals": {
     "points": 16,
-    "comments": 6
+    "comments": 7
    },
    "tags": [],
    "firstSeen": "2026-12-20T08:14:34.012Z",
@@ -55138,6 +55138,634 @@
      "monetization": 7
     },
     "total": 5.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:50977377": {
+   "id": "hackernews:50977377",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Open list of 51 direct cancellation links and refund dispute scripts",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "description": "Open list of 51 direct cancellation links and refund dispute scripts.",
+   "published": "2026-12-20T14:40:15.000Z",
+   "signals": {
+    "points": 148,
+    "comments": 14
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Subscription Cancellation Tool",
+    "summary": "Open directory of direct cancellation links and refund scripts.",
+    "customer": "Software users",
+    "businessModel": "Freemium or affiliate fees",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 9,
+     "local": 4,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Many people struggle to cancel unwanted subscriptions.",
+     "competition": "Few dedicated directories exist.",
+     "buildability": "Very easy to build as a static site or simple app.",
+     "local": "Low relevance as foreign subscriptions are less common in Uzbekistan.",
+     "monetization": "Hard to monetize a simple link directory."
+    },
+    "localIdea": "Build a local directory of cancellation guides for Uzbek gym memberships, internet providers, and microloans."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.8,
+     "market": 6,
+     "competition": 7,
+     "buildability": 9,
+     "local": 4,
+     "monetization": 4
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50975131": {
+   "id": "hackernews:50975131",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "description": "A web browser for going down rabbit holes. Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https:/",
+   "published": "2026-12-20T09:50:06.000Z",
+   "signals": {
+    "points": 458,
+    "comments": 198
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Canvas Browser",
+    "summary": "A web browser using an infinite canvas instead of traditional tabs.",
+    "customer": "Power users and researchers",
+    "businessModel": "Paid desktop software",
+    "category": "Browser",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 3,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche audience of heavy researchers and designers.",
+     "competition": "Competing with Chrome, Safari, and Arc.",
+     "buildability": "Requires deep browser engine development.",
+     "local": "Usable globally with Russian or Uzbek UI if needed.",
+     "monetization": "Freemium desktop app subscription."
+    },
+    "localIdea": "Build a localized productivity workspace tool for students and researchers in Tashkent universities."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 5,
+     "competition": 3,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 5
+    },
+    "total": 5.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50972852": {
+   "id": "hackernews:50972852",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Color Matching Game",
+   "url": "https://colormatchinggame.app/",
+   "description": "Color Matching Game – How accurately can you mix colors by eye?. Hi HN! I've always been curious about how close we can get to a target color just by eye. So I made this little browser game where you pick different paints, mix them together with a palette knife, and see how closely your result match",
+   "published": "2026-12-20T02:41:07.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Color Matching Game",
+    "summary": "Daily browser game testing color mixing accuracy.",
+    "customer": "Casual gamers and designers",
+    "businessModel": "Ad impressions and premium levels",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 9,
+     "local": 6,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Casual puzzle games have wide appeal.",
+     "competition": "Many puzzle games exist globally.",
+     "buildability": "Can be built in days with HTML5 and JavaScript.",
+     "local": "Language independent, easy to play anywhere.",
+     "monetization": "Difficult to monetize beyond basic ads."
+    },
+    "localIdea": "Turn it into a mobile Telegram mini-app with local design challenges and Telegram Stars monetization."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 6,
+     "competition": 6,
+     "buildability": 9,
+     "local": 6,
+     "monetization": 4
+    },
+    "total": 6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50970661": {
+   "id": "hackernews:50970661",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Infinite Christmas Tree Zoom",
+   "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+   "description": "Infinite Christmas Tree Zoom.",
+   "published": "2026-12-19T22:02:02.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Infinite Christmas Tree Zoom",
+    "summary": "Visual zoom animation experiment.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "Art",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not an opportunity.",
+     "competition": "Not an opportunity.",
+     "buildability": "Not an opportunity.",
+     "local": "Not an opportunity.",
+     "monetization": "Not an opportunity."
+    },
+    "localIdea": "Not applicable for a local startup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.3
+   }
+  },
+  "hackernews:50963595": {
+   "id": "hackernews:50963595",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Voxel Car Game (WebGL)",
+   "url": "https://nergal.se",
+   "description": "Voxel Car Game (WebGL).",
+   "published": "2026-12-19T10:17:34.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 21
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Voxel Car Game",
+    "summary": "Simple browser-based car racing game using WebGL.",
+    "customer": "Casual gamers",
+    "businessModel": "In-game ads",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Millions play casual web and mobile games.",
+     "competition": "High competition in mobile gaming.",
+     "buildability": "Can be built quickly with standard WebGL tools.",
+     "local": "Great fit for Telegram mini-apps in Uzbekistan.",
+     "monetization": "Banner ads and rewarded video ads."
+    },
+    "localIdea": "Launch as a Telegram mini-app with local car models like Damas and Cobalt, monetized via local ad networks."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 7,
+     "competition": 5,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50952125": {
+   "id": "hackernews:50952125",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Which way should your coffee lid hole point?",
+   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+   "description": "Which way should your coffee lid hole point?. This is one of those fundamentaly important questions I never had time to tackle back when there were no LLMs to do it for me. Whenever I walk or drive with a fresh, hot coffee (before I start drinking it), I instinctively point the sip hole perpendicula",
+   "published": "2026-12-18T14:41:45.000Z",
+   "signals": {
+    "points": 67,
+    "comments": 47
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Coffee Lid Hole Simulator",
+    "summary": "Interactive funny simulator about coffee lid physics.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a business opportunity.",
+     "competition": "Not a business opportunity.",
+     "buildability": "Not a business opportunity.",
+     "local": "Not a business opportunity.",
+     "monetization": "Not a business opportunity."
+    },
+    "localIdea": "Not applicable for a business launch."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2
+   }
+  },
+  "hackernews:50950997": {
+   "id": "hackernews:50950997",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Supergif",
+   "url": "https://github.com/jordanful/supergif",
+   "description": "Supergif – Rethinking GIF compression 38 years later.",
+   "published": "2026-12-18T13:13:40.000Z",
+   "signals": {
+    "points": 174,
+    "comments": 45
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Supergif",
+    "summary": "Advanced GIF compression tool using modern algorithms.",
+    "customer": "Web developers and designers",
+    "businessModel": "SaaS subscription",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Developers always need better media compression.",
+     "competition": "Alternative image optimizers exist.",
+     "buildability": "Requires solid compression algorithms and API wrapper.",
+     "local": "Works worldwide, easily usable by Uzbek developers.",
+     "monetization": "SaaS API pricing per request."
+    },
+    "localIdea": "Build a media compression API for local e-commerce sites in Uzbekistan to speed up page loads."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.4,
+     "market": 6,
+     "competition": 6,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50949528": {
+   "id": "hackernews:50949528",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+   "url": "https://valuationvertigo.com",
+   "description": "Interactive map of who's funding whom in AI boom. Rabbit hole goes deep.",
+   "published": "2026-12-18T10:33:35.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "AI Funding Map",
+    "summary": "Interactive map showing AI startup funding connections.",
+    "customer": "Investors and researchers",
+    "businessModel": "Ad revenue and sponsorships",
+    "category": "Data",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 4,
+     "buildability": 6,
+     "local": 1,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Niche audience of AI researchers.",
+     "competition": "Many tech blogs and databases exist.",
+     "buildability": "Easy to build an interactive web map.",
+     "local": "Not relevant to Uzbekistan's market.",
+     "monetization": "Hard to charge users for this data."
+    },
+    "localIdea": "Not recommended for Uzbekistan due to lack of local market relevance."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 3,
+     "competition": 4,
+     "buildability": 6,
+     "local": 1,
+     "monetization": 2
+    },
+    "total": 3.7
+   }
+  },
+  "hackernews:50939404": {
+   "id": "hackernews:50939404",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Tiny Camera with Lidar and SLAM for drones and robots",
+   "url": "https://mightycamera.com/pro",
+   "description": "Tiny Camera with Lidar and SLAM for drones and robots.",
+   "published": "2026-12-17T17:41:40.000Z",
+   "signals": {
+    "points": 222,
+    "comments": 70
+   },
+   "tags": [],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Mini Lidar Camera",
+    "summary": "Hardware camera with Lidar and SLAM for robots and drones.",
+    "customer": "Robot and drone makers",
+    "businessModel": "Hardware sales",
+    "category": "Hardware",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 5,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing robotics and drone industry.",
+     "competition": "Hard tech with strong global players.",
+     "buildability": "Requires advanced engineering and hardware.",
+     "local": "No local hardware manufacturing ecosystem.",
+     "monetization": "Direct sale of physical hardware."
+    },
+    "localIdea": "Skip this idea as hardware manufacturing is too complex for a local MVP in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 6,
+     "competition": 5,
+     "buildability": 1,
+     "local": 2,
+     "monetization": 8
+    },
+    "total": 5.7
+   }
+  },
+  "techcrunch:/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": {
+   "id": "techcrunch:/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "published": "2026-12-20T16:10:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "TC",
+    "Venture",
+    "AI"
+   ],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "a16z Westworld AI",
+    "summary": "AI experiment building persistent worlds.",
+    "customer": "AI researchers",
+    "businessModel": "Venture capital backed",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not an opportunity.",
+     "competition": "Not an opportunity.",
+     "buildability": "Not an opportunity.",
+     "local": "Not an opportunity.",
+     "monetization": "Not an opportunity."
+    },
+    "localIdea": "Not applicable for a local startup in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:1179744119": {
+   "id": "appstore:1179744119",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Frameo",
+   "url": "https://apps.apple.com/us/app/frameo/id1179744119",
+   "description": "iPhone app by Frameo A/S. Category: Photo & Video, Social Networking. Now #93 in US top free apps.",
+   "published": "2026-12-21T08:58:39.922Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "tags": [
+    "Photo & Video",
+    "Social Networking"
+   ],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Frameo",
+    "summary": "Wi-Fi digital photo frame app for sharing family photos.",
+    "customer": "Families and elderly relatives",
+    "businessModel": "Hardware sales bundled with app subscription",
+    "category": "Consumer App",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing middle class loves family sharing.",
+     "competition": "Few local players in smart home frames.",
+     "buildability": "Software is easy, hardware sourcing takes time.",
+     "local": "Great for gifting to parents and grandparents in Uzbekistan.",
+     "monetization": "Sell frames directly with local delivery."
+    },
+    "localIdea": "Partner with local electronics stores to sell branded frames that connect easily via a mobile app using Uzum or Click payments."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 7,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:886445756": {
+   "id": "appstore:886445756",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Tubi: Movies & Live TV",
+   "url": "https://apps.apple.com/us/app/tubi-movies-live-tv/id886445756",
+   "description": "iPhone app by Tubi, Inc. Category: Entertainment, Lifestyle. Now #100 in US top free apps.",
+   "published": "2026-12-21T08:58:39.922Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-21T08:58:40.057Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Tubi",
+    "summary": "Free ad-supported streaming service for movies and TV shows.",
+    "customer": "Viewers and advertisers",
+    "businessModel": "Advertising revenue (AVOD)",
+    "category": "Entertainment",
+    "geography": "US and international",
+    "scores": {
+     "market": 9,
+     "competition": 4,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Huge demand for free legal video content.",
+     "competition": "Netflix and local video platforms exist.",
+     "buildability": "Needs content licensing and video streaming infrastructure.",
+     "local": "Russian and Uzbek dubbing needed for mass adoption.",
+     "monetization": "Sell video ads to local brands and banks."
+    },
+    "localIdea": "Launch a free streaming app with popular Uzbek and Russian movies, funded by local brand ads."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 9,
+     "competition": 4,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.1
    },
    "seenIn": [
     "appstore"

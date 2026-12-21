@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:14:45.266Z",
+ "updated": "2026-12-21T08:59:00.150Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 38
+   "count": 45
   },
   "ycombinator": {
    "ok": true,
-   "count": 56
+   "count": 53
   },
   "techcrunch": {
    "ok": true,
-   "count": 17
+   "count": 18
   },
   "appstore": {
    "ok": true,
-   "count": 13
+   "count": 10
   },
   "producthunt": {
    "ok": true,
@@ -687,7 +687,7 @@
    "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 11
+    "chartRank": 10
    },
    "isOpportunity": true,
    "name": "Mobile Detective Puzzle Game",
@@ -712,7 +712,7 @@
    },
    "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
    "parts": {
-    "momentum": 9.5,
+    "momentum": 9.6,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -732,8 +732,8 @@
    "url": "https://wisdomtable.ai/",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 509,
-    "comments": 153
+    "points": 510,
+    "comments": 155
    },
    "isOpportunity": true,
    "name": "Wisdom AI Chat",
@@ -1912,6 +1912,51 @@
    "total": 7.5
   },
   {
+   "id": "appstore:6839538233",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Playout: Get Rewarded",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 47
+   },
+   "isOpportunity": true,
+   "name": "Loyalty App for Local Stores",
+   "summary": "Rewards app for users who buy things at local shops.",
+   "customer": "Retail stores and shoppers",
+   "businessModel": "Monthly subscription for stores",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many local shops want repeat buyers.",
+    "competition": "Few digital loyalty apps in Uzbekistan.",
+    "buildability": "Simple mobile app to build fast.",
+    "local": "Fits local retail growth and smartphone use.",
+    "monetization": "Stores pay a monthly fee for the tool."
+   },
+   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
+   "parts": {
+    "momentum": 7.7,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.5
+  },
+  {
    "id": "hackernews:50561199",
    "source": "hackernews",
    "seenIn": [
@@ -2277,6 +2322,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:401626263",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Airbnb",
+   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 89
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Home Stay",
+   "summary": "Platform for renting local homes and apartments to tourists",
+   "customer": "Travelers and tourists",
+   "businessModel": "Commission on bookings",
+   "category": "Travel",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
+    "competition": "Few local platforms specialize in unique local home stays.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "High demand for local lodging with Click and Payme payments.",
+    "monetization": "Charging a small fee per booking is very reliable."
+   },
+   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
    "id": "hackernews:50803342",
    "source": "hackernews",
    "seenIn": [
@@ -2453,51 +2543,6 @@
     "momentum": 6.2,
     "market": 7,
     "competition": 9,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.4
-  },
-  {
-   "id": "appstore:6839538233",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Playout: Get Rewarded",
-   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
-   "published": "2026-12-19T07:57:21.619Z",
-   "signals": {
-    "chartRank": 57
-   },
-   "isOpportunity": true,
-   "name": "Loyalty App for Local Stores",
-   "summary": "Rewards app for users who buy things at local shops.",
-   "customer": "Retail stores and shoppers",
-   "businessModel": "Monthly subscription for stores",
-   "category": "Entertainment",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many local shops want repeat buyers.",
-    "competition": "Few digital loyalty apps in Uzbekistan.",
-    "buildability": "Simple mobile app to build fast.",
-    "local": "Fits local retail growth and smartphone use.",
-    "monetization": "Stores pay a monthly fee for the tool."
-   },
-   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
-   "parts": {
-    "momentum": 7.2,
-    "market": 7,
-    "competition": 7,
     "buildability": 8,
     "local": 8,
     "monetization": 7
@@ -3503,51 +3548,6 @@
     "market": 8,
     "competition": 7,
     "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.3
-  },
-  {
-   "id": "appstore:401626263",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Airbnb",
-   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 98
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Home Stay",
-   "summary": "Platform for renting local homes and apartments to tourists",
-   "customer": "Travelers and tourists",
-   "businessModel": "Commission on bookings",
-   "category": "Travel",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
-    "competition": "Few local platforms specialize in unique local home stays.",
-    "buildability": "Standard marketplace app can be built quickly.",
-    "local": "High demand for local lodging with Click and Payme payments.",
-    "monetization": "Charging a small fee per booking is very reliable."
-   },
-   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
-   "parts": {
-    "momentum": 5.2,
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
     "local": 9,
     "monetization": 8
    },
@@ -5349,7 +5349,7 @@
    "published": "2026-12-15T15:10:39.000Z",
    "signals": {
     "points": 131,
-    "comments": 62
+    "comments": 63
    },
    "isOpportunity": true,
    "name": "SimpleEC2",
@@ -5440,7 +5440,7 @@
    "published": "2026-12-18T09:22:35.000Z",
    "signals": {
     "points": 16,
-    "comments": 6
+    "comments": 7
    },
    "isOpportunity": true,
    "name": "Bilib Tutor",
@@ -6756,6 +6756,52 @@
    "total": 7
   },
   {
+   "id": "hackernews:50950997",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Supergif",
+   "url": "https://github.com/jordanful/supergif",
+   "published": "2026-12-18T13:13:40.000Z",
+   "signals": {
+    "points": 174,
+    "comments": 45
+   },
+   "isOpportunity": true,
+   "name": "Supergif",
+   "summary": "Advanced GIF compression tool using modern algorithms.",
+   "customer": "Web developers and designers",
+   "businessModel": "SaaS subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Developers always need better media compression.",
+    "competition": "Alternative image optimizers exist.",
+    "buildability": "Requires solid compression algorithms and API wrapper.",
+    "local": "Works worldwide, easily usable by Uzbek developers.",
+    "monetization": "SaaS API pricing per request."
+   },
+   "localIdea": "Build a media compression API for local e-commerce sites in Uzbekistan to speed up page loads.",
+   "parts": {
+    "momentum": 9.4,
+    "market": 6,
+    "competition": 6,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 6
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50667726",
    "source": "hackernews",
    "seenIn": [
@@ -7910,7 +7956,7 @@
    "url": "https://github.com/gradiated/grad",
    "published": "2026-12-14T17:25:06.000Z",
    "signals": {
-    "points": 231,
+    "points": 232,
     "comments": 29
    },
    "isOpportunity": true,
@@ -9730,6 +9776,52 @@
     "buildability": 4,
     "local": 9,
     "monetization": 7
+   },
+   "total": 6.8
+  },
+  {
+   "id": "hackernews:50977377",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Open list of 51 direct cancellation links and refund dispute scripts",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "published": "2026-12-20T14:40:15.000Z",
+   "signals": {
+    "points": 148,
+    "comments": 14
+   },
+   "isOpportunity": true,
+   "name": "Subscription Cancellation Tool",
+   "summary": "Open directory of direct cancellation links and refund scripts.",
+   "customer": "Software users",
+   "businessModel": "Freemium or affiliate fees",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 9,
+    "local": 4,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Many people struggle to cancel unwanted subscriptions.",
+    "competition": "Few dedicated directories exist.",
+    "buildability": "Very easy to build as a static site or simple app.",
+    "local": "Low relevance as foreign subscriptions are less common in Uzbekistan.",
+    "monetization": "Hard to monetize a simple link directory."
+   },
+   "localIdea": "Build a local directory of cancellation guides for Uzbek gym memberships, internet providers, and microloans.",
+   "parts": {
+    "momentum": 8.8,
+    "market": 6,
+    "competition": 7,
+    "buildability": 9,
+    "local": 4,
+    "monetization": 4
    },
    "total": 6.8
   },
@@ -16201,6 +16293,51 @@
    "total": 6.3
   },
   {
+   "id": "appstore:1179744119",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Frameo",
+   "url": "https://apps.apple.com/us/app/frameo/id1179744119",
+   "published": "2026-12-21T08:58:39.922Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "Frameo",
+   "summary": "Wi-Fi digital photo frame app for sharing family photos.",
+   "customer": "Families and elderly relatives",
+   "businessModel": "Hardware sales bundled with app subscription",
+   "category": "Consumer App",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing middle class loves family sharing.",
+    "competition": "Few local players in smart home frames.",
+    "buildability": "Software is easy, hardware sourcing takes time.",
+    "local": "Great for gifting to parents and grandparents in Uzbekistan.",
+    "monetization": "Sell frames directly with local delivery."
+   },
+   "localIdea": "Partner with local electronics stores to sell branded frames that connect easily via a mobile app using Uzum or Click payments.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 7,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
    "id": "hackernews:50633531",
    "source": "hackernews",
    "seenIn": [
@@ -17159,6 +17296,52 @@
     "competition": 5,
     "buildability": 6,
     "local": 7,
+    "monetization": 5
+   },
+   "total": 6.2
+  },
+  {
+   "id": "hackernews:50963595",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Voxel Car Game (WebGL)",
+   "url": "https://nergal.se",
+   "published": "2026-12-19T10:17:34.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 21
+   },
+   "isOpportunity": true,
+   "name": "Voxel Car Game",
+   "summary": "Simple browser-based car racing game using WebGL.",
+   "customer": "Casual gamers",
+   "businessModel": "In-game ads",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Millions play casual web and mobile games.",
+    "competition": "High competition in mobile gaming.",
+    "buildability": "Can be built quickly with standard WebGL tools.",
+    "local": "Great fit for Telegram mini-apps in Uzbekistan.",
+    "monetization": "Banner ads and rewarded video ads."
+   },
+   "localIdea": "Launch as a Telegram mini-app with local car models like Damas and Cobalt, monetized via local ad networks.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
     "monetization": 5
    },
    "total": 6.2
@@ -18123,6 +18306,51 @@
     "competition": 9,
     "buildability": 3,
     "local": 6,
+    "monetization": 6
+   },
+   "total": 6.1
+  },
+  {
+   "id": "appstore:886445756",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Tubi: Movies & Live TV",
+   "url": "https://apps.apple.com/us/app/tubi-movies-live-tv/id886445756",
+   "published": "2026-12-21T08:58:39.922Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Tubi",
+   "summary": "Free ad-supported streaming service for movies and TV shows.",
+   "customer": "Viewers and advertisers",
+   "businessModel": "Advertising revenue (AVOD)",
+   "category": "Entertainment",
+   "geography": "US and international",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Huge demand for free legal video content.",
+    "competition": "Netflix and local video platforms exist.",
+    "buildability": "Needs content licensing and video streaming infrastructure.",
+    "local": "Russian and Uzbek dubbing needed for mass adoption.",
+    "monetization": "Sell video ads to local brands and banks."
+   },
+   "localIdea": "Launch a free streaming app with popular Uzbek and Russian movies, funded by local brand ads.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
     "monetization": 6
    },
    "total": 6.1
@@ -19139,51 +19367,6 @@
    "total": 6
   },
   {
-   "id": "appstore:503451073",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Alibaba.com B2B Trade App",
-   "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 88
-   },
-   "isOpportunity": true,
-   "name": "Alibaba B2B Trade App",
-   "summary": "Global wholesale marketplace connecting buyers and suppliers.",
-   "customer": "Small businesses and wholesale traders",
-   "businessModel": "Commission, verification fees, and ads",
-   "category": "B2B Commerce",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 3,
-    "buildability": 2,
-    "local": 8,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Massive global B2B trade volume.",
-    "competition": "Dominated by giants like Alibaba and Global Sources.",
-    "buildability": "Complex marketplace requiring years of trust-building.",
-    "local": "High demand for importing goods from China to Uzbekistan.",
-    "monetization": "Supplier verification fees and promoted listings."
-   },
-   "localIdea": "Build a localized B2B marketplace specifically connecting Uzbek textile and produce manufacturers with buyers in Russia and Kazakhstan.",
-   "parts": {
-    "momentum": 5.7,
-    "market": 9,
-    "competition": 3,
-    "buildability": 2,
-    "local": 8,
-    "monetization": 8
-   },
-   "total": 6
-  },
-  {
    "id": "hackernews:50795469",
    "source": "hackernews",
    "seenIn": [
@@ -19316,6 +19499,52 @@
     "competition": 8,
     "buildability": 7,
     "local": 5,
+    "monetization": 4
+   },
+   "total": 6
+  },
+  {
+   "id": "hackernews:50972852",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Color Matching Game",
+   "url": "https://colormatchinggame.app/",
+   "published": "2026-12-20T02:41:07.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "Color Matching Game",
+   "summary": "Daily browser game testing color mixing accuracy.",
+   "customer": "Casual gamers and designers",
+   "businessModel": "Ad impressions and premium levels",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 6,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Casual puzzle games have wide appeal.",
+    "competition": "Many puzzle games exist globally.",
+    "buildability": "Can be built in days with HTML5 and JavaScript.",
+    "local": "Language independent, easy to play anywhere.",
+    "monetization": "Difficult to monetize beyond basic ads."
+   },
+   "localIdea": "Turn it into a mobile Telegram mini-app with local design challenges and Telegram Stars monetization.",
+   "parts": {
+    "momentum": 5,
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 6,
     "monetization": 4
    },
    "total": 6
@@ -20378,6 +20607,51 @@
    "total": 5.9
   },
   {
+   "id": "appstore:503451073",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Alibaba.com B2B Trade App",
+   "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "isOpportunity": true,
+   "name": "Alibaba B2B Trade App",
+   "summary": "Global wholesale marketplace connecting buyers and suppliers.",
+   "customer": "Small businesses and wholesale traders",
+   "businessModel": "Commission, verification fees, and ads",
+   "category": "B2B Commerce",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 3,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global B2B trade volume.",
+    "competition": "Dominated by giants like Alibaba and Global Sources.",
+    "buildability": "Complex marketplace requiring years of trust-building.",
+    "local": "High demand for importing goods from China to Uzbekistan.",
+    "monetization": "Supplier verification fees and promoted listings."
+   },
+   "localIdea": "Build a localized B2B marketplace specifically connecting Uzbek textile and produce manufacturers with buyers in Russia and Kazakhstan.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 9,
+    "competition": 3,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:before-health",
    "source": "ycombinator",
    "seenIn": [
@@ -21062,6 +21336,52 @@
     "buildability": 3,
     "local": 2,
     "monetization": 8
+   },
+   "total": 5.8
+  },
+  {
+   "id": "hackernews:50975131",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "published": "2026-12-20T09:50:06.000Z",
+   "signals": {
+    "points": 458,
+    "comments": 198
+   },
+   "isOpportunity": true,
+   "name": "Canvas Browser",
+   "summary": "A web browser using an infinite canvas instead of traditional tabs.",
+   "customer": "Power users and researchers",
+   "businessModel": "Paid desktop software",
+   "category": "Browser",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 3,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche audience of heavy researchers and designers.",
+    "competition": "Competing with Chrome, Safari, and Arc.",
+    "buildability": "Requires deep browser engine development.",
+    "local": "Usable globally with Russian or Uzbek UI if needed.",
+    "monetization": "Freemium desktop app subscription."
+   },
+   "localIdea": "Build a localized productivity workspace tool for students and researchers in Tashkent universities.",
+   "parts": {
+    "momentum": 10,
+    "market": 5,
+    "competition": 3,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 5
    },
    "total": 5.8
   },
