@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:59:00.150Z",
+ "updated": "2026-12-22T08:58:43.386Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 42
   },
   "ycombinator": {
    "ok": true,
-   "count": 53
+   "count": 51
   },
   "techcrunch": {
    "ok": true,
-   "count": 18
+   "count": 17
   },
   "appstore": {
    "ok": true,
-   "count": 10
+   "count": 15
   },
   "producthunt": {
    "ok": true,
@@ -495,6 +495,97 @@
    "total": 7.9
   },
   {
+   "id": "appstore:6839538233",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Playout: Get Rewarded",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 17
+   },
+   "isOpportunity": true,
+   "name": "Loyalty App for Local Stores",
+   "summary": "Rewards app for users who buy things at local shops.",
+   "customer": "Retail stores and shoppers",
+   "businessModel": "Monthly subscription for stores",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many local shops want repeat buyers.",
+    "competition": "Few digital loyalty apps in Uzbekistan.",
+    "buildability": "Simple mobile app to build fast.",
+    "local": "Fits local retail growth and smartphone use.",
+    "monetization": "Stores pay a monthly fee for the tool."
+   },
+   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
+   "parts": {
+    "momentum": 9.2,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.9
+  },
+  {
+   "id": "hackernews:51000025",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "published": "2026-12-22T00:48:53.000Z",
+   "signals": {
+    "points": 150,
+    "comments": 29
+   },
+   "isOpportunity": true,
+   "name": "Local Voice TTS Engine",
+   "summary": "Ultra-fast lightweight text-to-speech engine for Uzbek and Russian",
+   "customer": "Apps and call centers",
+   "businessModel": "API subscription",
+   "category": "AI",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 10,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for local voice automation",
+    "competition": "No local lightweight TTS models",
+    "buildability": "Requires machine learning expertise",
+    "local": "Great fit for Uzbek and Russian languages",
+    "monetization": "B2B API usage fees"
+   },
+   "localIdea": "Fine-tune lightweight TTS models for natural-sounding Uzbek language to power local customer service bots.",
+   "parts": {
+    "momentum": 9,
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 10,
+    "monetization": 8
+   },
+   "total": 7.9
+  },
+  {
    "id": "hackernews:49994443",
    "source": "hackernews",
    "seenIn": [
@@ -687,7 +778,7 @@
    "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 10
+    "chartRank": 14
    },
    "isOpportunity": true,
    "name": "Mobile Detective Puzzle Game",
@@ -712,7 +803,7 @@
    },
    "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
    "parts": {
-    "momentum": 9.6,
+    "momentum": 9.4,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -733,7 +824,7 @@
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
     "points": 510,
-    "comments": 155
+    "comments": 158
    },
    "isOpportunity": true,
    "name": "Wisdom AI Chat",
@@ -1457,6 +1548,51 @@
    "total": 7.6
   },
   {
+   "id": "appstore:6504849169",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "NetShort - Popular Dramas & TV",
+   "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
+   "published": "2026-12-22T08:58:13.651Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "UzShorts",
+   "summary": "Short vertical drama videos platform with local episodes",
+   "customer": "Viewers",
+   "businessModel": "In-app purchases and subscriptions",
+   "category": "Entertainment",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 9,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for mobile entertainment",
+    "competition": "Very few local competitors",
+    "buildability": "Can use existing white-label software",
+    "local": "Fits local mobile consumption habits",
+    "monetization": "In-app purchases via Click and Payme"
+   },
+   "localIdea": "Adapt short drama format with local actors, popular Uzbek tropes, and localized dubbing.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 9,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.6
+  },
+  {
    "id": "hackernews:50443812",
    "source": "hackernews",
    "seenIn": [
@@ -1912,51 +2048,6 @@
    "total": 7.5
   },
   {
-   "id": "appstore:6839538233",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Playout: Get Rewarded",
-   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
-   "published": "2026-12-19T07:57:21.619Z",
-   "signals": {
-    "chartRank": 47
-   },
-   "isOpportunity": true,
-   "name": "Loyalty App for Local Stores",
-   "summary": "Rewards app for users who buy things at local shops.",
-   "customer": "Retail stores and shoppers",
-   "businessModel": "Monthly subscription for stores",
-   "category": "Entertainment",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many local shops want repeat buyers.",
-    "competition": "Few digital loyalty apps in Uzbekistan.",
-    "buildability": "Simple mobile app to build fast.",
-    "local": "Fits local retail growth and smartphone use.",
-    "monetization": "Stores pay a monthly fee for the tool."
-   },
-   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
-   "parts": {
-    "momentum": 7.7,
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.5
-  },
-  {
    "id": "hackernews:50561199",
    "source": "hackernews",
    "seenIn": [
@@ -2271,51 +2362,6 @@
     "market": 8,
     "competition": 7,
     "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.4
-  },
-  {
-   "id": "appstore:382952264",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "MyChart",
-   "url": "https://apps.apple.com/us/app/mychart/id382952264",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 63
-   },
-   "isOpportunity": true,
-   "name": "Private Clinic Booking App",
-   "summary": "App to book appointments with doctors and view medical records.",
-   "customer": "Patients and clinics",
-   "businessModel": "SaaS for clinics and booking commissions",
-   "category": "Medical",
-   "geography": "Tashkent",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Private healthcare is growing rapidly.",
-    "competition": "Fragmented clinic booking systems.",
-    "buildability": "Needs scheduling software and database.",
-    "local": "High demand for trusted private doctors.",
-    "monetization": "Subscription fees for clinics and per-booking fees."
-   },
-   "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app.",
-   "parts": {
-    "momentum": 6.9,
-    "market": 8,
-    "competition": 7,
-    "buildability": 6,
     "local": 9,
     "monetization": 8
    },
@@ -6348,6 +6394,51 @@
    "total": 7
   },
   {
+   "id": "appstore:382952264",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "MyChart",
+   "url": "https://apps.apple.com/us/app/mychart/id382952264",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "isOpportunity": true,
+   "name": "Private Clinic Booking App",
+   "summary": "App to book appointments with doctors and view medical records.",
+   "customer": "Patients and clinics",
+   "businessModel": "SaaS for clinics and booking commissions",
+   "category": "Medical",
+   "geography": "Tashkent",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Private healthcare is growing rapidly.",
+    "competition": "Fragmented clinic booking systems.",
+    "buildability": "Needs scheduling software and database.",
+    "local": "High demand for trusted private doctors.",
+    "monetization": "Subscription fees for clinics and per-booking fees."
+   },
+   "localIdea": "Partner with private clinics in Tashkent and offer easy appointment scheduling via Telegram or app.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50744619",
    "source": "hackernews",
    "seenIn": [
@@ -6766,8 +6857,8 @@
    "url": "https://github.com/jordanful/supergif",
    "published": "2026-12-18T13:13:40.000Z",
    "signals": {
-    "points": 174,
-    "comments": 45
+    "points": 182,
+    "comments": 48
    },
    "isOpportunity": true,
    "name": "Supergif",
@@ -6792,12 +6883,57 @@
    },
    "localIdea": "Build a media compression API for local e-commerce sites in Uzbekistan to speed up page loads.",
    "parts": {
-    "momentum": 9.4,
+    "momentum": 9.5,
     "market": 6,
     "competition": 6,
     "buildability": 7,
     "local": 6,
     "monetization": 6
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:335364882",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Walgreens",
+   "url": "https://apps.apple.com/us/app/walgreens/id335364882",
+   "published": "2026-12-22T08:58:13.651Z",
+   "signals": {
+    "chartRank": 86
+   },
+   "isOpportunity": true,
+   "name": "UzPharmacy Delivery",
+   "summary": "Online pharmacy aggregator for medicine delivery",
+   "customer": "Patients",
+   "businessModel": "Commission on pharmacy sales",
+   "category": "Medical",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large market for health products",
+    "competition": "Some local apps, but room to grow",
+    "buildability": "Requires standard delivery logistics",
+    "local": "High demand for home delivery of drugs",
+    "monetization": "Commission from partner pharmacies"
+   },
+   "localIdea": "Partner with Tashkent pharmacies to offer fast OTC medicine and vitamin delivery via local courier.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 8,
+    "competition": 6,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7
   },
@@ -9790,8 +9926,8 @@
    "url": "https://github.com/hitxueliang/cancel-without-pain",
    "published": "2026-12-20T14:40:15.000Z",
    "signals": {
-    "points": 148,
-    "comments": 14
+    "points": 155,
+    "comments": 15
    },
    "isOpportunity": true,
    "name": "Subscription Cancellation Tool",
@@ -9816,7 +9952,7 @@
    },
    "localIdea": "Build a local directory of cancellation guides for Uzbek gym memberships, internet providers, and microloans.",
    "parts": {
-    "momentum": 8.8,
+    "momentum": 8.9,
     "market": 6,
     "competition": 7,
     "buildability": 9,
@@ -11331,6 +11467,97 @@
     "buildability": 6,
     "local": 9,
     "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:50978303",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Vespin",
+   "url": "https://vespin.dev/",
+   "published": "2026-12-20T16:06:19.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 17
+   },
+   "isOpportunity": true,
+   "name": "AgentWorkspace CA",
+   "summary": "Collaborative workspace for managing multiple AI coding agents",
+   "customer": "Software developers",
+   "businessModel": "SaaS subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing number of developers using AI",
+    "competition": "Early stage global category",
+    "buildability": "Open-source base available",
+    "local": "Can be sold globally from Uzbekistan",
+    "monetization": "Monthly SaaS fee"
+   },
+   "localIdea": "Build an offshore development agency workflow tool using this open-source interface to manage remote teams.",
+   "parts": {
+    "momentum": 5,
+    "market": 7,
+    "competition": 8,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:1397865865",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Package Tracker - pkge Mobile",
+   "url": "https://apps.apple.com/us/app/package-tracker-pkge-mobile/id1397865865",
+   "published": "2026-12-22T08:58:13.651Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Central Asia Parcel Tracker",
+   "summary": "Universal package tracking app for international and local deliveries",
+   "customer": "Online shoppers",
+   "businessModel": "Ads and premium alerts",
+   "category": "Business",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing e-commerce and cross-border shopping",
+    "competition": "Few unified local trackers",
+    "buildability": "APIs are easy to integrate",
+    "local": "Integrates with local postal services and UzPost",
+    "monetization": "Display ads or paid SMS alerts"
+   },
+   "localIdea": "Integrate local postal carriers and regional delivery services into a single clean mobile app.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
    },
    "total": 6.7
   },
@@ -13726,51 +13953,6 @@
    "total": 6.5
   },
   {
-   "id": "appstore:1451754591",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DoorDash - Dasher",
-   "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 83
-   },
-   "isOpportunity": true,
-   "name": "ExpressUz Courier",
-   "summary": "App for delivery workers to manage orders and routes.",
-   "customer": "Courier workers",
-   "businessModel": "Commission on deliveries",
-   "category": "Logistics",
-   "geography": "USA",
-   "scores": {
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Delivery is growing fast.",
-    "competition": "Yandex and Uzum dominate.",
-    "buildability": "Standard marketplace app.",
-    "local": "High demand for logistics apps.",
-    "monetization": "Commission per delivery."
-   },
-   "localIdea": "Create a flexible gig-economy delivery app integrated with local payment wallets.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6.5
-  },
-  {
    "id": "hackernews:50704833",
    "source": "hackernews",
    "seenIn": [
@@ -15928,51 +16110,6 @@
    "total": 6.3
   },
   {
-   "id": "appstore:388497605",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Google Authenticator",
-   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 69
-   },
-   "isOpportunity": true,
-   "name": "AuthUz",
-   "summary": "Two-factor authentication app for secure logins.",
-   "customer": "Banks and IT companies",
-   "businessModel": "Enterprise licensing and support",
-   "category": "Cybersecurity",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 3,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing demand for security.",
-    "competition": "Google and Apple dominate.",
-    "buildability": "Simple crypto app to build.",
-    "local": "Local banks need compliance.",
-    "monetization": "B2B security contracts."
-   },
-   "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
-   "parts": {
-    "momentum": 6.6,
-    "market": 7,
-    "competition": 3,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6.3
-  },
-  {
    "id": "appstore:6738967378",
    "source": "appstore",
    "seenIn": [
@@ -16014,6 +16151,51 @@
     "buildability": 5,
     "local": 9,
     "monetization": 8
+   },
+   "total": 6.3
+  },
+  {
+   "id": "appstore:1451754591",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DoorDash - Dasher",
+   "url": "https://apps.apple.com/us/app/doordash-dasher/id1451754591",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "isOpportunity": true,
+   "name": "ExpressUz Courier",
+   "summary": "App for delivery workers to manage orders and routes.",
+   "customer": "Courier workers",
+   "businessModel": "Commission on deliveries",
+   "category": "Logistics",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Delivery is growing fast.",
+    "competition": "Yandex and Uzum dominate.",
+    "buildability": "Standard marketplace app.",
+    "local": "High demand for logistics apps.",
+    "monetization": "Commission per delivery."
+   },
+   "localIdea": "Create a flexible gig-economy delivery app integrated with local payment wallets.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.3
   },
@@ -16289,6 +16471,52 @@
     "buildability": 8,
     "local": 7,
     "monetization": 6
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:50963595",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Voxel Car Game (WebGL)",
+   "url": "https://nergal.se",
+   "published": "2026-12-19T10:17:34.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 21
+   },
+   "isOpportunity": true,
+   "name": "Voxel Car Game",
+   "summary": "Simple browser-based car racing game using WebGL.",
+   "customer": "Casual gamers",
+   "businessModel": "In-game ads",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Millions play casual web and mobile games.",
+    "competition": "High competition in mobile gaming.",
+    "buildability": "Can be built quickly with standard WebGL tools.",
+    "local": "Great fit for Telegram mini-apps in Uzbekistan.",
+    "monetization": "Banner ads and rewarded video ads."
+   },
+   "localIdea": "Launch as a Telegram mini-app with local car models like Damas and Cobalt, monetized via local ad networks.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 5
    },
    "total": 6.3
   },
@@ -17073,6 +17301,51 @@
    "total": 6.2
   },
   {
+   "id": "appstore:388497605",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Google Authenticator",
+   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 75
+   },
+   "isOpportunity": true,
+   "name": "AuthUz",
+   "summary": "Two-factor authentication app for secure logins.",
+   "customer": "Banks and IT companies",
+   "businessModel": "Enterprise licensing and support",
+   "category": "Cybersecurity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing demand for security.",
+    "competition": "Google and Apple dominate.",
+    "buildability": "Simple crypto app to build.",
+    "local": "Local banks need compliance.",
+    "monetization": "B2B security contracts."
+   },
+   "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 7,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.2
+  },
+  {
    "id": "ycombinator:fluid",
    "source": "ycombinator",
    "seenIn": [
@@ -17296,52 +17569,6 @@
     "competition": 5,
     "buildability": 6,
     "local": 7,
-    "monetization": 5
-   },
-   "total": 6.2
-  },
-  {
-   "id": "hackernews:50963595",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Voxel Car Game (WebGL)",
-   "url": "https://nergal.se",
-   "published": "2026-12-19T10:17:34.000Z",
-   "signals": {
-    "points": 18,
-    "comments": 21
-   },
-   "isOpportunity": true,
-   "name": "Voxel Car Game",
-   "summary": "Simple browser-based car racing game using WebGL.",
-   "customer": "Casual gamers",
-   "businessModel": "In-game ads",
-   "category": "Gaming",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 5,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Millions play casual web and mobile games.",
-    "competition": "High competition in mobile gaming.",
-    "buildability": "Can be built quickly with standard WebGL tools.",
-    "local": "Great fit for Telegram mini-apps in Uzbekistan.",
-    "monetization": "Banner ads and rewarded video ads."
-   },
-   "localIdea": "Launch as a Telegram mini-app with local car models like Damas and Cobalt, monetized via local ad networks.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 7,
-    "competition": 5,
-    "buildability": 7,
-    "local": 8,
     "monetization": 5
    },
    "total": 6.2
@@ -18275,7 +18502,7 @@
    "url": "https://tactile.earth/cloudburst/",
    "published": "2026-12-16T19:01:09.000Z",
    "signals": {
-    "points": 99,
+    "points": 100,
     "comments": 18
    },
    "isOpportunity": true,
@@ -19514,7 +19741,7 @@
    "url": "https://colormatchinggame.app/",
    "published": "2026-12-20T02:41:07.000Z",
    "signals": {
-    "points": 16,
+    "points": 17,
     "comments": 10
    },
    "isOpportunity": true,
@@ -19540,7 +19767,7 @@
    },
    "localIdea": "Turn it into a mobile Telegram mini-app with local design challenges and Telegram Stars monetization.",
    "parts": {
-    "momentum": 5,
+    "momentum": 5.1,
     "market": 6,
     "competition": 6,
     "buildability": 9,
@@ -21212,7 +21439,7 @@
    "url": "https://github.com/lymvista/DeskDive",
    "published": "2026-12-15T14:07:37.000Z",
    "signals": {
-    "points": 36,
+    "points": 37,
     "comments": 8
    },
    "isOpportunity": true,
@@ -21350,8 +21577,8 @@
    "url": "https://news.ycombinator.com/item?id=50975131",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 458,
-    "comments": 198
+    "points": 480,
+    "comments": 211
    },
    "isOpportunity": true,
    "name": "Canvas Browser",
@@ -21749,51 +21976,6 @@
     "buildability": 5,
     "local": 6,
     "monetization": 8
-   },
-   "total": 5.7
-  },
-  {
-   "id": "appstore:6760536822",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Health100",
-   "url": "https://apps.apple.com/us/app/health100/id6760536822",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 78
-   },
-   "isOpportunity": true,
-   "name": "Health100",
-   "summary": "Medical and health tracking mobile application.",
-   "customer": "Patients and wellness seekers",
-   "businessModel": "Subscription and telemedicine commissions",
-   "category": "Healthcare",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 4,
-    "buildability": 5,
-    "local": 5,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Large evergreen market for health tracking.",
-    "competition": "Many established health apps and wearables.",
-    "buildability": "Needs compliance, security, and medical integrations.",
-    "local": "Local healthcare digital adoption is still in early stages.",
-    "monetization": "Subscriptions or doctor consultation fees."
-   },
-   "localIdea": "Build a simple symptom checker and clinic booking app integrated with local Tashkent private medical centers.",
-   "parts": {
-    "momentum": 6.2,
-    "market": 7,
-    "competition": 4,
-    "buildability": 5,
-    "local": 5,
-    "monetization": 7
    },
    "total": 5.7
   },
@@ -22257,6 +22439,51 @@
    "total": 5.6
   },
   {
+   "id": "appstore:6760536822",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Health100",
+   "url": "https://apps.apple.com/us/app/health100/id6760536822",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 88
+   },
+   "isOpportunity": true,
+   "name": "Health100",
+   "summary": "Medical and health tracking mobile application.",
+   "customer": "Patients and wellness seekers",
+   "businessModel": "Subscription and telemedicine commissions",
+   "category": "Healthcare",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large evergreen market for health tracking.",
+    "competition": "Many established health apps and wearables.",
+    "buildability": "Needs compliance, security, and medical integrations.",
+    "local": "Local healthcare digital adoption is still in early stages.",
+    "monetization": "Subscriptions or doctor consultation fees."
+   },
+   "localIdea": "Build a simple symptom checker and clinic booking app integrated with local Tashkent private medical centers.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 5,
+    "monetization": 7
+   },
+   "total": 5.6
+  },
+  {
    "id": "ycombinator:fluxcap",
    "source": "ycombinator",
    "seenIn": [
@@ -22589,7 +22816,7 @@
    "url": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 96
+    "chartRank": 93
    },
    "isOpportunity": true,
    "name": "AI Avatar Generator",
@@ -22614,7 +22841,7 @@
    },
    "localIdea": "Add local cultural elements, like traditional Uzbek atlas patterns and national hats, to AI avatar styles.",
    "parts": {
-    "momentum": 5.3,
+    "momentum": 5.4,
     "market": 6,
     "competition": 4,
     "buildability": 5,
