@@ -40630,7 +40630,7 @@
    "description": "iPhone app by JPMorgan Chase & Co.. Category: Finance, Productivity. Now #78 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 92
    },
    "tags": [
     "Finance",
@@ -40663,14 +40663,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.5,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.3
+    "total": 1.4
    }
   },
   "appstore:1510944943": {
@@ -40737,7 +40737,7 @@
    "description": "iPhone app by UPS. Category: Business, Productivity. Now #83 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 94
+    "chartRank": 82
    },
    "tags": [
     "Business",
@@ -40770,14 +40770,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.3
+    "total": 1.5
    }
   },
   "appstore:586447913": {
@@ -41314,7 +41314,7 @@
    "description": "iPhone app by Chick-fil-A, Inc.. Category: Food & Drink, Lifestyle. Now #99 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 100
    },
    "tags": [
     "Food & Drink",
@@ -41347,14 +41347,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.1,
      "market": 9,
      "competition": 1,
      "buildability": 3,
      "local": 3,
      "monetization": 8
     },
-    "total": 5
+    "total": 4.9
    }
   },
   "appstore:1638253339": {
@@ -49133,7 +49133,7 @@
    "description": "iPhone app by Anthropic PBC. Category: . Now #3 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 77
+    "chartRank": 88
    },
    "tags": [],
    "firstSeen": "2026-12-11T18:15:45.780Z",
@@ -49163,14 +49163,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.2,
+     "momentum": 5.7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.6
+    "total": 1.4
    }
   },
   "appstore:6484505984": {
@@ -49182,7 +49182,7 @@
    "description": "iPhone app by TikTok Ltd.. Category: Social Networking. Now #35 in US top free apps.",
    "published": "2026-12-11T18:15:45.710Z",
    "signals": {
-    "chartRank": 70
+    "chartRank": 99
    },
    "tags": [
     "Social Networking"
@@ -49214,14 +49214,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 5.1,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.6
+    "total": 1.3
    }
   },
   "hackernews:50865651": {
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 14
+    "chartRank": 22
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.4,
+     "momentum": 9,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.8
+    "total": 7.7
    },
    "seenIn": [
     "appstore"
@@ -52712,7 +52712,7 @@
    "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
    "published": "2026-12-16T13:30:18.434Z",
    "signals": {
-    "chartRank": 56
+    "chartRank": 68
    },
    "tags": [
     "Finance"
@@ -52744,14 +52744,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 6.7,
      "market": 7,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 8
     },
-    "total": 6.9
+    "total": 6.7
    },
    "seenIn": [
     "appstore"
@@ -52822,8 +52822,8 @@
    "description": "I'm 80 and built a wisdom playground with AI. Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPa",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 510,
-    "comments": 158
+    "points": 511,
+    "comments": 166
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.556Z",
@@ -52876,8 +52876,8 @@
    "description": "A relief map you can pour water on. Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM",
    "published": "2026-12-16T19:01:09.000Z",
    "signals": {
-    "points": 100,
-    "comments": 18
+    "points": 102,
+    "comments": 20
    },
    "tags": [],
    "firstSeen": "2026-12-17T08:29:32.557Z",
@@ -52907,14 +52907,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.2,
+     "momentum": 8.3,
      "market": 4,
      "competition": 9,
      "buildability": 3,
      "local": 6,
      "monetization": 6
     },
-    "total": 6.1
+    "total": 6.2
    },
    "seenIn": [
     "hackernews"
@@ -53566,7 +53566,7 @@
    "description": "99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM. This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The gener",
    "published": "2026-12-17T14:31:16.000Z",
    "signals": {
-    "points": 64,
+    "points": 65,
     "comments": 18
    },
    "tags": [],
@@ -53597,7 +53597,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.4,
+     "momentum": 7.5,
      "market": 1,
      "competition": 5,
      "buildability": 4,
@@ -54049,7 +54049,7 @@
    "description": "Femto – Pico CSS rewritten as vanilla CSS. femto is a rewrite of my beloved late Pico CSS 2.1.1 but as plain CSS, without Sass nor any build step. It uses modern vanilla features such as :has() and light-dark(). It targets Baseline Widely Available browsers (Chrome 125, Firefox 128, Safari 17.5). I'",
    "published": "2026-12-18T16:38:12.000Z",
    "signals": {
-    "points": 23,
+    "points": 24,
     "comments": 5
    },
    "tags": [],
@@ -54099,7 +54099,7 @@
    "description": "Fredrin.com – The Multiplayer Software Factory.",
    "published": "2026-12-18T08:48:20.000Z",
    "signals": {
-    "points": 50,
+    "points": 51,
     "comments": 40
    },
    "tags": [],
@@ -54130,7 +54130,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.3,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -54203,7 +54203,7 @@
    "published": "2026-12-17T17:57:56.000Z",
    "signals": {
     "points": 18,
-    "comments": 8
+    "comments": 7
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 17
+    "chartRank": 16
    },
    "tags": [
     "Entertainment"
@@ -54504,7 +54504,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 9.3,
      "market": 7,
      "competition": 7,
      "buildability": 8,
@@ -54739,8 +54739,8 @@
    "description": "A live map of what your agents are doing.",
    "published": "2026-12-19T12:36:07.000Z",
    "signals": {
-    "points": 28,
-    "comments": 10
+    "points": 29,
+    "comments": 11
    },
    "tags": [],
    "firstSeen": "2026-12-20T08:14:34.012Z",
@@ -54770,14 +54770,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6,
      "market": 4,
      "competition": 6,
      "buildability": 6,
      "local": 3,
      "monetization": 5
     },
-    "total": 5
+    "total": 5.1
    }
   },
   "hackernews:50962553": {
@@ -54789,7 +54789,7 @@
    "description": "ML News – Hacker News for machine learning related content. I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML p",
    "published": "2026-12-19T07:25:36.000Z",
    "signals": {
-    "points": 34,
+    "points": 35,
     "comments": 26
    },
    "tags": [],
@@ -54820,7 +54820,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.4,
+     "momentum": 6.5,
      "market": 5,
      "competition": 4,
      "buildability": 8,
@@ -54839,8 +54839,8 @@
    "description": "Assert – A new way to review software. Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: ",
    "published": "2026-12-18T21:51:21.000Z",
    "signals": {
-    "points": 59,
-    "comments": 43
+    "points": 62,
+    "comments": 44
    },
    "tags": [],
    "firstSeen": "2026-12-20T08:14:34.012Z",
@@ -54870,14 +54870,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 7.6,
      "market": 6,
      "competition": 5,
      "buildability": 4,
      "local": 4,
      "monetization": 8
     },
-    "total": 5.8
+    "total": 5.9
    }
   },
   "hackernews:50948957": {
@@ -55215,8 +55215,8 @@
    "description": "A web browser for going down rabbit holes. Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https:/",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 480,
-    "comments": 211
+    "points": 483,
+    "comments": 214
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55269,7 +55269,7 @@
    "published": "2026-12-20T02:41:07.000Z",
    "signals": {
     "points": 17,
-    "comments": 10
+    "comments": 11
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55371,8 +55371,8 @@
    "description": "Voxel Car Game (WebGL).",
    "published": "2026-12-19T10:17:34.000Z",
    "signals": {
-    "points": 19,
-    "comments": 21
+    "points": 20,
+    "comments": 22
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55402,7 +55402,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.5,
      "market": 7,
      "competition": 5,
      "buildability": 7,
@@ -55424,8 +55424,8 @@
    "description": "Which way should your coffee lid hole point?. This is one of those fundamentaly important questions I never had time to tackle back when there were no LLMs to do it for me. Whenever I walk or drive with a fresh, hot coffee (before I start drinking it), I instinctively point the sip hole perpendicula",
    "published": "2026-12-18T14:41:45.000Z",
    "signals": {
-    "points": 84,
-    "comments": 59
+    "points": 87,
+    "comments": 60
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55455,7 +55455,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.3,
+     "momentum": 8.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -55474,8 +55474,8 @@
    "description": "Supergif – Rethinking GIF compression 38 years later.",
    "published": "2026-12-18T13:13:40.000Z",
    "signals": {
-    "points": 182,
-    "comments": 48
+    "points": 185,
+    "comments": 49
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55505,7 +55505,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 9.6,
      "market": 6,
      "competition": 6,
      "buildability": 7,
@@ -55528,7 +55528,7 @@
    "published": "2026-12-18T10:33:35.000Z",
    "signals": {
     "points": 15,
-    "comments": 3
+    "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55558,7 +55558,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.8,
+     "momentum": 4.9,
      "market": 3,
      "competition": 4,
      "buildability": 6,
@@ -55578,7 +55578,7 @@
    "published": "2026-12-17T17:41:40.000Z",
    "signals": {
     "points": 232,
-    "comments": 73
+    "comments": 76
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55790,8 +55790,8 @@
    "description": "Pi, Claude Code and OpenCode plugin that switches when you hit refusals.",
    "published": "2026-12-22T03:39:25.000Z",
    "signals": {
-    "points": 64,
-    "comments": 5
+    "points": 138,
+    "comments": 25
    },
    "tags": [],
    "firstSeen": "2026-12-22T08:58:13.819Z",
@@ -55821,14 +55821,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.3,
+     "momentum": 8.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.8
+    "total": 2.2
    }
   },
   "hackernews:51000025": {
@@ -55840,8 +55840,8 @@
    "description": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS.",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 150,
-    "comments": 29
+    "points": 237,
+    "comments": 54
    },
    "tags": [],
    "firstSeen": "2026-12-22T08:58:13.819Z",
@@ -55871,14 +55871,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 10,
      "market": 7,
      "competition": 8,
      "buildability": 5,
      "local": 10,
      "monetization": 8
     },
-    "total": 7.9
+    "total": 8.2
    },
    "seenIn": [
     "hackernews"
@@ -55893,8 +55893,8 @@
    "description": "Free EU stock prices API thanks to EU reg. MiFID II. This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the",
    "published": "2026-12-21T08:55:01.000Z",
    "signals": {
-    "points": 139,
-    "comments": 16
+    "points": 325,
+    "comments": 57
    },
    "tags": [],
    "firstSeen": "2026-12-22T08:58:13.819Z",
@@ -55924,14 +55924,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.7,
+     "momentum": 10,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.2
+    "total": 2.5
    }
   },
   "hackernews:50983680": {
@@ -55943,8 +55943,8 @@
    "description": "I built an HTML tool that decodes HN comment history. Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet bing",
    "published": "2026-12-21T00:43:56.000Z",
    "signals": {
-    "points": 34,
-    "comments": 29
+    "points": 45,
+    "comments": 34
    },
    "tags": [],
    "firstSeen": "2026-12-22T08:58:13.819Z",
@@ -55974,14 +55974,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.5,
+     "momentum": 7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.6
+    "total": 1.7
    }
   },
   "hackernews:50978303": {
@@ -56046,8 +56046,8 @@
    "description": "ForkScript – Algebraic effects and branching in a JavaScript VM.",
    "published": "2026-12-18T20:36:57.000Z",
    "signals": {
-    "points": 30,
-    "comments": 15
+    "points": 34,
+    "comments": 17
    },
    "tags": [],
    "firstSeen": "2026-12-22T08:58:13.819Z",
@@ -56077,14 +56077,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 6.3,
      "market": 2,
      "competition": 5,
      "buildability": 3,
      "local": 2,
      "monetization": 2
     },
-    "total": 3.6
+    "total": 3.7
    }
   },
   "techcrunch:/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade": {
@@ -56148,7 +56148,7 @@
    "description": "iPhone app by Google. Category: Productivity. Now #11 in US top free apps.",
    "published": "2026-12-22T08:58:13.651Z",
    "signals": {
-    "chartRank": 11
+    "chartRank": 14
    },
    "tags": [
     "Productivity"
@@ -56180,14 +56180,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 9.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2.4
+    "total": 2.3
    }
   },
   "appstore:6504849169": {
@@ -56352,6 +56352,502 @@
    },
    "seenIn": [
     "appstore"
+   ]
+  },
+  "hackernews:51019279": {
+   "id": "hackernews:51019279",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "CeDesk",
+   "url": "https://github.com/Cevanos/CeDesk",
+   "description": "CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom.",
+   "published": "2026-12-23T06:41:55.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 19
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51017713": {
+   "id": "hackernews:51017713",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Kitbash-UI, UI component library for your software dev factories",
+   "url": "https://github.com/plattegruber/kitbash-ui",
+   "description": "Kitbash-UI, UI component library for your software dev factories. Hi all! I made a reusable UI component library for your software development factories/multi agent workflows/whatever we're calling them now so that you can focus on the interesting bits. It's got the basic stuff, plus: - isometric factory components: conveyor belts, crates, structures, etc. - a customizable critter generator if you keep long-lived agents around - agentic chat components, project views, and some custom charts - components are copied via the shadcn cli rather than imported as a package. React and Svelte supported. Demo: https://plattegruber.github.io/kitbash-ui/",
+   "published": "2026-12-23T02:52:30.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51015424": {
+   "id": "hackernews:51015424",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Dead-simple tech support for your parents",
+   "url": "https://github.com/cyranohelp/cyrano",
+   "description": "Dead-simple tech support for your parents. I've made this for my 84-yo almost-tech-illiterate dad (whom I set up with Xubuntu, which is actually a great distro for people like him). It seems to be working well for him, so I thought to make a more polished open source version. Short demo here: https://youtu.be/ucFWOixTUaA",
+   "published": "2026-12-22T23:08:23.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51013633": {
+   "id": "hackernews:51013633",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Self-hosted web scraping engine that bypasses any captcha and challenge",
+   "url": "https://github.com/germondai/trawl",
+   "description": "Self-hosted web scraping engine that bypasses any captcha and challenge.",
+   "published": "2026-12-22T21:10:54.000Z",
+   "signals": {
+    "points": 27,
+    "comments": 13
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51011417": {
+   "id": "hackernews:51011417",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Lone Lisp, a Freestanding Lisp for Linux",
+   "url": "https://github.com/lone-lang/lone",
+   "description": "Lone Lisp, a Freestanding Lisp for Linux. Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https://news.ycombinator.com/item?id=38170766",
+   "published": "2026-12-22T18:58:47.000Z",
+   "signals": {
+    "points": 44,
+    "comments": 12
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51010356": {
+   "id": "hackernews:51010356",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Walk through Apple's first office",
+   "url": "https://www.designshippers.com/apple/#walk",
+   "description": "Walk through Apple's first office.",
+   "published": "2026-12-22T17:47:17.000Z",
+   "signals": {
+    "points": 55,
+    "comments": 7
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51010129": {
+   "id": "hackernews:51010129",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Paraph",
+   "url": "https://github.com/mr-karan/paraph",
+   "description": "Paraph – Self-hosted Google Docs-style collaboration for Markdown.",
+   "published": "2026-12-22T17:33:23.000Z",
+   "signals": {
+    "points": 61,
+    "comments": 12
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51009572": {
+   "id": "hackernews:51009572",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Counting tree rotations without rotating the tree",
+   "url": "https://enesunal.github.io/19states/",
+   "description": "Counting tree rotations without rotating the tree.",
+   "published": "2026-12-22T16:57:38.000Z",
+   "signals": {
+    "points": 24,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51008514": {
+   "id": "hackernews:51008514",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Native macOS Immich App",
+   "url": "https://semblense.ricobeck.de",
+   "description": "Native macOS Immich App. I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.",
+   "published": "2026-12-22T15:53:08.000Z",
+   "signals": {
+    "points": 89,
+    "comments": 25
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51007158": {
+   "id": "hackernews:51007158",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A benchmark for Libc string/memory functions",
+   "url": "https://github.com/ClickHouse/libcBench",
+   "description": "A benchmark for Libc string/memory functions. When switching between different libc implementations, like glibc, musl, llvm-libc, and cosmopolitan-libc, the main problem is the performance of functions like memcpy, memchr, and similar. It is extremely hard to test these functions because benchmarks ",
+   "published": "2026-12-22T14:25:01.000Z",
+   "signals": {
+    "points": 22,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Libc Benchmark",
+    "summary": "A benchmark for Libc string and memory functions performance.",
+    "customer": "Software developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Very niche developer tool.",
+     "competition": "Low interest from mainstream.",
+     "buildability": "Requires deep low-level programming.",
+     "local": "Not relevant to local needs.",
+     "monetization": "Hard to monetize open source tools."
+    },
+    "localIdea": "Not viable for Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 2,
+     "competition": 5,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 3.4
+   }
+  },
+  "hackernews:51006898": {
+   "id": "hackernews:51006898",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "url": "https://apollo.rokas.dev/",
+   "description": "Endless focus music mixed with voices from Apollo 11 Mission Control. Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here",
+   "published": "2026-12-22T14:07:34.000Z",
+   "signals": {
+    "points": 71,
+    "comments": 35
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Space Focus Audio",
+    "summary": "Ambient focus music mixed with historic space mission control voice recordings.",
+    "customer": "Students and office workers",
+    "businessModel": "Subscriptions and ads",
+    "category": "Productivity",
+    "geography": "UK",
+    "scores": {
+     "market": 5,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Large market for focus apps.",
+     "competition": "Many lofi and focus sites exist.",
+     "buildability": "Easy web audio project.",
+     "local": "Can be localized easily into Russian and Uzbek.",
+     "monetization": "Ads and premium sounds."
+    },
+    "localIdea": "Build a focus audio web app with local sounds like Tashkent metro or nature, integrated with local payment systems like Click."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 5,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 4
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51003559": {
+   "id": "hackernews:51003559",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Hyvector",
+   "url": "https://news.ycombinator.com/item?id=51003559",
+   "description": "Hyvector – a modern SVG editor, released at the worst possible time. Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the w",
+   "published": "2026-12-22T08:44:37.000Z",
+   "signals": {
+    "points": 46,
+    "comments": 15
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Hyvector",
+    "summary": "A modern web-based SVG vector graphics editor.",
+    "customer": "Designers and illustrators",
+    "businessModel": "Freemium SaaS",
+    "category": "Design Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 3,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Large global design market.",
+     "competition": "Dominated by giants like Figma and Adobe.",
+     "buildability": "Hard to build a full vector editor.",
+     "local": "Can be used by local design agencies.",
+     "monetization": "Monthly subscription model."
+    },
+    "localIdea": "Create a simple vector template marketplace for local designers integrated with Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.8,
+     "market": 6,
+     "competition": 3,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 5.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50995450": {
+   "id": "hackernews:50995450",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "BreadPilot Update v0.6.1",
+   "url": "https://github.com/Prestical/BreadPilot",
+   "description": "BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno.",
+   "published": "2026-12-21T19:21:41.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "BreadPilot",
+    "summary": "A 3D electronics lab simulation for Pico and Arduino.",
+    "customer": "Students and hardware hobbyists",
+    "businessModel": "Freemium software",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Growing STEM education market.",
+     "competition": "Few 3D browser electronics labs.",
+     "buildability": "Requires 3D graphics and physics engine.",
+     "local": "Great for local technical universities and schools.",
+     "monetization": "Paid features for schools and teachers."
+    },
+    "localIdea": "Partner with Uzbek technical universities to teach electronics using a local language 3D simulator."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 5,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 5.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:50991571": {
+   "id": "hackernews:50991571",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "DuoInput",
+   "url": "https://github.com/Eginn-33/DuoInput",
+   "description": "DuoInput – share one keyboard and mouse between Mac and Windows.",
+   "published": "2026-12-21T15:01:32.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 6
+   },
+   "tags": [],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "DuoInput",
+    "summary": "Tool to share one keyboard and mouse between Mac and Windows computers.",
+    "customer": "Multi-device professionals",
+    "businessModel": "One-time software purchase",
+    "category": "Hardware Accessories",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Millions use both Mac and PC.",
+     "competition": "Existing tools like Synergy and Barrier.",
+     "buildability": "Needs low-level OS input control.",
+     "local": "Useful for local developers using mixed setups.",
+     "monetization": "Direct software license sales."
+    },
+    "localIdea": "Resell or localize cross-platform peripheral sharing tools for local IT hubs and developers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 6,
+     "competition": 6,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "ycombinator:sesa": {
+   "id": "ycombinator:sesa",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "SESA",
+   "url": "https://www.usesesa.com/",
+   "description": "AI requirements management for construction. SESA is an AI requirements management platform for construction. Every major project has thousands of requirements buried in its contracts, and today teams track them by hand in spreadsheets, so things get missed and turn into costly rework and disputes. SESA tracks requirements through construction and proves each one was met.",
+   "published": "2026-12-23T03:34:53.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "Real Estate and Construction",
+    "GovTech",
+    "Construction",
+    "Infrastructure",
+    "AI"
+   ],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": null,
+   "score": null
+  },
+  "ycombinator:satorus-group": {
+   "id": "ycombinator:satorus-group",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Satorus Group",
+   "url": "https://www.satorusgroup.com/",
+   "description": "AI-powered intelligence investigations for risk and security.",
+   "published": "2026-12-22T11:19:45.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 5
+   },
+   "tags": [
+    "B2B",
+    "SaaS",
+    "Analytics",
+    "Security"
+   ],
+   "firstSeen": "2026-12-23T08:50:14.245Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Satorus Group",
+    "summary": "AI-powered intelligence investigations for corporate risk and security.",
+    "customer": "Enterprise risk teams",
+    "businessModel": "B2B SaaS subscription",
+    "category": "Security",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "High demand from large enterprises.",
+     "competition": "Few AI security analytics tools.",
+     "buildability": "Complex AI system requiring time.",
+     "local": "Useful for local banks and large conglomerates.",
+     "monetization": "High-ticket enterprise SaaS contracts."
+    },
+    "localIdea": "Launch an AI risk assessment tool for local banks and logistics companies in Uzbekistan to check partner reliability."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 6,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 9
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "ycombinator"
    ]
   }
  }

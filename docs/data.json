@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:58:43.386Z",
+ "updated": "2026-12-23T08:50:36.729Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 42
+   "count": 49
   },
   "ycombinator": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "techcrunch": {
    "ok": true,
-   "count": 17
+   "count": 12
   },
   "appstore": {
    "ok": true,
-   "count": 15
+   "count": 9
   },
   "producthunt": {
    "ok": true,
@@ -81,6 +81,52 @@
     "monetization": 8
    },
    "total": 8.3
+  },
+  {
+   "id": "hackernews:51000025",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "published": "2026-12-22T00:48:53.000Z",
+   "signals": {
+    "points": 237,
+    "comments": 54
+   },
+   "isOpportunity": true,
+   "name": "Local Voice TTS Engine",
+   "summary": "Ultra-fast lightweight text-to-speech engine for Uzbek and Russian",
+   "customer": "Apps and call centers",
+   "businessModel": "API subscription",
+   "category": "AI",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 10,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for local voice automation",
+    "competition": "No local lightweight TTS models",
+    "buildability": "Requires machine learning expertise",
+    "local": "Great fit for Uzbek and Russian languages",
+    "monetization": "B2B API usage fees"
+   },
+   "localIdea": "Fine-tune lightweight TTS models for natural-sounding Uzbek language to power local customer service bots.",
+   "parts": {
+    "momentum": 10,
+    "market": 7,
+    "competition": 8,
+    "buildability": 5,
+    "local": 10,
+    "monetization": 8
+   },
+   "total": 8.2
   },
   {
    "id": "hackernews:50137950",
@@ -505,7 +551,7 @@
    "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 17
+    "chartRank": 16
    },
    "isOpportunity": true,
    "name": "Loyalty App for Local Stores",
@@ -530,58 +576,12 @@
    },
    "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
    "parts": {
-    "momentum": 9.2,
+    "momentum": 9.3,
     "market": 7,
     "competition": 7,
     "buildability": 8,
     "local": 8,
     "monetization": 7
-   },
-   "total": 7.9
-  },
-  {
-   "id": "hackernews:51000025",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-   "url": "https://mesmer.tools/free-tools/tts-generator",
-   "published": "2026-12-22T00:48:53.000Z",
-   "signals": {
-    "points": 150,
-    "comments": 29
-   },
-   "isOpportunity": true,
-   "name": "Local Voice TTS Engine",
-   "summary": "Ultra-fast lightweight text-to-speech engine for Uzbek and Russian",
-   "customer": "Apps and call centers",
-   "businessModel": "API subscription",
-   "category": "AI",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 5,
-    "local": 10,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "High demand for local voice automation",
-    "competition": "No local lightweight TTS models",
-    "buildability": "Requires machine learning expertise",
-    "local": "Great fit for Uzbek and Russian languages",
-    "monetization": "B2B API usage fees"
-   },
-   "localIdea": "Fine-tune lightweight TTS models for natural-sounding Uzbek language to power local customer service bots.",
-   "parts": {
-    "momentum": 9,
-    "market": 7,
-    "competition": 8,
-    "buildability": 5,
-    "local": 10,
-    "monetization": 8
    },
    "total": 7.9
   },
@@ -768,51 +768,6 @@
    "total": 7.8
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 14
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 9.4,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.8
-  },
-  {
    "id": "hackernews:50927560",
    "source": "hackernews",
    "seenIn": [
@@ -823,8 +778,8 @@
    "url": "https://wisdomtable.ai/",
    "published": "2026-12-16T23:02:25.000Z",
    "signals": {
-    "points": 510,
-    "comments": 158
+    "points": 511,
+    "comments": 166
    },
    "isOpportunity": true,
    "name": "Wisdom AI Chat",
@@ -1084,6 +1039,51 @@
     "buildability": 6,
     "local": 8,
     "monetization": 5
+   },
+   "total": 7.7
+  },
+  {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 22
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 9,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
    },
    "total": 7.7
   },
@@ -6857,8 +6857,8 @@
    "url": "https://github.com/jordanful/supergif",
    "published": "2026-12-18T13:13:40.000Z",
    "signals": {
-    "points": 182,
-    "comments": 48
+    "points": 185,
+    "comments": 49
    },
    "isOpportunity": true,
    "name": "Supergif",
@@ -6883,7 +6883,7 @@
    },
    "localIdea": "Build a media compression API for local e-commerce sites in Uzbekistan to speed up page loads.",
    "parts": {
-    "momentum": 9.5,
+    "momentum": 9.6,
     "market": 6,
     "competition": 6,
     "buildability": 7,
@@ -8170,51 +8170,6 @@
     "buildability": 8,
     "local": 7,
     "monetization": 7
-   },
-   "total": 6.9
-  },
-  {
-   "id": "appstore:6800382207",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DFAS myPay",
-   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
-   "published": "2026-12-16T13:30:18.434Z",
-   "signals": {
-    "chartRank": 56
-   },
-   "isOpportunity": true,
-   "name": "DFAS myPay Clone",
-   "summary": "Finance app for military or government employee salary management.",
-   "customer": "Government workers",
-   "businessModel": "B2G software contract",
-   "category": "GovTech",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Large government workforce in Uzbekistan.",
-    "competition": "Few specialized government HR apps.",
-    "buildability": "Requires strict security compliance.",
-    "local": "Needs integration with state systems.",
-    "monetization": "Direct government software sales."
-   },
-   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
-   "parts": {
-    "momentum": 7.3,
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
    },
    "total": 6.9
   },
@@ -11467,6 +11422,51 @@
     "buildability": 6,
     "local": 9,
     "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 68
+   },
+   "isOpportunity": true,
+   "name": "DFAS myPay Clone",
+   "summary": "Finance app for military or government employee salary management.",
+   "customer": "Government workers",
+   "businessModel": "B2G software contract",
+   "category": "GovTech",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large government workforce in Uzbekistan.",
+    "competition": "Few specialized government HR apps.",
+    "buildability": "Requires strict security compliance.",
+    "local": "Needs integration with state systems.",
+    "monetization": "Direct government software sales."
+   },
+   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "parts": {
+    "momentum": 6.7,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
    },
    "total": 6.7
   },
@@ -16485,8 +16485,8 @@
    "url": "https://nergal.se",
    "published": "2026-12-19T10:17:34.000Z",
    "signals": {
-    "points": 19,
-    "comments": 21
+    "points": 20,
+    "comments": 22
    },
    "isOpportunity": true,
    "name": "Voxel Car Game",
@@ -16511,7 +16511,7 @@
    },
    "localIdea": "Launch as a Telegram mini-app with local car models like Damas and Cobalt, monetized via local ad networks.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.5,
     "market": 7,
     "competition": 5,
     "buildability": 7,
@@ -16562,6 +16562,52 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:51006898",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "url": "https://apollo.rokas.dev/",
+   "published": "2026-12-22T14:07:34.000Z",
+   "signals": {
+    "points": 71,
+    "comments": 35
+   },
+   "isOpportunity": true,
+   "name": "Space Focus Audio",
+   "summary": "Ambient focus music mixed with historic space mission control voice recordings.",
+   "customer": "Students and office workers",
+   "businessModel": "Subscriptions and ads",
+   "category": "Productivity",
+   "geography": "UK",
+   "scores": {
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Large market for focus apps.",
+    "competition": "Many lofi and focus sites exist.",
+    "buildability": "Easy web audio project.",
+    "local": "Can be localized easily into Russian and Uzbek.",
+    "monetization": "Ads and premium sounds."
+   },
+   "localIdea": "Build a focus audio web app with local sounds like Tashkent metro or nature, integrated with local payment systems like Click.",
+   "parts": {
+    "momentum": 7.8,
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 4
    },
    "total": 6.3
   },
@@ -17574,6 +17620,98 @@
    "total": 6.2
   },
   {
+   "id": "hackernews:50924255",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A relief map you can pour water on",
+   "url": "https://tactile.earth/cloudburst/",
+   "published": "2026-12-16T19:01:09.000Z",
+   "signals": {
+    "points": 102,
+    "comments": 20
+   },
+   "isOpportunity": true,
+   "name": "Interactive Relief Map",
+   "summary": "Physical relief map simulation where users pour water to see weather effects.",
+   "customer": "Schools, museums, geography enthusiasts",
+   "businessModel": "E-commerce hardware and software kits",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 9,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche educational toy and museum exhibit market.",
+    "competition": "Very few hardware-software mapping toys.",
+    "buildability": "Requires physical manufacturing and spatial sensors.",
+    "local": "Good for modernizing geography classes in Uzbek schools.",
+    "monetization": "One-time hardware sales limit recurring revenue."
+   },
+   "localIdea": "Create an interactive topography map kit of Uzbekistan's mountains and rivers for local schools to teach geography using augmented reality.",
+   "parts": {
+    "momentum": 8.3,
+    "market": 4,
+    "competition": 9,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 6
+   },
+   "total": 6.2
+  },
+  {
+   "id": "ycombinator:satorus-group",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Satorus Group",
+   "url": "https://www.satorusgroup.com/",
+   "published": "2026-12-22T11:19:45.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 5
+   },
+   "isOpportunity": true,
+   "name": "Satorus Group",
+   "summary": "AI-powered intelligence investigations for corporate risk and security.",
+   "customer": "Enterprise risk teams",
+   "businessModel": "B2B SaaS subscription",
+   "category": "Security",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "High demand from large enterprises.",
+    "competition": "Few AI security analytics tools.",
+    "buildability": "Complex AI system requiring time.",
+    "local": "Useful for local banks and large conglomerates.",
+    "monetization": "High-ticket enterprise SaaS contracts."
+   },
+   "localIdea": "Launch an AI risk assessment tool for local banks and logistics companies in Uzbekistan to check partner reliability.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 6,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 9
+   },
+   "total": 6.2
+  },
+  {
    "id": "hackernews:50631791",
    "source": "hackernews",
    "seenIn": [
@@ -18488,52 +18626,6 @@
     "buildability": 4,
     "local": 7,
     "monetization": 7
-   },
-   "total": 6.1
-  },
-  {
-   "id": "hackernews:50924255",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "A relief map you can pour water on",
-   "url": "https://tactile.earth/cloudburst/",
-   "published": "2026-12-16T19:01:09.000Z",
-   "signals": {
-    "points": 100,
-    "comments": 18
-   },
-   "isOpportunity": true,
-   "name": "Interactive Relief Map",
-   "summary": "Physical relief map simulation where users pour water to see weather effects.",
-   "customer": "Schools, museums, geography enthusiasts",
-   "businessModel": "E-commerce hardware and software kits",
-   "category": "EdTech",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 9,
-    "buildability": 3,
-    "local": 6,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Niche educational toy and museum exhibit market.",
-    "competition": "Very few hardware-software mapping toys.",
-    "buildability": "Requires physical manufacturing and spatial sensors.",
-    "local": "Good for modernizing geography classes in Uzbek schools.",
-    "monetization": "One-time hardware sales limit recurring revenue."
-   },
-   "localIdea": "Create an interactive topography map kit of Uzbekistan's mountains and rivers for local schools to teach geography using augmented reality.",
-   "parts": {
-    "momentum": 8.2,
-    "market": 4,
-    "competition": 9,
-    "buildability": 3,
-    "local": 6,
-    "monetization": 6
    },
    "total": 6.1
   },
@@ -19742,7 +19834,7 @@
    "published": "2026-12-20T02:41:07.000Z",
    "signals": {
     "points": 17,
-    "comments": 10
+    "comments": 11
    },
    "isOpportunity": true,
    "name": "Color Matching Game",
@@ -21015,6 +21107,52 @@
    "total": 5.9
   },
   {
+   "id": "hackernews:50991571",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "DuoInput",
+   "url": "https://github.com/Eginn-33/DuoInput",
+   "published": "2026-12-21T15:01:32.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "DuoInput",
+   "summary": "Tool to share one keyboard and mouse between Mac and Windows computers.",
+   "customer": "Multi-device professionals",
+   "businessModel": "One-time software purchase",
+   "category": "Hardware Accessories",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions use both Mac and PC.",
+    "competition": "Existing tools like Synergy and Barrier.",
+    "buildability": "Needs low-level OS input control.",
+    "local": "Useful for local developers using mixed setups.",
+    "monetization": "Direct software license sales."
+   },
+   "localIdea": "Resell or localize cross-platform peripheral sharing tools for local IT hubs and developers.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 6,
+    "competition": 6,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -21577,8 +21715,8 @@
    "url": "https://news.ycombinator.com/item?id=50975131",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 480,
-    "comments": 211
+    "points": 483,
+    "comments": 214
    },
    "isOpportunity": true,
    "name": "Canvas Browser",
@@ -22943,6 +23081,52 @@
    "total": 5.5
   },
   {
+   "id": "hackernews:50995450",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "BreadPilot Update v0.6.1",
+   "url": "https://github.com/Prestical/BreadPilot",
+   "published": "2026-12-21T19:21:41.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "BreadPilot",
+   "summary": "A 3D electronics lab simulation for Pico and Arduino.",
+   "customer": "Students and hardware hobbyists",
+   "businessModel": "Freemium software",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing STEM education market.",
+    "competition": "Few 3D browser electronics labs.",
+    "buildability": "Requires 3D graphics and physics engine.",
+    "local": "Great for local technical universities and schools.",
+    "monetization": "Paid features for schools and teachers."
+   },
+   "localIdea": "Partner with Uzbek technical universities to teach electronics using a local language 3D simulator.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 5,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 5
+   },
+   "total": 5.5
+  },
+  {
    "id": "ycombinator:orikata-bio-pbc",
    "source": "ycombinator",
    "seenIn": [
@@ -23259,6 +23443,52 @@
     "buildability": 2,
     "local": 7,
     "monetization": 8
+   },
+   "total": 5.4
+  },
+  {
+   "id": "hackernews:51003559",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Hyvector",
+   "url": "https://news.ycombinator.com/item?id=51003559",
+   "published": "2026-12-22T08:44:37.000Z",
+   "signals": {
+    "points": 46,
+    "comments": 15
+   },
+   "isOpportunity": true,
+   "name": "Hyvector",
+   "summary": "A modern web-based SVG vector graphics editor.",
+   "customer": "Designers and illustrators",
+   "businessModel": "Freemium SaaS",
+   "category": "Design Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 3,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large global design market.",
+    "competition": "Dominated by giants like Figma and Adobe.",
+    "buildability": "Hard to build a full vector editor.",
+    "local": "Can be used by local design agencies.",
+    "monetization": "Monthly subscription model."
+   },
+   "localIdea": "Create a simple vector template marketplace for local designers integrated with Payme.",
+   "parts": {
+    "momentum": 6.8,
+    "market": 6,
+    "competition": 3,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 7
    },
    "total": 5.4
   },
