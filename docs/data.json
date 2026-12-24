@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:50:36.729Z",
+ "updated": "2026-12-24T08:55:36.612Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 49
+   "count": 55
   },
   "ycombinator": {
    "ok": true,
-   "count": 52
+   "count": 48
   },
   "techcrunch": {
    "ok": true,
-   "count": 12
+   "count": 7
   },
   "appstore": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "producthunt": {
    "ok": true,
@@ -93,8 +93,8 @@
    "url": "https://mesmer.tools/free-tools/tts-generator",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 237,
-    "comments": 54
+    "points": 242,
+    "comments": 56
    },
    "isOpportunity": true,
    "name": "Local Voice TTS Engine",
@@ -551,7 +551,7 @@
    "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 16
+    "chartRank": 17
    },
    "isOpportunity": true,
    "name": "Loyalty App for Local Stores",
@@ -576,7 +576,7 @@
    },
    "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
    "parts": {
-    "momentum": 9.3,
+    "momentum": 9.2,
     "market": 7,
     "competition": 7,
     "buildability": 8,
@@ -1043,51 +1043,6 @@
    "total": 7.7
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 22
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 9,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.7
-  },
-  {
    "id": "hackernews:50854572",
    "source": "hackernews",
    "seenIn": [
@@ -1544,6 +1499,51 @@
     "buildability": 7,
     "local": 8,
     "monetization": 8
+   },
+   "total": 7.6
+  },
+  {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 28
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 8.7,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
    },
    "total": 7.6
   },
@@ -6576,51 +6576,6 @@
    "total": 7
   },
   {
-   "id": "appstore:1058959277",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Uber Eats: Food & Groceries",
-   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 93
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Quick Commerce",
-   "summary": "On-demand delivery of groceries and restaurant meals.",
-   "customer": "Busy city dwellers.",
-   "businessModel": "Delivery fees and supplier commissions.",
-   "category": "Food & Drink",
-   "geography": "Major Uzbek cities",
-   "scores": {
-    "market": 9,
-    "competition": 6,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing middle class in Tashkent and Samarkand.",
-    "competition": "Established players present, but market is still expanding.",
-    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
-    "local": "High smartphone penetration and reliance on mobile payments.",
-    "monetization": "Markup on goods and delivery fees."
-   },
-   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
-   "parts": {
-    "momentum": 5.4,
-    "market": 9,
-    "competition": 6,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7
-  },
-  {
    "id": "appstore:6743733488",
    "source": "appstore",
    "seenIn": [
@@ -6857,7 +6812,7 @@
    "url": "https://github.com/jordanful/supergif",
    "published": "2026-12-18T13:13:40.000Z",
    "signals": {
-    "points": 185,
+    "points": 186,
     "comments": 49
    },
    "isOpportunity": true,
@@ -7765,6 +7720,51 @@
    "total": 6.9
   },
   {
+   "id": "appstore:1058959277",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Uber Eats: Food & Groceries",
+   "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Quick Commerce",
+   "summary": "On-demand delivery of groceries and restaurant meals.",
+   "customer": "Busy city dwellers.",
+   "businessModel": "Delivery fees and supplier commissions.",
+   "category": "Food & Drink",
+   "geography": "Major Uzbek cities",
+   "scores": {
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing middle class in Tashkent and Samarkand.",
+    "competition": "Established players present, but market is still expanding.",
+    "buildability": "Needs logistics software, warehousing, and delivery fleet.",
+    "local": "High smartphone penetration and reliance on mobile payments.",
+    "monetization": "Markup on goods and delivery fees."
+   },
+   "localIdea": "Start with dark stores in central Tashkent offering fast grocery delivery within 20 minutes.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 9,
+    "competition": 6,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
    "id": "hackernews:50785564",
    "source": "hackernews",
    "seenIn": [
@@ -8170,6 +8170,51 @@
     "buildability": 8,
     "local": 7,
     "monetization": 7
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 52
+   },
+   "isOpportunity": true,
+   "name": "DFAS myPay Clone",
+   "summary": "Finance app for military or government employee salary management.",
+   "customer": "Government workers",
+   "businessModel": "B2G software contract",
+   "category": "GovTech",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large government workforce in Uzbekistan.",
+    "competition": "Few specialized government HR apps.",
+    "buildability": "Requires strict security compliance.",
+    "local": "Needs integration with state systems.",
+    "monetization": "Direct government software sales."
+   },
+   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "parts": {
+    "momentum": 7.5,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
    },
    "total": 6.9
   },
@@ -11117,7 +11162,7 @@
    "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
    "published": "2026-12-06T10:26:26.790Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 93
    },
    "isOpportunity": true,
    "name": "Universal Smart TV Remote",
@@ -11142,7 +11187,7 @@
    },
    "localIdea": "Translate fully to Uzbek and Russian, support popular cheap TV brands sold in local bazaars.",
    "parts": {
-    "momentum": 5.6,
+    "momentum": 5.4,
     "market": 7,
     "competition": 6,
     "buildability": 8,
@@ -11426,47 +11471,47 @@
    "total": 6.7
   },
   {
-   "id": "appstore:6800382207",
+   "id": "appstore:1179744119",
    "source": "appstore",
    "seenIn": [
     "appstore"
    ],
    "kind": "startup",
-   "title": "DFAS myPay",
-   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
-   "published": "2026-12-16T13:30:18.434Z",
+   "title": "Frameo",
+   "url": "https://apps.apple.com/us/app/frameo/id1179744119",
+   "published": "2026-12-21T08:58:39.922Z",
    "signals": {
-    "chartRank": 68
+    "chartRank": 65
    },
    "isOpportunity": true,
-   "name": "DFAS myPay Clone",
-   "summary": "Finance app for military or government employee salary management.",
-   "customer": "Government workers",
-   "businessModel": "B2G software contract",
-   "category": "GovTech",
-   "geography": "USA",
+   "name": "Frameo",
+   "summary": "Wi-Fi digital photo frame app for sharing family photos.",
+   "customer": "Families and elderly relatives",
+   "businessModel": "Hardware sales bundled with app subscription",
+   "category": "Consumer App",
+   "geography": "Global",
    "scores": {
     "market": 7,
-    "competition": 8,
+    "competition": 5,
     "buildability": 6,
-    "local": 5,
-    "monetization": 8
+    "local": 8,
+    "monetization": 7
    },
    "reasons": {
-    "market": "Large government workforce in Uzbekistan.",
-    "competition": "Few specialized government HR apps.",
-    "buildability": "Requires strict security compliance.",
-    "local": "Needs integration with state systems.",
-    "monetization": "Direct government software sales."
+    "market": "Growing middle class loves family sharing.",
+    "competition": "Few local players in smart home frames.",
+    "buildability": "Software is easy, hardware sourcing takes time.",
+    "local": "Great for gifting to parents and grandparents in Uzbekistan.",
+    "monetization": "Sell frames directly with local delivery."
    },
-   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "localIdea": "Partner with local electronics stores to sell branded frames that connect easily via a mobile app using Uzum or Click payments.",
    "parts": {
-    "momentum": 6.7,
+    "momentum": 6.8,
     "market": 7,
-    "competition": 8,
+    "competition": 5,
     "buildability": 6,
-    "local": 5,
-    "monetization": 8
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.7
   },
@@ -15328,6 +15373,52 @@
    "total": 6.4
   },
   {
+   "id": "hackernews:51006898",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "url": "https://apollo.rokas.dev/",
+   "published": "2026-12-22T14:07:34.000Z",
+   "signals": {
+    "points": 74,
+    "comments": 38
+   },
+   "isOpportunity": true,
+   "name": "Space Focus Audio",
+   "summary": "Ambient focus music mixed with historic space mission control voice recordings.",
+   "customer": "Students and office workers",
+   "businessModel": "Subscriptions and ads",
+   "category": "Productivity",
+   "geography": "UK",
+   "scores": {
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Large market for focus apps.",
+    "competition": "Many lofi and focus sites exist.",
+    "buildability": "Easy web audio project.",
+    "local": "Can be localized easily into Russian and Uzbek.",
+    "monetization": "Ads and premium sounds."
+   },
+   "localIdea": "Build a focus audio web app with local sounds like Tashkent metro or nature, integrated with local payment systems like Click.",
+   "parts": {
+    "momentum": 7.9,
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 5,
+    "monetization": 4
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -16517,97 +16608,6 @@
     "buildability": 7,
     "local": 8,
     "monetization": 5
-   },
-   "total": 6.3
-  },
-  {
-   "id": "appstore:1179744119",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Frameo",
-   "url": "https://apps.apple.com/us/app/frameo/id1179744119",
-   "published": "2026-12-21T08:58:39.922Z",
-   "signals": {
-    "chartRank": 93
-   },
-   "isOpportunity": true,
-   "name": "Frameo",
-   "summary": "Wi-Fi digital photo frame app for sharing family photos.",
-   "customer": "Families and elderly relatives",
-   "businessModel": "Hardware sales bundled with app subscription",
-   "category": "Consumer App",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 5,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing middle class loves family sharing.",
-    "competition": "Few local players in smart home frames.",
-    "buildability": "Software is easy, hardware sourcing takes time.",
-    "local": "Great for gifting to parents and grandparents in Uzbekistan.",
-    "monetization": "Sell frames directly with local delivery."
-   },
-   "localIdea": "Partner with local electronics stores to sell branded frames that connect easily via a mobile app using Uzum or Click payments.",
-   "parts": {
-    "momentum": 5.4,
-    "market": 7,
-    "competition": 5,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 6.3
-  },
-  {
-   "id": "hackernews:51006898",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Endless focus music mixed with voices from Apollo 11 Mission Control",
-   "url": "https://apollo.rokas.dev/",
-   "published": "2026-12-22T14:07:34.000Z",
-   "signals": {
-    "points": 71,
-    "comments": 35
-   },
-   "isOpportunity": true,
-   "name": "Space Focus Audio",
-   "summary": "Ambient focus music mixed with historic space mission control voice recordings.",
-   "customer": "Students and office workers",
-   "businessModel": "Subscriptions and ads",
-   "category": "Productivity",
-   "geography": "UK",
-   "scores": {
-    "market": 5,
-    "competition": 7,
-    "buildability": 8,
-    "local": 5,
-    "monetization": 4
-   },
-   "reasons": {
-    "market": "Large market for focus apps.",
-    "competition": "Many lofi and focus sites exist.",
-    "buildability": "Easy web audio project.",
-    "local": "Can be localized easily into Russian and Uzbek.",
-    "monetization": "Ads and premium sounds."
-   },
-   "localIdea": "Build a focus audio web app with local sounds like Tashkent metro or nature, integrated with local payment systems like Click.",
-   "parts": {
-    "momentum": 7.8,
-    "market": 5,
-    "competition": 7,
-    "buildability": 8,
-    "local": 5,
-    "monetization": 4
    },
    "total": 6.3
   },
@@ -19869,6 +19869,52 @@
    "total": 6
   },
   {
+   "id": "hackernews:50991571",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "DuoInput",
+   "url": "https://github.com/Eginn-33/DuoInput",
+   "published": "2026-12-21T15:01:32.000Z",
+   "signals": {
+    "points": 25,
+    "comments": 7
+   },
+   "isOpportunity": true,
+   "name": "DuoInput",
+   "summary": "Tool to share one keyboard and mouse between Mac and Windows computers.",
+   "customer": "Multi-device professionals",
+   "businessModel": "One-time software purchase",
+   "category": "Hardware Accessories",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions use both Mac and PC.",
+    "competition": "Existing tools like Synergy and Barrier.",
+    "buildability": "Needs low-level OS input control.",
+    "local": "Useful for local developers using mixed setups.",
+    "monetization": "Direct software license sales."
+   },
+   "localIdea": "Resell or localize cross-platform peripheral sharing tools for local IT hubs and developers.",
+   "parts": {
+    "momentum": 5.7,
+    "market": 6,
+    "competition": 6,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6
+  },
+  {
    "id": "hackernews:50642300",
    "source": "hackernews",
    "seenIn": [
@@ -21107,52 +21153,6 @@
    "total": 5.9
   },
   {
-   "id": "hackernews:50991571",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "DuoInput",
-   "url": "https://github.com/Eginn-33/DuoInput",
-   "published": "2026-12-21T15:01:32.000Z",
-   "signals": {
-    "points": 20,
-    "comments": 6
-   },
-   "isOpportunity": true,
-   "name": "DuoInput",
-   "summary": "Tool to share one keyboard and mouse between Mac and Windows computers.",
-   "customer": "Multi-device professionals",
-   "businessModel": "One-time software purchase",
-   "category": "Hardware Accessories",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 6,
-    "buildability": 6,
-    "local": 6,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions use both Mac and PC.",
-    "competition": "Existing tools like Synergy and Barrier.",
-    "buildability": "Needs low-level OS input control.",
-    "local": "Useful for local developers using mixed setups.",
-    "monetization": "Direct software license sales."
-   },
-   "localIdea": "Resell or localize cross-platform peripheral sharing tools for local IT hubs and developers.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 6,
-    "competition": 6,
-    "buildability": 6,
-    "local": 6,
-    "monetization": 7
-   },
-   "total": 5.9
-  },
-  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -21716,7 +21716,7 @@
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
     "points": 483,
-    "comments": 214
+    "comments": 215
    },
    "isOpportunity": true,
    "name": "Canvas Browser",
@@ -23091,7 +23091,7 @@
    "url": "https://github.com/Prestical/BreadPilot",
    "published": "2026-12-21T19:21:41.000Z",
    "signals": {
-    "points": 18,
+    "points": 20,
     "comments": 1
    },
    "isOpportunity": true,
@@ -23117,7 +23117,7 @@
    },
    "localIdea": "Partner with Uzbek technical universities to teach electronics using a local language 3D simulator.",
    "parts": {
-    "momentum": 5.1,
+    "momentum": 5.3,
     "market": 5,
     "competition": 6,
     "buildability": 5,
@@ -23457,8 +23457,8 @@
    "url": "https://news.ycombinator.com/item?id=51003559",
    "published": "2026-12-22T08:44:37.000Z",
    "signals": {
-    "points": 46,
-    "comments": 15
+    "points": 47,
+    "comments": 16
    },
    "isOpportunity": true,
    "name": "Hyvector",
@@ -23483,7 +23483,7 @@
    },
    "localIdea": "Create a simple vector template marketplace for local designers integrated with Payme.",
    "parts": {
-    "momentum": 6.8,
+    "momentum": 6.9,
     "market": 6,
     "competition": 3,
     "buildability": 4,
