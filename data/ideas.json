@@ -42602,7 +42602,7 @@
    "description": "iPhone app by Shenzhen Intellirocks Tech Co. Ltd.. Category: Utilities. Now #97 in US top free apps.",
    "published": "2026-12-04T03:14:55.269Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 92
    },
    "tags": [
     "Utilities"
@@ -42634,7 +42634,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.5,
      "market": 7,
      "competition": 7,
      "buildability": 4,
@@ -42656,7 +42656,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity, Utilities. Now #98 in US top free apps.",
    "published": "2026-12-04T03:14:55.269Z",
    "signals": {
-    "chartRank": 98
+    "chartRank": 99
    },
    "tags": [
     "Productivity",
@@ -42689,7 +42689,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.1,
      "market": 5,
      "competition": 2,
      "buildability": 2,
@@ -44877,7 +44877,7 @@
    "description": "iPhone app by PlayStation Mobile Inc.. Category: Entertainment, Games. Now #88 in US top free apps.",
    "published": "2026-12-06T10:26:26.790Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 64
    },
    "tags": [
     "Entertainment",
@@ -44910,14 +44910,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 6.9,
      "market": 6,
      "competition": 2,
      "buildability": 3,
      "local": 3,
      "monetization": 2
     },
-    "total": 4
+    "total": 4.3
    }
   },
   "appstore:1182474649": {
@@ -45775,7 +45775,7 @@
    "description": "iPhone app by ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.. Category: Shopping, Business. Now #88 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 96
    },
    "tags": [
     "Shopping",
@@ -45808,7 +45808,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.3,
      "market": 9,
      "competition": 3,
      "buildability": 2,
@@ -46568,7 +46568,7 @@
    "description": "iPhone app by Oura Health Oy. Category: Health & Fitness, Lifestyle. Now #66 in US top free apps.",
    "published": "2026-12-08T13:17:13.352Z",
    "signals": {
-    "chartRank": 66
+    "chartRank": 23
    },
    "tags": [
     "Health & Fitness",
@@ -46601,14 +46601,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.8,
+     "momentum": 8.9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.7
+    "total": 2.2
    }
   },
   "appstore:417356701": {
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 28
+    "chartRank": 40
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.7,
+     "momentum": 8.1,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.6
+    "total": 7.5
    },
    "seenIn": [
     "appstore"
@@ -54000,7 +54000,7 @@
    "published": "2026-12-18T19:57:18.000Z",
    "signals": {
     "points": 424,
-    "comments": 122
+    "comments": 123
    },
    "tags": [],
    "firstSeen": "2026-12-19T07:57:21.641Z",
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 17
+    "chartRank": 31
    },
    "tags": [
     "Entertainment"
@@ -54504,14 +54504,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 8.5,
      "market": 7,
      "competition": 7,
      "buildability": 8,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.9
+    "total": 7.7
    },
    "seenIn": [
     "appstore"
@@ -55215,8 +55215,8 @@
    "description": "A web browser for going down rabbit holes. Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https:/",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 483,
-    "comments": 215
+    "points": 484,
+    "comments": 216
    },
    "tags": [],
    "firstSeen": "2026-12-21T08:58:40.057Z",
@@ -55790,7 +55790,7 @@
    "description": "Pi, Claude Code and OpenCode plugin that switches when you hit refusals.",
    "published": "2026-12-22T03:39:25.000Z",
    "signals": {
-    "points": 142,
+    "points": 143,
     "comments": 27
    },
    "tags": [],
@@ -55840,7 +55840,7 @@
    "description": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS.",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 242,
+    "points": 243,
     "comments": 56
    },
    "tags": [],
@@ -55893,7 +55893,7 @@
    "description": "Free EU stock prices API thanks to EU reg. MiFID II. This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the",
    "published": "2026-12-21T08:55:01.000Z",
    "signals": {
-    "points": 332,
+    "points": 333,
     "comments": 57
    },
    "tags": [],
@@ -55943,7 +55943,7 @@
    "description": "I built an HTML tool that decodes HN comment history. Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet bing",
    "published": "2026-12-21T00:43:56.000Z",
    "signals": {
-    "points": 48,
+    "points": 49,
     "comments": 34
    },
    "tags": [],
@@ -55993,7 +55993,7 @@
    "description": "Vespin – a Slack style workspace for coding agents. Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack style app for working with your coding agents. Demo: https://www.tella.com/video/vespin-demo-video-h1dia49f Playground: https://vespin.dev/demo Repo (Apache 2.0): https://g",
    "published": "2026-12-20T16:06:19.000Z",
    "signals": {
-    "points": 15,
+    "points": 16,
     "comments": 17
    },
    "tags": [],
@@ -56024,14 +56024,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5,
+     "momentum": 5.1,
      "market": 7,
      "competition": 8,
      "buildability": 7,
      "local": 7,
      "monetization": 8
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "hackernews"
@@ -56148,7 +56148,7 @@
    "description": "iPhone app by Google. Category: Productivity. Now #11 in US top free apps.",
    "published": "2026-12-22T08:58:13.651Z",
    "signals": {
-    "chartRank": 43
+    "chartRank": 89
    },
    "tags": [
     "Productivity"
@@ -56180,14 +56180,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 5.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2
+    "total": 1.4
    }
   },
   "appstore:6504849169": {
@@ -56368,8 +56368,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "CeDesk",
+    "summary": "An MIT-licensed, self-hosted customer support and helpdesk alternative to Zendesk.",
+    "customer": "Small and medium businesses",
+    "businessModel": "Open-core with paid enterprise hosting and support",
+    "category": "SaaS",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Every business needs customer support software.",
+     "competition": "Competes with Chatwoot and expensive SaaS tools.",
+     "buildability": "Achievable MVP for a small dev team.",
+     "local": "Self-hosted appeals to local companies worried about data laws.",
+     "monetization": "Hosting fees and premium enterprise features."
+    },
+    "localIdea": "Offer as a white-label CRM and support desk for Uzbek e-commerce shops, integrated with Telegram bots."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 8,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51017713": {
    "id": "hackernews:51017713",
@@ -56377,16 +56413,52 @@
    "kind": "startup",
    "name": "Kitbash-UI, UI component library for your software dev factories",
    "url": "https://github.com/plattegruber/kitbash-ui",
-   "description": "Kitbash-UI, UI component library for your software dev factories. Hi all! I made a reusable UI component library for your software development factories/multi agent workflows/whatever we're calling them now so that you can focus on the interesting bits. It's got the basic stuff, plus: - isometric factory components: conveyor belts, crates, structures, etc. - a customizable critter generator if you keep long-lived agents around - agentic chat components, project views, and some custom charts - components are copied via the shadcn cli rather than imported as a package. React and Svelte supported. Demo: https://plattegruber.github.io/kitbash-ui/",
+   "description": "Kitbash-UI, UI component library for your software dev factories. Hi all! I made a reusable UI component library for your software development factories/multi agent workflows/whatever we're calling them now so that you can focus on the interesting bits. It's got the basic stuff, plus: - isometric fa",
    "published": "2026-12-23T02:52:30.000Z",
    "signals": {
-    "points": 31,
+    "points": 34,
     "comments": 4
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Kitbash-UI",
+    "summary": "A reusable UI component library with factory-themed elements for multi-agent workflows.",
+    "customer": "Frontend developers and AI agent builders",
+    "businessModel": "Open source with potential sponsorships or templates",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Niche audience building AI agent dashboards.",
+     "competition": "Many UI component libraries exist.",
+     "buildability": "Easy for a frontend dev to assemble and publish.",
+     "local": "Useful for local software outsourcing agencies.",
+     "monetization": "Donations, sponsorships, or premium templates."
+    },
+    "localIdea": "Sell customized UI component kits to local IT outsourcing agencies in Tashkent to speed up client delivery."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.2,
+     "market": 4,
+     "competition": 7,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 3
+    },
+    "total": 5.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51015424": {
    "id": "hackernews:51015424",
@@ -56394,7 +56466,7 @@
    "kind": "startup",
    "name": "Dead-simple tech support for your parents",
    "url": "https://github.com/cyranohelp/cyrano",
-   "description": "Dead-simple tech support for your parents. I've made this for my 84-yo almost-tech-illiterate dad (whom I set up with Xubuntu, which is actually a great distro for people like him). It seems to be working well for him, so I thought to make a more polished open source version. Short demo here: https://youtu.be/ucFWOixTUaA",
+   "description": "Dead-simple tech support for your parents. I've made this for my 84-yo almost-tech-illiterate dad (whom I set up with Xubuntu, which is actually a great distro for people like him). It seems to be working well for him, so I thought to make a more polished open source version. Short demo here: https:",
    "published": "2026-12-22T23:08:23.000Z",
    "signals": {
     "points": 18,
@@ -56402,8 +56474,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Dead-simple tech support for your parents",
+    "summary": "A polished, dead-simple open-source remote tech support tool for elderly users.",
+    "customer": "Families and elderly individuals",
+    "businessModel": "Open source with optional paid managed setup",
+    "category": "Consumer App",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Huge aging population needing digital help.",
+     "competition": "Few simple, non-intrusive parental support tools.",
+     "buildability": "Can be built using existing remote desktop primitives.",
+     "local": "High demand as older generations adopt smartphones in Central Asia.",
+     "monetization": "Hard to charge consumers directly; better as paid setup service."
+    },
+    "localIdea": "Offer a paid concierge setup service in Tashkent for elderly relatives, helping them use government apps."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 7,
+     "competition": 8,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 4
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51013633": {
    "id": "hackernews:51013633",
@@ -56419,8 +56527,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "ScrapeFlow",
+    "summary": "Self-hosted web scraping engine that bypasses captchas.",
+    "customer": "Data analysts and developers",
+    "businessModel": "SaaS subscription or enterprise license",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing demand for web data extraction.",
+     "competition": "Several scraping tools exist, but captcha bypass is valued.",
+     "buildability": "Complex tech requiring advanced scraping and proxy management.",
+     "local": "Useful for local price monitoring and e-commerce analytics in Uzbekistan.",
+     "monetization": "Clear B2B software subscription model."
+    },
+    "localIdea": "Adapt for local e-commerce sites like Uzum to provide automated price intelligence for local retailers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 7,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51011417": {
    "id": "hackernews:51011417",
@@ -56428,7 +56572,7 @@
    "kind": "startup",
    "name": "Lone Lisp, a Freestanding Lisp for Linux",
    "url": "https://github.com/lone-lang/lone",
-   "description": "Lone Lisp, a Freestanding Lisp for Linux. Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three years ago: https://news.ycombinator.com/item?id=38170766",
+   "description": "Lone Lisp, a Freestanding Lisp for Linux. Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three",
    "published": "2026-12-22T18:58:47.000Z",
    "signals": {
     "points": 45,
@@ -56436,8 +56580,41 @@
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Lone Lisp",
+    "summary": "Freestanding Lisp for Linux booting as PID 1.",
+    "customer": "Developers",
+    "businessModel": "None",
+    "category": "Operating Systems",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche operating system component.",
+     "competition": "Low competition because demand is minimal.",
+     "buildability": "Extremely complex systems programming.",
+     "local": "No direct relevance to local market needs.",
+     "monetization": "Open source hobby project."
+    },
+    "localIdea": "Not suitable for a commercial startup in Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.8,
+     "market": 1,
+     "competition": 5,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 3.3
+   }
   },
   "hackernews:51010356": {
    "id": "hackernews:51010356",
@@ -56448,13 +56625,46 @@
    "description": "Walk through Apple's first office.",
    "published": "2026-12-22T17:47:17.000Z",
    "signals": {
-    "points": 59,
-    "comments": 7
+    "points": 61,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Apple Office Tour",
+    "summary": "Walk through Apple's first office.",
+    "customer": "General audience",
+    "businessModel": "None",
+    "category": "Media",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 9,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Purely historical content.",
+     "competition": "Many tech history blogs exist.",
+     "buildability": "Easy to publish content.",
+     "local": "Not relevant to local Uzbek business context.",
+     "monetization": "Ad revenue or sponsorships."
+    },
+    "localIdea": "Not a viable commercial startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 2,
+     "competition": 2,
+     "buildability": 9,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 4.4
+   }
   },
   "hackernews:51010129": {
    "id": "hackernews:51010129",
@@ -56466,12 +56676,48 @@
    "published": "2026-12-22T17:33:23.000Z",
    "signals": {
     "points": 69,
-    "comments": 12
+    "comments": 13
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "MarkdownDocs Hub",
+    "summary": "Self-hosted Google Docs-style collaboration tool for Markdown.",
+    "customer": "Developers and tech writers",
+    "businessModel": "Open-source core with paid cloud hosting",
+    "category": "Collaboration",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Popular demand for privacy-focused document editing.",
+     "competition": "Competing with Notion, Obsidian, and standard docs.",
+     "buildability": "Standard web development with real-time sync.",
+     "local": "Great for local IT companies valuing data privacy and self-hosting.",
+     "monetization": "Managed cloud hosting and enterprise support."
+    },
+    "localIdea": "Offer hosted Markdown collaboration for Uzbek tech companies and remote agencies wanting local data control."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.5,
+     "market": 7,
+     "competition": 6,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51009572": {
    "id": "hackernews:51009572",
@@ -56482,13 +56728,46 @@
    "description": "Counting tree rotations without rotating the tree.",
    "published": "2026-12-22T16:57:38.000Z",
    "signals": {
-    "points": 45,
-    "comments": 3
+    "points": 46,
+    "comments": 5
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Tree Rotations Math",
+    "summary": "Counting tree rotations without rotating the tree.",
+    "customer": "Computer science researchers",
+    "businessModel": "None",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Academic and theoretical computer science topic.",
+     "competition": "Not applicable for commercial competition.",
+     "buildability": "Requires advanced algorithmic research.",
+     "local": "No direct commercial application in Central Asia.",
+     "monetization": "None."
+    },
+    "localIdea": "Not applicable for a startup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 1,
+     "competition": 5,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.2
+   }
   },
   "hackernews:51008514": {
    "id": "hackernews:51008514",
@@ -56499,13 +56778,49 @@
    "description": "Native macOS Immich App. I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.",
    "published": "2026-12-22T15:53:08.000Z",
    "signals": {
-    "points": 93,
-    "comments": 26
+    "points": 94,
+    "comments": 27
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "MacImmich",
+    "summary": "Native macOS app for the self-hosted photo manager Immich.",
+    "customer": "Self-hosting enthusiasts",
+    "businessModel": "Paid app store download or donations",
+    "category": "Consumer Software",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing community of self-hosters and privacy advocates.",
+     "competition": "Few native Mac clients for Immich.",
+     "buildability": "Requires Swift and macOS development skills.",
+     "local": "Appeal to tech-savvy users in Tashkent building home servers.",
+     "monetization": "One-time purchase on the Mac App Store."
+    },
+    "localIdea": "Build a clean native client for popular open-source tools and market it to the local IT community."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.2,
+     "market": 6,
+     "competition": 8,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 6
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51007158": {
    "id": "hackernews:51007158",
@@ -56516,7 +56831,7 @@
    "description": "A benchmark for Libc string/memory functions. When switching between different libc implementations, like glibc, musl, llvm-libc, and cosmopolitan-libc, the main problem is the performance of functions like memcpy, memchr, and similar. It is extremely hard to test these functions because benchmarks ",
    "published": "2026-12-22T14:25:01.000Z",
    "signals": {
-    "points": 48,
+    "points": 50,
     "comments": 4
    },
    "tags": [],
@@ -56547,7 +56862,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.8,
+     "momentum": 6.9,
      "market": 2,
      "competition": 5,
      "buildability": 3,
@@ -56566,8 +56881,8 @@
    "description": "Endless focus music mixed with voices from Apollo 11 Mission Control. Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here",
    "published": "2026-12-22T14:07:34.000Z",
    "signals": {
-    "points": 74,
-    "comments": 38
+    "points": 75,
+    "comments": 39
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
@@ -56775,7 +57090,7 @@
    "kind": "startup",
    "name": "SESA",
    "url": "https://www.usesesa.com/",
-   "description": "AI requirements management for construction. SESA is an AI requirements management platform for construction. Every major project has thousands of requirements buried in its contracts, and today teams track them by hand in spreadsheets, so things get missed and turn into costly rework and disputes. SESA tracks requirements through construction and proves each one was met.",
+   "description": "AI requirements management for construction. SESA is an AI requirements management platform for construction. Every major project has thousands of requirements buried in its contracts, and today teams track them by hand in spreadsheets, so things get missed and turn into costly rework and disputes. ",
    "published": "2026-12-23T03:34:53.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
@@ -56789,8 +57104,44 @@
     "AI"
    ],
    "firstSeen": "2026-12-23T08:50:14.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "SESA",
+    "summary": "An AI requirements management platform for large construction and infrastructure projects.",
+    "customer": "Construction firms and real estate developers",
+    "businessModel": "Enterprise SaaS subscription per project",
+    "category": "B2B SaaS",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "High-value contracts in construction.",
+     "competition": "Very few AI tools specifically for construction specs.",
+     "buildability": "Complex domain requiring AI parsing of heavy legal docs.",
+     "local": "Construction boom in Tashkent creates local demand.",
+     "monetization": "High-ticket B2B annual subscriptions."
+    },
+    "localIdea": "Target large Uzbek construction holding companies managing state infrastructure projects and local tenders."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 8,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 9
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "ycombinator:satorus-group": {
    "id": "ycombinator:satorus-group",
@@ -56859,13 +57210,46 @@
    "description": "Tracking HN sentiment on AI labs and their models.",
    "published": "2026-12-23T17:46:50.000Z",
    "signals": {
-    "points": 429,
-    "comments": 195
+    "points": 487,
+    "comments": 241
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Tracking HN sentiment on AI labs",
+    "summary": "A tracker for public sentiment on artificial intelligence labs.",
+    "customer": "AI researchers and enthusiasts",
+    "businessModel": "None",
+    "category": "Analytics",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 4,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Very narrow audience of tech enthusiasts.",
+     "competition": "Some AI tracking dashboards exist.",
+     "buildability": "Easy to build with web scraping.",
+     "local": "Not relevant to Uzbekistan.",
+     "monetization": "No clear way to make money."
+    },
+    "localIdea": "Not a viable commercial startup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 2,
+     "competition": 4,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 5
+   }
   },
   "hackernews:51023598": {
    "id": "hackernews:51023598",
@@ -56873,16 +57257,49 @@
    "kind": "startup",
    "name": "HN Wrapped 2026",
    "url": "https://hn-wrapped.kadoa.com",
-   "description": "HN Wrapped 2026. With all the challenges we're facing in the brave new post-AI world, I wanted to build something fun. It's an update to the initial HN Wrapped version I built a year ago[0], and based on my proprietary HumorBench© benchmark, Gemini Hydrogen is currently the best (and sometimes scarily accurate) at making jokes about our HN history. Enjoy and let me know if you have any feedback. Happy holidays HN! [0] https://news.ycombinator.com/item?id=46336104",
+   "description": "HN Wrapped 2026. With all the challenges we're facing in the brave new post-AI world, I wanted to build something fun. It's an update to the initial HN Wrapped version I built a year ago[0], and based on my proprietary HumorBench© benchmark, Gemini Hydrogen is currently the best (and sometimes scari",
    "published": "2026-12-23T14:33:23.000Z",
    "signals": {
-    "points": 16,
+    "points": 17,
     "comments": 1
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "HN Wrapped 2026",
+    "summary": "A fun retrospective web tool for Hacker News users based on AI humor benchmarks.",
+    "customer": "Tech community members",
+    "businessModel": "Free project with no monetization",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 9,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche audience of HN readers.",
+     "competition": "Low competition for this exact joke format.",
+     "buildability": "Very easy to build in a few days.",
+     "local": "Irrelevant to the Uzbek market.",
+     "monetization": "No monetization model."
+    },
+    "localIdea": "Adapt as a localized year-in-review for Telegram channels in Uzbekistan, summarizing top local tech chats."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 1,
+     "competition": 9,
+     "buildability": 8,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.4
+   }
   },
   "hackernews:51022963": {
    "id": "hackernews:51022963",
@@ -56893,13 +57310,49 @@
    "description": "Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB.",
    "published": "2026-12-23T13:43:24.000Z",
    "signals": {
-    "points": 318,
-    "comments": 97
+    "points": 335,
+    "comments": 108
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Inferrax",
+    "summary": "A high-performance LLM inference engine running large models on constrained hardware.",
+    "customer": "AI developers and enterprises",
+    "businessModel": "Open source with paid enterprise support and cloud hosting",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Huge demand for running LLMs efficiently.",
+     "competition": "Competing with vLLM, Ollama, and giants.",
+     "buildability": "Requires deep systems programming and math skills.",
+     "local": "Useful for local hosting where cloud APIs are expensive.",
+     "monetization": "Enterprise licensing and cloud management."
+    },
+    "localIdea": "Package local LLM setups for Uzbek government agencies and banks that require data to stay on-premise."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 8,
+     "competition": 4,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51022099": {
    "id": "hackernews:51022099",
@@ -56915,8 +57368,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Jade",
+    "summary": "A local-first Markdown workspace designed for humans and AI agents.",
+    "customer": "Writers, developers, and knowledge workers",
+    "businessModel": "Paid desktop app with subscription for sync",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 3,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing market for AI-assisted note-taking apps.",
+     "competition": "Crowded with Obsidian, Logseq, and Notion.",
+     "buildability": "Can be built by a small team using web tech.",
+     "local": "Markdown works well in any language, including Uzbek.",
+     "monetization": "Direct software license or subscription."
+    },
+    "localIdea": "Build a local-first note app tailored for Uzbek students with built-in Cyrillic-Latin converters and local AI helpers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 7,
+     "competition": 3,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 5.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51021826": {
    "id": "hackernews:51021826",
@@ -56927,13 +57416,49 @@
    "description": "Cubicles. A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.",
    "published": "2026-12-23T11:58:33.000Z",
    "signals": {
-    "points": 52,
-    "comments": 25
+    "points": 53,
+    "comments": 27
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Cubicles",
+    "summary": "A casual puzzle web game inspired by retro block-matching games.",
+    "customer": "Casual web gamers",
+    "businessModel": "In-game ads or microtransactions",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 2,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Large casual gaming audience on mobile and web.",
+     "competition": "Thousands of similar puzzle games exist.",
+     "buildability": "An MVP can be built in weeks by one developer.",
+     "local": "Simple games translate well across regions.",
+     "monetization": "Ads via local ad networks or in-app purchases."
+    },
+    "localIdea": "Launch a Telegram mini-app puzzle game integrated with Click and Payme for rewards."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 6,
+     "competition": 2,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51020168": {
    "id": "hackernews:51020168",
@@ -56944,13 +57469,49 @@
    "description": "Rarewords – How rare is your voacbulary?.",
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
-    "points": 54,
-    "comments": 54
+    "points": 81,
+    "comments": 63
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rarewords",
+    "summary": "An interactive web tool to test and analyze the rarity of your vocabulary.",
+    "customer": "Language learners and curious web users",
+    "businessModel": "Freemium with premium vocabulary reports",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 6,
+     "buildability": 9,
+     "local": 3,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche appeal for language enthusiasts.",
+     "competition": "Few direct competitors for vocabulary rarity scoring.",
+     "buildability": "Simple web app, easy to build fast.",
+     "local": "English-focused; hard to adapt directly to Uzbek language nuances.",
+     "monetization": "Ads or paid deep linguistic reports."
+    },
+    "localIdea": "Create an Uzbek vocabulary test to help locals measure their proficiency in literary Uzbek vs slang."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.3,
+     "market": 5,
+     "competition": 6,
+     "buildability": 9,
+     "local": 3,
+     "monetization": 4
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51019509": {
    "id": "hackernews:51019509",
@@ -56958,7 +57519,7 @@
    "kind": "startup",
    "name": "Elda",
    "url": "https://github.com/otthe/elda",
-   "description": "Elda – Erlang with a simpler syntax and a live-reloading shell. Hello HN! For the past week I've been working on Elda, a small Erlang dialect with a cleaner syntax: fewer separators, fewer keywords, and operators that work as in most languages. It compiles to plain BEAM, so it works with all of Erlang and OTP. Elda also includes a shell that recompiles and reloads your Elda and Erlang code as you save, without restarting, and an easy way to move a project to rebar3 when it grows. It's an early experiment, and I'd love to hear your feedback.",
+   "description": "Elda – Erlang with a simpler syntax and a live-reloading shell. Hello HN! For the past week I've been working on Elda, a small Erlang dialect with a cleaner syntax: fewer separators, fewer keywords, and operators that work as in most languages. It compiles to plain BEAM, so it works with all of Erla",
    "published": "2026-12-23T07:13:13.000Z",
    "signals": {
     "points": 35,
@@ -56966,8 +57527,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Elda",
+    "summary": "A simplified Erlang dialect with cleaner syntax and a live-reloading shell.",
+    "customer": "Backend software engineers",
+    "businessModel": "Open source community model with consulting",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 7,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Extremely niche programming language ecosystem.",
+     "competition": "Low competition due to specialized focus.",
+     "buildability": "Requires compiler design expertise.",
+     "local": "Erlang is rarely used in Central Asia.",
+     "monetization": "Hard to monetize a niche language dialect directly."
+    },
+    "localIdea": "Focus on mainstream languages like Python or JavaScript which are popular in Uzbek bootcamps."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 3,
+     "competition": 7,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 3
+    },
+    "total": 4.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51012583": {
    "id": "hackernews:51012583",
@@ -56975,16 +57572,52 @@
    "kind": "startup",
    "name": "Give any Web-LLM read/write access to your stuff with just a link (PCP)",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "description": "Give any Web-LLM read/write access to your stuff with just a link (PCP). A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. There are some trade-offs, though. Links are keys, and not every provider gives its agents the same freedom to browse. We originally built PCP as part of an upcoming proprietary product. But given where LLM providers are heading (looking at you, Dario!), we decided to fully open-source it. Have fun building on PCP. And please don't invent Skynet.",
+   "description": "Give any Web-LLM read/write access to your stuff with just a link (PCP). A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is ",
    "published": "2026-12-22T20:11:22.000Z",
    "signals": {
-    "points": 47,
-    "comments": 0
+    "points": 197,
+    "comments": 7
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "WebLLM Connector",
+    "summary": "Connect Web-LLMs to personal data and tools via simple links.",
+    "customer": "AI developers and tech users",
+    "businessModel": "Open-source with paid enterprise features",
+    "category": "Artificial Intelligence",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Exploding market for AI agent integrations.",
+     "competition": "New space with few direct standards yet.",
+     "buildability": "Requires deep understanding of LLM protocols and security.",
+     "local": "Can help local businesses integrate AI into legacy CRM systems.",
+     "monetization": "Freemium model with advanced security add-ons."
+    },
+    "localIdea": "Build custom AI agents for Uzbek businesses that connect to local Telegram bots and CRM tools."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.3,
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 7.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51011192": {
    "id": "hackernews:51011192",
@@ -56992,16 +57625,52 @@
    "kind": "startup",
    "name": "Dardo, a super fast open source Rust reimplementation of Skydive",
    "url": "https://github.com/manurueda/dardo",
-   "description": "Dardo, a super fast open source Rust reimplementation of Skydive. Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model. It is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model. Caveats: it needs Apple silicon and macOS 14+, and I have only tested it on one Mac (M3 Max, macOS 27). Feedback is welcome, especially from other Mac setups.",
+   "description": "Dardo, a super fast open source Rust reimplementation of Skydive. Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model. It is an independent Rust rewrite of Freefall",
    "published": "2026-12-22T18:44:32.000Z",
    "signals": {
-    "points": 86,
-    "comments": 30
+    "points": 96,
+    "comments": 48
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "VoiceMac Agent",
+    "summary": "Fast open-source voice-controlled Mac agent written in Rust.",
+    "customer": "Mac power users",
+    "businessModel": "Paid desktop app license",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche market of Mac users wanting voice control.",
+     "competition": "Few local competitors in voice-driven desktop agents.",
+     "buildability": "Requires Rust expertise and AI model integration.",
+     "local": "Limited Mac adoption in Uzbekistan compared to Windows, but growing among tech professionals.",
+     "monetization": "One-time software purchase or subscription."
+    },
+    "localIdea": "Create a Windows and Mac voice assistant tailored for Uzbek and Russian languages to automate office tasks."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.4,
+     "market": 6,
+     "competition": 7,
+     "buildability": 5,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51008513": {
    "id": "hackernews:51008513",
@@ -57012,8 +57681,8 @@
    "description": "Random Earth – Spin the globe and zoom in on a random place on Earth. I originally built this in 2020 and have recently given it a complete overhaul. You can spin the globe and land somewhere random, or narrow things down to a particular country or category - ranging from castles and volcanoes to ai",
    "published": "2026-12-22T15:53:07.000Z",
    "signals": {
-    "points": 85,
-    "comments": 28
+    "points": 87,
+    "comments": 30
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57043,7 +57712,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8,
+     "momentum": 8.1,
      "market": 3,
      "competition": 4,
      "buildability": 8,
@@ -57063,7 +57732,7 @@
    "published": "2026-12-22T09:53:39.000Z",
    "signals": {
     "points": 33,
-    "comments": 14
+    "comments": 17
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57109,7 +57778,7 @@
    "kind": "startup",
    "name": "Mayter",
    "url": "https://Mayter.AI",
-   "description": "Robot-powered mechanic shops. The mechanic experience is fundamentally broken. Shops are severely understaffed, and customers wait hours for quick jobs. We automate maintenance on vehicles using robots. Starting with tires & fluids, and building towards more complicated jobs. Shops are also a goldmine of high-quality, dexterous work, so Mayter collects teleop/ego data.",
+   "description": "Robot-powered mechanic shops. The mechanic experience is fundamentally broken. Shops are severely understaffed, and customers wait hours for quick jobs. We automate maintenance on vehicles using robots. Starting with tires & fluids, and building towards more complicated jobs. Shops are also a goldmi",
    "published": "2026-12-24T03:53:42.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
@@ -57121,8 +57790,967 @@
     "Automotive"
    ],
    "firstSeen": "2026-12-24T08:54:53.245Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Mayter",
+    "summary": "Robot-powered mechanic shops automating vehicle maintenance.",
+    "customer": "Car owners and auto repair shops",
+    "businessModel": "Service fees and robotics B2B sales",
+    "category": "Automotive Robotics",
+    "geography": "US",
+    "scores": {
+     "market": 8,
+     "competition": 9,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive automotive repair market.",
+     "competition": "Almost no robot mechanics yet.",
+     "buildability": "Extremely hard, requires advanced hardware and robotics.",
+     "local": "Low local readiness for advanced shop robotics.",
+     "monetization": "High revenue potential from auto services."
+    },
+    "localIdea": "Not buildable locally due to high hardware complexity, but traditional automated car wash chains could work."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 9,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 8
+    },
+    "total": 5.6
+   }
+  },
+  "hackernews:51037202": {
+   "id": "hackernews:51037202",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "BUSE",
+   "url": "https://github.com/guilt/buse",
+   "description": "BUSE – Block Devices in Userspace.",
+   "published": "2026-12-24T13:12:45.000Z",
+   "signals": {
+    "points": 77,
+    "comments": 37
+   },
+   "tags": [],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "BUSE",
+    "summary": "Block Devices in Userspace software tool.",
+    "customer": "Software developers",
+    "businessModel": "Open source or enterprise support",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 4,
+     "local": 2,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Very niche developer audience.",
+     "competition": "Low direct competition for this specific tool.",
+     "buildability": "Requires deep systems engineering knowledge.",
+     "local": "Not specific to local market needs.",
+     "monetization": "Hard to monetize directly."
+    },
+    "localIdea": "Not suitable for direct copying in Uzbekistan due to very small target developer base."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.9,
+     "market": 3,
+     "competition": 8,
+     "buildability": 4,
+     "local": 2,
+     "monetization": 2
+    },
+    "total": 4.9
+   }
+  },
+  "hackernews:51036624": {
+   "id": "hackernews:51036624",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Str",
+   "url": "https://github.com/pg83/str",
+   "description": "Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL.",
+   "published": "2026-12-24T12:21:50.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Str",
+    "summary": "A fast, Z3-verified x86-64 string library using custom SIMD.",
+    "customer": "C++ developers and performance engineers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 7,
+     "buildability": 3,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Extremely narrow market of low-level developers.",
+     "competition": "Standard string libraries exist.",
+     "buildability": "Requires advanced computer science skills.",
+     "local": "No local market fit.",
+     "monetization": "Open source with practically no monetization."
+    },
+    "localIdea": "Not a viable startup idea for the region."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 2,
+     "competition": 7,
+     "buildability": 3,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 3.4
+   }
+  },
+  "hackernews:51035998": {
+   "id": "hackernews:51035998",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "url": "https://mackgrenfell.com/berlin-wall",
+   "description": "I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti.",
+   "published": "2026-12-24T11:07:04.000Z",
+   "signals": {
+    "points": 265,
+    "comments": 93
+   },
+   "tags": [],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Berlin Wall 3D",
+    "summary": "A 3D historical reconstruction of the Berlin Wall with graffiti.",
+    "customer": "History enthusiasts and students",
+    "businessModel": "Ad-supported or educational licensing",
+    "category": "Education",
+    "geography": "Germany",
+    "scores": {
+     "market": 3,
+     "competition": 5,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Small niche market of history buffs.",
+     "competition": "Few interactive historical 3D models.",
+     "buildability": "Takes months of 3D modeling and design work.",
+     "local": "Low relevance to Uzbekistan history.",
+     "monetization": "Hard to charge consumers for historical tours."
+    },
+    "localIdea": "Build a 3D interactive historical tour of Samarkand or Tashkent historical monuments for local schools and tourists."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 3,
+     "competition": 5,
+     "buildability": 3,
+     "local": 2,
+     "monetization": 2
+    },
+    "total": 4.8
+   }
+  },
+  "hackernews:51034656": {
+   "id": "hackernews:51034656",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Wikimile",
+   "url": "https://wikimile.com/",
+   "description": "Wikimile: Pokémon Go for Wikipedia. Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing",
+   "published": "2026-12-24T07:51:17.000Z",
+   "signals": {
+    "points": 77,
+    "comments": 23
+   },
+   "tags": [],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Wikimile",
+    "summary": "A gamified map app that turns Wikipedia articles into location-based cards.",
+    "customer": "Travelers and explorers",
+    "businessModel": "In-app purchases or sponsored locations",
+    "category": "Travel",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Large global market for travel and gamification.",
+     "competition": "Very few competitors doing Wikipedia geocaching.",
+     "buildability": "Can be built quickly with map APIs.",
+     "local": "Great fit for Tashkent and Samarkand tourism.",
+     "monetization": "Monetize via local cafes sponsoring map cards."
+    },
+    "localIdea": "Launch in Tashkent and Samarkand, rewarding users with discounts at local cafes for visiting historical sites."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 7,
+     "competition": 9,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 5
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51029005": {
+   "id": "hackernews:51029005",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Elaris",
+   "url": "https://www.elarisbrowser.com/",
+   "description": "Elaris – A UX focused browser powered by Ladybird. Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs will be found, but it has ga",
+   "published": "2026-12-23T21:16:35.000Z",
+   "signals": {
+    "points": 38,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Elaris",
+    "summary": "A UX-focused web browser powered by the Ladybird engine.",
+    "customer": "Web users",
+    "businessModel": "Open source donations or enterprise features",
+    "category": "Browsers",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 1,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Huge browser market globally.",
+     "competition": "Dominated by Chrome, Safari, and Edge.",
+     "buildability": "Extremely hard to build a new browser engine.",
+     "local": "No local adaptation needed.",
+     "monetization": "Very difficult to monetize a free browser."
+    },
+    "localIdea": "Not feasible for a small team to copy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 8,
+     "competition": 1,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 2
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:51028540": {
+   "id": "hackernews:51028540",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Say Sans",
+   "url": "https://adam.am/saysans/",
+   "description": "Say Sans – see how English sounds.",
+   "published": "2026-12-23T20:34:29.000Z",
+   "signals": {
+    "points": 228,
+    "comments": 111
+   },
+   "tags": [],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Say Sans",
+    "summary": "An app to visualize how English sounds.",
+    "customer": "English language learners",
+    "businessModel": "Subscription",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Large global demand for English learning.",
+     "competition": "Many language learning apps exist.",
+     "buildability": "Requires audio processing and speech AI.",
+     "local": "Good fit for Uzbek students learning English.",
+     "monetization": "Subscription model is proven for language apps."
+    },
+    "localIdea": "Adapt as an accent training app specifically designed for Uzbek speakers learning English, with local payment integration."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 7,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 7.2
+   }
+  },
+  "appstore:1059325444": {
+   "id": "appstore:1059325444",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Santa Tracker - Track Santa",
+   "url": "https://apps.apple.com/us/app/santa-tracker-track-santa/id1059325444",
+   "description": "iPhone app by Dualverse, Inc.. Category: Entertainment. Now #11 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 11
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Santa Tracker",
+    "summary": "Tracks Santa Claus for entertainment",
+    "customer": "Parents",
+    "businessModel": "Ads",
+    "category": "Entertainment",
+    "geography": "USA",
+    "scores": {
+     "market": 1,
+     "competition": 3,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Very small market in Uzbekistan",
+     "competition": "Few apps locally",
+     "buildability": "Easy to build",
+     "local": "Not relevant to local culture",
+     "monetization": "Hard to monetize"
+    },
+    "localIdea": "Not suitable for the local market since Christmas traditions differ."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.5,
+     "market": 1,
+     "competition": 3,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 2
+    },
+    "total": 4.6
+   }
+  },
+  "appstore:1181633163": {
+   "id": "appstore:1181633163",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "NORAD Tracks Santa Claus",
+   "url": "https://apps.apple.com/us/app/norad-tracks-santa-claus/id1181633163",
+   "description": "iPhone app by NORAD. Category: Entertainment, Education. Now #15 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 15
+   },
+   "tags": [
+    "Entertainment",
+    "Education"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "NORAD Tracks Santa",
+    "summary": "Official Santa tracking app",
+    "customer": "None",
+    "businessModel": "Free",
+    "category": "Entertainment",
+    "geography": "USA",
+    "scores": {
+     "market": 1,
+     "competition": 2,
+     "buildability": 7,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "No local audience",
+     "competition": "Low competition",
+     "buildability": "Requires media assets",
+     "local": "Irrelevant cultural fit",
+     "monetization": "Non-profit"
+    },
+    "localIdea": "Not a viable business idea for Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.3,
+     "market": 1,
+     "competition": 2,
+     "buildability": 7,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 4.1
+   }
+  },
+  "appstore:1504496868": {
+   "id": "appstore:1504496868",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "tonies",
+   "url": "https://apps.apple.com/us/app/tonies/id1504496868",
+   "description": "iPhone app by tonies GmbH. Category: Entertainment, Lifestyle. Now #17 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 17
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Tonies",
+    "summary": "Audio player app for kids toys",
+    "customer": "Parents",
+    "businessModel": "Hardware sales",
+    "category": "Lifestyle",
+    "geography": "Germany",
+    "scores": {
+     "market": 3,
+     "competition": 4,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche parents market",
+     "competition": "Medium competition",
+     "buildability": "Needs hardware production",
+     "local": "Low purchasing power",
+     "monetization": "Hardware sales"
+    },
+    "localIdea": "Too expensive to import hardware to Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.2,
+     "market": 3,
+     "competition": 4,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 6
+    },
+    "total": 4.7
+   }
+  },
+  "appstore:944011620": {
+   "id": "appstore:944011620",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Amazon Alexa",
+   "url": "https://apps.apple.com/us/app/amazon-alexa/id944011620",
+   "description": "iPhone app by AMZN Mobile LLC. Category: Lifestyle. Now #25 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 25
+   },
+   "tags": [
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Amazon Alexa",
+    "summary": "Voice assistant for smart home",
+    "customer": "Homeowners",
+    "businessModel": "Hardware and services",
+    "category": "Lifestyle",
+    "geography": "USA",
+    "scores": {
+     "market": 7,
+     "competition": 2,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large smart home market",
+     "competition": "Dominated by giants",
+     "buildability": "Too complex",
+     "local": "Lacks Uzbek language support",
+     "monetization": "Device sales"
+    },
+    "localIdea": "Build a voice assistant in Uzbek language for local smart homes."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.8,
+     "market": 7,
+     "competition": 2,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 5.3
+   }
+  },
+  "appstore:1364986984": {
+   "id": "appstore:1364986984",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Bose",
+   "url": "https://apps.apple.com/us/app/bose/id1364986984",
+   "description": "iPhone app by Bose Corporation. Category: Music, Entertainment. Now #44 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 44
+   },
+   "tags": [
+    "Music",
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Bose",
+    "summary": "Audio device companion app",
+    "customer": "Device owners",
+    "businessModel": "Hardware sales",
+    "category": "Music",
+    "geography": "USA",
+    "scores": {
+     "market": 5,
+     "competition": 3,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Decent audio market",
+     "competition": "Global brands dominate",
+     "buildability": "Needs hardware",
+     "local": "Imported goods",
+     "monetization": "Hardware sales"
+    },
+    "localIdea": "Not applicable as a software startup."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.9,
+     "market": 5,
+     "competition": 3,
+     "buildability": 3,
+     "local": 4,
+     "monetization": 7
+    },
+    "total": 5.2
+   }
+  },
+  "appstore:1438779037": {
+   "id": "appstore:1438779037",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Skylight App",
+   "url": "https://apps.apple.com/us/app/skylight-app/id1438779037",
+   "description": "iPhone app by Skylight Frame. Category: Photo & Video, Lifestyle. Now #45 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 45
+   },
+   "tags": [
+    "Photo & Video",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Skylight App",
+    "summary": "Photo frame companion app",
+    "customer": "Families",
+    "businessModel": "Hardware sales",
+    "category": "Lifestyle",
+    "geography": "USA",
+    "scores": {
+     "market": 3,
+     "competition": 4,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche gadget market",
+     "competition": "Few local alternatives",
+     "buildability": "Hardware dependent",
+     "local": "Low local demand",
+     "monetization": "Device sales"
+    },
+    "localIdea": "Sell digital photo frames integrated with local delivery."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 3,
+     "competition": 4,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 4.7
+   }
+  },
+  "appstore:583446403": {
+   "id": "appstore:583446403",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Garmin Connect™",
+   "url": "https://apps.apple.com/us/app/garmin-connect/id583446403",
+   "description": "iPhone app by Garmin. Category: Health & Fitness, Sports. Now #54 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 54
+   },
+   "tags": [
+    "Health & Fitness",
+    "Sports"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Garmin Connect",
+    "summary": "Fitness tracker and sports app",
+    "customer": "Athletes",
+    "businessModel": "Hardware and premium data",
+    "category": "Health",
+    "geography": "USA",
+    "scores": {
+     "market": 6,
+     "competition": 3,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing fitness trend",
+     "competition": "Strong global brands",
+     "buildability": "Needs hardware integration",
+     "local": "Niche users",
+     "monetization": "Device sales"
+    },
+    "localIdea": "Partner with local gyms to offer fitness tracking."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 6,
+     "competition": 3,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 7
+    },
+    "total": 5.2
+   }
+  },
+  "appstore:902026228": {
+   "id": "appstore:902026228",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Santa Claus Video Call: PNP",
+   "url": "https://apps.apple.com/us/app/santa-claus-video-call-pnp/id902026228",
+   "description": "iPhone app by UGroupMedia inc. Category: Entertainment, Lifestyle. Now #67 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 67
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Santa Claus Video Call",
+    "summary": "Personalized video calls from Santa",
+    "customer": "Parents",
+    "businessModel": "In-app purchases",
+    "category": "Entertainment",
+    "geography": "Canada",
+    "scores": {
+     "market": 2,
+     "competition": 4,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Seasonal demand only",
+     "competition": "Some clones exist",
+     "buildability": "Easy MVP",
+     "local": "Not relevant to local culture",
+     "monetization": "Paid video generation"
+    },
+    "localIdea": "Adapt for New Year with local grandfathers like Ayaz Dad."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 2,
+     "competition": 4,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 4
+    },
+    "total": 4.4
+   }
+  },
+  "appstore:1625671285": {
+   "id": "appstore:1625671285",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Bambu Handy",
+   "url": "https://apps.apple.com/us/app/bambu-handy/id1625671285",
+   "description": "iPhone app by 上海轮廓科技有限公司. Category: Utilities. Now #68 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 68
+   },
+   "tags": [
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Bambu Handy",
+    "summary": "3D printer remote control app",
+    "customer": "Makers",
+    "businessModel": "Hardware ecosystem",
+    "category": "Utilities",
+    "geography": "China",
+    "scores": {
+     "market": 4,
+     "competition": 5,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche 3D printing market",
+     "competition": "Brand specific",
+     "buildability": "Hard to build",
+     "local": "Few 3D printers in use",
+     "monetization": "Ecosystem lock-in"
+    },
+    "localIdea": "Focus on local 3D printing services marketplace instead."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 4,
+     "competition": 5,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 4.6
+   }
+  },
+  "appstore:6756442328": {
+   "id": "appstore:6756442328",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Instants, an Instagram app",
+   "url": "https://apps.apple.com/us/app/instants-an-instagram-app/id6756442328",
+   "description": "iPhone app by Instagram, Inc.. Category: Social Networking. Now #87 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 87
+   },
+   "tags": [
+    "Social Networking"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Instants",
+    "summary": "Experimental photo sharing app",
+    "customer": "Gen Z",
+    "businessModel": "Ads",
+    "category": "Social",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 1,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Massive social market",
+     "competition": "Extreme competition",
+     "buildability": "Fast MVP",
+     "local": "Popular region for social apps",
+     "monetization": "Hard to monetize early"
+    },
+    "localIdea": "Create a local-first photo sharing app integrated with Telegram."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 8,
+     "competition": 1,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 3
+    },
+    "total": 5.3
+   }
+  },
+  "appstore:6741686691": {
+   "id": "appstore:6741686691",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Tin Can - Companion App",
+   "url": "https://apps.apple.com/us/app/tin-can-companion-app/id6741686691",
+   "description": "iPhone app by Tin Can. Category: Utilities, Magazines & Newspapers. Now #97 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "tags": [
+    "Utilities",
+    "Magazines & Newspapers"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Tin Can - Companion App",
+    "summary": "A companion utility and magazine app for iPhone users.",
+    "customer": "App users",
+    "businessModel": "Subscriptions or ads",
+    "category": "Utilities",
+    "geography": "US",
+    "scores": {
+     "market": 5,
+     "competition": 3,
+     "buildability": 6,
+     "local": 2,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "General utility apps have a large market.",
+     "competition": "Many utility apps exist on the App Store.",
+     "buildability": "Can be built within a few weeks.",
+     "local": "Low relevance to local Uzbek needs.",
+     "monetization": "Relies on standard app store monetization."
+    },
+    "localIdea": "Adapt as an Uzbek lifestyle and news digest app with local payment integration via Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 5,
+     "competition": 3,
+     "buildability": 6,
+     "local": 2,
+     "monetization": 4
+    },
+    "total": 4.4
+   }
+  },
+  "appstore:1583952894": {
+   "id": "appstore:1583952894",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Fahlo Animal Tracker",
+   "url": "https://apps.apple.com/us/app/fahlo-animal-tracker/id1583952894",
+   "description": "iPhone app by Fahlo. Category: Entertainment, Navigation. Now #100 in US top free apps.",
+   "published": "2026-12-25T09:03:32.049Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Entertainment",
+    "Navigation"
+   ],
+   "firstSeen": "2026-12-25T09:03:32.173Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Fahlo Animal Tracker",
+    "summary": "An entertainment and navigation app that tracks real animals.",
+    "customer": "Animal lovers and tourists",
+    "businessModel": "In-app purchases and merchandise sales",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche appeal but growing interest in nature.",
+     "competition": "Few direct competitors in wildlife tracking games.",
+     "buildability": "Easy to build MVP with map APIs.",
+     "local": "Low local relevance for Uzbekistan wildlife.",
+     "monetization": "Selling merch and tracking bracelets works well."
+    },
+    "localIdea": "Create a local version tracking endangered animals in Central Asia like snow leopards or mountain goats to boost eco-tourism."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 5.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }
