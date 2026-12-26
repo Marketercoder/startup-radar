@@ -45094,7 +45094,7 @@
    "description": "iPhone app by Ring.com. Category: Lifestyle. Now #97 in US top free apps.",
    "published": "2026-12-06T10:26:26.790Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 86
    },
    "tags": [
     "Lifestyle"
@@ -45126,14 +45126,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.8,
      "market": 7,
      "competition": 2,
      "buildability": 2,
      "local": 3,
      "monetization": 7
     },
-    "total": 4.5
+    "total": 4.6
    }
   },
   "hackernews:50788058": {
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 40
+    "chartRank": 49
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 7.6,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.5
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 31
+    "chartRank": 56
    },
    "tags": [
     "Entertainment"
@@ -54504,14 +54504,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.5,
+     "momentum": 7.3,
      "market": 7,
      "competition": 7,
      "buildability": 8,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.7
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -55215,7 +55215,7 @@
    "description": "A web browser for going down rabbit holes. Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https:/",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 484,
+    "points": 485,
     "comments": 216
    },
    "tags": [],
@@ -55840,7 +55840,7 @@
    "description": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS.",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 243,
+    "points": 244,
     "comments": 56
    },
    "tags": [],
@@ -55893,7 +55893,7 @@
    "description": "Free EU stock prices API thanks to EU reg. MiFID II. This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the",
    "published": "2026-12-21T08:55:01.000Z",
    "signals": {
-    "points": 333,
+    "points": 334,
     "comments": 57
    },
    "tags": [],
@@ -56469,7 +56469,7 @@
    "description": "Dead-simple tech support for your parents. I've made this for my 84-yo almost-tech-illiterate dad (whom I set up with Xubuntu, which is actually a great distro for people like him). It seems to be working well for him, so I thought to make a more polished open source version. Short demo here: https:",
    "published": "2026-12-22T23:08:23.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 3
    },
    "tags": [],
@@ -56500,14 +56500,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 7,
      "competition": 8,
      "buildability": 7,
      "local": 8,
      "monetization": 4
     },
-    "total": 6.5
+    "total": 6.6
    },
    "seenIn": [
     "hackernews"
@@ -56575,7 +56575,7 @@
    "description": "Lone Lisp, a Freestanding Lisp for Linux. Now capable of booting as PID 1 and initializing the system! https://github.com/lone-lang/lone/blob/master/documentation/... https://github.com/lone-lang/lone/blob/master/examples/init.... https://github.com/lone-lang/lone/blob/master/examples/boot.... Three",
    "published": "2026-12-22T18:58:47.000Z",
    "signals": {
-    "points": 45,
+    "points": 64,
     "comments": 14
    },
    "tags": [],
@@ -56606,14 +56606,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.8,
+     "momentum": 7.4,
      "market": 1,
      "competition": 5,
      "buildability": 2,
      "local": 2,
      "monetization": 1
     },
-    "total": 3.3
+    "total": 3.5
    }
   },
   "hackernews:51010356": {
@@ -56675,8 +56675,8 @@
    "description": "Paraph – Self-hosted Google Docs-style collaboration for Markdown.",
    "published": "2026-12-22T17:33:23.000Z",
    "signals": {
-    "points": 69,
-    "comments": 13
+    "points": 70,
+    "comments": 14
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
@@ -56881,7 +56881,7 @@
    "description": "Endless focus music mixed with voices from Apollo 11 Mission Control. Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here",
    "published": "2026-12-22T14:07:34.000Z",
    "signals": {
-    "points": 75,
+    "points": 76,
     "comments": 39
    },
    "tags": [],
@@ -57210,8 +57210,8 @@
    "description": "Tracking HN sentiment on AI labs and their models.",
    "published": "2026-12-23T17:46:50.000Z",
    "signals": {
-    "points": 487,
-    "comments": 241
+    "points": 493,
+    "comments": 245
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57310,8 +57310,8 @@
    "description": "Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB.",
    "published": "2026-12-23T13:43:24.000Z",
    "signals": {
-    "points": 335,
-    "comments": 108
+    "points": 336,
+    "comments": 109
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57416,7 +57416,7 @@
    "description": "Cubicles. A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.",
    "published": "2026-12-23T11:58:33.000Z",
    "signals": {
-    "points": 53,
+    "points": 54,
     "comments": 27
    },
    "tags": [],
@@ -57469,8 +57469,8 @@
    "description": "Rarewords – How rare is your voacbulary?.",
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
-    "points": 81,
-    "comments": 63
+    "points": 94,
+    "comments": 68
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57500,7 +57500,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.3,
+     "momentum": 8.6,
      "market": 5,
      "competition": 6,
      "buildability": 9,
@@ -57629,7 +57629,7 @@
    "published": "2026-12-22T18:44:32.000Z",
    "signals": {
     "points": 96,
-    "comments": 48
+    "comments": 56
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57659,7 +57659,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.4,
+     "momentum": 8.5,
      "market": 6,
      "competition": 7,
      "buildability": 5,
@@ -57681,7 +57681,7 @@
    "description": "Random Earth – Spin the globe and zoom in on a random place on Earth. I originally built this in 2020 and have recently given it a complete overhaul. You can spin the globe and land somewhere random, or narrow things down to a particular country or category - ranging from castles and volcanoes to ai",
    "published": "2026-12-22T15:53:07.000Z",
    "signals": {
-    "points": 87,
+    "points": 90,
     "comments": 30
    },
    "tags": [],
@@ -57731,8 +57731,8 @@
    "description": "Recovering your data from an undocumented file format using only vizbin. The 0.7.0 release is now on PyPi so `pip install vizbin` will get you a working copy of vizbin. The code and documentation is on github where linked above. The new features are exercised via a walk-through of a real blind recov",
    "published": "2026-12-22T09:53:39.000Z",
    "signals": {
-    "points": 33,
-    "comments": 17
+    "points": 34,
+    "comments": 18
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57762,7 +57762,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.4,
      "market": 2,
      "competition": 5,
      "buildability": 3,
@@ -57835,7 +57835,7 @@
    "description": "BUSE – Block Devices in Userspace.",
    "published": "2026-12-24T13:12:45.000Z",
    "signals": {
-    "points": 77,
+    "points": 83,
     "comments": 37
    },
    "tags": [],
@@ -57866,7 +57866,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 8.1,
      "market": 3,
      "competition": 8,
      "buildability": 4,
@@ -57885,7 +57885,7 @@
    "description": "Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL.",
    "published": "2026-12-24T12:21:50.000Z",
    "signals": {
-    "points": 16,
+    "points": 17,
     "comments": 5
    },
    "tags": [],
@@ -57916,7 +57916,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5,
+     "momentum": 5.1,
      "market": 2,
      "competition": 7,
      "buildability": 3,
@@ -57935,8 +57935,8 @@
    "description": "I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti.",
    "published": "2026-12-24T11:07:04.000Z",
    "signals": {
-    "points": 265,
-    "comments": 93
+    "points": 301,
+    "comments": 100
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -57985,8 +57985,8 @@
    "description": "Wikimile: Pokémon Go for Wikipedia. Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing",
    "published": "2026-12-24T07:51:17.000Z",
    "signals": {
-    "points": 77,
-    "comments": 23
+    "points": 99,
+    "comments": 28
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -58016,14 +58016,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 8.3,
      "market": 7,
      "competition": 9,
      "buildability": 7,
      "local": 6,
      "monetization": 5
     },
-    "total": 7.1
+    "total": 7.3
    },
    "seenIn": [
     "hackernews"
@@ -58038,8 +58038,8 @@
    "description": "Elaris – A UX focused browser powered by Ladybird. Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs will be found, but it has ga",
    "published": "2026-12-23T21:16:35.000Z",
    "signals": {
-    "points": 38,
-    "comments": 5
+    "points": 44,
+    "comments": 7
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -58069,7 +58069,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.4,
+     "momentum": 6.7,
      "market": 8,
      "competition": 1,
      "buildability": 1,
@@ -58088,8 +58088,8 @@
    "description": "Say Sans – see how English sounds.",
    "published": "2026-12-23T20:34:29.000Z",
    "signals": {
-    "points": 228,
-    "comments": 111
+    "points": 269,
+    "comments": 143
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -58747,6 +58747,1840 @@
      "monetization": 6
     },
     "total": 5.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:51054032": {
+   "id": "hackernews:51054032",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Zr",
+   "url": "https://github.com/ryanseys/zr",
+   "description": "Zr – Ruby compiler written in Ruby. In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is ",
+   "published": "2026-12-25T21:17:37.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Zr",
+    "summary": "Open-source Ruby compiler written in Ruby.",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche developer tool.",
+     "competition": "Alternative compilers exist.",
+     "buildability": "Requires advanced compiler engineering skills.",
+     "local": "Language agnostic, usable in Uzbekistan.",
+     "monetization": "Zero monetization as a pure open-source tool."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 2,
+     "competition": 5,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 3.6
+   }
+  },
+  "hackernews:51051890": {
+   "id": "hackernews:51051890",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Rogue",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "description": "Rogue – Edit open-weight language models without using a refusal vector.",
+   "published": "2026-12-25T17:48:18.000Z",
+   "signals": {
+    "points": 78,
+    "comments": 10
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rogue",
+    "summary": "Tool to edit open-weight language models without refusal vectors.",
+    "customer": "AI Engineers",
+    "businessModel": "SaaS",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing market of AI developers and researchers.",
+     "competition": "Few specialized tools for this exact feature.",
+     "buildability": "Requires deep machine learning expertise.",
+     "local": "Can be built remotely and sold globally from Uzbekistan.",
+     "monetization": "Tiered SaaS or enterprise licenses."
+    },
+    "localIdea": "Offer AI fine-tuning services locally for Uzbek enterprises wanting custom localized LLMs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.7,
+     "market": 6,
+     "competition": 7,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51051509": {
+   "id": "hackernews:51051509",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Kiri",
+   "url": "https://github.com/ErikHellman/kiri/",
+   "description": "Kiri – macOS text editor with SSH, GB files, and live Markdown preview. I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edit",
+   "published": "2026-12-25T17:15:56.000Z",
+   "signals": {
+    "points": 59,
+    "comments": 51
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Kiri",
+    "summary": "Lightweight macOS text editor with SSH and live Markdown preview.",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 4,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Every software developer uses text editors.",
+     "competition": "Extremely crowded market (VS Code, Sublime).",
+     "buildability": "Can be built quickly with modern AI coding assistants.",
+     "local": "Mac usage is growing among Uzbek tech professionals.",
+     "monetization": "Donations or paid Pro version."
+    },
+    "localIdea": "Build a localized code editor with built-in templates for Uzbek tax and banking APIs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.6,
+     "market": 5,
+     "competition": 4,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 4
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51051388": {
+   "id": "hackernews:51051388",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Microsprite",
+   "url": "https://microsprite.com/",
+   "description": "Microsprite – Pixel art editor with Godot/Phaser export and MCP.",
+   "published": "2026-12-25T17:03:56.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 13
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Microsprite",
+    "summary": "Pixel art editor with game engine export.",
+    "customer": "Indie game developers",
+    "businessModel": "One-time purchase",
+    "category": "Design",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche indie game developer market.",
+     "competition": "A few established pixel art tools exist.",
+     "buildability": "Can be built in a few weeks.",
+     "local": "Great for rising indie game studios in Central Asia.",
+     "monetization": "Paid app download."
+    },
+    "localIdea": "Organize local game jams in Tashkent and bundle this tool for participants."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.9,
+     "market": 4,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51051252": {
+   "id": "hackernews:51051252",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Rejigged",
+   "url": "https://rejigged.app/",
+   "description": "Rejigged - New Designs from Technic sets you already own. I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started",
+   "published": "2026-12-25T16:49:28.000Z",
+   "signals": {
+    "points": 79,
+    "comments": 22
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rejigged",
+    "summary": "AI-generated alternative designs for existing LEGO sets.",
+    "customer": "Toy enthusiasts",
+    "businessModel": "Freemium",
+    "category": "Hobbies",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 8,
+     "local": 4,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche hobbyist audience.",
+     "competition": "Very few competitors doing AI LEGO instructions.",
+     "buildability": "Can be built rapidly using LLM APIs.",
+     "local": "LEGO is expensive and less common in Uzbekistan compared to generic blocks.",
+     "monetization": "Paid premium instruction downloads."
+    },
+    "localIdea": "Adapt the concept for popular local construction toy brands available in Uzbek bazaars."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 5,
+     "competition": 8,
+     "buildability": 8,
+     "local": 4,
+     "monetization": 6
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51050915": {
+   "id": "hackernews:51050915",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "\"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+   "url": "https://github.com/cr0sh/leo-public",
+   "description": "\"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel.",
+   "published": "2026-12-25T16:15:17.000Z",
+   "signals": {
+    "points": 35,
+    "comments": 8
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Full Weights DeepSeek v4.1 Flash",
+    "summary": "Technical hardware and model release announcement.",
+    "customer": "AI Engineers",
+    "businessModel": "None",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News announcement, not a startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not a business idea.",
+     "monetization": "None."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.6
+   }
+  },
+  "hackernews:51050450": {
+   "id": "hackernews:51050450",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Pinterest for Sideprojects",
+   "url": "https://hacklab.so",
+   "description": "Pinterest for Sideprojects. I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would like to have a single place where I can checkout the most min",
+   "published": "2026-12-25T15:27:18.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 4
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Pinterest for Sideprojects",
+    "summary": "Discovery platform to showcase indie tech projects.",
+    "customer": "Creators",
+    "businessModel": "Sponsorships",
+    "category": "Community",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Millions of developers and creators worldwide.",
+     "competition": "Product Hunt and similar platforms exist.",
+     "buildability": "Standard CRUD web app, very fast to build.",
+     "local": "Growing tech scene in Uzbekistan needs a local showcase platform.",
+     "monetization": "Featured listings and sponsored projects."
+    },
+    "localIdea": "Launch 'UzDev Showcase' to highlight local startup projects, connecting founders with regional investors."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 6,
+     "competition": 6,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 5
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51049676": {
+   "id": "hackernews:51049676",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Swift Native",
+   "url": "https://github.com/cl3m/swift-native",
+   "description": "Swift Native – iOS and Android apps in Swift with hot reload. Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent ag",
+   "published": "2026-12-25T14:02:29.000Z",
+   "signals": {
+    "points": 42,
+    "comments": 13
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Swift Native",
+    "summary": "Cross-platform mobile framework using Swift and React Native Fabric.",
+    "customer": "Mobile developers",
+    "businessModel": "Open-source or developer tools licensing",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 2,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Niche developer audience.",
+     "competition": "Many established cross-platform frameworks exist.",
+     "buildability": "Requires deep compiler and rendering knowledge.",
+     "local": "Useful for Uzbek mobile devs, but globally scoped.",
+     "monetization": "Hard to monetize open-source developer tools."
+    },
+    "localIdea": "Build localized training courses for mobile developers in Uzbekistan using modern cross-platform stacks."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 4,
+     "competition": 2,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 2
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:51048456": {
+   "id": "hackernews:51048456",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Open-source Pixel Art games harness",
+   "url": "https://pixelart.studio/",
+   "description": "Open-source Pixel Art games harness. visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uni",
+   "published": "2026-12-25T11:34:31.000Z",
+   "signals": {
+    "points": 87,
+    "comments": 55
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Pixel Art Game Engine",
+    "summary": "Fast open-source game engine with visual recipes and Lua logic.",
+    "customer": "Indie game developers",
+    "businessModel": "Free open-source with paid premium cloud services",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Growing indie game market.",
+     "competition": "Few direct competitors focused on AI clone filtering.",
+     "buildability": "Engine development is complex.",
+     "local": "Great for local game dev students in Tashkent.",
+     "monetization": "Cloud publishing fees or asset store commission."
+    },
+    "localIdea": "Launch a game dev academy in Tashkent using this engine to train young developers for export markets."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.3,
+     "market": 6,
+     "competition": 7,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51039292": {
+   "id": "hackernews:51039292",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+   "url": "https://github.com/anthod0/fast-prompt-guard",
+   "description": "A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms.",
+   "published": "2026-12-24T16:04:57.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Prompt Injection Model",
+    "summary": "Tiny TypeScript prompt injection detection model running locally.",
+    "customer": "AI application developers",
+    "businessModel": "API usage or enterprise licensing",
+    "category": "AI Security",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 6,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche security need for AI apps.",
+     "competition": "Several AI security startups exist.",
+     "buildability": "Requires machine learning and security expertise.",
+     "local": "Low local demand currently in Uzbekistan.",
+     "monetization": "Enterprise security subscriptions."
+    },
+    "localIdea": "Offer AI safety audits for local banks and fintech companies in Uzbekistan deploying LLMs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 5,
+     "competition": 6,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 5.4
+   }
+  },
+  "hackernews:51017780": {
+   "id": "hackernews:51017780",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Freehands",
+   "url": "https://github.com/zachgrayio/freehands",
+   "description": "Freehands – Minimal harness unleashes frontier models via code modes. If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the r",
+   "published": "2026-12-23T03:00:31.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 11
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Freehands",
+    "summary": "Native cross-platform harness for frontier AI models.",
+    "customer": "AI engineers",
+    "businessModel": "Open-source with paid enterprise support",
+    "category": "AI Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 4,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Developers building with LLMs.",
+     "competition": "Crowded AI harness space.",
+     "buildability": "Requires advanced systems programming.",
+     "local": "Relevant for tech hubs in Central Asia.",
+     "monetization": "Hard to monetize open-source AI tooling."
+    },
+    "localIdea": "Create a localized AI integration consultancy for Uzbek enterprises using open-source tools."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 5,
+     "competition": 4,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 4
+    },
+    "total": 4.6
+   }
+  },
+  "hackernews:51004213": {
+   "id": "hackernews:51004213",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Dirigo",
+   "url": "https://www.alexvear.com/blog/dirigo/",
+   "description": "Dirigo - A fast and small Clojure HTTP request router engine.",
+   "published": "2026-12-22T09:52:05.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Dirigo",
+    "summary": "Fast HTTP request router engine written in Clojure.",
+    "customer": "Backend software engineers",
+    "businessModel": "Open-source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 3,
+     "buildability": 7,
+     "local": 4,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Clojure is a very niche language.",
+     "competition": "Every language has standard routers.",
+     "buildability": "Relatively simple library to build.",
+     "local": "Very few Clojure developers in Uzbekistan.",
+     "monetization": "No clear monetization path."
+    },
+    "localIdea": "Focus on mainstream backend tech like Go or Node.js instead of Clojure for the Uzbek market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 3,
+     "competition": 3,
+     "buildability": 7,
+     "local": 4,
+     "monetization": 1
+    },
+    "total": 4.1
+   }
+  },
+  "techcrunch:/2026/12/25/meet-the-new-european-unicorns-of-2026": {
+   "id": "techcrunch:/2026/12/25/meet-the-new-european-unicorns-of-2026",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "A look back at the European unicorns of 2026",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "published": "2026-12-25T23:45:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Fundraising",
+    "Startups",
+    "evergreens",
+    "unicorns"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "A look back at the European unicorns of 2026",
+    "summary": "News article about European startup funding trends.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Europe",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not relevant to Uzbekistan.",
+     "monetization": "None."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:1158048301": {
+   "id": "appstore:1158048301",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Hatch Sleep",
+   "url": "https://apps.apple.com/us/app/hatch-sleep/id1158048301",
+   "description": "iPhone app by Hatch Baby, Inc.. Category: Health & Fitness, Lifestyle. Now #25 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 25
+   },
+   "tags": [
+    "Health & Fitness",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Sleep Sound and Routine App",
+    "summary": "An app providing sleep sounds, alarm clocks, and bedtime routines for users.",
+    "customer": "Parents and young adults",
+    "businessModel": "In-app subscriptions",
+    "category": "Health",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing wellness trend among urban youth in Uzbekistan.",
+     "competition": "Few local apps focus on sleep routines.",
+     "buildability": "Easy to build an audio player MVP quickly.",
+     "local": "Can be localized in Uzbek and Russian with local payments.",
+     "monetization": "Subscription model works well for health apps."
+    },
+    "localIdea": "Focus on local lullabies and soothing traditional sounds. Add integration with Click and Payme for subscriptions."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.8,
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1412039719": {
+   "id": "appstore:1412039719",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Yoto: Music, Stories, Sleep",
+   "url": "https://apps.apple.com/us/app/yoto-music-stories-sleep/id1412039719",
+   "description": "iPhone app by Yoto Ltd. Category: Entertainment, Education. Now #32 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 32
+   },
+   "tags": [
+    "Entertainment",
+    "Education"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Audiobook and Kids Story App",
+    "summary": "An app for streaming audiobooks and children's audio stories.",
+    "customer": "Parents and children",
+    "businessModel": "Monthly subscription",
+    "category": "Education",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for children's educational content in local languages.",
+     "competition": "Limited quality audio content in the Uzbek language.",
+     "buildability": "Standard audio streaming app architecture is easy to build.",
+     "local": "Massive need for Uzbek language kids audiobooks.",
+     "monetization": "Monthly fees via local payment gateways."
+    },
+    "localIdea": "Partner with local voice actors and writers to record traditional Uzbek fairy tales."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.5,
+     "market": 8,
+     "competition": 6,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1168502924": {
+   "id": "appstore:1168502924",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Sony | Sound Connect",
+   "url": "https://apps.apple.com/us/app/sony-sound-connect/id1168502924",
+   "description": "iPhone app by Sony Corporation. Category: Utilities, Music. Now #34 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 34
+   },
+   "tags": [
+    "Utilities",
+    "Music"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Sony Sound Connect",
+    "summary": "Hardware companion app",
+    "customer": "Sony users",
+    "businessModel": "Free",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.4,
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 3.2
+   }
+  },
+  "appstore:302584613": {
+   "id": "appstore:302584613",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Amazon Kindle: Reading App",
+   "url": "https://apps.apple.com/us/app/amazon-kindle-reading-app/id302584613",
+   "description": "iPhone app by AMZN Mobile LLC. Category: Books. Now #42 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 42
+   },
+   "tags": [
+    "Books"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Amazon Kindle",
+    "summary": "Global e-reader ecosystem",
+    "customer": "Readers",
+    "businessModel": "Book sales",
+    "category": "Books",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 2,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 8,
+     "market": 4,
+     "competition": 2,
+     "buildability": 2,
+     "local": 4,
+     "monetization": 3
+    },
+    "total": 4.3
+   }
+  },
+  "appstore:1486159728": {
+   "id": "appstore:1486159728",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "LEGO® Builder: 3D Instructions",
+   "url": "https://apps.apple.com/us/app/lego-builder-3d-instructions/id1486159728",
+   "description": "iPhone app by LEGO. Category: Entertainment, Utilities. Now #50 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 50
+   },
+   "tags": [
+    "Entertainment",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "LEGO Builder",
+    "summary": "3D toy instructions",
+    "customer": "LEGO owners",
+    "businessModel": "Free",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 3,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.6,
+     "market": 3,
+     "competition": 3,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 3.6
+   }
+  },
+  "appstore:6471528064": {
+   "id": "appstore:6471528064",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Amazon Kids Parent Dashboard",
+   "url": "https://apps.apple.com/us/app/amazon-kids-parent-dashboard/id6471528064",
+   "description": "iPhone app by AMZN Mobile LLC. Category: Entertainment. Now #52 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 52
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Amazon Kids Parent Dashboard",
+    "summary": "Hardware parental control app",
+    "customer": "Parents",
+    "businessModel": "Free",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.5,
+     "market": 2,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 3.3
+   }
+  },
+  "appstore:1190074407": {
+   "id": "appstore:1190074407",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Nintendo Switch Parental Cont…",
+   "url": "https://apps.apple.com/us/app/nintendo-switch-parental-cont/id1190074407",
+   "description": "iPhone app by Nintendo Co., Ltd.. Category: Lifestyle, Utilities. Now #53 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 53
+   },
+   "tags": [
+    "Lifestyle",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Nintendo Switch Parental Control",
+    "summary": "Console parental control app",
+    "customer": "Gamers",
+    "businessModel": "Free",
+    "category": "Lifestyle",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 2,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 3.3
+   }
+  },
+  "appstore:1317652970": {
+   "id": "appstore:1317652970",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Connect IQ™ Store",
+   "url": "https://apps.apple.com/us/app/connect-iq-store/id1317652970",
+   "description": "iPhone app by Garmin. Category: Utilities, Productivity. Now #57 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 57
+   },
+   "tags": [
+    "Utilities",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Connect IQ Store",
+    "summary": "Garmin watch app store",
+    "customer": "Garmin users",
+    "businessModel": "Free",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 2.9
+   }
+  },
+  "appstore:1520530067": {
+   "id": "appstore:1520530067",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Boxbollen / Footbollen",
+   "url": "https://apps.apple.com/us/app/boxbollen-footbollen/id1520530067",
+   "description": "iPhone app by Eriksson Bros AB. Category: Health & Fitness, Games, Sports. Now #64 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 64
+   },
+   "tags": [
+    "Health & Fitness",
+    "Games",
+    "Sports"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Interactive Reflex Ball Game",
+    "summary": "A mobile game paired with a headband ball for fitness and reflexes.",
+    "customer": "Fitness enthusiasts and gamers",
+    "businessModel": "In-app purchases and e-commerce",
+    "category": "Games",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche fitness market is growing in Tashkent.",
+     "competition": "No local alternatives for gamified physical fitness.",
+     "buildability": "Can start as a simple mobile reflex game without hardware.",
+     "local": "Easily marketable via local Instagram fitness influencers.",
+     "monetization": "Sell physical kits with local delivery and app features."
+    },
+    "localIdea": "Sell the physical reflex ball via Telegram bot and deliver locally with Express24, bundling the training app."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.9,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1053136947": {
+   "id": "appstore:1053136947",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "JBL Headphones",
+   "url": "https://apps.apple.com/us/app/jbl-headphones/id1053136947",
+   "description": "iPhone app by Harman International Industries. Category: Music, Entertainment. Now #68 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 68
+   },
+   "tags": [
+    "Music",
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "JBL Headphones",
+    "summary": "Hardware companion app",
+    "customer": "JBL users",
+    "businessModel": "Free",
+    "category": "Music",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 2,
+     "competition": 2,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 2.8
+   }
+  },
+  "appstore:736179781": {
+   "id": "appstore:736179781",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "XBOX",
+   "url": "https://apps.apple.com/us/app/xbox/id736179781",
+   "description": "iPhone app by Microsoft Corporation. Category: Entertainment, Games. Now #71 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 71
+   },
+   "tags": [
+    "Entertainment",
+    "Games"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "XBOX",
+    "summary": "Cloud gaming app by Microsoft",
+    "customer": "Gamers",
+    "businessModel": "Subscription",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 2,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge global gaming market.",
+     "competition": "Dominated by big tech giants.",
+     "buildability": "Requires massive infrastructure and licensing.",
+     "local": "Low broadband penetration in regions.",
+     "monetization": "Recurring monthly subscriptions."
+    },
+    "localIdea": "Hard to copy due to high infrastructure costs and existing local PC bangs."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.5,
+     "market": 8,
+     "competition": 2,
+     "buildability": 1,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 4.9
+   }
+  },
+  "appstore:621574163": {
+   "id": "appstore:621574163",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Amazon Photos: Photo & Video",
+   "url": "https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163",
+   "description": "iPhone app by AMZN Mobile LLC. Category: Photo & Video, Lifestyle. Now #72 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 72
+   },
+   "tags": [
+    "Photo & Video",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzCloud Photos",
+    "summary": "Cloud photo storage for mobile users",
+    "customer": "Smartphone users",
+    "businessModel": "Freemium subscription",
+    "category": "Utilities",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Every smartphone user needs photo backup.",
+     "competition": "Few local cloud storage providers.",
+     "buildability": "Standard cloud storage apps are easy to build.",
+     "local": "Integrates well with local payment systems like Click and Payme.",
+     "monetization": "Monthly fees for extra storage space."
+    },
+    "localIdea": "Launch an affordable cloud storage app integrated with local payment providers for automatic monthly billing."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.5,
+     "market": 7,
+     "competition": 7,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6504548974": {
+   "id": "appstore:6504548974",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "HelloBlink",
+   "url": "https://apps.apple.com/us/app/helloblink/id6504548974",
+   "description": "iPhone app by Buffalo Games, LLC. Category: Utilities. Now #80 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 80
+   },
+   "tags": [
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "HelloBlink",
+    "summary": "Utility app for smart products",
+    "customer": "General consumers",
+    "businessModel": "In-app purchases",
+    "category": "Utilities",
+    "geography": "USA",
+    "scores": {
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 4,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche utility market.",
+     "competition": "Many utility apps exist.",
+     "buildability": "Relatively simple utility app to code.",
+     "local": "Low relevance to local daily habits.",
+     "monetization": "Ads and in-app purchases."
+    },
+    "localIdea": "Not relevant enough for the local market context."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.1,
+     "market": 5,
+     "competition": 5,
+     "buildability": 5,
+     "local": 4,
+     "monetization": 4
+    },
+    "total": 5
+   }
+  },
+  "appstore:1516248105": {
+   "id": "appstore:1516248105",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "VeryFit",
+   "url": "https://apps.apple.com/us/app/veryfit/id1516248105",
+   "description": "iPhone app by Shenzhen DO Intelligent Technology Co., Ltd.. Category: Health & Fitness. Now #82 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "tags": [
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "LocalFit Tracker",
+    "summary": "Fitness tracker app for smartwatches",
+    "customer": "Health conscious people",
+    "businessModel": "Freemium",
+    "category": "Health & Fitness",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing interest in healthy lifestyle.",
+     "competition": "Few localized fitness apps in Uzbek language.",
+     "buildability": "Can use existing open-source health APIs.",
+     "local": "Localized workouts and integration with local payment wallets.",
+     "monetization": "Premium workout plans and subscriptions."
+    },
+    "localIdea": "Create a fitness app with workout plans in Uzbek and Russian, selling premium plans via Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:462638897": {
+   "id": "appstore:462638897",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Health (Fitbit)",
+   "url": "https://apps.apple.com/us/app/google-health-fitbit/id462638897",
+   "description": "iPhone app by Google. Category: Health & Fitness, Lifestyle. Now #83 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "tags": [
+    "Health & Fitness",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Google Health (Fitbit)",
+    "summary": "Health and fitness tracking ecosystem",
+    "customer": "Fitness enthusiasts",
+    "businessModel": "Hardware sales and ads",
+    "category": "Health & Fitness",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 1,
+     "buildability": 1,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive global health tech market.",
+     "competition": "Dominated by Apple, Google, and Samsung.",
+     "buildability": "Requires proprietary hardware and deep research.",
+     "local": "Low purchasing power for expensive fitness bands.",
+     "monetization": "Hardware sales and app services."
+    },
+    "localIdea": "Too hardware-dependent; focus on software-only fitness tracking instead."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 9,
+     "competition": 1,
+     "buildability": 1,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 5
+   }
+  },
+  "appstore:1150085200": {
+   "id": "appstore:1150085200",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Google Family Link",
+   "url": "https://apps.apple.com/us/app/google-family-link/id1150085200",
+   "description": "iPhone app by Google. Category: Utilities. Now #91 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "tags": [
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "SafeKid Uz",
+    "summary": "Parental control and child location tracker",
+    "customer": "Parents",
+    "businessModel": "Monthly subscription",
+    "category": "Utilities",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Every parent cares about child safety.",
+     "competition": "Very few localized parental control apps.",
+     "buildability": "GPS tracking and app blocking are easy to build.",
+     "local": "High smartphone penetration among families in cities.",
+     "monetization": "Monthly subscription paid via Click."
+    },
+    "localIdea": "Build a parental control app for Uzbek families with location tracking and screen time limits."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 8,
+     "competition": 8,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:944097177": {
+   "id": "appstore:944097177",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Canon Camera Connect",
+   "url": "https://apps.apple.com/us/app/canon-camera-connect/id944097177",
+   "description": "iPhone app by Canon Inc.. Category: Photo & Video. Now #92 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 92
+   },
+   "tags": [
+    "Photo & Video"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Canon Camera Connect",
+    "summary": "Companion app for Canon cameras",
+    "customer": "Photographers",
+    "businessModel": "Free hardware companion",
+    "category": "Photo & Video",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 3,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche market of camera owners.",
+     "competition": "tied to specific camera hardware brands.",
+     "buildability": "Requires deep integration with camera firmware.",
+     "local": "Low local camera ownership compared to smartphones.",
+     "monetization": "Free tool to support hardware sales."
+    },
+    "localIdea": "Irrelevant since most users rely entirely on smartphones for photography."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.5,
+     "market": 3,
+     "competition": 3,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 3.4
+   }
+  },
+  "appstore:1477782599": {
+   "id": "appstore:1477782599",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Hume Health",
+   "url": "https://apps.apple.com/us/app/hume-health/id1477782599",
+   "description": "iPhone app by FitTrack Inc. Category: Health & Fitness. Now #94 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "tags": [
+    "Health & Fitness"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Hume Health",
+    "summary": "Smart health ring and analytics app",
+    "customer": "Health enthusiasts",
+    "businessModel": "Hardware and subscription",
+    "category": "Health & Fitness",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 3,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Niche smart ring market.",
+     "competition": "Dominated by Oura and Samsung.",
+     "buildability": "Requires complex hardware manufacturing.",
+     "local": "Too expensive for average local consumers.",
+     "monetization": "Hardware sales plus subscription."
+    },
+    "localIdea": "Hardware manufacturing is too difficult for a local startup to bootstrap."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 5,
+     "competition": 3,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 6
+    },
+    "total": 4.1
+   }
+  },
+  "appstore:1484302191": {
+   "id": "appstore:1484302191",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Segway Mobility",
+   "url": "https://apps.apple.com/us/app/segway-mobility/id1484302191",
+   "description": "iPhone app by Ninebot (Beijing) Tech Co., Ltd.. Category: Utilities, Social Networking. Now #95 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "tags": [
+    "Utilities",
+    "Social Networking"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Segway Mobility",
+    "summary": "Scooter sharing and device control app",
+    "customer": "Urban commuters",
+    "businessModel": "Hardware and IoT services",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Urban mobility is growing.",
+     "competition": "Established micro-mobility giants exist.",
+     "buildability": "Requires IoT hardware and municipal permits.",
+     "local": "Poor urban infrastructure for electric scooters.",
+     "monetization": "Hardware sales and ride fees."
+    },
+    "localIdea": "Not suitable due to lack of proper bicycle lanes and strict regulations."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 6,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 5
+    },
+    "total": 3.9
+   }
+  },
+  "appstore:993135524": {
+   "id": "appstore:993135524",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "MyDyson™",
+   "url": "https://apps.apple.com/us/app/mydyson/id993135524",
+   "description": "iPhone app by Dyson Inc.. Category: Lifestyle, Utilities. Now #96 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "tags": [
+    "Lifestyle",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "MyDyson",
+    "summary": "Companion app for Dyson appliances",
+    "customer": "Dyson appliance owners",
+    "businessModel": "Free hardware companion",
+    "category": "Lifestyle",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Limited to Dyson device owners.",
+     "competition": "Tied to a specific luxury hardware brand.",
+     "buildability": "Requires IoT integration with appliances.",
+     "local": "Very low penetration of luxury Dyson products.",
+     "monetization": "Free value-add for buyers."
+    },
+    "localIdea": "Too niche and dependent on luxury appliance sales."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 4,
+     "competition": 2,
+     "buildability": 2,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 3.1
+   }
+  },
+  "appstore:495369748": {
+   "id": "appstore:495369748",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Steam Mobile",
+   "url": "https://apps.apple.com/us/app/steam-mobile/id495369748",
+   "description": "iPhone app by Valve. Category: Entertainment, Social Networking. Now #97 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "tags": [
+    "Entertainment",
+    "Social Networking"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Steam Mobile",
+    "summary": "Mobile app for game community, chat, and two-factor authentication.",
+    "customer": "Gamers",
+    "businessModel": "In-app purchases",
+    "category": "Entertainment",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 3,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Huge gaming audience worldwide and in Uzbekistan.",
+     "competition": "Steam dominates the market completely.",
+     "buildability": "Requires deep gaming integrations and infrastructure.",
+     "local": "PC gaming and CS2 are extremely popular in Uzbekistan.",
+     "monetization": "Indirect revenue via game sales on the main platform."
+    },
+    "localIdea": "Build a local gaming community app focused on regional esports tournaments, local payments, and PC bang booking."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 8,
+     "competition": 3,
+     "buildability": 4,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 5.6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1592740556": {
+   "id": "appstore:1592740556",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Fun Print",
+   "url": "https://apps.apple.com/us/app/fun-print/id1592740556",
+   "description": "iPhone app by Shenzhen Miaoxuewang Technology Co. Ltd. Category: Utilities, Productivity. Now #100 in US top free apps.",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "tags": [
+    "Utilities",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-26T08:42:24.452Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Fun Print",
+    "summary": "Mobile utility app for printing documents and photos easily.",
+    "customer": "Smartphone users",
+    "businessModel": "Subscriptions",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Everyone needs to print documents occasionally.",
+     "competition": "Many generic printing apps exist.",
+     "buildability": "Simple UI wrapping native print APIs.",
+     "local": "High demand for local copy shops and document printing services in Uzbekistan.",
+     "monetization": "Freemium with weekly or monthly subscriptions."
+    },
+    "localIdea": "Partner with local copy shops in Tashkent to offer cloud printing and document delivery straight from the app."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 7,
+     "competition": 6,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.7
    },
    "seenIn": [
     "appstore"

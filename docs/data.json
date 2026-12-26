@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:04:14.145Z",
+ "updated": "2026-12-26T08:43:03.703Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 52
+   "count": 55
   },
   "ycombinator": {
    "ok": true,
-   "count": 43
+   "count": 42
   },
   "techcrunch": {
    "ok": true,
-   "count": 5
+   "count": 3
   },
   "appstore": {
    "ok": true,
-   "count": 20
+   "count": 25
   },
   "producthunt": {
    "ok": true,
@@ -93,7 +93,7 @@
    "url": "https://mesmer.tools/free-tools/tts-generator",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 243,
+    "points": 244,
     "comments": 56
    },
    "isOpportunity": true,
@@ -769,6 +769,51 @@
    "total": 7.8
   },
   {
+   "id": "appstore:1412039719",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Yoto: Music, Stories, Sleep",
+   "url": "https://apps.apple.com/us/app/yoto-music-stories-sleep/id1412039719",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 32
+   },
+   "isOpportunity": true,
+   "name": "Audiobook and Kids Story App",
+   "summary": "An app for streaming audiobooks and children's audio stories.",
+   "customer": "Parents and children",
+   "businessModel": "Monthly subscription",
+   "category": "Education",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for children's educational content in local languages.",
+    "competition": "Limited quality audio content in the Uzbek language.",
+    "buildability": "Standard audio streaming app architecture is easy to build.",
+    "local": "Massive need for Uzbek language kids audiobooks.",
+    "monetization": "Monthly fees via local payment gateways."
+   },
+   "localIdea": "Partner with local voice actors and writers to record traditional Uzbek fairy tales.",
+   "parts": {
+    "momentum": 8.5,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.8
+  },
+  {
    "id": "hackernews:50414117",
    "source": "hackernews",
    "seenIn": [
@@ -1040,51 +1085,6 @@
     "buildability": 7,
     "local": 8,
     "monetization": 6
-   },
-   "total": 7.7
-  },
-  {
-   "id": "appstore:6839538233",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Playout: Get Rewarded",
-   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
-   "published": "2026-12-19T07:57:21.619Z",
-   "signals": {
-    "chartRank": 31
-   },
-   "isOpportunity": true,
-   "name": "Loyalty App for Local Stores",
-   "summary": "Rewards app for users who buy things at local shops.",
-   "customer": "Retail stores and shoppers",
-   "businessModel": "Monthly subscription for stores",
-   "category": "Entertainment",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many local shops want repeat buyers.",
-    "competition": "Few digital loyalty apps in Uzbekistan.",
-    "buildability": "Simple mobile app to build fast.",
-    "local": "Fits local retail growth and smartphone use.",
-    "monetization": "Stores pay a monthly fee for the tool."
-   },
-   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
-   "parts": {
-    "momentum": 8.5,
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
    },
    "total": 7.7
   },
@@ -1958,51 +1958,6 @@
    "total": 7.5
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 40
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 8.1,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.5
-  },
-  {
    "id": "appstore:1527063669",
    "source": "appstore",
    "seenIn": [
@@ -2597,6 +2552,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 49
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 7.6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
    "id": "appstore:1060683933",
    "source": "appstore",
    "seenIn": [
@@ -2638,6 +2638,141 @@
     "buildability": 8,
     "local": 8,
     "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:6839538233",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Playout: Get Rewarded",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 56
+   },
+   "isOpportunity": true,
+   "name": "Loyalty App for Local Stores",
+   "summary": "Rewards app for users who buy things at local shops.",
+   "customer": "Retail stores and shoppers",
+   "businessModel": "Monthly subscription for stores",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many local shops want repeat buyers.",
+    "competition": "Few digital loyalty apps in Uzbekistan.",
+    "buildability": "Simple mobile app to build fast.",
+    "local": "Fits local retail growth and smartphone use.",
+    "monetization": "Stores pay a monthly fee for the tool."
+   },
+   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
+   "parts": {
+    "momentum": 7.3,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:1158048301",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Hatch Sleep",
+   "url": "https://apps.apple.com/us/app/hatch-sleep/id1158048301",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 25
+   },
+   "isOpportunity": true,
+   "name": "Sleep Sound and Routine App",
+   "summary": "An app providing sleep sounds, alarm clocks, and bedtime routines for users.",
+   "customer": "Parents and young adults",
+   "businessModel": "In-app subscriptions",
+   "category": "Health",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing wellness trend among urban youth in Uzbekistan.",
+    "competition": "Few local apps focus on sleep routines.",
+    "buildability": "Easy to build an audio player MVP quickly.",
+    "local": "Can be localized in Uzbek and Russian with local payments.",
+    "monetization": "Subscription model works well for health apps."
+   },
+   "localIdea": "Focus on local lullabies and soothing traditional sounds. Add integration with Click and Payme for subscriptions.",
+   "parts": {
+    "momentum": 8.8,
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:1150085200",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Google Family Link",
+   "url": "https://apps.apple.com/us/app/google-family-link/id1150085200",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 91
+   },
+   "isOpportunity": true,
+   "name": "SafeKid Uz",
+   "summary": "Parental control and child location tracker",
+   "customer": "Parents",
+   "businessModel": "Monthly subscription",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every parent cares about child safety.",
+    "competition": "Very few localized parental control apps.",
+    "buildability": "GPS tracking and app blocking are easy to build.",
+    "local": "High smartphone penetration among families in cities.",
+    "monetization": "Monthly subscription paid via Click."
+   },
+   "localIdea": "Build a parental control app for Uzbek families with location tracking and screen time limits.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 8,
+    "competition": 8,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7.4
   },
@@ -3688,6 +3823,52 @@
     "buildability": 7,
     "local": 6,
     "monetization": 7
+   },
+   "total": 7.3
+  },
+  {
+   "id": "hackernews:51034656",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Wikimile",
+   "url": "https://wikimile.com/",
+   "published": "2026-12-24T07:51:17.000Z",
+   "signals": {
+    "points": 99,
+    "comments": 28
+   },
+   "isOpportunity": true,
+   "name": "Wikimile",
+   "summary": "A gamified map app that turns Wikipedia articles into location-based cards.",
+   "customer": "Travelers and explorers",
+   "businessModel": "In-app purchases or sponsored locations",
+   "category": "Travel",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Large global market for travel and gamification.",
+    "competition": "Very few competitors doing Wikipedia geocaching.",
+    "buildability": "Can be built quickly with map APIs.",
+    "local": "Great fit for Tashkent and Samarkand tourism.",
+    "monetization": "Monetize via local cafes sponsoring map cards."
+   },
+   "localIdea": "Launch in Tashkent and Samarkand, rewarding users with discounts at local cafes for visiting historical sites.",
+   "parts": {
+    "momentum": 8.3,
+    "market": 7,
+    "competition": 9,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
    },
    "total": 7.3
   },
@@ -5567,52 +5748,6 @@
    "total": 7.1
   },
   {
-   "id": "hackernews:51034656",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Wikimile",
-   "url": "https://wikimile.com/",
-   "published": "2026-12-24T07:51:17.000Z",
-   "signals": {
-    "points": 77,
-    "comments": 23
-   },
-   "isOpportunity": true,
-   "name": "Wikimile",
-   "summary": "A gamified map app that turns Wikipedia articles into location-based cards.",
-   "customer": "Travelers and explorers",
-   "businessModel": "In-app purchases or sponsored locations",
-   "category": "Travel",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 9,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Large global market for travel and gamification.",
-    "competition": "Very few competitors doing Wikipedia geocaching.",
-    "buildability": "Can be built quickly with map APIs.",
-    "local": "Great fit for Tashkent and Samarkand tourism.",
-    "monetization": "Monetize via local cafes sponsoring map cards."
-   },
-   "localIdea": "Launch in Tashkent and Samarkand, rewarding users with discounts at local cafes for visiting historical sites.",
-   "parts": {
-    "momentum": 7.8,
-    "market": 7,
-    "competition": 9,
-    "buildability": 7,
-    "local": 6,
-    "monetization": 5
-   },
-   "total": 7.1
-  },
-  {
    "id": "hackernews:50581403",
    "source": "hackernews",
    "seenIn": [
@@ -6995,8 +7130,8 @@
    "url": "https://github.com/mr-karan/paraph",
    "published": "2026-12-22T17:33:23.000Z",
    "signals": {
-    "points": 69,
-    "comments": 13
+    "points": 70,
+    "comments": 14
    },
    "isOpportunity": true,
    "name": "MarkdownDocs Hub",
@@ -7073,6 +7208,51 @@
     "buildability": 7,
     "local": 6,
     "monetization": 6
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:621574163",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Amazon Photos: Photo & Video",
+   "url": "https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 72
+   },
+   "isOpportunity": true,
+   "name": "UzCloud Photos",
+   "summary": "Cloud photo storage for mobile users",
+   "customer": "Smartphone users",
+   "businessModel": "Freemium subscription",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Every smartphone user needs photo backup.",
+    "competition": "Few local cloud storage providers.",
+    "buildability": "Standard cloud storage apps are easy to build.",
+    "local": "Integrates well with local payment systems like Click and Payme.",
+    "monetization": "Monthly fees for extra storage space."
+   },
+   "localIdea": "Launch an affordable cloud storage app integrated with local payment providers for automatic monthly billing.",
+   "parts": {
+    "momentum": 6.5,
+    "market": 7,
+    "competition": 7,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
    },
    "total": 7
   },
@@ -10192,6 +10372,52 @@
    "total": 6.8
   },
   {
+   "id": "hackernews:51051890",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Rogue",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "published": "2026-12-25T17:48:18.000Z",
+   "signals": {
+    "points": 78,
+    "comments": 10
+   },
+   "isOpportunity": true,
+   "name": "Rogue",
+   "summary": "Tool to edit open-weight language models without refusal vectors.",
+   "customer": "AI Engineers",
+   "businessModel": "SaaS",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing market of AI developers and researchers.",
+    "competition": "Few specialized tools for this exact feature.",
+    "buildability": "Requires deep machine learning expertise.",
+    "local": "Can be built remotely and sold globally from Uzbekistan.",
+    "monetization": "Tiered SaaS or enterprise licenses."
+   },
+   "localIdea": "Offer AI fine-tuning services locally for Uzbek enterprises wanting custom localized LLMs.",
+   "parts": {
+    "momentum": 7.7,
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
    "id": "hackernews:50471281",
    "source": "hackernews",
    "seenIn": [
@@ -11791,6 +12017,51 @@
    "total": 6.7
   },
   {
+   "id": "appstore:1592740556",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Fun Print",
+   "url": "https://apps.apple.com/us/app/fun-print/id1592740556",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "Fun Print",
+   "summary": "Mobile utility app for printing documents and photos easily.",
+   "customer": "Smartphone users",
+   "businessModel": "Subscriptions",
+   "category": "Utilities",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Everyone needs to print documents occasionally.",
+    "competition": "Many generic printing apps exist.",
+    "buildability": "Simple UI wrapping native print APIs.",
+    "local": "High demand for local copy shops and document printing services in Uzbekistan.",
+    "monetization": "Freemium with weekly or monthly subscriptions."
+   },
+   "localIdea": "Partner with local copy shops in Tashkent to offer cloud printing and document delivery straight from the app.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
    "id": "hackernews:50680411",
    "source": "hackernews",
    "seenIn": [
@@ -12986,6 +13257,52 @@
    "total": 6.6
   },
   {
+   "id": "hackernews:51015424",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Dead-simple tech support for your parents",
+   "url": "https://github.com/cyranohelp/cyrano",
+   "published": "2026-12-22T23:08:23.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "Dead-simple tech support for your parents",
+   "summary": "A polished, dead-simple open-source remote tech support tool for elderly users.",
+   "customer": "Families and elderly individuals",
+   "businessModel": "Open source with optional paid managed setup",
+   "category": "Consumer App",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Huge aging population needing digital help.",
+    "competition": "Few simple, non-intrusive parental support tools.",
+    "buildability": "Can be built using existing remote desktop primitives.",
+    "local": "High demand as older generations adopt smartphones in Central Asia.",
+    "monetization": "Hard to charge consumers directly; better as paid setup service."
+   },
+   "localIdea": "Offer a paid concierge setup service in Tashkent for elderly relatives, helping them use government apps.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 7,
+    "competition": 8,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 4
+   },
+   "total": 6.6
+  },
+  {
    "id": "hackernews:51022963",
    "source": "hackernews",
    "seenIn": [
@@ -12996,8 +13313,8 @@
    "url": "https://github.com/erfanzar/inferrex",
    "published": "2026-12-23T13:43:24.000Z",
    "signals": {
-    "points": 335,
-    "comments": 108
+    "points": 336,
+    "comments": 109
    },
    "isOpportunity": true,
    "name": "Inferrax",
@@ -13043,7 +13360,7 @@
    "published": "2026-12-22T18:44:32.000Z",
    "signals": {
     "points": 96,
-    "comments": 48
+    "comments": 56
    },
    "isOpportunity": true,
    "name": "VoiceMac Agent",
@@ -13068,12 +13385,104 @@
    },
    "localIdea": "Create a Windows and Mac voice assistant tailored for Uzbek and Russian languages to automate office tasks.",
    "parts": {
-    "momentum": 8.4,
+    "momentum": 8.5,
     "market": 6,
     "competition": 7,
     "buildability": 5,
     "local": 5,
     "monetization": 7
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:51051252",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Rejigged",
+   "url": "https://rejigged.app/",
+   "published": "2026-12-25T16:49:28.000Z",
+   "signals": {
+    "points": 79,
+    "comments": 22
+   },
+   "isOpportunity": true,
+   "name": "Rejigged",
+   "summary": "AI-generated alternative designs for existing LEGO sets.",
+   "customer": "Toy enthusiasts",
+   "businessModel": "Freemium",
+   "category": "Hobbies",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche hobbyist audience.",
+    "competition": "Very few competitors doing AI LEGO instructions.",
+    "buildability": "Can be built rapidly using LLM APIs.",
+    "local": "LEGO is expensive and less common in Uzbekistan compared to generic blocks.",
+    "monetization": "Paid premium instruction downloads."
+   },
+   "localIdea": "Adapt the concept for popular local construction toy brands available in Uzbek bazaars.",
+   "parts": {
+    "momentum": 7.8,
+    "market": 5,
+    "competition": 8,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:51048456",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Open-source Pixel Art games harness",
+   "url": "https://pixelart.studio/",
+   "published": "2026-12-25T11:34:31.000Z",
+   "signals": {
+    "points": 87,
+    "comments": 55
+   },
+   "isOpportunity": true,
+   "name": "Pixel Art Game Engine",
+   "summary": "Fast open-source game engine with visual recipes and Lua logic.",
+   "customer": "Indie game developers",
+   "businessModel": "Free open-source with paid premium cloud services",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing indie game market.",
+    "competition": "Few direct competitors focused on AI clone filtering.",
+    "buildability": "Engine development is complex.",
+    "local": "Great for local game dev students in Tashkent.",
+    "monetization": "Cloud publishing fees or asset store commission."
+   },
+   "localIdea": "Launch a game dev academy in Tashkent using this engine to train young developers for export markets.",
+   "parts": {
+    "momentum": 8.3,
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 5
    },
    "total": 6.6
   },
@@ -14549,52 +14958,6 @@
    "total": 6.5
   },
   {
-   "id": "hackernews:51015424",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Dead-simple tech support for your parents",
-   "url": "https://github.com/cyranohelp/cyrano",
-   "published": "2026-12-22T23:08:23.000Z",
-   "signals": {
-    "points": 18,
-    "comments": 3
-   },
-   "isOpportunity": true,
-   "name": "Dead-simple tech support for your parents",
-   "summary": "A polished, dead-simple open-source remote tech support tool for elderly users.",
-   "customer": "Families and elderly individuals",
-   "businessModel": "Open source with optional paid managed setup",
-   "category": "Consumer App",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 4
-   },
-   "reasons": {
-    "market": "Huge aging population needing digital help.",
-    "competition": "Few simple, non-intrusive parental support tools.",
-    "buildability": "Can be built using existing remote desktop primitives.",
-    "local": "High demand as older generations adopt smartphones in Central Asia.",
-    "monetization": "Hard to charge consumers directly; better as paid setup service."
-   },
-   "localIdea": "Offer a paid concierge setup service in Tashkent for elderly relatives, helping them use government apps.",
-   "parts": {
-    "momentum": 5.1,
-    "market": 7,
-    "competition": 8,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 4
-   },
-   "total": 6.5
-  },
-  {
    "id": "ycombinator:sesa",
    "source": "ycombinator",
    "seenIn": [
@@ -14637,6 +15000,51 @@
     "buildability": 4,
     "local": 6,
     "monetization": 9
+   },
+   "total": 6.5
+  },
+  {
+   "id": "appstore:1520530067",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Boxbollen / Footbollen",
+   "url": "https://apps.apple.com/us/app/boxbollen-footbollen/id1520530067",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 64
+   },
+   "isOpportunity": true,
+   "name": "Interactive Reflex Ball Game",
+   "summary": "A mobile game paired with a headband ball for fitness and reflexes.",
+   "customer": "Fitness enthusiasts and gamers",
+   "businessModel": "In-app purchases and e-commerce",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche fitness market is growing in Tashkent.",
+    "competition": "No local alternatives for gamified physical fitness.",
+    "buildability": "Can start as a simple mobile reflex game without hardware.",
+    "local": "Easily marketable via local Instagram fitness influencers.",
+    "monetization": "Sell physical kits with local delivery and app features."
+   },
+   "localIdea": "Sell the physical reflex ball via Telegram bot and deliver locally with Express24, bundling the training app.",
+   "parts": {
+    "momentum": 6.9,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 6,
+    "monetization": 7
    },
    "total": 6.5
   },
@@ -15843,7 +16251,7 @@
    "url": "https://apollo.rokas.dev/",
    "published": "2026-12-22T14:07:34.000Z",
    "signals": {
-    "points": 75,
+    "points": 76,
     "comments": 39
    },
    "isOpportunity": true,
@@ -15875,6 +16283,143 @@
     "buildability": 8,
     "local": 5,
     "monetization": 4
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:51051388",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Microsprite",
+   "url": "https://microsprite.com/",
+   "published": "2026-12-25T17:03:56.000Z",
+   "signals": {
+    "points": 49,
+    "comments": 13
+   },
+   "isOpportunity": true,
+   "name": "Microsprite",
+   "summary": "Pixel art editor with game engine export.",
+   "customer": "Indie game developers",
+   "businessModel": "One-time purchase",
+   "category": "Design",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche indie game developer market.",
+    "competition": "A few established pixel art tools exist.",
+    "buildability": "Can be built in a few weeks.",
+    "local": "Great for rising indie game studios in Central Asia.",
+    "monetization": "Paid app download."
+   },
+   "localIdea": "Organize local game jams in Tashkent and bundle this tool for participants.",
+   "parts": {
+    "momentum": 6.9,
+    "market": 4,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:51050450",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Pinterest for Sideprojects",
+   "url": "https://hacklab.so",
+   "published": "2026-12-25T15:27:18.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 4
+   },
+   "isOpportunity": true,
+   "name": "Pinterest for Sideprojects",
+   "summary": "Discovery platform to showcase indie tech projects.",
+   "customer": "Creators",
+   "businessModel": "Sponsorships",
+   "category": "Community",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Millions of developers and creators worldwide.",
+    "competition": "Product Hunt and similar platforms exist.",
+    "buildability": "Standard CRUD web app, very fast to build.",
+    "local": "Growing tech scene in Uzbekistan needs a local showcase platform.",
+    "monetization": "Featured listings and sponsored projects."
+   },
+   "localIdea": "Launch 'UzDev Showcase' to highlight local startup projects, connecting founders with regional investors.",
+   "parts": {
+    "momentum": 5,
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 5
+   },
+   "total": 6.4
+  },
+  {
+   "id": "appstore:1516248105",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "VeryFit",
+   "url": "https://apps.apple.com/us/app/veryfit/id1516248105",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "isOpportunity": true,
+   "name": "LocalFit Tracker",
+   "summary": "Fitness tracker app for smartwatches",
+   "customer": "Health conscious people",
+   "businessModel": "Freemium",
+   "category": "Health & Fitness",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing interest in healthy lifestyle.",
+    "competition": "Few localized fitness apps in Uzbek language.",
+    "buildability": "Can use existing open-source health APIs.",
+    "local": "Localized workouts and integration with local payment wallets.",
+    "monetization": "Premium workout plans and subscriptions."
+   },
+   "localIdea": "Create a fitness app with workout plans in Uzbek and Russian, selling premium plans via Payme.",
+   "parts": {
+    "momentum": 6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 6
    },
    "total": 6.4
   },
@@ -17072,6 +17617,52 @@
    "total": 6.3
   },
   {
+   "id": "hackernews:51051509",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Kiri",
+   "url": "https://github.com/ErikHellman/kiri/",
+   "published": "2026-12-25T17:15:56.000Z",
+   "signals": {
+    "points": 59,
+    "comments": 51
+   },
+   "isOpportunity": true,
+   "name": "Kiri",
+   "summary": "Lightweight macOS text editor with SSH and live Markdown preview.",
+   "customer": "Developers",
+   "businessModel": "Open source",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 4,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Every software developer uses text editors.",
+    "competition": "Extremely crowded market (VS Code, Sublime).",
+    "buildability": "Can be built quickly with modern AI coding assistants.",
+    "local": "Mac usage is growing among Uzbek tech professionals.",
+    "monetization": "Donations or paid Pro version."
+   },
+   "localIdea": "Build a localized code editor with built-in templates for Uzbek tax and banking APIs.",
+   "parts": {
+    "momentum": 7.6,
+    "market": 5,
+    "competition": 4,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 4
+   },
+   "total": 6.3
+  },
+  {
    "id": "hackernews:50633531",
    "source": "hackernews",
    "seenIn": [
@@ -18182,7 +18773,7 @@
    "url": "https://karimmaassen.com/cubicles/",
    "published": "2026-12-23T11:58:33.000Z",
    "signals": {
-    "points": 53,
+    "points": 54,
     "comments": 27
    },
    "isOpportunity": true,
@@ -18228,8 +18819,8 @@
    "url": "https://pzlgames.com/games/rarewords/",
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
-    "points": 81,
-    "comments": 63
+    "points": 94,
+    "comments": 68
    },
    "isOpportunity": true,
    "name": "Rarewords",
@@ -18254,7 +18845,7 @@
    },
    "localIdea": "Create an Uzbek vocabulary test to help locals measure their proficiency in literary Uzbek vs slang.",
    "parts": {
-    "momentum": 8.3,
+    "momentum": 8.6,
     "market": 5,
     "competition": 6,
     "buildability": 9,
@@ -22267,7 +22858,7 @@
    "url": "https://news.ycombinator.com/item?id=50975131",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 484,
+    "points": 485,
     "comments": 216
    },
    "isOpportunity": true,
@@ -23262,6 +23853,51 @@
     "buildability": 5,
     "local": 5,
     "monetization": 7
+   },
+   "total": 5.6
+  },
+  {
+   "id": "appstore:495369748",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Steam Mobile",
+   "url": "https://apps.apple.com/us/app/steam-mobile/id495369748",
+   "published": "2026-12-26T08:42:24.319Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "Steam Mobile",
+   "summary": "Mobile app for game community, chat, and two-factor authentication.",
+   "customer": "Gamers",
+   "businessModel": "In-app purchases",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 3,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Huge gaming audience worldwide and in Uzbekistan.",
+    "competition": "Steam dominates the market completely.",
+    "buildability": "Requires deep gaming integrations and infrastructure.",
+    "local": "PC gaming and CS2 are extremely popular in Uzbekistan.",
+    "monetization": "Indirect revenue via game sales on the main platform."
+   },
+   "localIdea": "Build a local gaming community app focused on regional esports tournaments, local payments, and PC bang booking.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 3,
+    "buildability": 4,
+    "local": 7,
+    "monetization": 6
    },
    "total": 5.6
   },
