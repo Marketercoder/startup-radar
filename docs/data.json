@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:43:03.703Z",
+ "updated": "2026-12-27T08:53:03.166Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -15,15 +15,15 @@
   },
   "ycombinator": {
    "ok": true,
-   "count": 42
+   "count": 37
   },
   "techcrunch": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "appstore": {
    "ok": true,
-   "count": 25
+   "count": 17
   },
   "producthunt": {
    "ok": true,
@@ -93,7 +93,7 @@
    "url": "https://mesmer.tools/free-tools/tts-generator",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 244,
+    "points": 245,
     "comments": 56
    },
    "isOpportunity": true,
@@ -1089,6 +1089,51 @@
    "total": 7.7
   },
   {
+   "id": "appstore:6839538233",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Playout: Get Rewarded",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 27
+   },
+   "isOpportunity": true,
+   "name": "Loyalty App for Local Stores",
+   "summary": "Rewards app for users who buy things at local shops.",
+   "customer": "Retail stores and shoppers",
+   "businessModel": "Monthly subscription for stores",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many local shops want repeat buyers.",
+    "competition": "Few digital loyalty apps in Uzbekistan.",
+    "buildability": "Simple mobile app to build fast.",
+    "local": "Fits local retail growth and smartphone use.",
+    "monetization": "Stores pay a monthly fee for the tool."
+   },
+   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
+   "parts": {
+    "momentum": 8.7,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.7
+  },
+  {
    "id": "hackernews:50611593",
    "source": "hackernews",
    "seenIn": [
@@ -2013,7 +2058,7 @@
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "published": "2026-12-22T20:11:22.000Z",
    "signals": {
-    "points": 197,
+    "points": 198,
     "comments": 7
    },
    "isOpportunity": true,
@@ -2369,51 +2414,6 @@
    "total": 7.4
   },
   {
-   "id": "appstore:401626263",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Airbnb",
-   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 89
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Home Stay",
-   "summary": "Platform for renting local homes and apartments to tourists",
-   "customer": "Travelers and tourists",
-   "businessModel": "Commission on bookings",
-   "category": "Travel",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
-    "competition": "Few local platforms specialize in unique local home stays.",
-    "buildability": "Standard marketplace app can be built quickly.",
-    "local": "High demand for local lodging with Click and Payme payments.",
-    "monetization": "Charging a small fee per booking is very reliable."
-   },
-   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
-   "parts": {
-    "momentum": 5.6,
-    "market": 8,
-    "competition": 7,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.4
-  },
-  {
    "id": "hackernews:50803342",
    "source": "hackernews",
    "seenIn": [
@@ -2562,7 +2562,7 @@
    "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 49
+    "chartRank": 46
    },
    "isOpportunity": true,
    "name": "Mobile Detective Puzzle Game",
@@ -2587,7 +2587,7 @@
    },
    "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
    "parts": {
-    "momentum": 7.6,
+    "momentum": 7.8,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -2635,51 +2635,6 @@
     "momentum": 6.2,
     "market": 7,
     "competition": 9,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.4
-  },
-  {
-   "id": "appstore:6839538233",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Playout: Get Rewarded",
-   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
-   "published": "2026-12-19T07:57:21.619Z",
-   "signals": {
-    "chartRank": 56
-   },
-   "isOpportunity": true,
-   "name": "Loyalty App for Local Stores",
-   "summary": "Rewards app for users who buy things at local shops.",
-   "customer": "Retail stores and shoppers",
-   "businessModel": "Monthly subscription for stores",
-   "category": "Entertainment",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many local shops want repeat buyers.",
-    "competition": "Few digital loyalty apps in Uzbekistan.",
-    "buildability": "Simple mobile app to build fast.",
-    "local": "Fits local retail growth and smartphone use.",
-    "monetization": "Stores pay a monthly fee for the tool."
-   },
-   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
-   "parts": {
-    "momentum": 7.3,
-    "market": 7,
-    "competition": 7,
     "buildability": 8,
     "local": 8,
     "monetization": 7
@@ -3781,6 +3736,51 @@
    "total": 7.3
   },
   {
+   "id": "appstore:401626263",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Airbnb",
+   "url": "https://apps.apple.com/us/app/airbnb/id401626263",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Home Stay",
+   "summary": "Platform for renting local homes and apartments to tourists",
+   "customer": "Travelers and tourists",
+   "businessModel": "Commission on bookings",
+   "category": "Travel",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing tourism in historical cities like Samarkand and Bukhara.",
+    "competition": "Few local platforms specialize in unique local home stays.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "High demand for local lodging with Click and Payme payments.",
+    "monetization": "Charging a small fee per booking is very reliable."
+   },
+   "localIdea": "Build a mobile app focused on authentic guest houses in Samarkand, Bukhara, and Khiva with local payment integration.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 8,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50863119",
    "source": "hackernews",
    "seenIn": [
@@ -3837,7 +3837,7 @@
    "url": "https://wikimile.com/",
    "published": "2026-12-24T07:51:17.000Z",
    "signals": {
-    "points": 99,
+    "points": 102,
     "comments": 28
    },
    "isOpportunity": true,
@@ -3869,6 +3869,51 @@
     "buildability": 7,
     "local": 6,
     "monetization": 5
+   },
+   "total": 7.3
+  },
+  {
+   "id": "appstore:6448176203",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "GoodShort - Short Dramas Hub",
+   "url": "https://apps.apple.com/us/app/goodshort-short-dramas-hub/id6448176203",
+   "published": "2026-12-27T08:52:44.702Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "isOpportunity": true,
+   "name": "Short Drama Uz",
+   "summary": "App for vertical short drama videos",
+   "customer": "Mobile entertainment seekers",
+   "businessModel": "In-app purchases and subscriptions",
+   "category": "Entertainment",
+   "geography": "Central Asia",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High smartphone penetration and short attention spans.",
+    "competition": "Very few local competitors in this niche.",
+    "buildability": "Simple video streaming app to build.",
+    "local": "Dub short dramas into Uzbek and Russian languages.",
+    "monetization": "Pay-per-episode and subscription model."
+   },
+   "localIdea": "Translate viral Chinese short dramas into Uzbek with local voice actors.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 8,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
    },
    "total": 7.3
   },
@@ -4556,51 +4601,6 @@
     "buildability": 6,
     "local": 9,
     "monetization": 5
-   },
-   "total": 7.2
-  },
-  {
-   "id": "appstore:6472232952",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Koupon: Promo Codes & Deals",
-   "url": "https://apps.apple.com/us/app/koupon-promo-codes-deals/id6472232952",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 73
-   },
-   "isOpportunity": true,
-   "name": "Koupon",
-   "summary": "Aggregator of promo codes, discounts, and deals.",
-   "customer": "Shoppers and brands",
-   "businessModel": "Affiliate commission and ads",
-   "category": "Shopping",
-   "geography": "US",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Large price-sensitive shopper base.",
-    "competition": "Few dedicated coupon apps in Central Asia.",
-    "buildability": "Easy to build directory app or web platform.",
-    "local": "High demand for discounts among local consumers.",
-    "monetization": "Brand sponsorships and affiliate commissions."
-   },
-   "localIdea": "Launch a discount and cashback app partnering with local Tashkent restaurants, cafes, and Uzum market.",
-   "parts": {
-    "momentum": 6.4,
-    "market": 8,
-    "competition": 6,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
    },
    "total": 7.2
   },
@@ -5429,6 +5429,51 @@
    "total": 7.1
   },
   {
+   "id": "appstore:6472232952",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Koupon: Promo Codes & Deals",
+   "url": "https://apps.apple.com/us/app/koupon-promo-codes-deals/id6472232952",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 83
+   },
+   "isOpportunity": true,
+   "name": "Koupon",
+   "summary": "Aggregator of promo codes, discounts, and deals.",
+   "customer": "Shoppers and brands",
+   "businessModel": "Affiliate commission and ads",
+   "category": "Shopping",
+   "geography": "US",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Large price-sensitive shopper base.",
+    "competition": "Few dedicated coupon apps in Central Asia.",
+    "buildability": "Easy to build directory app or web platform.",
+    "local": "High demand for discounts among local consumers.",
+    "monetization": "Brand sponsorships and affiliate commissions."
+   },
+   "localIdea": "Launch a discount and cashback app partnering with local Tashkent restaurants, cafes, and Uzum market.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 8,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.1
+  },
+  {
    "id": "appstore:1593779280",
    "source": "appstore",
    "seenIn": [
@@ -5744,6 +5789,52 @@
     "buildability": 6,
     "local": 9,
     "monetization": 8
+   },
+   "total": 7.1
+  },
+  {
+   "id": "hackernews:51059526",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Touch screens for Home Assistant",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "published": "2026-12-26T10:26:18.000Z",
+   "signals": {
+    "points": 242,
+    "comments": 65
+   },
+   "isOpportunity": true,
+   "name": "Home Assistant Touch Screens",
+   "summary": "Hardware and software solution for configuring smart home touch panels.",
+   "customer": "Smart home owners",
+   "businessModel": "Hardware sales and setup services",
+   "category": "IoT",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing smart home market.",
+    "competition": "Niche technical audience with few direct local competitors.",
+    "buildability": "Requires hardware integration and embedded software.",
+    "local": "Rising construction in Tashkent means more smart homes.",
+    "monetization": "Sell pre-configured touch panels and installation services."
+   },
+   "localIdea": "Offer smart home control panels integrated with local Uzbek voice assistants and messaging bots.",
+   "parts": {
+    "momentum": 10,
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
    },
    "total": 7.1
   },
@@ -6994,7 +7085,7 @@
    "url": "https://apps.apple.com/us/app/ulta-beauty-makeup-skincare/id561930308",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 86
+    "chartRank": 88
    },
    "isOpportunity": true,
    "name": "Beauty Products Marketplace",
@@ -7019,7 +7110,7 @@
    },
    "localIdea": "Launch an online beauty store app offering delivery across Tashkent with local payment options.",
    "parts": {
-    "momentum": 5.8,
+    "momentum": 5.7,
     "market": 8,
     "competition": 6,
     "buildability": 6,
@@ -7130,7 +7221,7 @@
    "url": "https://github.com/mr-karan/paraph",
    "published": "2026-12-22T17:33:23.000Z",
    "signals": {
-    "points": 70,
+    "points": 71,
     "comments": 14
    },
    "isOpportunity": true,
@@ -7156,7 +7247,7 @@
    },
    "localIdea": "Offer hosted Markdown collaboration for Uzbek tech companies and remote agencies wanting local data control.",
    "parts": {
-    "momentum": 7.5,
+    "momentum": 7.6,
     "market": 7,
     "competition": 6,
     "buildability": 7,
@@ -7253,6 +7344,51 @@
     "buildability": 6,
     "local": 9,
     "monetization": 7
+   },
+   "total": 7
+  },
+  {
+   "id": "appstore:314855255",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Best Buy: Tech Deals & Savings",
+   "url": "https://apps.apple.com/us/app/best-buy-tech-deals-savings/id314855255",
+   "published": "2026-12-27T08:52:44.702Z",
+   "signals": {
+    "chartRank": 76
+   },
+   "isOpportunity": true,
+   "name": "Uzum Electronics",
+   "summary": "Online marketplace for electronics and appliances",
+   "customer": "Tech shoppers in Uzbekistan",
+   "businessModel": "Commission on sales and ads",
+   "category": "Ecommerce",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 10,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large and growing demand for gadgets.",
+    "competition": "Already crowded with Uzum and others.",
+    "buildability": "Needs complex supply chain and logistics.",
+    "local": "Integrates well with local payment systems.",
+    "monetization": "Profitable margins on electronics."
+   },
+   "localIdea": "Focus on official warranty and installment plans via Uzum Pay or local microfinance.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 10,
+    "monetization": 8
    },
    "total": 7
   },
@@ -8094,7 +8230,7 @@
    "url": "https://apps.apple.com/us/app/uber-eats-food-groceries/id1058959277",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 96
+    "chartRank": 95
    },
    "isOpportunity": true,
    "name": "Uzbekistan Quick Commerce",
@@ -8401,51 +8537,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:6758667154",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "VibeShort: AI Short Dramas",
-   "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154",
-   "published": "2026-12-14T17:30:22.318Z",
-   "signals": {
-    "chartRank": 58
-   },
-   "isOpportunity": true,
-   "name": "VibeShort",
-   "summary": "AI short dramas app",
-   "customer": "Mobile users",
-   "businessModel": "Pay-per-episode",
-   "category": "Entertainment",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "High demand for mobile video.",
-    "competition": "Growing niche.",
-    "buildability": "Needs content and app wrapper.",
-    "local": "Very popular format in Central Asia.",
-    "monetization": "Microtransactions via Click and Payme."
-   },
-   "localIdea": "Produce short drama series in Uzbek and Russian with local actors.",
-   "parts": {
-    "momentum": 7.2,
-    "market": 8,
-    "competition": 4,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 8
-   },
-   "total": 6.9
-  },
-  {
    "id": "hackernews:50893397",
    "source": "hackernews",
    "seenIn": [
@@ -8578,6 +8669,52 @@
     "competition": 8,
     "buildability": 6,
     "local": 5,
+    "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:51051890",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Rogue",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "published": "2026-12-25T17:48:18.000Z",
+   "signals": {
+    "points": 92,
+    "comments": 15
+   },
+   "isOpportunity": true,
+   "name": "Rogue",
+   "summary": "Tool to edit open-weight language models without refusal vectors.",
+   "customer": "AI Engineers",
+   "businessModel": "SaaS",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing market of AI developers and researchers.",
+    "competition": "Few specialized tools for this exact feature.",
+    "buildability": "Requires deep machine learning expertise.",
+    "local": "Can be built remotely and sold globally from Uzbekistan.",
+    "monetization": "Tiered SaaS or enterprise licenses."
+   },
+   "localIdea": "Offer AI fine-tuning services locally for Uzbek enterprises wanting custom localized LLMs.",
+   "parts": {
+    "momentum": 8,
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
     "monetization": 8
    },
    "total": 6.9
@@ -10372,52 +10509,6 @@
    "total": 6.8
   },
   {
-   "id": "hackernews:51051890",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Rogue",
-   "url": "https://github.com/italianconcerto/roguelm",
-   "published": "2026-12-25T17:48:18.000Z",
-   "signals": {
-    "points": 78,
-    "comments": 10
-   },
-   "isOpportunity": true,
-   "name": "Rogue",
-   "summary": "Tool to edit open-weight language models without refusal vectors.",
-   "customer": "AI Engineers",
-   "businessModel": "SaaS",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Growing market of AI developers and researchers.",
-    "competition": "Few specialized tools for this exact feature.",
-    "buildability": "Requires deep machine learning expertise.",
-    "local": "Can be built remotely and sold globally from Uzbekistan.",
-    "monetization": "Tiered SaaS or enterprise licenses."
-   },
-   "localIdea": "Offer AI fine-tuning services locally for Uzbek enterprises wanting custom localized LLMs.",
-   "parts": {
-    "momentum": 7.7,
-    "market": 6,
-    "competition": 7,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 8
-   },
-   "total": 6.8
-  },
-  {
    "id": "hackernews:50471281",
    "source": "hackernews",
    "seenIn": [
@@ -12017,6 +12108,52 @@
    "total": 6.7
   },
   {
+   "id": "hackernews:51048456",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Open-source Pixel Art games harness",
+   "url": "https://pixelart.studio/",
+   "published": "2026-12-25T11:34:31.000Z",
+   "signals": {
+    "points": 98,
+    "comments": 58
+   },
+   "isOpportunity": true,
+   "name": "Pixel Art Game Engine",
+   "summary": "Fast open-source game engine with visual recipes and Lua logic.",
+   "customer": "Indie game developers",
+   "businessModel": "Free open-source with paid premium cloud services",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Growing indie game market.",
+    "competition": "Few direct competitors focused on AI clone filtering.",
+    "buildability": "Engine development is complex.",
+    "local": "Great for local game dev students in Tashkent.",
+    "monetization": "Cloud publishing fees or asset store commission."
+   },
+   "localIdea": "Launch a game dev academy in Tashkent using this engine to train young developers for export markets.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 6,
+    "competition": 7,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 5
+   },
+   "total": 6.7
+  },
+  {
    "id": "appstore:1592740556",
    "source": "appstore",
    "seenIn": [
@@ -12058,6 +12195,52 @@
     "buildability": 8,
     "local": 8,
     "monetization": 7
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:51061284",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Last Page",
+   "url": "https://last-page-game.vercel.app",
+   "published": "2026-12-26T14:18:15.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 20
+   },
+   "isOpportunity": true,
+   "name": "Last Page",
+   "summary": "A stickman game set inside a school notebook.",
+   "customer": "Mobile gamers",
+   "businessModel": "In-app ads and purchases",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large global mobile gaming audience.",
+    "competition": "Many casual games exist, but notebook style is unique.",
+    "buildability": "Simple 2D game can be built fast.",
+    "local": "Nostalgic school theme resonates well in Uzbekistan.",
+    "monetization": "Standard mobile game ads and boosts."
+   },
+   "localIdea": "Localize the notebook graphics to match Uzbek school traditions and market on Telegram Mini Apps.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
    },
    "total": 6.7
   },
@@ -13267,7 +13450,7 @@
    "url": "https://github.com/cyranohelp/cyrano",
    "published": "2026-12-22T23:08:23.000Z",
    "signals": {
-    "points": 19,
+    "points": 20,
     "comments": 3
    },
    "isOpportunity": true,
@@ -13293,7 +13476,7 @@
    },
    "localIdea": "Offer a paid concierge setup service in Tashkent for elderly relatives, helping them use government apps.",
    "parts": {
-    "momentum": 5.2,
+    "momentum": 5.3,
     "market": 7,
     "competition": 8,
     "buildability": 7,
@@ -13313,7 +13496,7 @@
    "url": "https://github.com/erfanzar/inferrex",
    "published": "2026-12-23T13:43:24.000Z",
    "signals": {
-    "points": 336,
+    "points": 338,
     "comments": 109
    },
    "isOpportunity": true,
@@ -13359,8 +13542,8 @@
    "url": "https://github.com/manurueda/dardo",
    "published": "2026-12-22T18:44:32.000Z",
    "signals": {
-    "points": 96,
-    "comments": 56
+    "points": 97,
+    "comments": 57
    },
    "isOpportunity": true,
    "name": "VoiceMac Agent",
@@ -13405,8 +13588,8 @@
    "url": "https://rejigged.app/",
    "published": "2026-12-25T16:49:28.000Z",
    "signals": {
-    "points": 79,
-    "comments": 22
+    "points": 90,
+    "comments": 26
    },
    "isOpportunity": true,
    "name": "Rejigged",
@@ -13431,58 +13614,12 @@
    },
    "localIdea": "Adapt the concept for popular local construction toy brands available in Uzbek bazaars.",
    "parts": {
-    "momentum": 7.8,
+    "momentum": 8.1,
     "market": 5,
     "competition": 8,
     "buildability": 8,
     "local": 4,
     "monetization": 6
-   },
-   "total": 6.6
-  },
-  {
-   "id": "hackernews:51048456",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Open-source Pixel Art games harness",
-   "url": "https://pixelart.studio/",
-   "published": "2026-12-25T11:34:31.000Z",
-   "signals": {
-    "points": 87,
-    "comments": 55
-   },
-   "isOpportunity": true,
-   "name": "Pixel Art Game Engine",
-   "summary": "Fast open-source game engine with visual recipes and Lua logic.",
-   "customer": "Indie game developers",
-   "businessModel": "Free open-source with paid premium cloud services",
-   "category": "Gaming",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Growing indie game market.",
-    "competition": "Few direct competitors focused on AI clone filtering.",
-    "buildability": "Engine development is complex.",
-    "local": "Great for local game dev students in Tashkent.",
-    "monetization": "Cloud publishing fees or asset store commission."
-   },
-   "localIdea": "Launch a game dev academy in Tashkent using this engine to train young developers for export markets.",
-   "parts": {
-    "momentum": 8.3,
-    "market": 6,
-    "competition": 7,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 5
    },
    "total": 6.6
   },
@@ -14729,51 +14866,6 @@
    "total": 6.5
   },
   {
-   "id": "appstore:6670430706",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DramaWave - Dramas & Reels",
-   "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 84
-   },
-   "isOpportunity": true,
-   "name": "DramaWave",
-   "summary": "Short-form vertical drama videos and reels app.",
-   "customer": "Mobile entertainment consumers",
-   "businessModel": "In-app purchases and coin unlocks per episode",
-   "category": "Entertainment",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 4,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Massive global demand for short mobile video content.",
-    "competition": "Crowded market with many TikTok-style apps.",
-    "buildability": "Requires content licensing and custom video streaming app.",
-    "local": "High smartphone penetration and love for video in Uzbekistan.",
-    "monetization": "Pay-per-episode microtransactions work well via local wallets."
-   },
-   "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments.",
-   "parts": {
-    "momentum": 5.9,
-    "market": 9,
-    "competition": 4,
-    "buildability": 5,
-    "local": 7,
-    "monetization": 8
-   },
-   "total": 6.5
-  },
-  {
    "id": "hackernews:50789458",
    "source": "hackernews",
    "seenIn": [
@@ -14922,7 +15014,7 @@
    "url": "https://github.com/Cevanos/CeDesk",
    "published": "2026-12-23T06:41:55.000Z",
    "signals": {
-    "points": 19,
+    "points": 20,
     "comments": 24
    },
    "isOpportunity": true,
@@ -14948,7 +15040,7 @@
    },
    "localIdea": "Offer as a white-label CRM and support desk for Uzbek e-commerce shops, integrated with Telegram bots.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.5,
     "market": 8,
     "competition": 5,
     "buildability": 6,
@@ -15004,6 +15096,52 @@
    "total": 6.5
   },
   {
+   "id": "hackernews:51051388",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Microsprite",
+   "url": "https://microsprite.com/",
+   "published": "2026-12-25T17:03:56.000Z",
+   "signals": {
+    "points": 52,
+    "comments": 14
+   },
+   "isOpportunity": true,
+   "name": "Microsprite",
+   "summary": "Pixel art editor with game engine export.",
+   "customer": "Indie game developers",
+   "businessModel": "One-time purchase",
+   "category": "Design",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Niche indie game developer market.",
+    "competition": "A few established pixel art tools exist.",
+    "buildability": "Can be built in a few weeks.",
+    "local": "Great for rising indie game studios in Central Asia.",
+    "monetization": "Paid app download."
+   },
+   "localIdea": "Organize local game jams in Tashkent and bundle this tool for participants.",
+   "parts": {
+    "momentum": 7,
+    "market": 4,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 6
+   },
+   "total": 6.5
+  },
+  {
    "id": "appstore:1520530067",
    "source": "appstore",
    "seenIn": [
@@ -15045,6 +15183,51 @@
     "buildability": 6,
     "local": 6,
     "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
+   "id": "appstore:331177714",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Starbucks",
+   "url": "https://apps.apple.com/us/app/starbucks/id331177714",
+   "published": "2026-12-27T08:52:44.702Z",
+   "signals": {
+    "chartRank": 90
+   },
+   "isOpportunity": true,
+   "name": "Coffee Click Delivery",
+   "summary": "Mobile app for ordering coffee and snacks",
+   "customer": "Urban office workers and students",
+   "businessModel": "Markup on food and delivery fees",
+   "category": "Food & Drink",
+   "geography": "Tashkent",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing cafe culture in Tashkent.",
+    "competition": "Few dedicated coffee delivery apps.",
+    "buildability": "Easy to build app with local couriers.",
+    "local": "High demand for fast food delivery in Tashkent.",
+    "monetization": "Takes a cut from cafes and delivery fee."
+   },
+   "localIdea": "Partner with local coffee chains like Bon! and Safia, integrate Click and Payme.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 6
    },
    "total": 6.5
   },
@@ -16104,6 +16287,51 @@
    "total": 6.4
   },
   {
+   "id": "appstore:6758667154",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "VibeShort: AI Short Dramas",
+   "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154",
+   "published": "2026-12-14T17:30:22.318Z",
+   "signals": {
+    "chartRank": 98
+   },
+   "isOpportunity": true,
+   "name": "VibeShort",
+   "summary": "AI short dramas app",
+   "customer": "Mobile users",
+   "businessModel": "Pay-per-episode",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "High demand for mobile video.",
+    "competition": "Growing niche.",
+    "buildability": "Needs content and app wrapper.",
+    "local": "Very popular format in Central Asia.",
+    "monetization": "Microtransactions via Click and Payme."
+   },
+   "localIdea": "Produce short drama series in Uzbek and Russian with local actors.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
    "id": "appstore:6788947658",
    "source": "appstore",
    "seenIn": [
@@ -16251,7 +16479,7 @@
    "url": "https://apollo.rokas.dev/",
    "published": "2026-12-22T14:07:34.000Z",
    "signals": {
-    "points": 76,
+    "points": 77,
     "comments": 39
    },
    "isOpportunity": true,
@@ -16277,58 +16505,12 @@
    },
    "localIdea": "Build a focus audio web app with local sounds like Tashkent metro or nature, integrated with local payment systems like Click.",
    "parts": {
-    "momentum": 7.9,
+    "momentum": 8,
     "market": 5,
     "competition": 7,
     "buildability": 8,
     "local": 5,
     "monetization": 4
-   },
-   "total": 6.4
-  },
-  {
-   "id": "hackernews:51051388",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Microsprite",
-   "url": "https://microsprite.com/",
-   "published": "2026-12-25T17:03:56.000Z",
-   "signals": {
-    "points": 49,
-    "comments": 13
-   },
-   "isOpportunity": true,
-   "name": "Microsprite",
-   "summary": "Pixel art editor with game engine export.",
-   "customer": "Indie game developers",
-   "businessModel": "One-time purchase",
-   "category": "Design",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 7,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Niche indie game developer market.",
-    "competition": "A few established pixel art tools exist.",
-    "buildability": "Can be built in a few weeks.",
-    "local": "Great for rising indie game studios in Central Asia.",
-    "monetization": "Paid app download."
-   },
-   "localIdea": "Organize local game jams in Tashkent and bundle this tool for participants.",
-   "parts": {
-    "momentum": 6.9,
-    "market": 4,
-    "competition": 7,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 6
    },
    "total": 6.4
   },
@@ -17387,6 +17569,51 @@
    "total": 6.3
   },
   {
+   "id": "appstore:6670430706",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DramaWave - Dramas & Reels",
+   "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "DramaWave",
+   "summary": "Short-form vertical drama videos and reels app.",
+   "customer": "Mobile entertainment consumers",
+   "businessModel": "In-app purchases and coin unlocks per episode",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global demand for short mobile video content.",
+    "competition": "Crowded market with many TikTok-style apps.",
+    "buildability": "Requires content licensing and custom video streaming app.",
+    "local": "High smartphone penetration and love for video in Uzbekistan.",
+    "monetization": "Pay-per-episode microtransactions work well via local wallets."
+   },
+   "localIdea": "Produce short local melodrama series in Uzbek and Russian, monetizing via Click and Payme micro-payments.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 9,
+    "competition": 4,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "total": 6.3
+  },
+  {
    "id": "ycombinator:sisyphus-labs",
    "source": "ycombinator",
    "seenIn": [
@@ -17617,6 +17844,52 @@
    "total": 6.3
   },
   {
+   "id": "hackernews:51020168",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Rarewords",
+   "url": "https://pzlgames.com/games/rarewords/",
+   "published": "2026-12-23T08:34:17.000Z",
+   "signals": {
+    "points": 98,
+    "comments": 73
+   },
+   "isOpportunity": true,
+   "name": "Rarewords",
+   "summary": "An interactive web tool to test and analyze the rarity of your vocabulary.",
+   "customer": "Language learners and curious web users",
+   "businessModel": "Freemium with premium vocabulary reports",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 3,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche appeal for language enthusiasts.",
+    "competition": "Few direct competitors for vocabulary rarity scoring.",
+    "buildability": "Simple web app, easy to build fast.",
+    "local": "English-focused; hard to adapt directly to Uzbek language nuances.",
+    "monetization": "Ads or paid deep linguistic reports."
+   },
+   "localIdea": "Create an Uzbek vocabulary test to help locals measure their proficiency in literary Uzbek vs slang.",
+   "parts": {
+    "momentum": 8.7,
+    "market": 5,
+    "competition": 6,
+    "buildability": 9,
+    "local": 3,
+    "monetization": 4
+   },
+   "total": 6.3
+  },
+  {
    "id": "hackernews:51051509",
    "source": "hackernews",
    "seenIn": [
@@ -17627,8 +17900,8 @@
    "url": "https://github.com/ErikHellman/kiri/",
    "published": "2026-12-25T17:15:56.000Z",
    "signals": {
-    "points": 59,
-    "comments": 51
+    "points": 61,
+    "comments": 61
    },
    "isOpportunity": true,
    "name": "Kiri",
@@ -17653,7 +17926,7 @@
    },
    "localIdea": "Build a localized code editor with built-in templates for Uzbek tax and banking APIs.",
    "parts": {
-    "momentum": 7.6,
+    "momentum": 7.8,
     "market": 5,
     "competition": 4,
     "buildability": 8,
@@ -18774,7 +19047,7 @@
    "published": "2026-12-23T11:58:33.000Z",
    "signals": {
     "points": 54,
-    "comments": 27
+    "comments": 28
    },
    "isOpportunity": true,
    "name": "Cubicles",
@@ -18805,52 +19078,6 @@
     "buildability": 9,
     "local": 7,
     "monetization": 5
-   },
-   "total": 6.2
-  },
-  {
-   "id": "hackernews:51020168",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Rarewords",
-   "url": "https://pzlgames.com/games/rarewords/",
-   "published": "2026-12-23T08:34:17.000Z",
-   "signals": {
-    "points": 94,
-    "comments": 68
-   },
-   "isOpportunity": true,
-   "name": "Rarewords",
-   "summary": "An interactive web tool to test and analyze the rarity of your vocabulary.",
-   "customer": "Language learners and curious web users",
-   "businessModel": "Freemium with premium vocabulary reports",
-   "category": "EdTech",
-   "geography": "Global",
-   "scores": {
-    "market": 5,
-    "competition": 6,
-    "buildability": 9,
-    "local": 3,
-    "monetization": 4
-   },
-   "reasons": {
-    "market": "Niche appeal for language enthusiasts.",
-    "competition": "Few direct competitors for vocabulary rarity scoring.",
-    "buildability": "Simple web app, easy to build fast.",
-    "local": "English-focused; hard to adapt directly to Uzbek language nuances.",
-    "monetization": "Ads or paid deep linguistic reports."
-   },
-   "localIdea": "Create an Uzbek vocabulary test to help locals measure their proficiency in literary Uzbek vs slang.",
-   "parts": {
-    "momentum": 8.6,
-    "market": 5,
-    "competition": 6,
-    "buildability": 9,
-    "local": 3,
-    "monetization": 4
    },
    "total": 6.2
   },
@@ -20829,6 +21056,51 @@
    "total": 6
   },
   {
+   "id": "appstore:503451073",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Alibaba.com B2B Trade App",
+   "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073",
+   "published": "2026-12-07T11:37:56.614Z",
+   "signals": {
+    "chartRank": 89
+   },
+   "isOpportunity": true,
+   "name": "Alibaba B2B Trade App",
+   "summary": "Global wholesale marketplace connecting buyers and suppliers.",
+   "customer": "Small businesses and wholesale traders",
+   "businessModel": "Commission, verification fees, and ads",
+   "category": "B2B Commerce",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 3,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Massive global B2B trade volume.",
+    "competition": "Dominated by giants like Alibaba and Global Sources.",
+    "buildability": "Complex marketplace requiring years of trust-building.",
+    "local": "High demand for importing goods from China to Uzbekistan.",
+    "monetization": "Supplier verification fees and promoted listings."
+   },
+   "localIdea": "Build a localized B2B marketplace specifically connecting Uzbek textile and produce manufacturers with buyers in Russia and Kazakhstan.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 9,
+    "competition": 3,
+    "buildability": 2,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6
+  },
+  {
    "id": "hackernews:50795469",
    "source": "hackernews",
    "seenIn": [
@@ -22115,51 +22387,6 @@
    "total": 5.9
   },
   {
-   "id": "appstore:503451073",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Alibaba.com B2B Trade App",
-   "url": "https://apps.apple.com/us/app/alibaba-com-b2b-trade-app/id503451073",
-   "published": "2026-12-07T11:37:56.614Z",
-   "signals": {
-    "chartRank": 96
-   },
-   "isOpportunity": true,
-   "name": "Alibaba B2B Trade App",
-   "summary": "Global wholesale marketplace connecting buyers and suppliers.",
-   "customer": "Small businesses and wholesale traders",
-   "businessModel": "Commission, verification fees, and ads",
-   "category": "B2B Commerce",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 3,
-    "buildability": 2,
-    "local": 8,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Massive global B2B trade volume.",
-    "competition": "Dominated by giants like Alibaba and Global Sources.",
-    "buildability": "Complex marketplace requiring years of trust-building.",
-    "local": "High demand for importing goods from China to Uzbekistan.",
-    "monetization": "Supplier verification fees and promoted listings."
-   },
-   "localIdea": "Build a localized B2B marketplace specifically connecting Uzbek textile and produce manufacturers with buyers in Russia and Kazakhstan.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 9,
-    "competition": 3,
-    "buildability": 2,
-    "local": 8,
-    "monetization": 8
-   },
-   "total": 5.9
-  },
-  {
    "id": "ycombinator:before-health",
    "source": "ycombinator",
    "seenIn": [
@@ -22858,7 +23085,7 @@
    "url": "https://news.ycombinator.com/item?id=50975131",
    "published": "2026-12-20T09:50:06.000Z",
    "signals": {
-    "points": 485,
+    "points": 486,
     "comments": 216
    },
    "isOpportunity": true,
@@ -24782,7 +25009,7 @@
    "url": "https://news.ycombinator.com/item?id=51003559",
    "published": "2026-12-22T08:44:37.000Z",
    "signals": {
-    "points": 47,
+    "points": 48,
     "comments": 16
    },
    "isOpportunity": true,
