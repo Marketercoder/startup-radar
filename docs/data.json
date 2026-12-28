@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:53:03.166Z",
+ "updated": "2026-12-28T09:52:06.932Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 55
+   "count": 52
   },
   "ycombinator": {
    "ok": true,
-   "count": 37
+   "count": 35
   },
   "techcrunch": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "appstore": {
    "ok": true,
-   "count": 17
+   "count": 12
   },
   "producthunt": {
    "ok": true,
@@ -93,7 +93,7 @@
    "url": "https://mesmer.tools/free-tools/tts-generator",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 245,
+    "points": 246,
     "comments": 56
    },
    "isOpportunity": true,
@@ -537,6 +537,51 @@
     "buildability": 8,
     "local": 10,
     "monetization": 8
+   },
+   "total": 7.9
+  },
+  {
+   "id": "appstore:6839538233",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Playout: Get Rewarded",
+   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
+   "published": "2026-12-19T07:57:21.619Z",
+   "signals": {
+    "chartRank": 15
+   },
+   "isOpportunity": true,
+   "name": "Loyalty App for Local Stores",
+   "summary": "Rewards app for users who buy things at local shops.",
+   "customer": "Retail stores and shoppers",
+   "businessModel": "Monthly subscription for stores",
+   "category": "Entertainment",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Many local shops want repeat buyers.",
+    "competition": "Few digital loyalty apps in Uzbekistan.",
+    "buildability": "Simple mobile app to build fast.",
+    "local": "Fits local retail growth and smartphone use.",
+    "monetization": "Stores pay a monthly fee for the tool."
+   },
+   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
+   "parts": {
+    "momentum": 9.3,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
    },
    "total": 7.9
   },
@@ -1085,51 +1130,6 @@
     "buildability": 7,
     "local": 8,
     "monetization": 6
-   },
-   "total": 7.7
-  },
-  {
-   "id": "appstore:6839538233",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Playout: Get Rewarded",
-   "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
-   "published": "2026-12-19T07:57:21.619Z",
-   "signals": {
-    "chartRank": 27
-   },
-   "isOpportunity": true,
-   "name": "Loyalty App for Local Stores",
-   "summary": "Rewards app for users who buy things at local shops.",
-   "customer": "Retail stores and shoppers",
-   "businessModel": "Monthly subscription for stores",
-   "category": "Entertainment",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Many local shops want repeat buyers.",
-    "competition": "Few digital loyalty apps in Uzbekistan.",
-    "buildability": "Simple mobile app to build fast.",
-    "local": "Fits local retail growth and smartphone use.",
-    "monetization": "Stores pay a monthly fee for the tool."
-   },
-   "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
-   "parts": {
-    "momentum": 8.7,
-    "market": 7,
-    "competition": 7,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 7
    },
    "total": 7.7
   },
@@ -2003,6 +2003,51 @@
    "total": 7.5
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 41
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 8,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.5
+  },
+  {
    "id": "appstore:1527063669",
    "source": "appstore",
    "seenIn": [
@@ -2546,51 +2591,6 @@
     "market": 7,
     "competition": 8,
     "buildability": 9,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.4
-  },
-  {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 46
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 7.8,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
     "local": 8,
     "monetization": 7
    },
@@ -4695,51 +4695,6 @@
    "total": 7.2
   },
   {
-   "id": "appstore:6446202561",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "KICK - Live Streaming",
-   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
-   "published": "2026-12-15T21:44:58.696Z",
-   "signals": {
-    "chartRank": 12
-   },
-   "isOpportunity": true,
-   "name": "LiveStream Pro",
-   "summary": "Live streaming platform for gamers and creators",
-   "customer": "Viewers and creators",
-   "businessModel": "Subscriptions and virtual gifts",
-   "category": "Entertainment",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 4,
-    "buildability": 3,
-    "local": 8,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge global and regional gaming market.",
-    "competition": "Twitch and YouTube are dominant.",
-    "buildability": "Needs heavy video infrastructure.",
-    "local": "High demand among Uzbek youth.",
-    "monetization": "Ads and creator tips work well."
-   },
-   "localIdea": "Launch a local live streaming platform for Uzbek gamers, integrated with Uzum or Click for donations.",
-   "parts": {
-    "momentum": 9.5,
-    "market": 9,
-    "competition": 4,
-    "buildability": 3,
-    "local": 8,
-    "monetization": 8
-   },
-   "total": 7.2
-  },
-  {
    "id": "hackernews:50429144",
    "source": "hackernews",
    "seenIn": [
@@ -5803,8 +5758,8 @@
    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 242,
-    "comments": 65
+    "points": 255,
+    "comments": 67
    },
    "isOpportunity": true,
    "name": "Home Assistant Touch Screens",
@@ -7393,6 +7348,52 @@
    "total": 7
   },
   {
+   "id": "ycombinator:torque",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Torque",
+   "url": "https://trytorque.ai",
+   "published": "2026-12-09T01:25:23.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 0
+   },
+   "isOpportunity": true,
+   "name": "AutoService OS Central Asia",
+   "summary": "Operating system and workflow automation for car repair shops.",
+   "customer": "Car dealerships and auto repair service centers.",
+   "businessModel": "Monthly B2B SaaS subscription per service lane.",
+   "category": "B2B SaaS",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 9,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Booming automotive market with numerous service centers.",
+    "competition": "No specialized workflow software for auto repair shops locally.",
+    "buildability": "Requires complex integrations and hardware (headsets/cameras).",
+    "local": "Car ownership is rising rapidly across Tashkent and major cities.",
+    "monetization": "High-ticket monthly SaaS subscriptions for auto businesses."
+   },
+   "localIdea": "Start with a simple mobile app for local service shops to manage customer queues and spare parts inventory without expensive hardware.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 9,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 9
+   },
+   "total": 7
+  },
+  {
    "id": "hackernews:50667726",
    "source": "hackernews",
    "seenIn": [
@@ -8457,7 +8458,7 @@
    "url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
    "published": "2026-12-10T16:55:30.150Z",
    "signals": {
-    "chartRank": 80
+    "chartRank": 78
    },
    "isOpportunity": true,
    "name": "DealSeek",
@@ -8482,7 +8483,7 @@
    },
    "localIdea": "Partner with restaurants and clothing stores in Tashkent to offer daily digital coupons via Telegram.",
    "parts": {
-    "momentum": 6.1,
+    "momentum": 6.2,
     "market": 7,
     "competition": 6,
     "buildability": 8,
@@ -8684,8 +8685,8 @@
    "url": "https://github.com/italianconcerto/roguelm",
    "published": "2026-12-25T17:48:18.000Z",
    "signals": {
-    "points": 92,
-    "comments": 15
+    "points": 97,
+    "comments": 16
    },
    "isOpportunity": true,
    "name": "Rogue",
@@ -8710,7 +8711,7 @@
    },
    "localIdea": "Offer AI fine-tuning services locally for Uzbek enterprises wanting custom localized LLMs.",
    "parts": {
-    "momentum": 8,
+    "momentum": 8.1,
     "market": 6,
     "competition": 7,
     "buildability": 5,
@@ -10054,6 +10055,51 @@
    "total": 6.8
   },
   {
+   "id": "appstore:497387361",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Taco Bell Fast Food & Delivery",
+   "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 93
+   },
+   "isOpportunity": true,
+   "name": "Tashkent Food Delivery",
+   "summary": "Fast food ordering and delivery mobile application.",
+   "customer": "Urban consumers and local restaurants.",
+   "businessModel": "Commission on each food order.",
+   "category": "Food & Drink",
+   "geography": "Tashkent, Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 5,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for food delivery in Tashkent.",
+    "competition": "Yandex Eats exists, but room for niche players.",
+    "buildability": "Standard marketplace app can be built quickly.",
+    "local": "Integrates easily with local payment apps like Click and Payme.",
+    "monetization": "Commission per order and delivery fees."
+   },
+   "localIdea": "Partner with local fast-food chains and popular national cuisine spots in Tashkent. Integrate local payment methods.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 8,
+    "competition": 5,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
    "id": "appstore:436491861",
    "source": "appstore",
    "seenIn": [
@@ -10504,6 +10550,97 @@
     "competition": 8,
     "buildability": 7,
     "local": 7,
+    "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
+   "id": "hackernews:51061284",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Last Page",
+   "url": "https://last-page-game.vercel.app",
+   "published": "2026-12-26T14:18:15.000Z",
+   "signals": {
+    "points": 39,
+    "comments": 20
+   },
+   "isOpportunity": true,
+   "name": "Last Page",
+   "summary": "A stickman game set inside a school notebook.",
+   "customer": "Mobile gamers",
+   "businessModel": "In-app ads and purchases",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large global mobile gaming audience.",
+    "competition": "Many casual games exist, but notebook style is unique.",
+    "buildability": "Simple 2D game can be built fast.",
+    "local": "Nostalgic school theme resonates well in Uzbekistan.",
+    "monetization": "Standard mobile game ads and boosts."
+   },
+   "localIdea": "Localize the notebook graphics to match Uzbek school traditions and market on Telegram Mini Apps.",
+   "parts": {
+    "momentum": 6.6,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.8
+  },
+  {
+   "id": "appstore:1502936453",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "LADDER Strength Training Plans",
+   "url": "https://apps.apple.com/us/app/ladder-strength-training-plans/id1502936453",
+   "published": "2026-12-28T09:51:48.301Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "isOpportunity": true,
+   "name": "UzFit Plans",
+   "summary": "Personalized strength training and fitness coaching app.",
+   "customer": "Fitness enthusiasts and gym-goers in urban areas.",
+   "businessModel": "Monthly subscription for customized workout plans.",
+   "category": "Health & Fitness",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing middle class interested in fitness and healthy lifestyle.",
+    "competition": "Few localized workout apps in the Uzbek language.",
+    "buildability": "Standard mobile app with pre-recorded videos and routines.",
+    "local": "High smartphone penetration and growing gym culture in Tashkent.",
+    "monetization": "Recurring subscriptions via local payment gateways."
+   },
+   "localIdea": "Partner with popular local fitness influencers and gyms to offer culturally tailored workout plans in Uzbek and Russian.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
     "monetization": 8
    },
    "total": 6.8
@@ -11564,51 +11701,6 @@
    "total": 6.7
   },
   {
-   "id": "appstore:497387361",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Taco Bell Fast Food & Delivery",
-   "url": "https://apps.apple.com/us/app/taco-bell-fast-food-delivery/id497387361",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 95
-   },
-   "isOpportunity": true,
-   "name": "Tashkent Food Delivery",
-   "summary": "Fast food ordering and delivery mobile application.",
-   "customer": "Urban consumers and local restaurants.",
-   "businessModel": "Commission on each food order.",
-   "category": "Food & Drink",
-   "geography": "Tashkent, Uzbekistan",
-   "scores": {
-    "market": 8,
-    "competition": 5,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge demand for food delivery in Tashkent.",
-    "competition": "Yandex Eats exists, but room for niche players.",
-    "buildability": "Standard marketplace app can be built quickly.",
-    "local": "Integrates easily with local payment apps like Click and Payme.",
-    "monetization": "Commission per order and delivery fees."
-   },
-   "localIdea": "Partner with local fast-food chains and popular national cuisine spots in Tashkent. Integrate local payment methods.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 8,
-    "competition": 5,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 6.7
-  },
-  {
    "id": "appstore:6776180188",
    "source": "appstore",
    "seenIn": [
@@ -12118,8 +12210,8 @@
    "url": "https://pixelart.studio/",
    "published": "2026-12-25T11:34:31.000Z",
    "signals": {
-    "points": 98,
-    "comments": 58
+    "points": 101,
+    "comments": 61
    },
    "isOpportunity": true,
    "name": "Pixel Art Game Engine",
@@ -12195,52 +12287,6 @@
     "buildability": 8,
     "local": 8,
     "monetization": 7
-   },
-   "total": 6.7
-  },
-  {
-   "id": "hackernews:51061284",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Last Page",
-   "url": "https://last-page-game.vercel.app",
-   "published": "2026-12-26T14:18:15.000Z",
-   "signals": {
-    "points": 33,
-    "comments": 20
-   },
-   "isOpportunity": true,
-   "name": "Last Page",
-   "summary": "A stickman game set inside a school notebook.",
-   "customer": "Mobile gamers",
-   "businessModel": "In-app ads and purchases",
-   "category": "Gaming",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 6,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Large global mobile gaming audience.",
-    "competition": "Many casual games exist, but notebook style is unique.",
-    "buildability": "Simple 2D game can be built fast.",
-    "local": "Nostalgic school theme resonates well in Uzbekistan.",
-    "monetization": "Standard mobile game ads and boosts."
-   },
-   "localIdea": "Localize the notebook graphics to match Uzbek school traditions and market on Telegram Mini Apps.",
-   "parts": {
-    "momentum": 6.3,
-    "market": 7,
-    "competition": 6,
-    "buildability": 8,
-    "local": 7,
-    "monetization": 6
    },
    "total": 6.7
   },
@@ -13588,7 +13634,7 @@
    "url": "https://rejigged.app/",
    "published": "2026-12-25T16:49:28.000Z",
    "signals": {
-    "points": 90,
+    "points": 92,
     "comments": 26
    },
    "isOpportunity": true,
@@ -13620,6 +13666,51 @@
     "buildability": 8,
     "local": 4,
     "monetization": 6
+   },
+   "total": 6.6
+  },
+  {
+   "id": "appstore:6752929120",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "AntiqSnap: Antique Identifier",
+   "url": "https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120",
+   "published": "2026-12-28T09:51:48.301Z",
+   "signals": {
+    "chartRank": 86
+   },
+   "isOpportunity": true,
+   "name": "AntiqSnap Uzbek",
+   "summary": "AI-powered antique and artifact identifier app.",
+   "customer": "Collectors, tourists, and local antique sellers.",
+   "businessModel": "In-app subscriptions and premium valuation reports.",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche but growing market of heritage and antique collectors.",
+    "competition": "No local apps exist for identifying Central Asian antiques.",
+    "buildability": "Can use existing computer vision APIs with a custom dataset.",
+    "local": "Great fit for identifying Uzbek carpets, ceramics, and coins.",
+    "monetization": "Freemium model with paid weekly or monthly passes."
+   },
+   "localIdea": "Focus on identifying traditional Uzbek suzani, ceramics, and Soviet-era memorabilia with localized pricing via Click and Payme.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
    },
    "total": 6.6
   },
@@ -16377,6 +16468,51 @@
    "total": 6.4
   },
   {
+   "id": "appstore:6446202561",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "KICK - Live Streaming",
+   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
+   "published": "2026-12-15T21:44:58.696Z",
+   "signals": {
+    "chartRank": 77
+   },
+   "isOpportunity": true,
+   "name": "LiveStream Pro",
+   "summary": "Live streaming platform for gamers and creators",
+   "customer": "Viewers and creators",
+   "businessModel": "Subscriptions and virtual gifts",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge global and regional gaming market.",
+    "competition": "Twitch and YouTube are dominant.",
+    "buildability": "Needs heavy video infrastructure.",
+    "local": "High demand among Uzbek youth.",
+    "monetization": "Ads and creator tips work well."
+   },
+   "localIdea": "Launch a local live streaming platform for Uzbek gamers, integrated with Uzum or Click for donations.",
+   "parts": {
+    "momentum": 6.2,
+    "market": 9,
+    "competition": 4,
+    "buildability": 3,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50944071",
    "source": "hackernews",
    "seenIn": [
@@ -16526,7 +16662,7 @@
    "published": "2026-12-25T15:27:18.000Z",
    "signals": {
     "points": 16,
-    "comments": 4
+    "comments": 5
    },
    "isOpportunity": true,
    "name": "Pinterest for Sideprojects",
@@ -16602,6 +16738,52 @@
     "buildability": 6,
     "local": 8,
     "monetization": 6
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:51072218",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "OpenSurgery",
+   "url": "https://www.opensurgery.com",
+   "published": "2026-12-27T09:53:54.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 17
+   },
+   "isOpportunity": true,
+   "name": "MedSimuz",
+   "summary": "Browser-based surgical simulation and training platform.",
+   "customer": "Medical students, residents, and hospitals.",
+   "businessModel": "SaaS subscriptions for medical universities and institutions.",
+   "category": "EdTech",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 9,
+    "buildability": 4,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High demand for affordable medical training tools locally.",
+    "competition": "Zero local competitors in surgical simulation software.",
+    "buildability": "Complex 3D graphics and medical accuracy require significant time.",
+    "local": "Medical universities are actively seeking digital modernization tools.",
+    "monetization": "B2B sales to medical institutes and private clinics."
+   },
+   "localIdea": "Partner with Tashkent Medical Academy to test basic surgical modules and sell institutional licenses.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 6,
+    "competition": 9,
+    "buildability": 4,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.4
   },
@@ -17398,7 +17580,7 @@
    "url": "https://apps.apple.com/us/app/edits-video-editor/id6738967378",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 94
    },
    "isOpportunity": true,
    "name": "UzVideo Edit",
@@ -17423,7 +17605,7 @@
    },
    "localIdea": "Add popular Uzbek pop music tracks and local wedding video templates for instant popularity.",
    "parts": {
-    "momentum": 5.1,
+    "momentum": 5.4,
     "market": 9,
     "competition": 2,
     "buildability": 5,
@@ -17534,7 +17716,7 @@
    "url": "https://apps.apple.com/us/app/scoopz-your-people-your-video/id6449206831",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 97
    },
    "isOpportunity": true,
    "name": "Local Video Social App",
@@ -17559,7 +17741,7 @@
    },
    "localIdea": "Focus on local humor, traditions, and music trends to attract the first wave of Uzbek creators.",
    "parts": {
-    "momentum": 5.1,
+    "momentum": 5.2,
     "market": 7,
     "competition": 7,
     "buildability": 5,
@@ -17854,8 +18036,8 @@
    "url": "https://pzlgames.com/games/rarewords/",
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
-    "points": 98,
-    "comments": 73
+    "points": 100,
+    "comments": 77
    },
    "isOpportunity": true,
    "name": "Rarewords",
@@ -17880,7 +18062,7 @@
    },
    "localIdea": "Create an Uzbek vocabulary test to help locals measure their proficiency in literary Uzbek vs slang.",
    "parts": {
-    "momentum": 8.7,
+    "momentum": 8.8,
     "market": 5,
     "competition": 6,
     "buildability": 9,
@@ -24039,6 +24221,51 @@
    "total": 5.6
   },
   {
+   "id": "appstore:1018368216",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Cantina: AI Video & Characters",
+   "url": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 84
+   },
+   "isOpportunity": true,
+   "name": "AI Avatar Generator",
+   "summary": "Generate AI characters and videos from photos.",
+   "customer": "Content creators and youth.",
+   "businessModel": "Credits based in-app purchases.",
+   "category": "Entertainment",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 4,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Trendy category with high initial interest.",
+    "competition": "Extremely crowded with global AI tools.",
+    "buildability": "Requires API integration with heavy AI models.",
+    "local": "Can be localized with traditional Uzbek clothing filters.",
+    "monetization": "Pay-per-generation model."
+   },
+   "localIdea": "Add local cultural elements, like traditional Uzbek atlas patterns and national hats, to AI avatar styles.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 6,
+    "competition": 4,
+    "buildability": 5,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 5.6
+  },
+  {
    "id": "appstore:6760536822",
    "source": "appstore",
    "seenIn": [
@@ -24447,51 +24674,6 @@
     "buildability": 8,
     "local": 6,
     "monetization": 4
-   },
-   "total": 5.5
-  },
-  {
-   "id": "appstore:1018368216",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Cantina: AI Video & Characters",
-   "url": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 93
-   },
-   "isOpportunity": true,
-   "name": "AI Avatar Generator",
-   "summary": "Generate AI characters and videos from photos.",
-   "customer": "Content creators and youth.",
-   "businessModel": "Credits based in-app purchases.",
-   "category": "Entertainment",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 4,
-    "buildability": 5,
-    "local": 6,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Trendy category with high initial interest.",
-    "competition": "Extremely crowded with global AI tools.",
-    "buildability": "Requires API integration with heavy AI models.",
-    "local": "Can be localized with traditional Uzbek clothing filters.",
-    "monetization": "Pay-per-generation model."
-   },
-   "localIdea": "Add local cultural elements, like traditional Uzbek atlas patterns and national hats, to AI avatar styles.",
-   "parts": {
-    "momentum": 5.4,
-    "market": 6,
-    "competition": 4,
-    "buildability": 5,
-    "local": 6,
-    "monetization": 7
    },
    "total": 5.5
   },

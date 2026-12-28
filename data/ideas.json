@@ -39410,7 +39410,7 @@
    "description": "iPhone app by Instagram, Inc.. Category: Photo & Video, Productivity. Now #94 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 94
    },
    "tags": [
     "Photo & Video",
@@ -39443,7 +39443,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.4,
      "market": 9,
      "competition": 2,
      "buildability": 5,
@@ -43964,7 +43964,7 @@
    "description": "iPhone app by Taco Bell. Category: Food & Drink, Lifestyle. Now #80 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 95
+    "chartRank": 93
    },
    "tags": [
     "Food & Drink",
@@ -43997,14 +43997,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 5.4,
      "market": 8,
      "competition": 5,
      "buildability": 6,
      "local": 9,
      "monetization": 8
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "appstore"
@@ -44019,7 +44019,7 @@
    "description": "iPhone app by Local AI, Inc.. Category: Entertainment, Social Networking. Now #84 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 97
    },
    "tags": [
     "Entertainment",
@@ -44052,7 +44052,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 7,
      "competition": 7,
      "buildability": 5,
@@ -44291,7 +44291,7 @@
    "description": "iPhone app by Cantina, Inc. Category: Photo & Video, Entertainment. Now #95 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 93
+    "chartRank": 84
    },
    "tags": [
     "Photo & Video",
@@ -44324,14 +44324,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.9,
      "market": 6,
      "competition": 4,
      "buildability": 5,
      "local": 6,
      "monetization": 7
     },
-    "total": 5.5
+    "total": 5.6
    },
    "seenIn": [
     "appstore"
@@ -45724,7 +45724,7 @@
    "description": "iPhone app by CBS Interactive. Category: Entertainment. Now #87 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 37
+    "chartRank": 91
    },
    "tags": [
     "Entertainment"
@@ -45756,14 +45756,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.2,
+     "momentum": 5.5,
      "market": 9,
      "competition": 2,
      "buildability": 0,
      "local": 2,
      "monetization": 8
     },
-    "total": 5.3
+    "total": 4.6
    }
   },
   "appstore:503451073": {
@@ -48544,7 +48544,7 @@
    "description": "iPhone app by DealSeek LLC. Category: Shopping. Now #80 in US top free apps.",
    "published": "2026-12-10T16:55:30.150Z",
    "signals": {
-    "chartRank": 80
+    "chartRank": 78
    },
    "tags": [
     "Shopping"
@@ -48576,7 +48576,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.1,
+     "momentum": 6.2,
      "market": 7,
      "competition": 6,
      "buildability": 8,
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 46
+    "chartRank": 41
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 8,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.4
+    "total": 7.5
    },
    "seenIn": [
     "appstore"
@@ -50647,7 +50647,7 @@
    "description": "iPhone app by Costco Wholesale Corporation. Category: Shopping, Lifestyle. Now #100 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 94
+    "chartRank": 92
    },
    "tags": [
     "Shopping",
@@ -50680,7 +50680,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.5,
      "market": 9,
      "competition": 2,
      "buildability": 2,
@@ -52133,7 +52133,7 @@
    "description": "iPhone app by Kick Streaming. Category: Photo & Video, Entertainment. Now #12 in US top free apps.",
    "published": "2026-12-15T21:44:58.696Z",
    "signals": {
-    "chartRank": 12
+    "chartRank": 77
    },
    "tags": [
     "Photo & Video",
@@ -52166,14 +52166,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 6.2,
      "market": 9,
      "competition": 4,
      "buildability": 3,
      "local": 8,
      "monetization": 8
     },
-    "total": 7.2
+    "total": 6.4
    },
    "seenIn": [
     "appstore"
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 27
+    "chartRank": 15
    },
    "tags": [
     "Entertainment"
@@ -54504,14 +54504,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.7,
+     "momentum": 9.3,
      "market": 7,
      "competition": 7,
      "buildability": 8,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.7
+    "total": 7.9
    },
    "seenIn": [
     "appstore"
@@ -55840,7 +55840,7 @@
    "description": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS.",
    "published": "2026-12-22T00:48:53.000Z",
    "signals": {
-    "points": 245,
+    "points": 246,
     "comments": 56
    },
    "tags": [],
@@ -57210,7 +57210,7 @@
    "description": "Tracking HN sentiment on AI labs and their models.",
    "published": "2026-12-23T17:46:50.000Z",
    "signals": {
-    "points": 494,
+    "points": 497,
     "comments": 246
    },
    "tags": [],
@@ -57469,8 +57469,8 @@
    "description": "Rarewords – How rare is your voacbulary?.",
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
-    "points": 98,
-    "comments": 73
+    "points": 100,
+    "comments": 77
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57500,7 +57500,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.7,
+     "momentum": 8.8,
      "market": 5,
      "competition": 6,
      "buildability": 9,
@@ -57682,7 +57682,7 @@
    "published": "2026-12-22T15:53:07.000Z",
    "signals": {
     "points": 90,
-    "comments": 30
+    "comments": 31
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57936,7 +57936,7 @@
    "published": "2026-12-24T11:07:04.000Z",
    "signals": {
     "points": 305,
-    "comments": 100
+    "comments": 101
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -58038,7 +58038,7 @@
    "description": "Elaris – A UX focused browser powered by Ladybird. Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha testing. It is still very young and bugs will be found, but it has ga",
    "published": "2026-12-23T21:16:35.000Z",
    "signals": {
-    "points": 46,
+    "points": 47,
     "comments": 10
    },
    "tags": [],
@@ -58076,7 +58076,7 @@
      "local": 3,
      "monetization": 2
     },
-    "total": 4.2
+    "total": 4.3
    }
   },
   "hackernews:51028540": {
@@ -58088,8 +58088,8 @@
    "description": "Say Sans – see how English sounds.",
    "published": "2026-12-23T20:34:29.000Z",
    "signals": {
-    "points": 271,
-    "comments": 150
+    "points": 274,
+    "comments": 153
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -58811,8 +58811,8 @@
    "description": "Rogue – Edit open-weight language models without using a refusal vector.",
    "published": "2026-12-25T17:48:18.000Z",
    "signals": {
-    "points": 92,
-    "comments": 15
+    "points": 97,
+    "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-26T08:42:24.452Z",
@@ -58842,7 +58842,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8,
+     "momentum": 8.1,
      "market": 6,
      "competition": 7,
      "buildability": 5,
@@ -58970,7 +58970,7 @@
    "description": "Rejigged - New Designs from Technic sets you already own. I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started",
    "published": "2026-12-25T16:49:28.000Z",
    "signals": {
-    "points": 90,
+    "points": 92,
     "comments": 26
    },
    "tags": [],
@@ -59074,7 +59074,7 @@
    "published": "2026-12-25T15:27:18.000Z",
    "signals": {
     "points": 16,
-    "comments": 4
+    "comments": 5
    },
    "tags": [],
    "firstSeen": "2026-12-26T08:42:24.452Z",
@@ -59176,8 +59176,8 @@
    "description": "Open-source Pixel Art games harness. visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uni",
    "published": "2026-12-25T11:34:31.000Z",
    "signals": {
-    "points": 98,
-    "comments": 58
+    "points": 101,
+    "comments": 61
    },
    "tags": [],
    "firstSeen": "2026-12-26T08:42:24.452Z",
@@ -60595,8 +60595,8 @@
    "description": "An ESP32 Car Gauge.",
    "published": "2026-12-27T02:35:48.000Z",
    "signals": {
-    "points": 61,
-    "comments": 22
+    "points": 69,
+    "comments": 30
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -60626,14 +60626,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.4,
+     "momentum": 7.7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.8
+    "total": 1.9
    }
   },
   "hackernews:51066633": {
@@ -60645,7 +60645,7 @@
    "description": "WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes.",
    "published": "2026-12-26T21:03:07.000Z",
    "signals": {
-    "points": 21,
+    "points": 23,
     "comments": 5
    },
    "tags": [],
@@ -60676,7 +60676,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -60695,8 +60695,8 @@
    "description": "NYC Overworld – a 1:1 free-roam Manhattan in the browser. When I first came across this project I was wondering what would a game be like in this? https://news.ycombinator.com/item?id=46721802 Purely vibecoded with a combined effort of Opus 5.6, Astra 6.3 and Neon, gave direction, pointed out bugs, ",
    "published": "2026-12-26T18:58:43.000Z",
    "signals": {
-    "points": 18,
-    "comments": 7
+    "points": 23,
+    "comments": 11
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -60726,14 +60726,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 5.6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.3
+    "total": 1.4
    }
   },
   "hackernews:51061284": {
@@ -60745,7 +60745,7 @@
    "description": "Last Page. a stickman game set inside a school notebook",
    "published": "2026-12-26T14:18:15.000Z",
    "signals": {
-    "points": 33,
+    "points": 39,
     "comments": 20
    },
    "tags": [],
@@ -60776,14 +60776,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.6,
      "market": 7,
      "competition": 6,
      "buildability": 8,
      "local": 7,
      "monetization": 6
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "hackernews"
@@ -60798,8 +60798,8 @@
    "description": "Touch screens for Home Assistant – esphome / lvgl. Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 242,
-    "comments": 65
+    "points": 255,
+    "comments": 67
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -61261,6 +61261,382 @@
      "monetization": 7
     },
     "total": 7.3
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:51072218": {
+   "id": "hackernews:51072218",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "OpenSurgery",
+   "url": "https://www.opensurgery.com",
+   "description": "OpenSurgery – practice surgery in your browser. Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer. OpenSurgery allows anyone to practice a real operation right in their ",
+   "published": "2026-12-27T09:53:54.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 17
+   },
+   "tags": [],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "MedSimuz",
+    "summary": "Browser-based surgical simulation and training platform.",
+    "customer": "Medical students, residents, and hospitals.",
+    "businessModel": "SaaS subscriptions for medical universities and institutions.",
+    "category": "EdTech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 9,
+     "buildability": 4,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High demand for affordable medical training tools locally.",
+     "competition": "Zero local competitors in surgical simulation software.",
+     "buildability": "Complex 3D graphics and medical accuracy require significant time.",
+     "local": "Medical universities are actively seeking digital modernization tools.",
+     "monetization": "B2B sales to medical institutes and private clinics."
+    },
+    "localIdea": "Partner with Tashkent Medical Academy to test basic surgical modules and sell institutional licenses."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 6,
+     "competition": 9,
+     "buildability": 4,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51071355": {
+   "id": "hackernews:51071355",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Hacker News with the missing slop button",
+   "url": "https://sloppy.news",
+   "description": "Hacker News with the missing slop button. I'm getting pretty tired of all the slop on HN these days, so quickly put together this mirror to crowd source \"slop\" votes for articles. There's also a userscript you can install to get the slop button on HN itself: https://sloppy.news/slop.user.js",
+   "published": "2026-12-27T07:18:43.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 16
+   },
+   "tags": [],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Hacker News Slop Filter",
+    "summary": "A browser tool to filter low-quality content on Hacker News.",
+    "customer": "Tech readers",
+    "businessModel": "Free tool",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 9,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Extremely niche audience of developers.",
+     "competition": "Easy to replicate as a browser extension.",
+     "buildability": "Very simple to build in a few days.",
+     "local": "Irrelevant to the local Uzbek tech community.",
+     "monetization": "Hard to monetize a niche browser extension."
+    },
+    "localIdea": "Not relevant for Uzbekistan as the local tech community uses Telegram channels rather than Hacker News."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 2,
+     "competition": 5,
+     "buildability": 9,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.1
+   }
+  },
+  "ycombinator:torque": {
+   "id": "ycombinator:torque",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Torque",
+   "url": "https://trytorque.ai",
+   "description": "Supercharging Service Lanes. Torque is building the Operating System for Automotive Service.\r\n\r\nOur headsets capture technicians as they work, giving our agents the context to understand every repair and automate entire service workflows.\r\n\r\nWe're already working with leading automotive groups in th",
+   "published": "2026-12-09T01:25:23.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 0
+   },
+   "tags": [
+    "B2B",
+    "Hardware",
+    "B2B",
+    "AI",
+    "Automotive"
+   ],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "AutoService OS Central Asia",
+    "summary": "Operating system and workflow automation for car repair shops.",
+    "customer": "Car dealerships and auto repair service centers.",
+    "businessModel": "Monthly B2B SaaS subscription per service lane.",
+    "category": "B2B SaaS",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 9,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Booming automotive market with numerous service centers.",
+     "competition": "No specialized workflow software for auto repair shops locally.",
+     "buildability": "Requires complex integrations and hardware (headsets/cameras).",
+     "local": "Car ownership is rising rapidly across Tashkent and major cities.",
+     "monetization": "High-ticket monthly SaaS subscriptions for auto businesses."
+    },
+    "localIdea": "Start with a simple mobile app for local service shops to manage customer queues and spare parts inventory without expensive hardware."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 9,
+     "buildability": 3,
+     "local": 8,
+     "monetization": 9
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "techcrunch:/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-27T16:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "TechCrunch Battlefield List",
+    "summary": "General list of global startup applicants.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a specific product or business idea.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not a startup idea, but founder can study US pitch decks for fundraising inspiration."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-27T15:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Biotech Startup List",
+    "summary": "Roundup of health and biotech startups.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a specific product or business idea.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": "Not a startup idea, no localization possible."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:6752929120": {
+   "id": "appstore:6752929120",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "AntiqSnap: Antique Identifier",
+   "url": "https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120",
+   "description": "iPhone app by Next Vision Limited. Category: Reference, Utilities. Now #86 in US top free apps.",
+   "published": "2026-12-28T09:51:48.301Z",
+   "signals": {
+    "chartRank": 86
+   },
+   "tags": [
+    "Reference",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "AntiqSnap Uzbek",
+    "summary": "AI-powered antique and artifact identifier app.",
+    "customer": "Collectors, tourists, and local antique sellers.",
+    "businessModel": "In-app subscriptions and premium valuation reports.",
+    "category": "Utilities",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche but growing market of heritage and antique collectors.",
+     "competition": "No local apps exist for identifying Central Asian antiques.",
+     "buildability": "Can use existing computer vision APIs with a custom dataset.",
+     "local": "Great fit for identifying Uzbek carpets, ceramics, and coins.",
+     "monetization": "Freemium model with paid weekly or monthly passes."
+    },
+    "localIdea": "Focus on identifying traditional Uzbek suzani, ceramics, and Soviet-era memorabilia with localized pricing via Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 5,
+     "competition": 8,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:1502936453": {
+   "id": "appstore:1502936453",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "LADDER Strength Training Plans",
+   "url": "https://apps.apple.com/us/app/ladder-strength-training-plans/id1502936453",
+   "description": "iPhone app by Ladder Technologies, Inc.. Category: Health & Fitness, Lifestyle. Now #95 in US top free apps.",
+   "published": "2026-12-28T09:51:48.301Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "tags": [
+    "Health & Fitness",
+    "Lifestyle"
+   ],
+   "firstSeen": "2026-12-28T09:51:48.413Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzFit Plans",
+    "summary": "Personalized strength training and fitness coaching app.",
+    "customer": "Fitness enthusiasts and gym-goers in urban areas.",
+    "businessModel": "Monthly subscription for customized workout plans.",
+    "category": "Health & Fitness",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing middle class interested in fitness and healthy lifestyle.",
+     "competition": "Few localized workout apps in the Uzbek language.",
+     "buildability": "Standard mobile app with pre-recorded videos and routines.",
+     "local": "High smartphone penetration and growing gym culture in Tashkent.",
+     "monetization": "Recurring subscriptions via local payment gateways."
+    },
+    "localIdea": "Partner with popular local fitness influencers and gyms to offer culturally tailored workout plans in Uzbek and Russian."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 7,
+     "competition": 7,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.8
    },
    "seenIn": [
     "appstore"
