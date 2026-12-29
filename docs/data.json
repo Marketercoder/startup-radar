@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:52:06.932Z",
+ "updated": "2026-12-29T09:40:27.867Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 52
+   "count": 54
   },
   "ycombinator": {
    "ok": true,
-   "count": 35
+   "count": 36
   },
   "techcrunch": {
    "ok": true,
-   "count": 6
+   "count": 8
   },
   "appstore": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "producthunt": {
    "ok": true,
@@ -551,7 +551,7 @@
    "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 15
+    "chartRank": 12
    },
    "isOpportunity": true,
    "name": "Loyalty App for Local Stores",
@@ -576,7 +576,7 @@
    },
    "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
    "parts": {
-    "momentum": 9.3,
+    "momentum": 9.5,
     "market": 7,
     "competition": 7,
     "buildability": 8,
@@ -2013,7 +2013,7 @@
    "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 41
+    "chartRank": 34
    },
    "isOpportunity": true,
    "name": "Mobile Detective Puzzle Game",
@@ -2038,7 +2038,7 @@
    },
    "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
    "parts": {
-    "momentum": 8,
+    "momentum": 8.4,
     "market": 8,
     "competition": 6,
     "buildability": 7,
@@ -2410,6 +2410,51 @@
     "buildability": 8,
     "local": 9,
     "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
+   "id": "appstore:309735670",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Indeed Job Search",
+   "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670",
+   "published": "2026-11-30T11:41:09.916Z",
+   "signals": {
+    "chartRank": 85
+   },
+   "isOpportunity": true,
+   "name": "Local Job Portal",
+   "summary": "Job search platform for blue-collar and white-collar workers.",
+   "customer": "Employers",
+   "businessModel": "Job posting fees",
+   "category": "HRTech",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge demand for employment and labor migration.",
+    "competition": "A few players like OLX exist, but room for specialization.",
+    "buildability": "Standard marketplace tech stack.",
+    "local": "High demand for local jobs and Russia migration info.",
+    "monetization": "B2B subscription for employers."
+   },
+   "localIdea": "Focus on verified local jobs and integration with SMS notifications.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 9,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 8
    },
    "total": 7.4
   },
@@ -3419,51 +3464,6 @@
    "total": 7.3
   },
   {
-   "id": "appstore:309735670",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Indeed Job Search",
-   "url": "https://apps.apple.com/us/app/indeed-job-search/id309735670",
-   "published": "2026-11-30T11:41:09.916Z",
-   "signals": {
-    "chartRank": 90
-   },
-   "isOpportunity": true,
-   "name": "Local Job Portal",
-   "summary": "Job search platform for blue-collar and white-collar workers.",
-   "customer": "Employers",
-   "businessModel": "Job posting fees",
-   "category": "HRTech",
-   "geography": "Global",
-   "scores": {
-    "market": 9,
-    "competition": 5,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Huge demand for employment and labor migration.",
-    "competition": "A few players like OLX exist, but room for specialization.",
-    "buildability": "Standard marketplace tech stack.",
-    "local": "High demand for local jobs and Russia migration info.",
-    "monetization": "B2B subscription for employers."
-   },
-   "localIdea": "Focus on verified local jobs and integration with SMS notifications.",
-   "parts": {
-    "momentum": 5.6,
-    "market": 9,
-    "competition": 5,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 8
-   },
-   "total": 7.3
-  },
-  {
    "id": "appstore:1370293473",
    "source": "appstore",
    "seenIn": [
@@ -3827,6 +3827,51 @@
    "total": 7.3
   },
   {
+   "id": "appstore:6800382207",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "DFAS myPay",
+   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+   "published": "2026-12-16T13:30:18.434Z",
+   "signals": {
+    "chartRank": 19
+   },
+   "isOpportunity": true,
+   "name": "DFAS myPay Clone",
+   "summary": "Finance app for military or government employee salary management.",
+   "customer": "Government workers",
+   "businessModel": "B2G software contract",
+   "category": "GovTech",
+   "geography": "USA",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large government workforce in Uzbekistan.",
+    "competition": "Few specialized government HR apps.",
+    "buildability": "Requires strict security compliance.",
+    "local": "Needs integration with state systems.",
+    "monetization": "Direct government software sales."
+   },
+   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
+   "parts": {
+    "momentum": 9.1,
+    "market": 7,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 8
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:51034656",
    "source": "hackernews",
    "seenIn": [
@@ -3837,7 +3882,7 @@
    "url": "https://wikimile.com/",
    "published": "2026-12-24T07:51:17.000Z",
    "signals": {
-    "points": 102,
+    "points": 103,
     "comments": 28
    },
    "isOpportunity": true,
@@ -5758,8 +5803,8 @@
    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 255,
-    "comments": 67
+    "points": 259,
+    "comments": 68
    },
    "isOpportunity": true,
    "name": "Home Assistant Touch Screens",
@@ -7177,7 +7222,7 @@
    "published": "2026-12-22T17:33:23.000Z",
    "signals": {
     "points": 71,
-    "comments": 14
+    "comments": 15
    },
    "isOpportunity": true,
    "name": "MarkdownDocs Hub",
@@ -8630,51 +8675,6 @@
    "total": 6.9
   },
   {
-   "id": "appstore:6800382207",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "DFAS myPay",
-   "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
-   "published": "2026-12-16T13:30:18.434Z",
-   "signals": {
-    "chartRank": 52
-   },
-   "isOpportunity": true,
-   "name": "DFAS myPay Clone",
-   "summary": "Finance app for military or government employee salary management.",
-   "customer": "Government workers",
-   "businessModel": "B2G software contract",
-   "category": "GovTech",
-   "geography": "USA",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Large government workforce in Uzbekistan.",
-    "competition": "Few specialized government HR apps.",
-    "buildability": "Requires strict security compliance.",
-    "local": "Needs integration with state systems.",
-    "monetization": "Direct government software sales."
-   },
-   "localIdea": "Build a secure mobile app for Uzbek state employees to check salaries, taxes, and benefits.",
-   "parts": {
-    "momentum": 7.5,
-    "market": 7,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 8
-   },
-   "total": 6.9
-  },
-  {
    "id": "hackernews:51051890",
    "source": "hackernews",
    "seenIn": [
@@ -8685,7 +8685,7 @@
    "url": "https://github.com/italianconcerto/roguelm",
    "published": "2026-12-25T17:48:18.000Z",
    "signals": {
-    "points": 97,
+    "points": 99,
     "comments": 16
    },
    "isOpportunity": true,
@@ -8711,7 +8711,7 @@
    },
    "localIdea": "Offer AI fine-tuning services locally for Uzbek enterprises wanting custom localized LLMs.",
    "parts": {
-    "momentum": 8.1,
+    "momentum": 8.2,
     "market": 6,
     "competition": 7,
     "buildability": 5,
@@ -10565,7 +10565,7 @@
    "url": "https://last-page-game.vercel.app",
    "published": "2026-12-26T14:18:15.000Z",
    "signals": {
-    "points": 39,
+    "points": 41,
     "comments": 20
    },
    "isOpportunity": true,
@@ -10591,7 +10591,7 @@
    },
    "localIdea": "Localize the notebook graphics to match Uzbek school traditions and market on Telegram Mini Apps.",
    "parts": {
-    "momentum": 6.6,
+    "momentum": 6.7,
     "market": 7,
     "competition": 6,
     "buildability": 8,
@@ -12210,7 +12210,7 @@
    "url": "https://pixelart.studio/",
    "published": "2026-12-25T11:34:31.000Z",
    "signals": {
-    "points": 101,
+    "points": 103,
     "comments": 61
    },
    "isOpportunity": true,
@@ -12236,7 +12236,7 @@
    },
    "localIdea": "Launch a game dev academy in Tashkent using this engine to train young developers for export markets.",
    "parts": {
-    "momentum": 8.6,
+    "momentum": 8.7,
     "market": 6,
     "competition": 7,
     "buildability": 5,
@@ -13634,7 +13634,7 @@
    "url": "https://rejigged.app/",
    "published": "2026-12-25T16:49:28.000Z",
    "signals": {
-    "points": 92,
+    "points": 95,
     "comments": 26
    },
    "isOpportunity": true,
@@ -13660,7 +13660,7 @@
    },
    "localIdea": "Adapt the concept for popular local construction toy brands available in Uzbek bazaars.",
    "parts": {
-    "momentum": 8.1,
+    "momentum": 8.2,
     "market": 5,
     "competition": 8,
     "buildability": 8,
@@ -15323,6 +15323,52 @@
    "total": 6.5
   },
   {
+   "id": "hackernews:51094636",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "published": "2026-12-28T21:28:47.000Z",
+   "signals": {
+    "points": 112,
+    "comments": 34
+   },
+   "isOpportunity": true,
+   "name": "Stem Fission Clone",
+   "summary": "AI music source separation tool",
+   "customer": "Musicians and producers",
+   "businessModel": "Freemium SaaS",
+   "category": "AI Audio",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 5,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing creator economy in Uzbekistan.",
+    "competition": "A few open-source models exist, but user-friendly wrappers are rare.",
+    "buildability": "Can wrap open-source models into a web app quickly.",
+    "local": "Popular among local singers and sound producers wanting cheap vocal separation.",
+    "monetization": "Pay-per-export or monthly subscription."
+   },
+   "localIdea": "Create a web platform for local music producers to separate vocals and instruments using open-source AI models, paid via Click and Payme.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 6,
+    "competition": 5,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 6
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:50673018",
    "source": "hackernews",
    "seenIn": [
@@ -16570,7 +16616,7 @@
    "published": "2026-12-22T21:10:54.000Z",
    "signals": {
     "points": 27,
-    "comments": 15
+    "comments": 16
    },
    "isOpportunity": true,
    "name": "ScrapeFlow",
@@ -16615,7 +16661,7 @@
    "url": "https://apollo.rokas.dev/",
    "published": "2026-12-22T14:07:34.000Z",
    "signals": {
-    "points": 77,
+    "points": 78,
     "comments": 39
    },
    "isOpportunity": true,
@@ -16752,7 +16798,7 @@
    "url": "https://www.opensurgery.com",
    "published": "2026-12-27T09:53:54.000Z",
    "signals": {
-    "points": 19,
+    "points": 20,
     "comments": 17
    },
    "isOpportunity": true,
@@ -16778,10 +16824,56 @@
    },
    "localIdea": "Partner with Tashkent Medical Academy to test basic surgical modules and sell institutional licenses.",
    "parts": {
-    "momentum": 5.4,
+    "momentum": 5.5,
     "market": 6,
     "competition": 9,
     "buildability": 4,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:51093831",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Kalino",
+   "url": "https://github.com/anycua/kalino",
+   "published": "2026-12-28T20:35:45.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 2
+   },
+   "isOpportunity": true,
+   "name": "Kalino Clone",
+   "summary": "Efficient open-source alternative to expensive AI voice models",
+   "customer": "Developers and businesses",
+   "businessModel": "Open-core software and hosting",
+   "category": "AI Infrastructure",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High demand for affordable AI API wrappers.",
+    "competition": "Growing open-source AI landscape.",
+    "buildability": "Relies on optimizing existing open-source pipelines.",
+    "local": "Local tech companies look for cheaper AI tools due to budget limits.",
+    "monetization": "API usage fees and managed hosting."
+   },
+   "localIdea": "Offer cheap, localized AI voice and text APIs for Uzbek customer service chatbots, priced in local currency.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 6,
+    "buildability": 6,
     "local": 8,
     "monetization": 7
    },
@@ -18037,7 +18129,7 @@
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
     "points": 100,
-    "comments": 77
+    "comments": 78
    },
    "isOpportunity": true,
    "name": "Rarewords",
@@ -18954,7 +19046,7 @@
    "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 87
+    "chartRank": 90
    },
    "isOpportunity": true,
    "name": "BitePal",
@@ -18979,7 +19071,7 @@
    },
    "localIdea": "Train the AI model to recognize traditional Central Asian dishes like Plov, Manti, and Samsa for accurate calorie counting.",
    "parts": {
-    "momentum": 5.7,
+    "momentum": 5.6,
     "market": 8,
     "competition": 4,
     "buildability": 6,
@@ -19260,6 +19352,51 @@
     "buildability": 9,
     "local": 7,
     "monetization": 5
+   },
+   "total": 6.2
+  },
+  {
+   "id": "appstore:1130616675",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Rocket Money - Bills & Budgets",
+   "url": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675",
+   "published": "2026-12-29T09:39:53.869Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "isOpportunity": true,
+   "name": "Rocket Money Clone",
+   "summary": "Personal finance and bill management app",
+   "customer": "Consumers",
+   "businessModel": "Subscription and tips",
+   "category": "Finance",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing middle class in Uzbekistan tracking expenses.",
+    "competition": "Few local personal finance apps.",
+    "buildability": "Can build an MVP with bank API integrations in weeks.",
+    "local": "Integrates easily with Uzcard, Humo, and local SMS banking.",
+    "monetization": "Freemium subscription model for advanced budgeting features."
+   },
+   "localIdea": "Build a personal finance app connected to Click, Payme, and SMS banking from Uzbek banks to track daily expenses automatically.",
+   "parts": {
+    "momentum": 5.4,
+    "market": 8,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.2
   },
@@ -25548,6 +25685,52 @@
    "total": 5.3
   },
   {
+   "id": "ycombinator:hexera",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Hexera",
+   "url": "https://hexera.ai",
+   "published": "2026-12-29T00:56:51.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "isOpportunity": true,
+   "name": "Hexera Clone",
+   "summary": "AI-powered simulation preprocessing for engineering CAD",
+   "customer": "Engineering firms",
+   "businessModel": "B2B SaaS",
+   "category": "B2B AI",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 2,
+    "local": 3,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Niche market for heavy industry and automotive.",
+    "competition": "Advanced technology with high barriers to entry.",
+    "buildability": "Requires deep domain expertise in physics and AI.",
+    "local": "Low demand from local industrial manufacturers in Central Asia.",
+    "monetization": "High-ticket enterprise software licenses."
+   },
+   "localIdea": "Target manufacturing plants in Tashkent with localized CAD preprocessing tools in Russian and Uzbek.",
+   "parts": {
+    "momentum": 6,
+    "market": 5,
+    "competition": 8,
+    "buildability": 2,
+    "local": 3,
+    "monetization": 8
+   },
+   "total": 5.3
+  },
+  {
    "id": "ycombinator:reconero",
    "source": "ycombinator",
    "seenIn": [
@@ -25682,6 +25865,52 @@
     "buildability": 6,
     "local": 5,
     "monetization": 4
+   },
+   "total": 5.1
+  },
+  {
+   "id": "hackernews:51093827",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Learn to crew and skipper a yacht",
+   "url": "https://yacht-simulator.up.railway.app",
+   "published": "2026-12-28T20:35:37.000Z",
+   "signals": {
+    "points": 67,
+    "comments": 14
+   },
+   "isOpportunity": true,
+   "name": "Yacht Crew Simulator",
+   "summary": "3D simulated learning platform for sailing",
+   "customer": "Sailing enthusiasts",
+   "businessModel": "One-time purchase or subscription",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 3,
+    "competition": 8,
+    "buildability": 4,
+    "local": 2,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Very niche global hobby market.",
+    "competition": "Few direct 3D simulation competitors.",
+    "buildability": "Requires 3D graphics and simulation development skills.",
+    "local": "No local sea access or strong sailing culture in Uzbekistan.",
+    "monetization": "In-app purchases for courses."
+   },
+   "localIdea": "Adapt the 3D simulation engine for local driving schools or heavy machinery training instead of yachts.",
+   "parts": {
+    "momentum": 7.5,
+    "market": 3,
+    "competition": 8,
+    "buildability": 4,
+    "local": 2,
+    "monetization": 5
    },
    "total": 5.1
   },

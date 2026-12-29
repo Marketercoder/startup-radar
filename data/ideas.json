@@ -37415,7 +37415,7 @@
    "description": "iPhone app by Indeed Inc.. Category: Business, Utilities. Now #84 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 85
    },
    "tags": [
     "Business",
@@ -37448,14 +37448,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.8,
      "market": 9,
      "competition": 5,
      "buildability": 8,
      "local": 9,
      "monetization": 8
     },
-    "total": 7.3
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -38818,7 +38818,7 @@
    "description": "iPhone app by Microsoft Corporation. Category: Productivity, Utilities. Now #22 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 40
+    "chartRank": 88
    },
    "tags": [
     "Productivity",
@@ -38851,14 +38851,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 5.7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 2
+    "total": 1.4
    }
   },
   "appstore:1454725763": {
@@ -41211,7 +41211,7 @@
    "description": "iPhone app by X Corp.. Category: Productivity. Now #97 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 68
    },
    "tags": [
     "Productivity"
@@ -41243,14 +41243,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 6.7,
      "market": 9,
      "competition": 1,
      "buildability": 1,
      "local": 5,
      "monetization": 7
     },
-    "total": 4.9
+    "total": 5.2
    }
   },
   "appstore:395545555": {
@@ -45564,7 +45564,7 @@
    "description": "iPhone app by Reface Lithuania UAB. Category: Health & Fitness. Now #77 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 87
+    "chartRank": 90
    },
    "tags": [
     "Health & Fitness"
@@ -45596,7 +45596,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.6,
      "market": 8,
      "competition": 4,
      "buildability": 6,
@@ -46671,7 +46671,7 @@
    "description": "iPhone app by T-Mobile. Category: Lifestyle, Utilities. Now #92 in US top free apps.",
    "published": "2026-12-08T13:17:13.352Z",
    "signals": {
-    "chartRank": 87
+    "chartRank": 93
    },
    "tags": [
     "Lifestyle",
@@ -46704,7 +46704,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.4,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 41
+    "chartRank": 34
    },
    "tags": [
     "Entertainment",
@@ -50520,7 +50520,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8,
+     "momentum": 8.4,
      "market": 8,
      "competition": 6,
      "buildability": 7,
@@ -52712,7 +52712,7 @@
    "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
    "published": "2026-12-16T13:30:18.434Z",
    "signals": {
-    "chartRank": 52
+    "chartRank": 19
    },
    "tags": [
     "Finance"
@@ -52744,14 +52744,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 9.1,
      "market": 7,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 8
     },
-    "total": 6.9
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 15
+    "chartRank": 12
    },
    "tags": [
     "Entertainment"
@@ -54504,7 +54504,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.3,
+     "momentum": 9.5,
      "market": 7,
      "competition": 7,
      "buildability": 8,
@@ -56526,7 +56526,7 @@
    "published": "2026-12-22T21:10:54.000Z",
    "signals": {
     "points": 27,
-    "comments": 15
+    "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
@@ -56628,7 +56628,7 @@
    "description": "Walk through Apple's first office.",
    "published": "2026-12-22T17:47:17.000Z",
    "signals": {
-    "points": 61,
+    "points": 62,
     "comments": 8
    },
    "tags": [],
@@ -56659,7 +56659,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.3,
      "market": 2,
      "competition": 2,
      "buildability": 9,
@@ -56679,7 +56679,7 @@
    "published": "2026-12-22T17:33:23.000Z",
    "signals": {
     "points": 71,
-    "comments": 14
+    "comments": 15
    },
    "tags": [],
    "firstSeen": "2026-12-23T08:50:14.245Z",
@@ -56884,7 +56884,7 @@
    "description": "Endless focus music mixed with voices from Apollo 11 Mission Control. Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11. Inspiration: years ago here",
    "published": "2026-12-22T14:07:34.000Z",
    "signals": {
-    "points": 77,
+    "points": 78,
     "comments": 39
    },
    "tags": [],
@@ -57213,7 +57213,7 @@
    "description": "Tracking HN sentiment on AI labs and their models.",
    "published": "2026-12-23T17:46:50.000Z",
    "signals": {
-    "points": 497,
+    "points": 499,
     "comments": 246
    },
    "tags": [],
@@ -57473,7 +57473,7 @@
    "published": "2026-12-23T08:34:17.000Z",
    "signals": {
     "points": 100,
-    "comments": 77
+    "comments": 78
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57940,7 +57940,7 @@
    "published": "2026-12-24T11:07:04.000Z",
    "signals": {
     "points": 305,
-    "comments": 101
+    "comments": 102
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -57989,7 +57989,7 @@
    "description": "Wikimile: Pokémon Go for Wikipedia. Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing",
    "published": "2026-12-24T07:51:17.000Z",
    "signals": {
-    "points": 102,
+    "points": 103,
     "comments": 28
    },
    "tags": [],
@@ -58094,7 +58094,7 @@
    "published": "2026-12-23T20:34:29.000Z",
    "signals": {
     "points": 274,
-    "comments": 153
+    "comments": 154
    },
    "tags": [],
    "firstSeen": "2026-12-25T09:03:32.173Z",
@@ -58766,7 +58766,7 @@
    "description": "Zr – Ruby compiler written in Ruby. In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is ",
    "published": "2026-12-25T21:17:37.000Z",
    "signals": {
-    "points": 20,
+    "points": 21,
     "comments": 3
    },
    "tags": [],
@@ -58797,7 +58797,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 5.4,
      "market": 2,
      "competition": 5,
      "buildability": 2,
@@ -58816,7 +58816,7 @@
    "description": "Rogue – Edit open-weight language models without using a refusal vector.",
    "published": "2026-12-25T17:48:18.000Z",
    "signals": {
-    "points": 97,
+    "points": 99,
     "comments": 16
    },
    "tags": [],
@@ -58847,7 +58847,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 8.2,
      "market": 6,
      "competition": 7,
      "buildability": 5,
@@ -58975,7 +58975,7 @@
    "description": "Rejigged - New Designs from Technic sets you already own. I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started",
    "published": "2026-12-25T16:49:28.000Z",
    "signals": {
-    "points": 92,
+    "points": 95,
     "comments": 26
    },
    "tags": [],
@@ -59006,7 +59006,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.1,
+     "momentum": 8.2,
      "market": 5,
      "competition": 8,
      "buildability": 8,
@@ -59131,7 +59131,7 @@
    "description": "Swift Native – iOS and Android apps in Swift with hot reload. Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent ag",
    "published": "2026-12-25T14:02:29.000Z",
    "signals": {
-    "points": 44,
+    "points": 45,
     "comments": 14
    },
    "tags": [],
@@ -59181,7 +59181,7 @@
    "description": "Open-source Pixel Art games harness. visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uni",
    "published": "2026-12-25T11:34:31.000Z",
    "signals": {
-    "points": 101,
+    "points": 103,
     "comments": 61
    },
    "tags": [],
@@ -59212,7 +59212,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.6,
+     "momentum": 8.7,
      "market": 6,
      "competition": 7,
      "buildability": 5,
@@ -60703,8 +60703,8 @@
    "description": "NYC Overworld – a 1:1 free-roam Manhattan in the browser. When I first came across this project I was wondering what would a game be like in this? https://news.ycombinator.com/item?id=46721802 Purely vibecoded with a combined effort of Opus 5.6, Astra 6.3 and Neon, gave direction, pointed out bugs, ",
    "published": "2026-12-26T18:58:43.000Z",
    "signals": {
-    "points": 23,
-    "comments": 11
+    "points": 25,
+    "comments": 12
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -60734,7 +60734,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -60753,7 +60753,7 @@
    "description": "Last Page. a stickman game set inside a school notebook",
    "published": "2026-12-26T14:18:15.000Z",
    "signals": {
-    "points": 39,
+    "points": 41,
     "comments": 20
    },
    "tags": [],
@@ -60784,7 +60784,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 6.7,
      "market": 7,
      "competition": 6,
      "buildability": 8,
@@ -60806,8 +60806,8 @@
    "description": "Touch screens for Home Assistant – esphome / lvgl. Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 255,
-    "comments": 67
+    "points": 259,
+    "comments": 68
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -61285,7 +61285,7 @@
    "description": "OpenSurgery – practice surgery in your browser. Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer. OpenSurgery allows anyone to practice a real operation right in their ",
    "published": "2026-12-27T09:53:54.000Z",
    "signals": {
-    "points": 19,
+    "points": 20,
     "comments": 17
    },
    "tags": [],
@@ -61316,7 +61316,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.5,
      "market": 6,
      "competition": 9,
      "buildability": 4,
@@ -61647,6 +61647,654 @@
      "monetization": 8
     },
     "total": 6.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:51094636": {
+   "id": "hackernews:51094636",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "description": "Stem Fission, a new music source separation model. Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation ",
+   "published": "2026-12-28T21:28:47.000Z",
+   "signals": {
+    "points": 112,
+    "comments": 34
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Stem Fission Clone",
+    "summary": "AI music source separation tool",
+    "customer": "Musicians and producers",
+    "businessModel": "Freemium SaaS",
+    "category": "AI Audio",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 5,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Growing creator economy in Uzbekistan.",
+     "competition": "A few open-source models exist, but user-friendly wrappers are rare.",
+     "buildability": "Can wrap open-source models into a web app quickly.",
+     "local": "Popular among local singers and sound producers wanting cheap vocal separation.",
+     "monetization": "Pay-per-export or monthly subscription."
+    },
+    "localIdea": "Create a web platform for local music producers to separate vocals and instruments using open-source AI models, paid via Click and Payme."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.6,
+     "market": 6,
+     "competition": 5,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51093831": {
+   "id": "hackernews:51093831",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Kalino",
+   "url": "https://github.com/anycua/kalino",
+   "description": "Kalino – A 10 MB open-source alternative to OpenAI Skydive. Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they h",
+   "published": "2026-12-28T20:35:45.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Kalino Clone",
+    "summary": "Efficient open-source alternative to expensive AI voice models",
+    "customer": "Developers and businesses",
+    "businessModel": "Open-core software and hosting",
+    "category": "AI Infrastructure",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 6,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High demand for affordable AI API wrappers.",
+     "competition": "Growing open-source AI landscape.",
+     "buildability": "Relies on optimizing existing open-source pipelines.",
+     "local": "Local tech companies look for cheaper AI tools due to budget limits.",
+     "monetization": "API usage fees and managed hosting."
+    },
+    "localIdea": "Offer cheap, localized AI voice and text APIs for Uzbek customer service chatbots, priced in local currency."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 7,
+     "competition": 6,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51093827": {
+   "id": "hackernews:51093827",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Learn to crew and skipper a yacht",
+   "url": "https://yacht-simulator.up.railway.app",
+   "description": "Learn to crew and skipper a yacht - theory and 3D simulated exercises.",
+   "published": "2026-12-28T20:35:37.000Z",
+   "signals": {
+    "points": 67,
+    "comments": 14
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Yacht Crew Simulator",
+    "summary": "3D simulated learning platform for sailing",
+    "customer": "Sailing enthusiasts",
+    "businessModel": "One-time purchase or subscription",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 8,
+     "buildability": 4,
+     "local": 2,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Very niche global hobby market.",
+     "competition": "Few direct 3D simulation competitors.",
+     "buildability": "Requires 3D graphics and simulation development skills.",
+     "local": "No local sea access or strong sailing culture in Uzbekistan.",
+     "monetization": "In-app purchases for courses."
+    },
+    "localIdea": "Adapt the 3D simulation engine for local driving schools or heavy machinery training instead of yachts."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.5,
+     "market": 3,
+     "competition": 8,
+     "buildability": 4,
+     "local": 2,
+     "monetization": 5
+    },
+    "total": 5.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51087979": {
+   "id": "hackernews:51087979",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Temp Transfer",
+   "url": "https://temp-transfer.com/",
+   "description": "Temp Transfer – Private File Sharing with AES-256-GCM Encryption. Temp Transfer is a free file-sharing tool for private, temporary file transfers. Files are encrypted in the browser using AES-256-GCM before upload. No account or email required. Download links expire after 30 minutes. https://temp-transfer.com/",
+   "published": "2026-12-28T14:21:01.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51081274": {
+   "id": "hackernews:51081274",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Multiplayer ADE for Teams Alignment",
+   "url": "https://chord.xerus.ai",
+   "description": "Multiplayer ADE for Teams Alignment. I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle. I want tips on how to get my first customer and possible feedback on the app.",
+   "published": "2026-12-28T03:23:34.000Z",
+   "signals": {
+    "points": 16,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51079151": {
+   "id": "hackernews:51079151",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "gpucc",
+   "url": "https://github.com/kklemon/gpucc",
+   "description": "gpucc – An experimental fully GPU-based C compiler.",
+   "published": "2026-12-27T22:56:12.000Z",
+   "signals": {
+    "points": 41,
+    "comments": 20
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51055323": {
+   "id": "hackernews:51055323",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Outfit",
+   "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+   "description": "Outfit – Portable Ruby for Computers and Smartphones.",
+   "published": "2026-12-25T23:54:59.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 14
+   },
+   "tags": [],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": null,
+   "score": null
+  },
+  "ycombinator:hexera": {
+   "id": "ycombinator:hexera",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Hexera",
+   "url": "https://hexera.ai",
+   "description": "Automating your simulation preprocessing workflow. Hexera is the autonomous meshing engineer: industry CAD in, solver-ready mesh out, in hours, not days.",
+   "published": "2026-12-29T00:56:51.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "B2B",
+    "Hard Tech",
+    "Workflow Automation",
+    "Aerospace",
+    "AI",
+    "Automotive"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Hexera Clone",
+    "summary": "AI-powered simulation preprocessing for engineering CAD",
+    "customer": "Engineering firms",
+    "businessModel": "B2B SaaS",
+    "category": "B2B AI",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Niche market for heavy industry and automotive.",
+     "competition": "Advanced technology with high barriers to entry.",
+     "buildability": "Requires deep domain expertise in physics and AI.",
+     "local": "Low demand from local industrial manufacturers in Central Asia.",
+     "monetization": "High-ticket enterprise software licenses."
+    },
+    "localIdea": "Target manufacturing plants in Tashkent with localized CAD preprocessing tools in Russian and Uzbek."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 5,
+     "competition": 8,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 8
+    },
+    "total": 5.3
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "ycombinator:archean-sciences": {
+   "id": "ycombinator:archean-sciences",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Archean Sciences",
+   "url": "https://archean.bio/",
+   "description": "Engineered neural tissue for human health and biohybrid computing..",
+   "published": "2026-12-28T21:49:11.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 3
+   },
+   "tags": [
+    "Healthcare",
+    "Hardware",
+    "Neurotechnology",
+    "Synthetic Biology"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Archean Sciences",
+    "summary": "Engineered neural tissue for computing and health",
+    "customer": "Biotech companies",
+    "businessModel": "Grant and research funding",
+    "category": "Healthcare",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Too advanced for local biotech infrastructure."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.5
+   }
+  },
+  "ycombinator:cloudfield": {
+   "id": "ycombinator:cloudfield",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Cloudfield",
+   "url": "https://cloudfield.ai/",
+   "description": "Multiplayer cloud sandboxes for AI coding agents. Cloudfield is the multiplayer cloud workspace for teams of engineers and their coding agents. Developers can watch, steer, and take over any agent on their team in real time, not just their own.\r\n\r\nAs developers give more and more coding agents autonomy, they become bottlenecked by how effectively they can coordinate these swarms of agents, who often produce conflicting and incompatible changes when working in parallel. The more agents a team runs, the more time engineers waste on coordinating work, both amongst themselves and among their agents.\r\n\r\nInstead of agents each working in isolation across developers' computers, Cloudfield runs them in one centralized cloud workspace with shared context, eliminating the need for back-and-forth communication between developers who would otherwise have no idea what a teammate's agents are doing. Agents can also message each other directly across their sandboxes to sort out dependencies, coordinate work with other independent peers, and resolve conflicts autonomously.\r\n\r\nCloud environments are the obvious next steps for AI infrastructure. Beyond sandboxes, we are positioned to eliminate these specific, widespread quality-of-life complaints that arise from running agents at scale. Cloudfield is built entirely with Cloudfield, and we, as developers, are the first witnesses to just how much easier Cloudfield has made our lives across the software development lifecycle.",
+   "published": "2026-12-28T07:59:31.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "tags": [
+    "B2B",
+    "Developer Tools",
+    "Swarm AI",
+    "DevOps",
+    "Enterprise Software"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+   "id": "techcrunch:/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-28T20:33:01.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "OpenAI",
+    "TechCrunch Disrupt"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "OpenAI Roadmap Article",
+    "summary": "Opinion and news about AI market trends",
+    "customer": "Readers",
+    "businessModel": "Ad revenue",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not a startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+   "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-28T16:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Startup Battlefield List",
+    "summary": "Roundup of global e-commerce and retail startups",
+    "customer": "Readers",
+    "businessModel": "Ad revenue",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not a startup idea."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+   "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-28T15:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": null,
+   "score": null
+  },
+  "appstore:6757905722": {
+   "id": "appstore:6757905722",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "MyTSA PreCheck ID",
+   "url": "https://apps.apple.com/us/app/mytsa-precheck-id/id6757905722",
+   "description": "iPhone app by Transportation Security Administration. Category: Travel. Now #13 in US top free apps.",
+   "published": "2026-12-29T09:39:53.869Z",
+   "signals": {
+    "chartRank": 13
+   },
+   "tags": [
+    "Travel"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "MyTSA PreCheck ID",
+    "summary": "Government app for airport security",
+    "customer": "Travelers",
+    "businessModel": "Free government service",
+    "category": "Travel",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not applicable for Uzbekistan as security apps are government-run."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.4
+   }
+  },
+  "appstore:380200364": {
+   "id": "appstore:380200364",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "MyTSA",
+   "url": "https://apps.apple.com/us/app/mytsa/id380200364",
+   "description": "iPhone app by Transportation Security Administration. Category: Travel, Reference. Now #37 in US top free apps.",
+   "published": "2026-12-29T09:39:53.869Z",
+   "signals": {
+    "chartRank": 37
+   },
+   "tags": [
+    "Travel",
+    "Reference"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "MyTSA",
+    "summary": "Airport security wait times and info app",
+    "customer": "Travelers",
+    "businessModel": "Free government service",
+    "category": "Travel",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": "Not applicable as airport data is centralized."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.2,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2.1
+   }
+  },
+  "appstore:1130616675": {
+   "id": "appstore:1130616675",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Rocket Money - Bills & Budgets",
+   "url": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675",
+   "description": "iPhone app by Rocket Money. Category: Finance, Productivity. Now #94 in US top free apps.",
+   "published": "2026-12-29T09:39:53.869Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "tags": [
+    "Finance",
+    "Productivity"
+   ],
+   "firstSeen": "2026-12-29T09:39:53.947Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rocket Money Clone",
+    "summary": "Personal finance and bill management app",
+    "customer": "Consumers",
+    "businessModel": "Subscription and tips",
+    "category": "Finance",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 3,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing middle class in Uzbekistan tracking expenses.",
+     "competition": "Few local personal finance apps.",
+     "buildability": "Can build an MVP with bank API integrations in weeks.",
+     "local": "Integrates easily with Uzcard, Humo, and local SMS banking.",
+     "monetization": "Freemium subscription model for advanced budgeting features."
+    },
+    "localIdea": "Build a personal finance app connected to Click, Payme, and SMS banking from Uzbek banks to track daily expenses automatically."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 8,
+     "competition": 3,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.2
    },
    "seenIn": [
     "appstore"
