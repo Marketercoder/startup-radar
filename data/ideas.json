@@ -39247,7 +39247,7 @@
    "description": "iPhone app by Epic. Category: Medical. Now #89 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 89
    },
    "tags": [
     "Medical"
@@ -39279,14 +39279,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.6,
      "market": 8,
      "competition": 7,
      "buildability": 6,
      "local": 9,
      "monetization": 8
     },
-    "total": 7
+    "total": 7.1
    },
    "seenIn": [
     "appstore"
@@ -39517,7 +39517,7 @@
    "description": "iPhone app by DoorDash, Inc.. Category: Business. Now #99 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 94
+    "chartRank": 99
    },
    "tags": [
     "Business"
@@ -39549,7 +39549,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.1,
      "market": 8,
      "competition": 4,
      "buildability": 6,
@@ -41314,7 +41314,7 @@
    "description": "iPhone app by Chick-fil-A, Inc.. Category: Food & Drink, Lifestyle. Now #99 in US top free apps.",
    "published": "2026-12-03T00:34:23.651Z",
    "signals": {
-    "chartRank": 100
+    "chartRank": 96
    },
    "tags": [
     "Food & Drink",
@@ -41347,14 +41347,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.3,
      "market": 9,
      "competition": 1,
      "buildability": 3,
      "local": 3,
      "monetization": 8
     },
-    "total": 4.9
+    "total": 5
    }
   },
   "appstore:1638253339": {
@@ -44235,7 +44235,7 @@
    "description": "iPhone app by Duolingo. Category: Education, Social Networking. Now #91 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 95
    },
    "tags": [
     "Education",
@@ -44268,14 +44268,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 5.3,
      "market": 9,
      "competition": 8,
      "buildability": 6,
      "local": 10,
      "monetization": 7
     },
-    "total": 7.5
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -45618,7 +45618,7 @@
    "description": "iPhone app by Health100 LLC. Category: Medical, Health & Fitness. Now #78 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 93
    },
    "tags": [
     "Medical",
@@ -45651,7 +45651,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.4,
      "market": 7,
      "competition": 4,
      "buildability": 5,
@@ -48438,7 +48438,7 @@
    "description": "iPhone app by Tesla, Inc.. Category: Travel, Utilities. Now #74 in US top free apps.",
    "published": "2026-12-10T16:55:30.150Z",
    "signals": {
-    "chartRank": 70
+    "chartRank": 88
    },
    "tags": [
     "Travel",
@@ -48471,14 +48471,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.6,
+     "momentum": 5.7,
      "market": 9,
      "competition": 9,
      "buildability": 0,
      "local": 1,
      "monetization": 8
     },
-    "total": 5.7
+    "total": 5.5
    }
   },
   "appstore:6768593043": {
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 34
+    "chartRank": 51
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.4,
+     "momentum": 7.5,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.5
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -52712,7 +52712,7 @@
    "description": "iPhone app by Defense Finance & Accounting Service. Category: Finance. Now #46 in US top free apps.",
    "published": "2026-12-16T13:30:18.434Z",
    "signals": {
-    "chartRank": 19
+    "chartRank": 52
    },
    "tags": [
     "Finance"
@@ -52744,14 +52744,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.1,
+     "momentum": 7.5,
      "market": 7,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 8
     },
-    "total": 7.3
+    "total": 6.9
    },
    "seenIn": [
     "appstore"
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 12
+    "chartRank": 13
    },
    "tags": [
     "Entertainment"
@@ -54504,7 +54504,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.5,
+     "momentum": 9.4,
      "market": 7,
      "competition": 7,
      "buildability": 8,
@@ -57213,8 +57213,8 @@
    "description": "Tracking HN sentiment on AI labs and their models.",
    "published": "2026-12-23T17:46:50.000Z",
    "signals": {
-    "points": 499,
-    "comments": 246
+    "points": 500,
+    "comments": 247
    },
    "tags": [],
    "firstSeen": "2026-12-24T08:54:53.245Z",
@@ -57419,7 +57419,7 @@
    "description": "Cubicles. A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.",
    "published": "2026-12-23T11:58:33.000Z",
    "signals": {
-    "points": 54,
+    "points": 55,
     "comments": 28
    },
    "tags": [],
@@ -57450,7 +57450,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.2,
+     "momentum": 7.3,
      "market": 6,
      "competition": 2,
      "buildability": 9,
@@ -58816,7 +58816,7 @@
    "description": "Rogue – Edit open-weight language models without using a refusal vector.",
    "published": "2026-12-25T17:48:18.000Z",
    "signals": {
-    "points": 99,
+    "points": 101,
     "comments": 16
    },
    "tags": [],
@@ -58975,8 +58975,8 @@
    "description": "Rejigged - New Designs from Technic sets you already own. I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started",
    "published": "2026-12-25T16:49:28.000Z",
    "signals": {
-    "points": 95,
-    "comments": 26
+    "points": 96,
+    "comments": 27
    },
    "tags": [],
    "firstSeen": "2026-12-26T08:42:24.452Z",
@@ -59013,7 +59013,7 @@
      "local": 4,
      "monetization": 6
     },
-    "total": 6.6
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -59028,7 +59028,7 @@
    "description": "\"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel.",
    "published": "2026-12-25T16:15:17.000Z",
    "signals": {
-    "points": 45,
+    "points": 46,
     "comments": 8
    },
    "tags": [],
@@ -59059,7 +59059,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.7,
+     "momentum": 6.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -60753,7 +60753,7 @@
    "description": "Last Page. a stickman game set inside a school notebook",
    "published": "2026-12-26T14:18:15.000Z",
    "signals": {
-    "points": 41,
+    "points": 42,
     "comments": 20
    },
    "tags": [],
@@ -60806,7 +60806,7 @@
    "description": "Touch screens for Home Assistant – esphome / lvgl. Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 259,
+    "points": 262,
     "comments": 68
    },
    "tags": [],
@@ -61285,8 +61285,8 @@
    "description": "OpenSurgery – practice surgery in your browser. Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer. OpenSurgery allows anyone to practice a real operation right in their ",
    "published": "2026-12-27T09:53:54.000Z",
    "signals": {
-    "points": 20,
-    "comments": 17
+    "points": 21,
+    "comments": 18
    },
    "tags": [],
    "firstSeen": "2026-12-28T09:51:48.413Z",
@@ -61661,8 +61661,8 @@
    "description": "Stem Fission, a new music source separation model. Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation ",
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
-    "points": 112,
-    "comments": 34
+    "points": 155,
+    "comments": 46
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61692,14 +61692,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 8.6,
+     "momentum": 9.2,
      "market": 6,
      "competition": 5,
      "buildability": 5,
      "local": 7,
      "monetization": 6
     },
-    "total": 6.5
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -61714,7 +61714,7 @@
    "description": "Kalino – A 10 MB open-source alternative to OpenAI Skydive. Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they h",
    "published": "2026-12-28T20:35:45.000Z",
    "signals": {
-    "points": 18,
+    "points": 22,
     "comments": 2
    },
    "tags": [],
@@ -61745,14 +61745,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.5,
      "market": 7,
      "competition": 6,
      "buildability": 6,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.4
+    "total": 6.5
    },
    "seenIn": [
     "hackernews"
@@ -61767,8 +61767,8 @@
    "description": "Learn to crew and skipper a yacht - theory and 3D simulated exercises.",
    "published": "2026-12-28T20:35:37.000Z",
    "signals": {
-    "points": 67,
-    "comments": 14
+    "points": 78,
+    "comments": 22
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61798,14 +61798,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 7.8,
      "market": 3,
      "competition": 8,
      "buildability": 4,
      "local": 2,
      "monetization": 5
     },
-    "total": 5.1
+    "total": 5.2
    },
    "seenIn": [
     "hackernews"
@@ -61834,16 +61834,52 @@
    "kind": "startup",
    "name": "Multiplayer ADE for Teams Alignment",
    "url": "https://chord.xerus.ai",
-   "description": "Multiplayer ADE for Teams Alignment. I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle. I want tips on how to get my first customer and possible feedback on the app.",
+   "description": "Multiplayer ADE for Teams Alignment. I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I",
    "published": "2026-12-28T03:23:34.000Z",
    "signals": {
-    "points": 16,
+    "points": 17,
     "comments": 5
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Chord",
+    "summary": "Multiplayer environment for engineering teams to align before AI agents build software.",
+    "customer": "Software development companies and tech startups.",
+    "businessModel": "SaaS subscription per user monthly.",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing global dev tool market.",
+     "competition": "Few direct competitors in agent-first alignment.",
+     "buildability": "Complex tech requiring deep engineering.",
+     "local": "Remote tech teams in Tashkent can use this globally.",
+     "monetization": "Standard B2B SaaS pricing model."
+    },
+    "localIdea": "Target outsourcing IT companies in Uzbekistan working with foreign clients who need fast AI development alignment."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 6,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 8
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51079151": {
    "id": "hackernews:51079151",
@@ -61854,13 +61890,46 @@
    "description": "gpucc – An experimental fully GPU-based C compiler.",
    "published": "2026-12-27T22:56:12.000Z",
    "signals": {
-    "points": 41,
-    "comments": 20
+    "points": 124,
+    "comments": 65
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "gpucc",
+    "summary": "Experimental fully GPU-based C compiler.",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 4,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche market for low-level compiler research.",
+     "competition": "Experimental tech.",
+     "buildability": "Extremely hard to build.",
+     "local": "Low relevance to local Uzbek market.",
+     "monetization": "Hard to monetize directly."
+    },
+    "localIdea": "Not suitable for commercial launch in Uzbekistan due to lack of local market demand."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 2,
+     "competition": 4,
+     "buildability": 2,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 4.1
+   }
   },
   "hackernews:51055323": {
    "id": "hackernews:51055323",
@@ -61871,13 +61940,46 @@
    "description": "Outfit – Portable Ruby for Computers and Smartphones.",
    "published": "2026-12-25T23:54:59.000Z",
    "signals": {
-    "points": 54,
-    "comments": 14
+    "points": 64,
+    "comments": 16
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Outfit",
+    "summary": "Portable Ruby for computers and smartphones.",
+    "customer": "Ruby developers",
+    "businessModel": "Open source",
+    "category": "Programming",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 5,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Very niche developer tool.",
+     "competition": "Many alternative runtimes exist.",
+     "buildability": "Requires deep systems programming.",
+     "local": "Low local demand in Uzbekistan.",
+     "monetization": "No clear monetization strategy."
+    },
+    "localIdea": "Not recommended for the Uzbek market as Ruby is rarely used locally."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.4,
+     "market": 3,
+     "competition": 5,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 2
+    },
+    "total": 4.5
+   }
   },
   "ycombinator:hexera": {
    "id": "ycombinator:hexera",
@@ -62151,7 +62253,7 @@
    "description": "iPhone app by Transportation Security Administration. Category: Travel. Now #13 in US top free apps.",
    "published": "2026-12-29T09:39:53.869Z",
    "signals": {
-    "chartRank": 13
+    "chartRank": 6
    },
    "tags": [
     "Travel"
@@ -62183,7 +62285,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.4,
+     "momentum": 9.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -62295,6 +62397,657 @@
      "monetization": 7
     },
     "total": 6.2
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:51113247": {
+   "id": "hackernews:51113247",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "VG",
+   "url": "https://github.com/Kaiyao-Ge/vg-api",
+   "description": "VG – A heterogeneous parallel language for CPUs and GPUs. Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data betw",
+   "published": "2026-12-30T02:00:08.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 0
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "VG",
+    "summary": "A heterogeneous parallel language for CPUs and GPUs",
+    "customer": "Developers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 4,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche market of low-level developers.",
+     "competition": "Compiles against massive existing ecosystems.",
+     "buildability": "Building a compiler takes years of deep R&D.",
+     "local": "Language has no local relevance in Central Asia.",
+     "monetization": "Hard to monetize a new open source language."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 2,
+     "competition": 4,
+     "buildability": 1,
+     "local": 1,
+     "monetization": 1
+    },
+    "total": 2.6
+   }
+  },
+  "hackernews:51104864": {
+   "id": "hackernews:51104864",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "url": "https://john-leitch.github.io/win31.html",
+   "description": "Windows 3.1 ported to WebAssembly, no emulator or VM. This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's",
+   "published": "2026-12-29T15:16:26.000Z",
+   "signals": {
+    "points": 182,
+    "comments": 87
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Windows 3.1 WebAssembly",
+    "summary": "Port of Windows 3.1 to run in browser via WASM",
+    "customer": "Retro enthusiasts",
+    "businessModel": "Free",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 5,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Only nostalgic users interested.",
+     "competition": "Low competition for novelty ports.",
+     "buildability": "Can be done quickly by skilled developer.",
+     "local": "Works anywhere, but no local angle.",
+     "monetization": "Cannot easily monetize retro experiments."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.9,
+     "market": 1,
+     "competition": 5,
+     "buildability": 8,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 5.5
+   }
+  },
+  "hackernews:51104266": {
+   "id": "hackernews:51104266",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Kanti TTS",
+   "url": "https://kantiai.com/",
+   "description": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model. Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878",
+   "published": "2026-12-29T14:34:56.000Z",
+   "signals": {
+    "points": 227,
+    "comments": 79
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzTTS",
+    "summary": "Lightweight speech-to-text and text-to-speech for Uzbek language",
+    "customer": "Call centers and apps",
+    "businessModel": "API usage fees",
+    "category": "AI / Voice",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 6,
+     "local": 10,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "High demand for local language voice automation.",
+     "competition": "Few good local language models exist.",
+     "buildability": "Requires AI model training expertise.",
+     "local": "Crucial support for Uzbek language processing.",
+     "monetization": "B2B subscription or pay-per-request API."
+    },
+    "localIdea": "Create an ultra-light Uzbek TTS and STT engine for local call centers and banking IVR systems."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 8,
+     "competition": 8,
+     "buildability": 6,
+     "local": 10,
+     "monetization": 8
+    },
+    "total": 8.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51103957": {
+   "id": "hackernews:51103957",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A word folding puzzle featuring a daily fox cartoon",
+   "url": "https://foxmot.com/",
+   "description": "A word folding puzzle featuring a daily fox cartoon.",
+   "published": "2026-12-29T14:11:20.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51102408": {
+   "id": "hackernews:51102408",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+   "url": "https://github.com/AmaLS367/AmaFloat",
+   "description": "Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU.",
+   "published": "2026-12-29T12:02:46.000Z",
+   "signals": {
+    "points": 23,
+    "comments": 11
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51102137": {
+   "id": "hackernews:51102137",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Trapman",
+   "url": "https://github.com/colombo-77/trapman",
+   "description": "Trapman – Endless honeypot maze for AI attack agents like ARTEX. So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and look for the next step, Trapman will simulate another subdomain and a server and let the attacker explore that. Trapman can spin up databases, email servers, bank logs, crypto wallets and many other “lucrative” endpoints attackers like ARTEX would love to explore and it can send the attacker in an endless rabbit hole. My last test showed ARTEX went through 1329 “servers” that did not exist, “cracked” 259 passwords on 9 servers, collected 4 parts of a sharded crypto wallet key that led nowhere. During all my tests, ARTEX consumed 4.1B Tokens. How it works is, all the data is computed from one secret, which can be reset. It runs on a Node server and keeps a log. Fake content is never stored. No dependencies, No AI models, No API calls to LLMs, purely maths and logic and the same request always gets the same answer. Everything is computed realtime as the request come. If the attacker pokes requests that we don’t have already s",
+   "published": "2026-12-29T11:30:35.000Z",
+   "signals": {
+    "points": 116,
+    "comments": 19
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51102057": {
+   "id": "hackernews:51102057",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Night Photography Planner",
+   "url": "https://starposure.com/",
+   "description": "Night Photography Planner.",
+   "published": "2026-12-29T11:21:28.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51099219": {
+   "id": "hackernews:51099219",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Melbourne in 3D, with its real trams, trains and buses moving live",
+   "url": "https://melb.now/",
+   "description": "Melbourne in 3D, with its real trams, trains and buses moving live.",
+   "published": "2026-12-29T05:12:17.000Z",
+   "signals": {
+    "points": 123,
+    "comments": 54
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51098368": {
+   "id": "hackernews:51098368",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Chorus Review",
+   "url": "https://buildwithchorus.com/review",
+   "description": "Chorus Review – multimodal review to solve the code review bottleneck. Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR, codemap tools like CodeRabbit, and AI summaries on all PRs. None were enough to solve the review bottleneck. I think the answer is multi-modal review at different levels of abstraction. Some changes require clicking around a live preview. Others require understanding an architecture diagram and reviewing a few key spec files. Still others require actually going through code walkthroughs and program structure changes. I also think verification (not the formal kind, but the \"show me\" kind), including tests, live previews, and performance profiles, takes a lot of cognitive load off of review and moves the focus from 'does it work' to 'is it designed well'. Chorus Review is an app designed to make it as easy as possible to review agent-written code. Its core feature is the change request, which contextualizes agent-drafted changes with specs, architecture diagrams, design canvases, user journey maps, prototypes, live previews, performance profiles, playwright traces, screenshots, and code walkthroughs.",
+   "published": "2026-12-29T03:15:26.000Z",
+   "signals": {
+    "points": 65,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "hackernews:51096951": {
+   "id": "hackernews:51096951",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Uncraq",
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "description": "Uncraq – Put Humpty Dumpty back together with AI in the browser. I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched. You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.",
+   "published": "2026-12-29T00:28:19.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": null,
+   "score": null
+  },
+  "techcrunch:/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
+   "id": "techcrunch:/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "published": "2026-12-29T23:23:56.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Startups",
+    "Transportation",
+    "Venture",
+    "Exclusive"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "TechCrunch Scoops 2026",
+    "summary": "Roundup of cybersecurity, AI, and EV news scoops",
+    "customer": "Readers",
+    "businessModel": "Ads",
+    "category": "Media",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+   "id": "techcrunch:/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "published": "2026-12-29T16:05:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Fundraising",
+    "Startups",
+    "corporate venture arms",
+    "evergreens",
+    "nvidia"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Nvidia AI Investments",
+    "summary": "Corporate venture capital investments in AI startups",
+    "customer": "Startups",
+    "businessModel": "Investment returns",
+    "category": "Venture Capital",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News article about corporate investments.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+   "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-29T16:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Logistics Startups Roundup",
+    "summary": "List of top logistics and industrial startups",
+    "customer": "Founders",
+    "businessModel": "Media",
+    "category": "Logistics",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Roundup article, not a specific business idea.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": {
+   "id": "techcrunch:/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "published": "2026-12-29T15:45:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "AI",
+    "Enterprise",
+    "Startups",
+    "AI compute",
+    "ai investment",
+    "data centers",
+    "Enterprise AI",
+    "open source"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "AI Market Trends 2027",
+    "summary": "Predictions on AI costs and infrastructure consolidation",
+    "customer": "Enterprise",
+    "businessModel": "None",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Opinion and market prediction article.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+   "description": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+   "published": "2026-12-29T15:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Enterprise Startups Roundup",
+    "summary": "List of top enterprise and HR startups from pitch contest",
+    "customer": "Founders",
+    "businessModel": "Media",
+    "category": "Enterprise",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Listicle article, not a specific startup product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "techcrunch:/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more": {
+   "id": "techcrunch:/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "description": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+   "published": "2026-12-29T19:44:30.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Venture"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Future Ventures Fund",
+    "summary": "Venture capital fund investing in deep tech and space",
+    "customer": "LPs",
+    "businessModel": "Management fees and carry",
+    "category": "Venture Capital",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "News about an investment fund, not a product.",
+     "competition": "Not applicable.",
+     "buildability": "Not applicable.",
+     "local": "Not applicable.",
+     "monetization": "Not applicable."
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:351727428": {
+   "id": "appstore:351727428",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Venmo",
+   "url": "https://apps.apple.com/us/app/venmo/id351727428",
+   "description": "iPhone app by Venmo. Category: Finance, Utilities. Now #94 in US top free apps.",
+   "published": "2026-12-30T09:23:09.927Z",
+   "signals": {
+    "chartRank": 94
+   },
+   "tags": [
+    "Finance",
+    "Utilities"
+   ],
+   "firstSeen": "2026-12-30T09:23:09.972Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzPay",
+    "summary": "P2P mobile payments and social money transfers app",
+    "customer": "Consumers",
+    "businessModel": "Transaction fees",
+    "category": "Fintech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 6,
+     "buildability": 5,
+     "local": 10,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large population needing easy transfers.",
+     "competition": "Exist local players, but room for better UX.",
+     "buildability": "Requires regulatory approvals and security.",
+     "local": "Integrates directly with Click and Payme.",
+     "monetization": "Small fee per transfer."
+    },
+    "localIdea": "Build a P2P payments app optimized for local cards with instant split-bill features for restaurants."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.4,
+     "market": 9,
+     "competition": 6,
+     "buildability": 5,
+     "local": 10,
+     "monetization": 8
+    },
+    "total": 7.1
    },
    "seenIn": [
     "appstore"
