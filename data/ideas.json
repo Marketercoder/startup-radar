@@ -37359,7 +37359,7 @@
    "description": "iPhone app by Partiful. Category: Lifestyle, Social Networking. Now #83 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 87
    },
    "tags": [
     "Lifestyle",
@@ -39301,7 +39301,7 @@
    "description": "iPhone app by Google. Category: Utilities. Now #92 in US top free apps.",
    "published": "2026-12-01T19:24:38.035Z",
    "signals": {
-    "chartRank": 75
+    "chartRank": 100
    },
    "tags": [
     "Utilities"
@@ -39333,14 +39333,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 5.1,
      "market": 7,
      "competition": 3,
      "buildability": 6,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.2
+    "total": 5.9
    },
    "seenIn": [
     "appstore"
@@ -50436,7 +50436,7 @@
    "description": "iPhone app by Samsung Electronics Co., Ltd.. Category: Lifestyle. Now #87 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 100
+    "chartRank": 97
    },
    "tags": [
     "Lifestyle"
@@ -50468,7 +50468,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 5,
      "competition": 2,
      "buildability": 1,
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 51
+    "chartRank": 81
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 6,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7.3
+    "total": 7
    },
    "seenIn": [
     "appstore"
@@ -58870,7 +58870,7 @@
    "published": "2026-12-25T17:15:56.000Z",
    "signals": {
     "points": 61,
-    "comments": 61
+    "comments": 62
    },
    "tags": [],
    "firstSeen": "2026-12-26T08:42:24.452Z",
@@ -60704,7 +60704,7 @@
    "published": "2026-12-26T18:58:43.000Z",
    "signals": {
     "points": 25,
-    "comments": 12
+    "comments": 13
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -60753,7 +60753,7 @@
    "description": "Last Page. a stickman game set inside a school notebook",
    "published": "2026-12-26T14:18:15.000Z",
    "signals": {
-    "points": 42,
+    "points": 43,
     "comments": 20
    },
    "tags": [],
@@ -60784,7 +60784,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.7,
+     "momentum": 6.8,
      "market": 7,
      "competition": 6,
      "buildability": 8,
@@ -60807,7 +60807,7 @@
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
     "points": 262,
-    "comments": 68
+    "comments": 69
    },
    "tags": [],
    "firstSeen": "2026-12-27T08:52:44.810Z",
@@ -61661,8 +61661,8 @@
    "description": "Stem Fission, a new music source separation model. Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation ",
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
-    "points": 155,
-    "comments": 46
+    "points": 158,
+    "comments": 51
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61692,7 +61692,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 9.3,
      "market": 6,
      "competition": 5,
      "buildability": 5,
@@ -61714,7 +61714,7 @@
    "description": "Kalino – A 10 MB open-source alternative to OpenAI Skydive. Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they h",
    "published": "2026-12-28T20:35:45.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 2
    },
    "tags": [],
@@ -61767,7 +61767,7 @@
    "description": "Learn to crew and skipper a yacht - theory and 3D simulated exercises.",
    "published": "2026-12-28T20:35:37.000Z",
    "signals": {
-    "points": 78,
+    "points": 83,
     "comments": 22
    },
    "tags": [],
@@ -61798,7 +61798,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.8,
+     "momentum": 7.9,
      "market": 3,
      "competition": 8,
      "buildability": 4,
@@ -61817,7 +61817,7 @@
    "kind": "startup",
    "name": "Temp Transfer",
    "url": "https://temp-transfer.com/",
-   "description": "Temp Transfer – Private File Sharing with AES-256-GCM Encryption. Temp Transfer is a free file-sharing tool for private, temporary file transfers. Files are encrypted in the browser using AES-256-GCM before upload. No account or email required. Download links expire after 30 minutes. https://temp-transfer.com/",
+   "description": "Temp Transfer – Private File Sharing with AES-256-GCM Encryption. Temp Transfer is a free file-sharing tool for private, temporary file transfers. Files are encrypted in the browser using AES-256-GCM before upload. No account or email required. Download links expire after 30 minutes. https://temp-tr",
    "published": "2026-12-28T14:21:01.000Z",
    "signals": {
     "points": 20,
@@ -61825,8 +61825,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Temp Transfer UZ",
+    "summary": "Secure, encrypted, self-destructing file sharing tool.",
+    "customer": "Remote workers and businesses",
+    "businessModel": "Freemium with enterprise storage upgrades",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Everyone needs to share files securely.",
+     "competition": "WeTransfer and Telegram exist, but privacy is valued.",
+     "buildability": "Simple client-side encryption and storage.",
+     "local": "Widely used for quick document sharing without registration.",
+     "monetization": "Freemium storage limits and paid business features."
+    },
+    "localIdea": "Launch a fast, zero-registration temporary file sharing web app optimized for local telecom speeds, integrated with local domains."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 8,
+     "competition": 6,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 6
+    },
+    "total": 7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51081274": {
    "id": "hackernews:51081274",
@@ -61890,8 +61926,8 @@
    "description": "gpucc – An experimental fully GPU-based C compiler.",
    "published": "2026-12-27T22:56:12.000Z",
    "signals": {
-    "points": 124,
-    "comments": 65
+    "points": 136,
+    "comments": 68
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61921,14 +61957,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9,
+     "momentum": 9.2,
      "market": 2,
      "competition": 4,
      "buildability": 2,
      "local": 3,
      "monetization": 1
     },
-    "total": 4.1
+    "total": 4.2
    }
   },
   "hackernews:51055323": {
@@ -61940,7 +61976,7 @@
    "description": "Outfit – Portable Ruby for Computers and Smartphones.",
    "published": "2026-12-25T23:54:59.000Z",
    "signals": {
-    "points": 64,
+    "points": 65,
     "comments": 16
    },
    "tags": [],
@@ -62102,7 +62138,7 @@
    "kind": "startup",
    "name": "Cloudfield",
    "url": "https://cloudfield.ai/",
-   "description": "Multiplayer cloud sandboxes for AI coding agents. Cloudfield is the multiplayer cloud workspace for teams of engineers and their coding agents. Developers can watch, steer, and take over any agent on their team in real time, not just their own.\r\n\r\nAs developers give more and more coding agents autonomy, they become bottlenecked by how effectively they can coordinate these swarms of agents, who often produce conflicting and incompatible changes when working in parallel. The more agents a team runs, the more time engineers waste on coordinating work, both amongst themselves and among their agents.\r\n\r\nInstead of agents each working in isolation across developers' computers, Cloudfield runs them in one centralized cloud workspace with shared context, eliminating the need for back-and-forth communication between developers who would otherwise have no idea what a teammate's agents are doing. Agents can also message each other directly across their sandboxes to sort out dependencies, coordinate work with other independent peers, and resolve conflicts autonomously.\r\n\r\nCloud environments are the obvious next steps for AI infrastructure. Beyond sandboxes, we are positioned to eliminate these specific, widespread quality-of-life complaints that arise from running agents at scale. Cloudfield is built entirely with Cloudfield, and we, as developers, are the first witnesses to just how much easier Cloudfield has made our lives across the software development lifecycle.",
+   "description": "Multiplayer cloud sandboxes for AI coding agents. Cloudfield is the multiplayer cloud workspace for teams of engineers and their coding agents. Developers can watch, steer, and take over any agent on their team in real time, not just their own.\r\n\r\nAs developers give more and more coding agents auton",
    "published": "2026-12-28T07:59:31.000Z",
    "signals": {
     "ycBatch": "Winter 2027",
@@ -62116,8 +62152,44 @@
     "Enterprise Software"
    ],
    "firstSeen": "2026-12-29T09:39:53.947Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Cloudfield for Central Asia",
+    "summary": "Multiplayer cloud workspaces for engineering teams using AI coding agents.",
+    "customer": "Software development outsourcing companies in Tashkent",
+    "businessModel": "SaaS subscription per developer seat",
+    "category": "Developer Tools",
+    "geography": "Global and Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing IT outsourcing sector in Uzbekistan.",
+     "competition": "No local competitors for AI agent coordination.",
+     "buildability": "Requires advanced cloud infrastructure and orchestration.",
+     "local": "Fits local IT hubs like IT Park, using English UI.",
+     "monetization": "Monthly SaaS fees from software companies."
+    },
+    "localIdea": "Target top IT outsourcing firms in Tashkent that manage multiple AI tools and need team coordination."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 7,
+     "competition": 9,
+     "buildability": 3,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
   },
   "techcrunch:/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
    "id": "techcrunch:/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
@@ -62241,8 +62313,41 @@
     "Startup Battlefield 200"
    ],
    "firstSeen": "2026-12-29T09:39:53.947Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Startup Battlefield List",
+    "summary": "A compilation list of top cybersecurity and legal startups.",
+    "customer": "Investors and founders",
+    "businessModel": "Media advertising",
+    "category": "Media",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 2,
+     "buildability": 10,
+     "local": 2,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Just a news article, not a product.",
+     "competition": "Many tech media blogs exist.",
+     "buildability": "Editorial content only.",
+     "local": "Not relevant to local Uzbek operations.",
+     "monetization": "Display ads."
+    },
+    "localIdea": "Not an opportunity."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 3,
+     "competition": 2,
+     "buildability": 10,
+     "local": 2,
+     "monetization": 2
+    },
+    "total": 3.9
+   }
   },
   "appstore:6757905722": {
    "id": "appstore:6757905722",
@@ -62253,7 +62358,7 @@
    "description": "iPhone app by Transportation Security Administration. Category: Travel. Now #13 in US top free apps.",
    "published": "2026-12-29T09:39:53.869Z",
    "signals": {
-    "chartRank": 6
+    "chartRank": 5
    },
    "tags": [
     "Travel"
@@ -62292,7 +62397,7 @@
      "local": 0,
      "monetization": 0
     },
-    "total": 2.4
+    "total": 2.5
    }
   },
   "appstore:380200364": {
@@ -62411,8 +62516,8 @@
    "description": "VG – A heterogeneous parallel language for CPUs and GPUs. Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data betw",
    "published": "2026-12-30T02:00:08.000Z",
    "signals": {
-    "points": 15,
-    "comments": 0
+    "points": 18,
+    "comments": 2
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62442,14 +62547,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.8,
+     "momentum": 5.1,
      "market": 2,
      "competition": 4,
      "buildability": 1,
      "local": 1,
      "monetization": 1
     },
-    "total": 2.6
+    "total": 2.7
    }
   },
   "hackernews:51104864": {
@@ -62461,8 +62566,8 @@
    "description": "Windows 3.1 ported to WebAssembly, no emulator or VM. This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's",
    "published": "2026-12-29T15:16:26.000Z",
    "signals": {
-    "points": 182,
-    "comments": 87
+    "points": 285,
+    "comments": 122
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62492,7 +62597,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.9,
+     "momentum": 10,
      "market": 1,
      "competition": 5,
      "buildability": 8,
@@ -62511,8 +62616,8 @@
    "description": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model. Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878",
    "published": "2026-12-29T14:34:56.000Z",
    "signals": {
-    "points": 227,
-    "comments": 79
+    "points": 249,
+    "comments": 89
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62564,13 +62669,49 @@
    "description": "A word folding puzzle featuring a daily fox cartoon.",
    "published": "2026-12-29T14:11:20.000Z",
    "signals": {
-    "points": 17,
-    "comments": 5
+    "points": 19,
+    "comments": 11
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "FoxWord Daily",
+    "summary": "Daily word folding puzzle game with cartoon stories.",
+    "customer": "Casual mobile gamers",
+    "businessModel": "In-app ads and premium puzzle packs",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 6,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Word games have a steady global audience.",
+     "competition": "Moderate competition from existing word games.",
+     "buildability": "Simple game logic is very fast to build.",
+     "local": "Can be easily translated into Uzbek and Russian.",
+     "monetization": "Monetizes through rewarded ads and purchases."
+    },
+    "localIdea": "Create a localized word puzzle game in Uzbek using traditional local folklore characters and fairy tales."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 6,
+     "competition": 6,
+     "buildability": 9,
+     "local": 7,
+     "monetization": 5
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51102408": {
    "id": "hackernews:51102408",
@@ -62581,13 +62722,46 @@
    "description": "Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU.",
    "published": "2026-12-29T12:02:46.000Z",
    "signals": {
-    "points": 23,
-    "comments": 11
+    "points": 27,
+    "comments": 13
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": false,
+    "name": "Qwen4-35B-A3B",
+    "summary": "Running large language models locally on consumer hardware.",
+    "customer": "AI developers",
+    "businessModel": "Open-source",
+    "category": "AI",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche technical audience.",
+     "competition": "Many open-source tools exist.",
+     "buildability": "Requires deep AI engineering.",
+     "local": "Not directly relevant to local business problems.",
+     "monetization": "Hard to monetize open-source weights."
+    },
+    "localIdea": "Not applicable for a local business copy."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 5,
+     "competition": 8,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 1
+    },
+    "total": 4.7
+   }
   },
   "hackernews:51102137": {
    "id": "hackernews:51102137",
@@ -62595,16 +62769,52 @@
    "kind": "startup",
    "name": "Trapman",
    "url": "https://github.com/colombo-77/trapman",
-   "description": "Trapman – Endless honeypot maze for AI attack agents like ARTEX. So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and look for the next step, Trapman will simulate another subdomain and a server and let the attacker explore that. Trapman can spin up databases, email servers, bank logs, crypto wallets and many other “lucrative” endpoints attackers like ARTEX would love to explore and it can send the attacker in an endless rabbit hole. My last test showed ARTEX went through 1329 “servers” that did not exist, “cracked” 259 passwords on 9 servers, collected 4 parts of a sharded crypto wallet key that led nowhere. During all my tests, ARTEX consumed 4.1B Tokens. How it works is, all the data is computed from one secret, which can be reset. It runs on a Node server and keeps a log. Fake content is never stored. No dependencies, No AI models, No API calls to LLMs, purely maths and logic and the same request always gets the same answer. Everything is computed realtime as the request come. If the attacker pokes requests that we don’t have already s",
+   "description": "Trapman – Endless honeypot maze for AI attack agents like ARTEX. So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a ",
    "published": "2026-12-29T11:30:35.000Z",
    "signals": {
-    "points": 116,
-    "comments": 19
+    "points": 191,
+    "comments": 54
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Trapman AI Defense",
+    "summary": "Honeypot maze to confuse and slow down automated AI attackers.",
+    "customer": "Enterprise IT and security teams",
+    "businessModel": "B2B SaaS subscription",
+    "category": "Cybersecurity",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 9,
+     "buildability": 5,
+     "local": 4,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Cybersecurity spending is growing fast.",
+     "competition": "Novel approach with few direct competitors.",
+     "buildability": "Requires advanced backend infrastructure.",
+     "local": "Low local enterprise readiness for complex AI security.",
+     "monetization": "High-ticket B2B SaaS pricing."
+    },
+    "localIdea": "Adapt as a managed cybersecurity monitoring service for Uzbek banks and fintechs facing automated bot attacks."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.7,
+     "market": 7,
+     "competition": 9,
+     "buildability": 5,
+     "local": 4,
+     "monetization": 8
+    },
+    "total": 7.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51102057": {
    "id": "hackernews:51102057",
@@ -62615,13 +62825,49 @@
    "description": "Night Photography Planner.",
    "published": "2026-12-29T11:21:28.000Z",
    "signals": {
-    "points": 21,
+    "points": 26,
     "comments": 3
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Night Photo Planner",
+    "summary": "App to plan night photography and astrophotography shoots.",
+    "customer": "Photographers and hobbyists",
+    "businessModel": "Paid app and monthly subscription",
+    "category": "Travel & Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 7,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Niche but dedicated user base.",
+     "competition": "A few established photo planning apps exist.",
+     "buildability": "Relies on standard maps and sun/moon APIs.",
+     "local": "Uzbekistan has great desert night skies for astrophotography.",
+     "monetization": "Upfront app purchase or pro tier."
+    },
+    "localIdea": "Build a photography planning app highlighting top scenic spots, mountains, and desert ruins in Uzbekistan for astrophotography."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 5,
+     "competition": 7,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51099219": {
    "id": "hackernews:51099219",
@@ -62632,13 +62878,49 @@
    "description": "Melbourne in 3D, with its real trams, trains and buses moving live.",
    "published": "2026-12-29T05:12:17.000Z",
    "signals": {
-    "points": 123,
-    "comments": 54
+    "points": 144,
+    "comments": 61
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Tashkent 3D Transit",
+    "summary": "Real-time 3D simulation of public transport.",
+    "customer": "City commuters and tourists",
+    "businessModel": "B2G contracts and in-app transit ads",
+    "category": "Smart City",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 6,
+     "competition": 9,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Every daily commuter needs transit info.",
+     "competition": "No 3D real-time visualizers locally.",
+     "buildability": "Requires GPS data feeds and 3D modeling.",
+     "local": "Tashkent public transport is modernizing rapidly.",
+     "monetization": "Government smart city grants and ads."
+    },
+    "localIdea": "Build a real-time digital twin of Tashkent buses and metro lines to help citizens track transport in 3D."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.3,
+     "market": 6,
+     "competition": 9,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 5
+    },
+    "total": 7.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51098368": {
    "id": "hackernews:51098368",
@@ -62646,16 +62928,52 @@
    "kind": "startup",
    "name": "Chorus Review",
    "url": "https://buildwithchorus.com/review",
-   "description": "Chorus Review – multimodal review to solve the code review bottleneck. Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR, codemap tools like CodeRabbit, and AI summaries on all PRs. None were enough to solve the review bottleneck. I think the answer is multi-modal review at different levels of abstraction. Some changes require clicking around a live preview. Others require understanding an architecture diagram and reviewing a few key spec files. Still others require actually going through code walkthroughs and program structure changes. I also think verification (not the formal kind, but the \"show me\" kind), including tests, live previews, and performance profiles, takes a lot of cognitive load off of review and moves the focus from 'does it work' to 'is it designed well'. Chorus Review is an app designed to make it as easy as possible to review agent-written code. Its core feature is the change request, which contextualizes agent-drafted changes with specs, architecture diagrams, design canvases, user journey maps, prototypes, live previews, performance profiles, playwright traces, screenshots, and code walkthroughs.",
+   "description": "Chorus Review – multimodal review to solve the code review bottleneck. Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. W",
    "published": "2026-12-29T03:15:26.000Z",
    "signals": {
-    "points": 65,
+    "points": 77,
     "comments": 1
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Chorus Review Local",
+    "summary": "Multimodal code review tool for software engineering teams.",
+    "customer": "Software development companies",
+    "businessModel": "B2B SaaS per-user subscription",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing software outsourcing market.",
+     "competition": "Many AI code assistant tools exist.",
+     "buildability": "Complex integration with git providers and AI APIs.",
+     "local": "Growing IT outsourcing hub in Tashkent (IT Park).",
+     "monetization": "Standard SaaS user seat pricing."
+    },
+    "localIdea": "Offer a streamlined code review helper tailored for local IT outsourcing agencies managing fast-paced developer teams."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.6,
+     "market": 7,
+     "competition": 7,
+     "buildability": 4,
+     "local": 6,
+     "monetization": 8
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "hackernews:51096951": {
    "id": "hackernews:51096951",
@@ -62663,7 +62981,7 @@
    "kind": "startup",
    "name": "Uncraq",
    "url": "https://omalled.com/projects/apps/uncraq/",
-   "description": "Uncraq – Put Humpty Dumpty back together with AI in the browser. I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched. You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.",
+   "description": "Uncraq – Put Humpty Dumpty back together with AI in the browser. I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperf",
    "published": "2026-12-29T00:28:19.000Z",
    "signals": {
     "points": 19,
@@ -62671,8 +62989,44 @@
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
-   "ai": null,
-   "score": null
+   "ai": {
+    "isOpportunity": true,
+    "name": "Uncraq Art Restorer",
+    "summary": "Browser-based AI tool to remove cracks from old paintings.",
+    "customer": "Art galleries and museums",
+    "businessModel": "Pay-per-image or enterprise license",
+    "category": "AI Imaging",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Very niche art preservation market.",
+     "competition": "Few tools focus specifically on craquelure removal.",
+     "buildability": "Requires browser-based AI model training (WebGPU).",
+     "local": "Local museums have historical artifacts needing digital restoration.",
+     "monetization": "Per-image processing fee."
+    },
+    "localIdea": "Partner with Uzbek museums to digitally restore and clean historical manuscripts and paintings using browser-based AI."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 4,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 6
+    },
+    "total": 5.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
   },
   "techcrunch:/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
    "id": "techcrunch:/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
@@ -63052,6 +63406,581 @@
    "seenIn": [
     "appstore"
    ]
+  },
+  "hackernews:51123786": {
+   "id": "hackernews:51123786",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I indexed 200k UI components so Claude stops building its own",
+   "url": "https://github.com/mishafyi/OpenDesign-MCP",
+   "description": "I indexed 200k UI components so Claude stops building its own.",
+   "published": "2026-12-30T20:18:17.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UI Component Index",
+    "summary": "Indexed database of UI components for developers and AI agents.",
+    "customer": "Software developers",
+    "businessModel": "SaaS subscription",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing number of local software outsourcing companies.",
+     "competition": "Few direct competitors indexing components specifically for AI.",
+     "buildability": "Can be built quickly with standard web scraping.",
+     "local": "Useful for Uzbek software developers working globally.",
+     "monetization": "Paid API access for AI tools and enterprise teams."
+    },
+    "localIdea": "Focus on marketing to local IT hubs like IT Park Uzbekistan to help junior developers build faster."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 6,
+     "competition": 7,
+     "buildability": 8,
+     "local": 6,
+     "monetization": 7
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51122864": {
+   "id": "hackernews:51122864",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Strict",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "description": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale. got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh ge",
+   "published": "2026-12-30T19:16:35.000Z",
+   "signals": {
+    "points": 63,
+    "comments": 28
+   },
+   "tags": [],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Strict Screen Sharing",
+    "summary": "P2P Mac screen sharing tool powered by Tailscale.",
+    "customer": "Mac developers",
+    "businessModel": "Paid app",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.5,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.9
+   }
+  },
+  "hackernews:51121498": {
+   "id": "hackernews:51121498",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+   "url": "https://news.ycombinator.com/item?id=51121498",
+   "description": "Hack is now optimized for iPhone Duo, plus toggle to block AI posts. Hi everyone, For 9+ years, I've been developing and maintaining HACK. It's the most feature-rich iOS, macOS and Android app for Hacker News. Last month, I made the biggest update to the iOS version and am grateful to have received ",
+   "published": "2026-12-30T17:32:29.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Hack for Hacker News",
+    "summary": "Client app for browsing Hacker News with custom filters.",
+    "customer": "Tech enthusiasts",
+    "businessModel": "Free / One-time purchase",
+    "category": "Utilities",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.3
+   }
+  },
+  "hackernews:51121230": {
+   "id": "hackernews:51121230",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Much Faster Rust Compiles",
+   "url": "https://github.com/eisbaw/rustc-brr",
+   "description": "Much Faster Rust Compiles.",
+   "published": "2026-12-30T17:09:31.000Z",
+   "signals": {
+    "points": 24,
+    "comments": 13
+   },
+   "tags": [],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Rust Compiles News",
+    "summary": "General news or update about compiler speed improvements.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.7,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
+  },
+  "hackernews:51115721": {
+   "id": "hackernews:51115721",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Immortal Rex Chess",
+   "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+   "description": "Immortal Rex Chess.",
+   "published": "2026-12-30T07:42:03.000Z",
+   "signals": {
+    "points": 35,
+    "comments": 7
+   },
+   "tags": [],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Rex Chess Uzbekistan",
+    "summary": "Online chess platform with local tournaments and puzzles.",
+    "customer": "Chess players and parents",
+    "businessModel": "Subscriptions and tournament fees",
+    "category": "Gaming",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Chess is very popular in Uzbekistan.",
+     "competition": "Few local digital chess platforms exist.",
+     "buildability": "An MVP can be built quickly with open-source engines.",
+     "local": "Uzbekistan produces world chess champions.",
+     "monetization": "In-app purchases and paid tournaments work well."
+    },
+    "localIdea": "Launch a mobile-first chess platform featuring local grandmasters, integrated with Click and Payme for premium subscriptions."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 6
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "ycombinator:paradigm-machines": {
+   "id": "ycombinator:paradigm-machines",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Paradigm Machines",
+   "url": "https://www.paradigmmachines.ai/",
+   "description": "Foundation models of human instinct.. Paradigm Machines builds AI that predicts how people will watch a video before it goes live.\r\n\r\nBrands spend heavily on video ads, but usually only find out what viewers missed after they've paid to run them. Our first model, Orion, is trained on 1,000 hours of ",
+   "published": "2026-12-30T15:08:43.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "tags": [
+    "B2B",
+    "Deep Learning",
+    "Design",
+    "Design Tools"
+   ],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Paradigm Machines Video AI",
+    "summary": "AI model predicting viewer attention and eye-tracking for video ads.",
+    "customer": "Marketing agencies and brands",
+    "businessModel": "SaaS usage fee",
+    "category": "AI & Marketing",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Every major brand spends on video advertising.",
+     "competition": "Cutting-edge AI space with few established players.",
+     "buildability": "Requires advanced machine learning expertise and lots of data.",
+     "local": "Local brands have smaller marketing budgets, but top agencies could use it.",
+     "monetization": "Pay-per-video analysis or monthly enterprise subscription."
+    },
+    "localIdea": "Adapt the model for local consumer preferences in Central Asia and target top advertising agencies in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 8,
+     "buildability": 3,
+     "local": 5,
+     "monetization": 8
+    },
+    "total": 6.3
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "techcrunch:/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield": {
+   "id": "techcrunch:/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+   "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-30T15:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "Startups",
+    "Startup Battlefield 200"
+   ],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "TechCrunch Disrupt List",
+    "summary": "Roundup article listing top startups from a pitch contest.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:1289057196": {
+   "id": "appstore:1289057196",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "SCRL: Photo Collage Maker",
+   "url": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
+   "description": "iPhone app by SCRL AB. Category: Photo & Video, Graphics & Design. Now #32 in US top free apps.",
+   "published": "2026-12-31T09:29:19.311Z",
+   "signals": {
+    "chartRank": 32
+   },
+   "tags": [
+    "Photo & Video",
+    "Graphics & Design"
+   ],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "SCRL Photo Collage",
+    "summary": "Mobile app for creating photo collages and social media designs.",
+    "customer": "Content creators and small businesses",
+    "businessModel": "In-app purchases and subscription",
+    "category": "Design Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Growing social media user base in Uzbekistan.",
+     "competition": "Many photo apps exist, but few local templates.",
+     "buildability": "Can be built by a small team in weeks.",
+     "local": "Great fit for Instagram-focused local brands and influencers.",
+     "monetization": "Freemium model with local payment gateways."
+    },
+    "localIdea": "Add templates with traditional Uzbek patterns and integrate Click and Payme for premium subscriptions."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.5,
+     "market": 7,
+     "competition": 5,
+     "buildability": 8,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7.4
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:540518599": {
+   "id": "appstore:540518599",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Wendy’s",
+   "url": "https://apps.apple.com/us/app/wendys/id540518599",
+   "description": "iPhone app by Wendy's International, LLC. Category: Food & Drink. Now #45 in US top free apps.",
+   "published": "2026-12-31T09:29:19.311Z",
+   "signals": {
+    "chartRank": 45
+   },
+   "tags": [
+    "Food & Drink"
+   ],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Wendy's",
+    "summary": "Fast food restaurant chain mobile app.",
+    "customer": "Restaurant diners",
+    "businessModel": "Food sales",
+    "category": "Food & Drink",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.8,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 2
+   }
+  },
+  "appstore:6836548899": {
+   "id": "appstore:6836548899",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "The Loaded Tea Shop",
+   "url": "https://apps.apple.com/us/app/the-loaded-tea-shop/id6836548899",
+   "description": "iPhone app by Champs Tea Shop Inc. Category: Lifestyle, Food & Drink. Now #90 in US top free apps.",
+   "published": "2026-12-31T09:29:19.311Z",
+   "signals": {
+    "chartRank": 90
+   },
+   "tags": [
+    "Lifestyle",
+    "Food & Drink"
+   ],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "The Loaded Tea Shop",
+    "summary": "Specialty tea and lifestyle beverage app.",
+    "customer": "Beverage consumers",
+    "businessModel": "Direct sales",
+    "category": "Food & Drink",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.4
+   }
+  },
+  "appstore:460494135": {
+   "id": "appstore:460494135",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Watch TNT",
+   "url": "https://apps.apple.com/us/app/watch-tnt/id460494135",
+   "description": "iPhone app by TNT. Category: Entertainment. Now #96 in US top free apps.",
+   "published": "2026-12-31T09:29:19.311Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "tags": [
+    "Entertainment"
+   ],
+   "firstSeen": "2026-12-31T09:29:19.443Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Watch TNT",
+    "summary": "Cable television and streaming network app.",
+    "customer": "TV viewers",
+    "businessModel": "Subscription / Ads",
+    "category": "Entertainment",
+    "geography": "USA",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "",
+     "competition": "",
+     "buildability": "",
+     "local": "",
+     "monetization": ""
+    },
+    "localIdea": ""
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1.3
+   }
   }
  }
 }

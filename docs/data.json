@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:23:47.569Z",
+ "updated": "2026-12-31T09:30:04.155Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,15 +11,15 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 45
+   "count": 42
   },
   "ycombinator": {
    "ok": true,
-   "count": 35
+   "count": 33
   },
   "techcrunch": {
    "ok": true,
-   "count": 14
+   "count": 15
   },
   "appstore": {
    "ok": true,
@@ -47,8 +47,8 @@
    "url": "https://kantiai.com/",
    "published": "2026-12-29T14:34:56.000Z",
    "signals": {
-    "points": 227,
-    "comments": 79
+    "points": 249,
+    "comments": 89
    },
    "isOpportunity": true,
    "name": "UzTTS",
@@ -1639,6 +1639,52 @@
    "total": 7.6
   },
   {
+   "id": "hackernews:51099219",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Melbourne in 3D, with its real trams, trains and buses moving live",
+   "url": "https://melb.now/",
+   "published": "2026-12-29T05:12:17.000Z",
+   "signals": {
+    "points": 144,
+    "comments": 61
+   },
+   "isOpportunity": true,
+   "name": "Tashkent 3D Transit",
+   "summary": "Real-time 3D simulation of public transport.",
+   "customer": "City commuters and tourists",
+   "businessModel": "B2G contracts and in-app transit ads",
+   "category": "Smart City",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 6,
+    "competition": 9,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Every daily commuter needs transit info.",
+    "competition": "No 3D real-time visualizers locally.",
+    "buildability": "Requires GPS data feeds and 3D modeling.",
+    "local": "Tashkent public transport is modernizing rapidly.",
+    "monetization": "Government smart city grants and ads."
+   },
+   "localIdea": "Build a real-time digital twin of Tashkent buses and metro lines to help citizens track transport in 3D.",
+   "parts": {
+    "momentum": 9.3,
+    "market": 6,
+    "competition": 9,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 5
+   },
+   "total": 7.6
+  },
+  {
    "id": "hackernews:50443812",
    "source": "hackernews",
    "seenIn": [
@@ -2778,6 +2824,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:1289057196",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "SCRL: Photo Collage Maker",
+   "url": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
+   "published": "2026-12-31T09:29:19.311Z",
+   "signals": {
+    "chartRank": 32
+   },
+   "isOpportunity": true,
+   "name": "SCRL Photo Collage",
+   "summary": "Mobile app for creating photo collages and social media designs.",
+   "customer": "Content creators and small businesses",
+   "businessModel": "In-app purchases and subscription",
+   "category": "Design Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing social media user base in Uzbekistan.",
+    "competition": "Many photo apps exist, but few local templates.",
+    "buildability": "Can be built by a small team in weeks.",
+    "local": "Great fit for Instagram-focused local brands and influencers.",
+    "monetization": "Freemium model with local payment gateways."
+   },
+   "localIdea": "Add templates with traditional Uzbek patterns and integrate Click and Payme for premium subscriptions.",
+   "parts": {
+    "momentum": 8.5,
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
    "id": "hackernews:50690687",
    "source": "hackernews",
    "seenIn": [
@@ -3430,7 +3521,7 @@
    "url": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 88
+    "chartRank": 87
    },
    "isOpportunity": true,
    "name": "Event Planner App",
@@ -3828,51 +3919,6 @@
    "total": 7.3
   },
   {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 51
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 7.5,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7.3
-  },
-  {
    "id": "hackernews:51034656",
    "source": "hackernews",
    "seenIn": [
@@ -3960,6 +4006,52 @@
     "buildability": 8,
     "local": 9,
     "monetization": 7
+   },
+   "total": 7.3
+  },
+  {
+   "id": "hackernews:51102137",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Trapman",
+   "url": "https://github.com/colombo-77/trapman",
+   "published": "2026-12-29T11:30:35.000Z",
+   "signals": {
+    "points": 191,
+    "comments": 54
+   },
+   "isOpportunity": true,
+   "name": "Trapman AI Defense",
+   "summary": "Honeypot maze to confuse and slow down automated AI attackers.",
+   "customer": "Enterprise IT and security teams",
+   "businessModel": "B2B SaaS subscription",
+   "category": "Cybersecurity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Cybersecurity spending is growing fast.",
+    "competition": "Novel approach with few direct competitors.",
+    "buildability": "Requires advanced backend infrastructure.",
+    "local": "Low local enterprise readiness for complex AI security.",
+    "monetization": "High-ticket B2B SaaS pricing."
+   },
+   "localIdea": "Adapt as a managed cybersecurity monitoring service for Uzbek banks and fintechs facing automated bot attacks.",
+   "parts": {
+    "momentum": 9.7,
+    "market": 7,
+    "competition": 9,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
    },
    "total": 7.3
   },
@@ -5850,7 +5942,7 @@
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
     "points": 262,
-    "comments": 68
+    "comments": 69
    },
    "isOpportunity": true,
    "name": "Home Assistant Touch Screens",
@@ -6940,6 +7032,51 @@
    "total": 7
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 81
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7
+  },
+  {
    "id": "appstore:6743733488",
    "source": "appstore",
    "seenIn": [
@@ -7481,6 +7618,52 @@
     "buildability": 3,
     "local": 8,
     "monetization": 9
+   },
+   "total": 7
+  },
+  {
+   "id": "hackernews:51087979",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Temp Transfer",
+   "url": "https://temp-transfer.com/",
+   "published": "2026-12-28T14:21:01.000Z",
+   "signals": {
+    "points": 20,
+    "comments": 0
+   },
+   "isOpportunity": true,
+   "name": "Temp Transfer UZ",
+   "summary": "Secure, encrypted, self-destructing file sharing tool.",
+   "customer": "Remote workers and businesses",
+   "businessModel": "Freemium with enterprise storage upgrades",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Everyone needs to share files securely.",
+    "competition": "WeTransfer and Telegram exist, but privacy is valued.",
+    "buildability": "Simple client-side encryption and storage.",
+    "local": "Widely used for quick document sharing without registration.",
+    "monetization": "Freemium storage limits and paid business features."
+   },
+   "localIdea": "Launch a fast, zero-registration temporary file sharing web app optimized for local telecom speeds, integrated with local domains.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 8,
+    "competition": 6,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 6
    },
    "total": 7
   },
@@ -8808,6 +8991,52 @@
     "buildability": 5,
     "local": 7,
     "monetization": 8
+   },
+   "total": 6.9
+  },
+  {
+   "id": "hackernews:51115721",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Immortal Rex Chess",
+   "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+   "published": "2026-12-30T07:42:03.000Z",
+   "signals": {
+    "points": 35,
+    "comments": 7
+   },
+   "isOpportunity": true,
+   "name": "Rex Chess Uzbekistan",
+   "summary": "Online chess platform with local tournaments and puzzles.",
+   "customer": "Chess players and parents",
+   "businessModel": "Subscriptions and tournament fees",
+   "category": "Gaming",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Chess is very popular in Uzbekistan.",
+    "competition": "Few local digital chess platforms exist.",
+    "buildability": "An MVP can be built quickly with open-source engines.",
+    "local": "Uzbekistan produces world chess champions.",
+    "monetization": "In-app purchases and paid tournaments work well."
+   },
+   "localIdea": "Launch a mobile-first chess platform featuring local grandmasters, integrated with Click and Payme for premium subscriptions.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 7,
+    "competition": 5,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 6
    },
    "total": 6.9
   },
@@ -10656,7 +10885,7 @@
    "url": "https://last-page-game.vercel.app",
    "published": "2026-12-26T14:18:15.000Z",
    "signals": {
-    "points": 42,
+    "points": 43,
     "comments": 20
    },
    "isOpportunity": true,
@@ -10682,7 +10911,7 @@
    },
    "localIdea": "Localize the notebook graphics to match Uzbek school traditions and market on Telegram Mini Apps.",
    "parts": {
-    "momentum": 6.7,
+    "momentum": 6.8,
     "market": 7,
     "competition": 6,
     "buildability": 8,
@@ -12438,8 +12667,8 @@
    "url": "https://github.com/facebookresearch/stem-fission",
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
-    "points": 155,
-    "comments": 46
+    "points": 158,
+    "comments": 51
    },
    "isOpportunity": true,
    "name": "Stem Fission Clone",
@@ -12464,7 +12693,7 @@
    },
    "localIdea": "Create a web platform for local music producers to separate vocals and instruments using open-source AI models, paid via Click and Payme.",
    "parts": {
-    "momentum": 9.2,
+    "momentum": 9.3,
     "market": 6,
     "competition": 5,
     "buildability": 5,
@@ -13848,6 +14077,52 @@
     "buildability": 6,
     "local": 9,
     "monetization": 7
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:51098368",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Chorus Review",
+   "url": "https://buildwithchorus.com/review",
+   "published": "2026-12-29T03:15:26.000Z",
+   "signals": {
+    "points": 77,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "Chorus Review Local",
+   "summary": "Multimodal code review tool for software engineering teams.",
+   "customer": "Software development companies",
+   "businessModel": "B2B SaaS per-user subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing software outsourcing market.",
+    "competition": "Many AI code assistant tools exist.",
+    "buildability": "Complex integration with git providers and AI APIs.",
+    "local": "Growing IT outsourcing hub in Tashkent (IT Park).",
+    "monetization": "Standard SaaS user seat pricing."
+   },
+   "localIdea": "Offer a streamlined code review helper tailored for local IT outsourcing agencies managing fast-paced developer teams.",
+   "parts": {
+    "momentum": 7.6,
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 8
    },
    "total": 6.6
   },
@@ -15470,7 +15745,7 @@
    "url": "https://github.com/anycua/kalino",
    "published": "2026-12-28T20:35:45.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 2
    },
    "isOpportunity": true,
@@ -16971,6 +17246,52 @@
    "total": 6.4
   },
   {
+   "id": "ycombinator:cloudfield",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Cloudfield",
+   "url": "https://cloudfield.ai/",
+   "published": "2026-12-28T07:59:31.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 4
+   },
+   "isOpportunity": true,
+   "name": "Cloudfield for Central Asia",
+   "summary": "Multiplayer cloud workspaces for engineering teams using AI coding agents.",
+   "customer": "Software development outsourcing companies in Tashkent",
+   "businessModel": "SaaS subscription per developer seat",
+   "category": "Developer Tools",
+   "geography": "Global and Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing IT outsourcing sector in Uzbekistan.",
+    "competition": "No local competitors for AI agent coordination.",
+    "buildability": "Requires advanced cloud infrastructure and orchestration.",
+    "local": "Fits local IT hubs like IT Park, using English UI.",
+    "monetization": "Monthly SaaS fees from software companies."
+   },
+   "localIdea": "Target top IT outsourcing firms in Tashkent that manage multiple AI tools and need team coordination.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 9,
+    "buildability": 3,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -18266,7 +18587,7 @@
    "published": "2026-12-25T17:15:56.000Z",
    "signals": {
     "points": 61,
-    "comments": 61
+    "comments": 62
    },
    "isOpportunity": true,
    "name": "Kiri",
@@ -18297,6 +18618,190 @@
     "buildability": 8,
     "local": 8,
     "monetization": 4
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:51103957",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A word folding puzzle featuring a daily fox cartoon",
+   "url": "https://foxmot.com/",
+   "published": "2026-12-29T14:11:20.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 11
+   },
+   "isOpportunity": true,
+   "name": "FoxWord Daily",
+   "summary": "Daily word folding puzzle game with cartoon stories.",
+   "customer": "Casual mobile gamers",
+   "businessModel": "In-app ads and premium puzzle packs",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Word games have a steady global audience.",
+    "competition": "Moderate competition from existing word games.",
+    "buildability": "Simple game logic is very fast to build.",
+    "local": "Can be easily translated into Uzbek and Russian.",
+    "monetization": "Monetizes through rewarded ads and purchases."
+   },
+   "localIdea": "Create a localized word puzzle game in Uzbek using traditional local folklore characters and fairy tales.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 5
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:51102057",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Night Photography Planner",
+   "url": "https://starposure.com/",
+   "published": "2026-12-29T11:21:28.000Z",
+   "signals": {
+    "points": 26,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "Night Photo Planner",
+   "summary": "App to plan night photography and astrophotography shoots.",
+   "customer": "Photographers and hobbyists",
+   "businessModel": "Paid app and monthly subscription",
+   "category": "Travel & Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche but dedicated user base.",
+    "competition": "A few established photo planning apps exist.",
+    "buildability": "Relies on standard maps and sun/moon APIs.",
+    "local": "Uzbekistan has great desert night skies for astrophotography.",
+    "monetization": "Upfront app purchase or pro tier."
+   },
+   "localIdea": "Build a photography planning app highlighting top scenic spots, mountains, and desert ruins in Uzbekistan for astrophotography.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
+   "id": "hackernews:51123786",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I indexed 200k UI components so Claude stops building its own",
+   "url": "https://github.com/mishafyi/OpenDesign-MCP",
+   "published": "2026-12-30T20:18:17.000Z",
+   "signals": {
+    "points": 18,
+    "comments": 2
+   },
+   "isOpportunity": true,
+   "name": "UI Component Index",
+   "summary": "Indexed database of UI components for developers and AI agents.",
+   "customer": "Software developers",
+   "businessModel": "SaaS subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing number of local software outsourcing companies.",
+    "competition": "Few direct competitors indexing components specifically for AI.",
+    "buildability": "Can be built quickly with standard web scraping.",
+    "local": "Useful for Uzbek software developers working globally.",
+    "monetization": "Paid API access for AI tools and enterprise teams."
+   },
+   "localIdea": "Focus on marketing to local IT hubs like IT Park Uzbekistan to help junior developers build faster.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.3
+  },
+  {
+   "id": "ycombinator:paradigm-machines",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Paradigm Machines",
+   "url": "https://www.paradigmmachines.ai/",
+   "published": "2026-12-30T15:08:43.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 2
+   },
+   "isOpportunity": true,
+   "name": "Paradigm Machines Video AI",
+   "summary": "AI model predicting viewer attention and eye-tracking for video ads.",
+   "customer": "Marketing agencies and brands",
+   "businessModel": "SaaS usage fee",
+   "category": "AI & Marketing",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Every major brand spends on video advertising.",
+    "competition": "Cutting-edge AI space with few established players.",
+    "buildability": "Requires advanced machine learning expertise and lots of data.",
+    "local": "Local brands have smaller marketing budgets, but top agencies could use it.",
+    "monetization": "Pay-per-video analysis or monthly enterprise subscription."
+   },
+   "localIdea": "Adapt the model for local consumer preferences in Central Asia and target top advertising agencies in Tashkent.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 3,
+    "local": 5,
+    "monetization": 8
    },
    "total": 6.3
   },
@@ -19032,51 +19537,6 @@
     "buildability": 3,
     "local": 6,
     "monetization": 8
-   },
-   "total": 6.2
-  },
-  {
-   "id": "appstore:388497605",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Google Authenticator",
-   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
-   "published": "2026-12-01T19:24:38.035Z",
-   "signals": {
-    "chartRank": 75
-   },
-   "isOpportunity": true,
-   "name": "AuthUz",
-   "summary": "Two-factor authentication app for secure logins.",
-   "customer": "Banks and IT companies",
-   "businessModel": "Enterprise licensing and support",
-   "category": "Cybersecurity",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 3,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing demand for security.",
-    "competition": "Google and Apple dominate.",
-    "buildability": "Simple crypto app to build.",
-    "local": "Local banks need compliance.",
-    "monetization": "B2B security contracts."
-   },
-   "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
-   "parts": {
-    "momentum": 6.3,
-    "market": 7,
-    "competition": 3,
-    "buildability": 6,
-    "local": 8,
-    "monetization": 7
    },
    "total": 6.2
   },
@@ -22751,6 +23211,51 @@
    "total": 5.9
   },
   {
+   "id": "appstore:388497605",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Google Authenticator",
+   "url": "https://apps.apple.com/us/app/google-authenticator/id388497605",
+   "published": "2026-12-01T19:24:38.035Z",
+   "signals": {
+    "chartRank": 100
+   },
+   "isOpportunity": true,
+   "name": "AuthUz",
+   "summary": "Two-factor authentication app for secure logins.",
+   "customer": "Banks and IT companies",
+   "businessModel": "Enterprise licensing and support",
+   "category": "Cybersecurity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing demand for security.",
+    "competition": "Google and Apple dominate.",
+    "buildability": "Simple crypto app to build.",
+    "local": "Local banks need compliance.",
+    "monetization": "B2B security contracts."
+   },
+   "localIdea": "Build a white-label 2FA app for Uzbek banks complying with local data storage laws.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 7,
+    "competition": 3,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 5.9
+  },
+  {
    "id": "hackernews:50733032",
    "source": "hackernews",
    "seenIn": [
@@ -24630,6 +25135,52 @@
    "total": 5.6
   },
   {
+   "id": "hackernews:51096951",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Uncraq",
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "published": "2026-12-29T00:28:19.000Z",
+   "signals": {
+    "points": 19,
+    "comments": 2
+   },
+   "isOpportunity": true,
+   "name": "Uncraq Art Restorer",
+   "summary": "Browser-based AI tool to remove cracks from old paintings.",
+   "customer": "Art galleries and museums",
+   "businessModel": "Pay-per-image or enterprise license",
+   "category": "AI Imaging",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Very niche art preservation market.",
+    "competition": "Few tools focus specifically on craquelure removal.",
+    "buildability": "Requires browser-based AI model training (WebGPU).",
+    "local": "Local museums have historical artifacts needing digital restoration.",
+    "monetization": "Per-image processing fee."
+   },
+   "localIdea": "Partner with Uzbek museums to digitally restore and clean historical manuscripts and paintings using browser-based AI.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 4,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 6
+   },
+   "total": 5.6
+  },
+  {
    "id": "ycombinator:fluxcap",
    "source": "ycombinator",
    "seenIn": [
@@ -25924,7 +26475,7 @@
    "url": "https://yacht-simulator.up.railway.app",
    "published": "2026-12-28T20:35:37.000Z",
    "signals": {
-    "points": 78,
+    "points": 83,
     "comments": 22
    },
    "isOpportunity": true,
@@ -25950,7 +26501,7 @@
    },
    "localIdea": "Adapt the 3D simulation engine for local driving schools or heavy machinery training instead of yachts.",
    "parts": {
-    "momentum": 7.8,
+    "momentum": 7.9,
     "market": 3,
     "competition": 8,
     "buildability": 4,
