@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:30:04.155Z",
+ "updated": "2027-01-01T09:50:18.185Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -11,19 +11,19 @@
  "sources": {
   "hackernews": {
    "ok": true,
-   "count": 42
+   "count": 44
   },
   "ycombinator": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "techcrunch": {
    "ok": true,
-   "count": 15
+   "count": 16
   },
   "appstore": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "producthunt": {
    "ok": true,
@@ -47,8 +47,8 @@
    "url": "https://kantiai.com/",
    "published": "2026-12-29T14:34:56.000Z",
    "signals": {
-    "points": 249,
-    "comments": 89
+    "points": 254,
+    "comments": 91
    },
    "isOpportunity": true,
    "name": "UzTTS",
@@ -597,7 +597,7 @@
    "url": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 13
+    "chartRank": 15
    },
    "isOpportunity": true,
    "name": "Loyalty App for Local Stores",
@@ -622,7 +622,7 @@
    },
    "localIdea": "Build a rewards app integrated with Click and Payme for local cafes and supermarkets in Tashkent.",
    "parts": {
-    "momentum": 9.4,
+    "momentum": 9.3,
     "market": 7,
     "competition": 7,
     "buildability": 8,
@@ -2824,6 +2824,52 @@
    "total": 7.4
   },
   {
+   "id": "hackernews:51102137",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Trapman",
+   "url": "https://github.com/colombo-77/trapman",
+   "published": "2026-12-29T11:30:35.000Z",
+   "signals": {
+    "points": 202,
+    "comments": 60
+   },
+   "isOpportunity": true,
+   "name": "Trapman AI Defense",
+   "summary": "Honeypot maze to confuse and slow down automated AI attackers.",
+   "customer": "Enterprise IT and security teams",
+   "businessModel": "B2B SaaS subscription",
+   "category": "Cybersecurity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 9,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Cybersecurity spending is growing fast.",
+    "competition": "Novel approach with few direct competitors.",
+    "buildability": "Requires advanced backend infrastructure.",
+    "local": "Low local enterprise readiness for complex AI security.",
+    "monetization": "High-ticket B2B SaaS pricing."
+   },
+   "localIdea": "Adapt as a managed cybersecurity monitoring service for Uzbek banks and fintechs facing automated bot attacks.",
+   "parts": {
+    "momentum": 9.8,
+    "market": 7,
+    "competition": 9,
+    "buildability": 5,
+    "local": 4,
+    "monetization": 8
+   },
+   "total": 7.4
+  },
+  {
    "id": "appstore:1289057196",
    "source": "appstore",
    "seenIn": [
@@ -4006,52 +4052,6 @@
     "buildability": 8,
     "local": 9,
     "monetization": 7
-   },
-   "total": 7.3
-  },
-  {
-   "id": "hackernews:51102137",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Trapman",
-   "url": "https://github.com/colombo-77/trapman",
-   "published": "2026-12-29T11:30:35.000Z",
-   "signals": {
-    "points": 191,
-    "comments": 54
-   },
-   "isOpportunity": true,
-   "name": "Trapman AI Defense",
-   "summary": "Honeypot maze to confuse and slow down automated AI attackers.",
-   "customer": "Enterprise IT and security teams",
-   "businessModel": "B2B SaaS subscription",
-   "category": "Cybersecurity",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 9,
-    "buildability": 5,
-    "local": 4,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Cybersecurity spending is growing fast.",
-    "competition": "Novel approach with few direct competitors.",
-    "buildability": "Requires advanced backend infrastructure.",
-    "local": "Low local enterprise readiness for complex AI security.",
-    "monetization": "High-ticket B2B SaaS pricing."
-   },
-   "localIdea": "Adapt as a managed cybersecurity monitoring service for Uzbek banks and fintechs facing automated bot attacks.",
-   "parts": {
-    "momentum": 9.7,
-    "market": 7,
-    "competition": 9,
-    "buildability": 5,
-    "local": 4,
-    "monetization": 8
    },
    "total": 7.3
   },
@@ -5612,6 +5612,51 @@
    "total": 7.1
   },
   {
+   "id": "appstore:436491861",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Domino's Pizza USA",
+   "url": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861",
+   "published": "2026-12-05T10:47:02.974Z",
+   "signals": {
+    "chartRank": 73
+   },
+   "isOpportunity": true,
+   "name": "Local Pizza Franchise App",
+   "summary": "Mobile app for ordering pizza and tracking delivery.",
+   "customer": "Pizza lovers in major cities.",
+   "businessModel": "Direct sales of food items.",
+   "category": "Food & Drink",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Fast food consumption is growing rapidly in urban centers.",
+    "competition": "Fewer branded pizza delivery apps compared to US.",
+    "buildability": "Simple e-commerce and delivery tracking setup.",
+    "local": "High demand for western-style fast food among youth.",
+    "monetization": "Direct profit margin on food sales."
+   },
+   "localIdea": "Launch a localized pizza chain in Tashkent with unique local toppings like local cheese and meat.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 7,
+    "competition": 7,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 8
+   },
+   "total": 7.1
+  },
+  {
    "id": "appstore:1593779280",
    "source": "appstore",
    "seenIn": [
@@ -5941,7 +5986,7 @@
    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 262,
+    "points": 263,
     "comments": 69
    },
    "isOpportunity": true,
@@ -6018,6 +6063,52 @@
     "buildability": 5,
     "local": 10,
     "monetization": 8
+   },
+   "total": 7.1
+  },
+  {
+   "id": "hackernews:51129845",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Picgrep",
+   "url": "https://github.com/sunmodza/picgrep",
+   "published": "2026-12-31T07:55:34.000Z",
+   "signals": {
+    "points": 213,
+    "comments": 41
+   },
+   "isOpportunity": true,
+   "name": "Picgrep",
+   "summary": "Command-line tool for searching images using text queries and OCR.",
+   "customer": "Developers and data scientists",
+   "businessModel": "Open source or paid enterprise tier",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Niche developer audience.",
+    "competition": "Few tools combine ripgrep with CLIP and OCR.",
+    "buildability": "Can be built by a solo developer quickly.",
+    "local": "Small local market of advanced developers.",
+    "monetization": "Hard to monetize open-source developer utilities."
+   },
+   "localIdea": "Build a localized version for searching through Cyrillic and Uzbek scanned documents using OCR.",
+   "parts": {
+    "momentum": 9.7,
+    "market": 5,
+    "competition": 8,
+    "buildability": 7,
+    "local": 6,
+    "monetization": 5
    },
    "total": 7.1
   },
@@ -7025,51 +7116,6 @@
     "momentum": 6,
     "market": 6,
     "competition": 9,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "total": 7
-  },
-  {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 81
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 6,
-    "market": 8,
-    "competition": 6,
     "buildability": 7,
     "local": 8,
     "monetization": 7
@@ -9005,8 +9051,8 @@
    "url": "https://trexgamestudio.com/games/immortal-rex-chess",
    "published": "2026-12-30T07:42:03.000Z",
    "signals": {
-    "points": 35,
-    "comments": 7
+    "points": 38,
+    "comments": 8
    },
    "isOpportunity": true,
    "name": "Rex Chess Uzbekistan",
@@ -9031,12 +9077,57 @@
    },
    "localIdea": "Launch a mobile-first chess platform featuring local grandmasters, integrated with Click and Payme for premium subscriptions.",
    "parts": {
-    "momentum": 6.3,
+    "momentum": 6.4,
     "market": 7,
     "competition": 5,
     "buildability": 8,
     "local": 9,
     "monetization": 6
+   },
+   "total": 6.9
+  },
+  {
+   "id": "appstore:1556928106",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Posh – Create & Find Events",
+   "url": "https://apps.apple.com/us/app/posh-create-find-events/id1556928106",
+   "published": "2027-01-01T09:50:00.352Z",
+   "signals": {
+    "chartRank": 58
+   },
+   "isOpportunity": true,
+   "name": "Posh",
+   "summary": "Mobile app to create, discover, and manage local events and parties.",
+   "customer": "Event organizers and attendees",
+   "businessModel": "Ticketing fees and paid event promotion",
+   "category": "Events",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Large market for concerts and social events.",
+    "competition": "Several existing ticketing platforms.",
+    "buildability": "Requires building maps, payment integrations, and social features.",
+    "local": "High demand for nightlife and local events in Tashkent.",
+    "monetization": "Charging a percentage on ticket sales."
+   },
+   "localIdea": "Build an event discovery app integrated with Click and Payme for concert and party tickets in Tashkent.",
+   "parts": {
+    "momentum": 7.2,
+    "market": 8,
+    "competition": 6,
+    "buildability": 5,
+    "local": 7,
+    "monetization": 8
    },
    "total": 6.9
   },
@@ -10420,51 +10511,6 @@
    "total": 6.8
   },
   {
-   "id": "appstore:436491861",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Domino's Pizza USA",
-   "url": "https://apps.apple.com/us/app/dominos-pizza-usa/id436491861",
-   "published": "2026-12-05T10:47:02.974Z",
-   "signals": {
-    "chartRank": 96
-   },
-   "isOpportunity": true,
-   "name": "Local Pizza Franchise App",
-   "summary": "Mobile app for ordering pizza and tracking delivery.",
-   "customer": "Pizza lovers in major cities.",
-   "businessModel": "Direct sales of food items.",
-   "category": "Food & Drink",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 7,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 8
-   },
-   "reasons": {
-    "market": "Fast food consumption is growing rapidly in urban centers.",
-    "competition": "Fewer branded pizza delivery apps compared to US.",
-    "buildability": "Simple e-commerce and delivery tracking setup.",
-    "local": "High demand for western-style fast food among youth.",
-    "monetization": "Direct profit margin on food sales."
-   },
-   "localIdea": "Launch a localized pizza chain in Tashkent with unique local toppings like local cheese and meat.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 7,
-    "competition": 7,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 8
-   },
-   "total": 6.8
-  },
-  {
    "id": "appstore:436672029",
    "source": "appstore",
    "seenIn": [
@@ -10506,6 +10552,51 @@
     "buildability": 4,
     "local": 9,
     "monetization": 8
+   },
+   "total": 6.8
+  },
+  {
+   "id": "appstore:1539090879",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "TV Remote - Universal Control",
+   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 85
+   },
+   "isOpportunity": true,
+   "name": "Universal Smart TV Remote",
+   "summary": "Phone app to control home appliances and TVs.",
+   "customer": "Smartphone users",
+   "businessModel": "In-app ads and premium features",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Almost everyone has a smartphone and a TV.",
+    "competition": "Many generic apps, few localized ones.",
+    "buildability": "Easy to build using standard IR blaster or Wi-Fi APIs.",
+    "local": "Works well with various imported TV brands in local homes.",
+    "monetization": "Display ads or remove ads for a small fee via Click."
+   },
+   "localIdea": "Translate fully to Uzbek and Russian, support popular cheap TV brands sold in local bazaars.",
+   "parts": {
+    "momentum": 5.8,
+    "market": 7,
+    "competition": 6,
+    "buildability": 8,
+    "local": 8,
+    "monetization": 6
    },
    "total": 6.8
   },
@@ -12111,51 +12202,6 @@
    "total": 6.7
   },
   {
-   "id": "appstore:1539090879",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "TV Remote - Universal Control",
-   "url": "https://apps.apple.com/us/app/tv-remote-universal-control/id1539090879",
-   "published": "2026-12-06T10:26:26.790Z",
-   "signals": {
-    "chartRank": 93
-   },
-   "isOpportunity": true,
-   "name": "Universal Smart TV Remote",
-   "summary": "Phone app to control home appliances and TVs.",
-   "customer": "Smartphone users",
-   "businessModel": "In-app ads and premium features",
-   "category": "Utilities",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 6,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Almost everyone has a smartphone and a TV.",
-    "competition": "Many generic apps, few localized ones.",
-    "buildability": "Easy to build using standard IR blaster or Wi-Fi APIs.",
-    "local": "Works well with various imported TV brands in local homes.",
-    "monetization": "Display ads or remove ads for a small fee via Click."
-   },
-   "localIdea": "Translate fully to Uzbek and Russian, support popular cheap TV brands sold in local bazaars.",
-   "parts": {
-    "momentum": 5.4,
-    "market": 7,
-    "competition": 6,
-    "buildability": 8,
-    "local": 8,
-    "monetization": 6
-   },
-   "total": 6.7
-  },
-  {
    "id": "hackernews:50795896",
    "source": "hackernews",
    "seenIn": [
@@ -12289,6 +12335,51 @@
     "buildability": 6,
     "local": 7,
     "monetization": 5
+   },
+   "total": 6.7
+  },
+  {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.7
   },
@@ -12668,7 +12759,7 @@
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
     "points": 158,
-    "comments": 51
+    "comments": 52
    },
    "isOpportunity": true,
    "name": "Stem Fission Clone",
@@ -12699,6 +12790,144 @@
     "buildability": 5,
     "local": 7,
     "monetization": 6
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:51103957",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A word folding puzzle featuring a daily fox cartoon",
+   "url": "https://foxmot.com/",
+   "published": "2026-12-29T14:11:20.000Z",
+   "signals": {
+    "points": 45,
+    "comments": 17
+   },
+   "isOpportunity": true,
+   "name": "FoxWord Daily",
+   "summary": "Daily word folding puzzle game with cartoon stories.",
+   "customer": "Casual mobile gamers",
+   "businessModel": "In-app ads and premium puzzle packs",
+   "category": "Gaming",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 5
+   },
+   "reasons": {
+    "market": "Word games have a steady global audience.",
+    "competition": "Moderate competition from existing word games.",
+    "buildability": "Simple game logic is very fast to build.",
+    "local": "Can be easily translated into Uzbek and Russian.",
+    "monetization": "Monetizes through rewarded ads and purchases."
+   },
+   "localIdea": "Create a localized word puzzle game in Uzbek using traditional local folklore characters and fairy tales.",
+   "parts": {
+    "momentum": 6.8,
+    "market": 6,
+    "competition": 6,
+    "buildability": 9,
+    "local": 7,
+    "monetization": 5
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:51098368",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Chorus Review",
+   "url": "https://buildwithchorus.com/review",
+   "published": "2026-12-29T03:15:26.000Z",
+   "signals": {
+    "points": 80,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "Chorus Review Local",
+   "summary": "Multimodal code review tool for software engineering teams.",
+   "customer": "Software development companies",
+   "businessModel": "B2B SaaS per-user subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing software outsourcing market.",
+    "competition": "Many AI code assistant tools exist.",
+    "buildability": "Complex integration with git providers and AI APIs.",
+    "local": "Growing IT outsourcing hub in Tashkent (IT Park).",
+    "monetization": "Standard SaaS user seat pricing."
+   },
+   "localIdea": "Offer a streamlined code review helper tailored for local IT outsourcing agencies managing fast-paced developer teams.",
+   "parts": {
+    "momentum": 7.6,
+    "market": 7,
+    "competition": 7,
+    "buildability": 4,
+    "local": 6,
+    "monetization": 8
+   },
+   "total": 6.7
+  },
+  {
+   "id": "hackernews:51127639",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "16MB speech recognition in web assembly",
+   "url": "https://chuanqisun.github.io/warp-stt/",
+   "published": "2026-12-31T02:09:50.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "WebAssembly Speech Recognition",
+   "summary": "Lightweight speech-to-text recognition running locally in the browser.",
+   "customer": "Web developers and app creators",
+   "businessModel": "API usage fees or licensing",
+   "category": "AI / Speech",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High demand for fast speech-to-text.",
+    "competition": "Few ultra-lightweight client-side options.",
+    "buildability": "Requires compiling models to WebAssembly.",
+    "local": "Great potential for Uzbek speech-to-text applications.",
+    "monetization": "Pay-per-use API or paid SDK."
+   },
+   "localIdea": "Build an offline Uzbek speech recognition widget for local call centers and customer support apps.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 8,
+    "competition": 7,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 7
    },
    "total": 6.7
   },
@@ -14081,47 +14310,138 @@
    "total": 6.6
   },
   {
-   "id": "hackernews:51098368",
+   "id": "hackernews:51102057",
    "source": "hackernews",
    "seenIn": [
     "hackernews"
    ],
    "kind": "startup",
-   "title": "Chorus Review",
-   "url": "https://buildwithchorus.com/review",
-   "published": "2026-12-29T03:15:26.000Z",
+   "title": "Night Photography Planner",
+   "url": "https://starposure.com/",
+   "published": "2026-12-29T11:21:28.000Z",
    "signals": {
-    "points": 77,
-    "comments": 1
+    "points": 47,
+    "comments": 10
    },
    "isOpportunity": true,
-   "name": "Chorus Review Local",
-   "summary": "Multimodal code review tool for software engineering teams.",
-   "customer": "Software development companies",
-   "businessModel": "B2B SaaS per-user subscription",
-   "category": "Developer Tools",
+   "name": "Night Photo Planner",
+   "summary": "App to plan night photography and astrophotography shoots.",
+   "customer": "Photographers and hobbyists",
+   "businessModel": "Paid app and monthly subscription",
+   "category": "Travel & Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche but dedicated user base.",
+    "competition": "A few established photo planning apps exist.",
+    "buildability": "Relies on standard maps and sun/moon APIs.",
+    "local": "Uzbekistan has great desert night skies for astrophotography.",
+    "monetization": "Upfront app purchase or pro tier."
+   },
+   "localIdea": "Build a photography planning app highlighting top scenic spots, mountains, and desert ruins in Uzbekistan for astrophotography.",
+   "parts": {
+    "momentum": 6.8,
+    "market": 5,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.6
+  },
+  {
+   "id": "hackernews:51126393",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "A colorful QR-like code w/ 10x text capacity and high distortion resist",
+   "url": "https://github.com/minimaxir/qoolr",
+   "published": "2026-12-30T23:52:55.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 9
+   },
+   "isOpportunity": true,
+   "name": "High-Capacity QR Codes",
+   "summary": "Colorful visual codes with high text capacity and distortion resistance.",
+   "customer": "Marketers and brand owners",
+   "businessModel": "SaaS subscription for code generation",
+   "category": "Marketing",
    "geography": "Global",
    "scores": {
     "market": 7,
-    "competition": 7,
-    "buildability": 4,
-    "local": 6,
+    "competition": 8,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Widely used in marketing and packaging.",
+    "competition": "Few providers of artistic high-capacity codes.",
+    "buildability": "Algorithm-based generation.",
+    "local": "QR codes are extremely popular for payments and marketing in Uzbekistan.",
+    "monetization": "Monthly SaaS fee for dynamic codes."
+   },
+   "localIdea": "Offer branded, artistic QR codes for restaurants and billboards in Tashkent integrated with local payment apps.",
+   "parts": {
+    "momentum": 4.9,
+    "market": 7,
+    "competition": 8,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.6
+  },
+  {
+   "id": "appstore:6745781406",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "ReelMe: AI Photo & Video",
+   "url": "https://apps.apple.com/us/app/reelme-ai-photo-video/id6745781406",
+   "published": "2027-01-01T09:50:00.352Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "ReelMe",
+   "summary": "AI-powered mobile app for generating enhanced photos and videos.",
+   "customer": "Content creators and social media users",
+   "businessModel": "In-app purchases and subscription plans",
+   "category": "Photo & Video",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
     "monetization": 8
    },
    "reasons": {
-    "market": "Growing software outsourcing market.",
-    "competition": "Many AI code assistant tools exist.",
-    "buildability": "Complex integration with git providers and AI APIs.",
-    "local": "Growing IT outsourcing hub in Tashkent (IT Park).",
-    "monetization": "Standard SaaS user seat pricing."
+    "market": "Massive global demand for AI photo tools.",
+    "competition": "Crowded market with many AI filters.",
+    "buildability": "Wrapper around existing open-source AI models.",
+    "local": "Very popular among youth in Uzbekistan for social media.",
+    "monetization": "Weekly subscriptions via app stores."
    },
-   "localIdea": "Offer a streamlined code review helper tailored for local IT outsourcing agencies managing fast-paced developer teams.",
+   "localIdea": "Create a localized AI photo editor with traditional Uzbek styles and integration with local payment wallets.",
    "parts": {
-    "momentum": 7.6,
-    "market": 7,
-    "competition": 7,
-    "buildability": 4,
-    "local": 6,
+    "momentum": 5.3,
+    "market": 9,
+    "competition": 4,
+    "buildability": 6,
+    "local": 8,
     "monetization": 8
    },
    "total": 6.6
@@ -17292,6 +17612,52 @@
    "total": 6.4
   },
   {
+   "id": "hackernews:51123786",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I indexed 200k UI components so Claude stops building its own",
+   "url": "https://github.com/mishafyi/OpenDesign-MCP",
+   "published": "2026-12-30T20:18:17.000Z",
+   "signals": {
+    "points": 22,
+    "comments": 2
+   },
+   "isOpportunity": true,
+   "name": "UI Component Index",
+   "summary": "Indexed database of UI components for developers and AI agents.",
+   "customer": "Software developers",
+   "businessModel": "SaaS subscription",
+   "category": "Developer Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Growing number of local software outsourcing companies.",
+    "competition": "Few direct competitors indexing components specifically for AI.",
+    "buildability": "Can be built quickly with standard web scraping.",
+    "local": "Useful for Uzbek software developers working globally.",
+    "monetization": "Paid API access for AI tools and enterprise teams."
+   },
+   "localIdea": "Focus on marketing to local IT hubs like IT Park Uzbekistan to help junior developers build faster.",
+   "parts": {
+    "momentum": 5.5,
+    "market": 6,
+    "competition": 7,
+    "buildability": 8,
+    "local": 6,
+    "monetization": 7
+   },
+   "total": 6.4
+  },
+  {
    "id": "hackernews:50684551",
    "source": "hackernews",
    "seenIn": [
@@ -18622,144 +18988,6 @@
    "total": 6.3
   },
   {
-   "id": "hackernews:51103957",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "A word folding puzzle featuring a daily fox cartoon",
-   "url": "https://foxmot.com/",
-   "published": "2026-12-29T14:11:20.000Z",
-   "signals": {
-    "points": 19,
-    "comments": 11
-   },
-   "isOpportunity": true,
-   "name": "FoxWord Daily",
-   "summary": "Daily word folding puzzle game with cartoon stories.",
-   "customer": "Casual mobile gamers",
-   "businessModel": "In-app ads and premium puzzle packs",
-   "category": "Gaming",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 6,
-    "buildability": 9,
-    "local": 7,
-    "monetization": 5
-   },
-   "reasons": {
-    "market": "Word games have a steady global audience.",
-    "competition": "Moderate competition from existing word games.",
-    "buildability": "Simple game logic is very fast to build.",
-    "local": "Can be easily translated into Uzbek and Russian.",
-    "monetization": "Monetizes through rewarded ads and purchases."
-   },
-   "localIdea": "Create a localized word puzzle game in Uzbek using traditional local folklore characters and fairy tales.",
-   "parts": {
-    "momentum": 5.3,
-    "market": 6,
-    "competition": 6,
-    "buildability": 9,
-    "local": 7,
-    "monetization": 5
-   },
-   "total": 6.3
-  },
-  {
-   "id": "hackernews:51102057",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Night Photography Planner",
-   "url": "https://starposure.com/",
-   "published": "2026-12-29T11:21:28.000Z",
-   "signals": {
-    "points": 26,
-    "comments": 3
-   },
-   "isOpportunity": true,
-   "name": "Night Photo Planner",
-   "summary": "App to plan night photography and astrophotography shoots.",
-   "customer": "Photographers and hobbyists",
-   "businessModel": "Paid app and monthly subscription",
-   "category": "Travel & Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 5,
-    "competition": 7,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Niche but dedicated user base.",
-    "competition": "A few established photo planning apps exist.",
-    "buildability": "Relies on standard maps and sun/moon APIs.",
-    "local": "Uzbekistan has great desert night skies for astrophotography.",
-    "monetization": "Upfront app purchase or pro tier."
-   },
-   "localIdea": "Build a photography planning app highlighting top scenic spots, mountains, and desert ruins in Uzbekistan for astrophotography.",
-   "parts": {
-    "momentum": 5.8,
-    "market": 5,
-    "competition": 7,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 7
-   },
-   "total": 6.3
-  },
-  {
-   "id": "hackernews:51123786",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "I indexed 200k UI components so Claude stops building its own",
-   "url": "https://github.com/mishafyi/OpenDesign-MCP",
-   "published": "2026-12-30T20:18:17.000Z",
-   "signals": {
-    "points": 18,
-    "comments": 2
-   },
-   "isOpportunity": true,
-   "name": "UI Component Index",
-   "summary": "Indexed database of UI components for developers and AI agents.",
-   "customer": "Software developers",
-   "businessModel": "SaaS subscription",
-   "category": "Developer Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 6,
-    "competition": 7,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Growing number of local software outsourcing companies.",
-    "competition": "Few direct competitors indexing components specifically for AI.",
-    "buildability": "Can be built quickly with standard web scraping.",
-    "local": "Useful for Uzbek software developers working globally.",
-    "monetization": "Paid API access for AI tools and enterprise teams."
-   },
-   "localIdea": "Focus on marketing to local IT hubs like IT Park Uzbekistan to help junior developers build faster.",
-   "parts": {
-    "momentum": 5.1,
-    "market": 6,
-    "competition": 7,
-    "buildability": 8,
-    "local": 6,
-    "monetization": 7
-   },
-   "total": 6.3
-  },
-  {
    "id": "ycombinator:paradigm-machines",
    "source": "ycombinator",
    "seenIn": [
@@ -19952,6 +20180,52 @@
    "total": 6.2
   },
   {
+   "id": "hackernews:51141609",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Convert raster images to editable SVGs in the browser",
+   "url": "https://off-by-some.github.io/VectorRabbit/",
+   "published": "2027-01-01T01:48:44.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "VectorRabbit",
+   "summary": "Browser tool to convert raster images into editable SVG files.",
+   "customer": "Designers and developers",
+   "businessModel": "Freemium and paid exports",
+   "category": "Design Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Steady demand among web and graphic designers.",
+    "competition": "Some existing vectorization tools.",
+    "buildability": "Can be built using browser-based libraries and AI.",
+    "local": "Useful for local design agencies and freelancers.",
+    "monetization": "Subscription or pay-per-conversion."
+   },
+   "localIdea": "Offer a web tool for local designers with easy payment via Uzcard and Humo.",
+   "parts": {
+    "momentum": 4.8,
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.2
+  },
+  {
    "id": "hackernews:50631791",
    "source": "hackernews",
    "seenIn": [
@@ -20957,6 +21231,52 @@
     "buildability": 6,
     "local": 5,
     "monetization": 8
+   },
+   "total": 6.1
+  },
+  {
+   "id": "ycombinator:loandock",
+   "source": "ycombinator",
+   "seenIn": [
+    "ycombinator"
+   ],
+   "kind": "startup",
+   "title": "Loandock",
+   "url": "https://loandock.com/",
+   "published": "2026-12-31T19:31:35.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 3
+   },
+   "isOpportunity": true,
+   "name": "Loandock",
+   "summary": "AI assistant for mortgage processors to handle paperwork and verification.",
+   "customer": "Mortgage lenders and brokers",
+   "businessModel": "B2B SaaS subscription",
+   "category": "Fintech",
+   "geography": "USA",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 3,
+    "local": 3,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "High value B2B financial sector.",
+    "competition": "Early stage in a specific niche.",
+    "buildability": "Requires complex banking integrations and security.",
+    "local": "Uzbek mortgage market is heavily state-controlled and rigid.",
+    "monetization": "High-ticket SaaS pricing."
+   },
+   "localIdea": "Adapt as an AI assistant for microfinance organizations in Uzbekistan to process consumer loans faster.",
+   "parts": {
+    "momentum": 6,
+    "market": 8,
+    "competition": 8,
+    "buildability": 3,
+    "local": 3,
+    "monetization": 9
    },
    "total": 6.1
   },
@@ -23484,6 +23804,52 @@
    "total": 5.9
   },
   {
+   "id": "hackernews:51143447",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "PhotoBomb3D",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "published": "2027-01-01T06:00:27.000Z",
+   "signals": {
+    "points": 31,
+    "comments": 1
+   },
+   "isOpportunity": true,
+   "name": "PhotoBomb3D",
+   "summary": "AI tool that converts images into 3D printable origami cubes.",
+   "customer": "Hobbyists and 3D printing enthusiasts",
+   "businessModel": "One-time purchase or ads",
+   "category": "3D Printing",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 9,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche hobbyist audience.",
+    "competition": "Very few direct competitors.",
+    "buildability": "Simple web tool using AI APIs.",
+    "local": "Low local demand for 3D printing services.",
+    "monetization": "Hard to monetize a simple fun utility."
+   },
+   "localIdea": "Adapt as a fun web game or custom souvenir ordering tool using local delivery services.",
+   "parts": {
+    "momentum": 6,
+    "market": 4,
+    "competition": 9,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 4
+   },
+   "total": 5.9
+  },
+  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -24078,6 +24444,51 @@
     "buildability": 4,
     "local": 5,
     "monetization": 5
+   },
+   "total": 5.8
+  },
+  {
+   "id": "appstore:487922291",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Eventbrite",
+   "url": "https://apps.apple.com/us/app/eventbrite/id487922291",
+   "published": "2027-01-01T09:50:00.352Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "Eventbrite",
+   "summary": "Global platform for event ticketing and management.",
+   "customer": "Event organizers and attendees",
+   "businessModel": "Service fees per ticket sold",
+   "category": "Events",
+   "geography": "Global",
+   "scores": {
+    "market": 9,
+    "competition": 3,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Massive global ticketing market.",
+    "competition": "Established global giant.",
+    "buildability": "Complex platform requiring deep feature sets.",
+    "local": "Global brand lacks local payment and marketing fit.",
+    "monetization": "Commission per ticket."
+   },
+   "localIdea": "Launch a localized clone of Eventbrite focused on business conferences and workshops in Central Asia.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 9,
+    "competition": 3,
+    "buildability": 4,
+    "local": 5,
+    "monetization": 9
    },
    "total": 5.8
   },
@@ -26475,7 +26886,7 @@
    "url": "https://yacht-simulator.up.railway.app",
    "published": "2026-12-28T20:35:37.000Z",
    "signals": {
-    "points": 83,
+    "points": 84,
     "comments": 22
    },
    "isOpportunity": true,

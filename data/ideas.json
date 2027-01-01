@@ -37525,7 +37525,7 @@
    "description": "iPhone app by Canva. Category: Photo & Video, Productivity. Now #98 in US top free apps.",
    "published": "2026-11-30T11:41:09.916Z",
    "signals": {
-    "chartRank": 91
+    "chartRank": 82
    },
    "tags": [
     "Photo & Video",
@@ -37558,14 +37558,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.5,
+     "momentum": 6,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.4
+    "total": 1.5
    }
   },
   "appstore:6444946155": {
@@ -43704,7 +43704,7 @@
    "description": "iPhone app by Lyft, Inc.. Category: Travel, Navigation. Now #63 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 19
    },
    "tags": [
     "Travel",
@@ -43737,14 +43737,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 9.1,
      "market": 9,
      "competition": 2,
      "buildability": 3,
      "local": 2,
      "monetization": 8
     },
-    "total": 5
+    "total": 5.9
    }
   },
   "appstore:1116186798": {
@@ -44180,7 +44180,7 @@
    "description": "iPhone app by Domino's Pizza LLC. Category: Food & Drink, Lifestyle. Now #90 in US top free apps.",
    "published": "2026-12-05T10:47:02.974Z",
    "signals": {
-    "chartRank": 96
+    "chartRank": 73
    },
    "tags": [
     "Food & Drink",
@@ -44213,14 +44213,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 6.4,
      "market": 7,
      "competition": 7,
      "buildability": 7,
      "local": 8,
      "monetization": 8
     },
-    "total": 6.8
+    "total": 7.1
    },
    "seenIn": [
     "appstore"
@@ -44984,7 +44984,7 @@
    "description": "iPhone app by EVOLLY.APP. Category: Utilities, Productivity. Now #95 in US top free apps.",
    "published": "2026-12-06T10:26:26.790Z",
    "signals": {
-    "chartRank": 93
+    "chartRank": 85
    },
    "tags": [
     "Utilities",
@@ -45017,14 +45017,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 5.8,
      "market": 7,
      "competition": 6,
      "buildability": 8,
      "local": 8,
      "monetization": 6
     },
-    "total": 6.7
+    "total": 6.8
    },
    "seenIn": [
     "appstore"
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 81
+    "chartRank": 99
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 5.1,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 7
+    "total": 6.7
    },
    "seenIn": [
     "appstore"
@@ -50596,7 +50596,7 @@
    "description": "iPhone app by TownTalk Labs LLC. Category: News. Now #98 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 97
+    "chartRank": 79
    },
    "tags": [
     "News"
@@ -50628,14 +50628,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 6.1,
      "market": 4,
      "competition": 4,
      "buildability": 6,
      "local": 2,
      "monetization": 3
     },
-    "total": 4.2
+    "total": 4.4
    }
   },
   "appstore:535509415": {
@@ -54472,7 +54472,7 @@
    "description": "iPhone app by TesterMAX. Category: Entertainment. Now #55 in US top free apps.",
    "published": "2026-12-19T07:57:21.619Z",
    "signals": {
-    "chartRank": 13
+    "chartRank": 15
    },
    "tags": [
     "Entertainment"
@@ -54504,7 +54504,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.4,
+     "momentum": 9.3,
      "market": 7,
      "competition": 7,
      "buildability": 8,
@@ -60806,7 +60806,7 @@
    "description": "Touch screens for Home Assistant – esphome / lvgl. Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
    "published": "2026-12-26T10:26:18.000Z",
    "signals": {
-    "points": 262,
+    "points": 263,
     "comments": 69
    },
    "tags": [],
@@ -61662,7 +61662,7 @@
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
     "points": 158,
-    "comments": 51
+    "comments": 52
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61767,7 +61767,7 @@
    "description": "Learn to crew and skipper a yacht - theory and 3D simulated exercises.",
    "published": "2026-12-28T20:35:37.000Z",
    "signals": {
-    "points": 83,
+    "points": 84,
     "comments": 22
    },
    "tags": [],
@@ -61926,8 +61926,8 @@
    "description": "gpucc – An experimental fully GPU-based C compiler.",
    "published": "2026-12-27T22:56:12.000Z",
    "signals": {
-    "points": 136,
-    "comments": 68
+    "points": 140,
+    "comments": 71
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61957,7 +61957,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.2,
+     "momentum": 9.3,
      "market": 2,
      "competition": 4,
      "buildability": 2,
@@ -62358,7 +62358,7 @@
    "description": "iPhone app by Transportation Security Administration. Category: Travel. Now #13 in US top free apps.",
    "published": "2026-12-29T09:39:53.869Z",
    "signals": {
-    "chartRank": 5
+    "chartRank": 6
    },
    "tags": [
     "Travel"
@@ -62397,7 +62397,7 @@
      "local": 0,
      "monetization": 0
     },
-    "total": 2.5
+    "total": 2.4
    }
   },
   "appstore:380200364": {
@@ -62566,8 +62566,8 @@
    "description": "Windows 3.1 ported to WebAssembly, no emulator or VM. This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's",
    "published": "2026-12-29T15:16:26.000Z",
    "signals": {
-    "points": 285,
-    "comments": 122
+    "points": 287,
+    "comments": 127
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62616,8 +62616,8 @@
    "description": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model. Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878",
    "published": "2026-12-29T14:34:56.000Z",
    "signals": {
-    "points": 249,
-    "comments": 89
+    "points": 254,
+    "comments": 91
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62669,8 +62669,8 @@
    "description": "A word folding puzzle featuring a daily fox cartoon.",
    "published": "2026-12-29T14:11:20.000Z",
    "signals": {
-    "points": 19,
-    "comments": 11
+    "points": 45,
+    "comments": 17
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62700,14 +62700,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.3,
+     "momentum": 6.8,
      "market": 6,
      "competition": 6,
      "buildability": 9,
      "local": 7,
      "monetization": 5
     },
-    "total": 6.3
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -62722,7 +62722,7 @@
    "description": "Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU.",
    "published": "2026-12-29T12:02:46.000Z",
    "signals": {
-    "points": 27,
+    "points": 28,
     "comments": 13
    },
    "tags": [],
@@ -62753,7 +62753,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.9,
+     "momentum": 6,
      "market": 5,
      "competition": 8,
      "buildability": 3,
@@ -62772,8 +62772,8 @@
    "description": "Trapman – Endless honeypot maze for AI attack agents like ARTEX. So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a ",
    "published": "2026-12-29T11:30:35.000Z",
    "signals": {
-    "points": 191,
-    "comments": 54
+    "points": 202,
+    "comments": 60
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62803,14 +62803,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.7,
+     "momentum": 9.8,
      "market": 7,
      "competition": 9,
      "buildability": 5,
      "local": 4,
      "monetization": 8
     },
-    "total": 7.3
+    "total": 7.4
    },
    "seenIn": [
     "hackernews"
@@ -62825,8 +62825,8 @@
    "description": "Night Photography Planner.",
    "published": "2026-12-29T11:21:28.000Z",
    "signals": {
-    "points": 26,
-    "comments": 3
+    "points": 47,
+    "comments": 10
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62856,14 +62856,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 6.8,
      "market": 5,
      "competition": 7,
      "buildability": 8,
      "local": 6,
      "monetization": 7
     },
-    "total": 6.3
+    "total": 6.6
    },
    "seenIn": [
     "hackernews"
@@ -62931,7 +62931,7 @@
    "description": "Chorus Review – multimodal review to solve the code review bottleneck. Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. W",
    "published": "2026-12-29T03:15:26.000Z",
    "signals": {
-    "points": 77,
+    "points": 80,
     "comments": 1
    },
    "tags": [],
@@ -62969,7 +62969,7 @@
      "local": 6,
      "monetization": 8
     },
-    "total": 6.6
+    "total": 6.7
    },
    "seenIn": [
     "hackernews"
@@ -63416,7 +63416,7 @@
    "description": "I indexed 200k UI components so Claude stops building its own.",
    "published": "2026-12-30T20:18:17.000Z",
    "signals": {
-    "points": 18,
+    "points": 22,
     "comments": 2
    },
    "tags": [],
@@ -63447,14 +63447,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.5,
      "market": 6,
      "competition": 7,
      "buildability": 8,
      "local": 6,
      "monetization": 7
     },
-    "total": 6.3
+    "total": 6.4
    },
    "seenIn": [
     "hackernews"
@@ -63469,8 +63469,8 @@
    "description": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale. got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh ge",
    "published": "2026-12-30T19:16:35.000Z",
    "signals": {
-    "points": 63,
-    "comments": 28
+    "points": 77,
+    "comments": 34
    },
    "tags": [],
    "firstSeen": "2026-12-31T09:29:19.443Z",
@@ -63500,14 +63500,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.5,
+     "momentum": 7.9,
      "market": 0,
      "competition": 0,
      "buildability": 0,
      "local": 0,
      "monetization": 0
     },
-    "total": 1.9
+    "total": 2
    }
   },
   "hackernews:51121498": {
@@ -63519,7 +63519,7 @@
    "description": "Hack is now optimized for iPhone Duo, plus toggle to block AI posts. Hi everyone, For 9+ years, I've been developing and maintaining HACK. It's the most feature-rich iOS, macOS and Android app for Hacker News. Last month, I made the biggest update to the iOS version and am grateful to have received ",
    "published": "2026-12-30T17:32:29.000Z",
    "signals": {
-    "points": 18,
+    "points": 19,
     "comments": 3
    },
    "tags": [],
@@ -63550,7 +63550,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -63569,7 +63569,7 @@
    "description": "Much Faster Rust Compiles.",
    "published": "2026-12-30T17:09:31.000Z",
    "signals": {
-    "points": 24,
+    "points": 25,
     "comments": 13
    },
    "tags": [],
@@ -63600,7 +63600,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.7,
+     "momentum": 5.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -63619,8 +63619,8 @@
    "description": "Immortal Rex Chess.",
    "published": "2026-12-30T07:42:03.000Z",
    "signals": {
-    "points": 35,
-    "comments": 7
+    "points": 38,
+    "comments": 8
    },
    "tags": [],
    "firstSeen": "2026-12-31T09:29:19.443Z",
@@ -63650,7 +63650,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.3,
+     "momentum": 6.4,
      "market": 7,
      "competition": 5,
      "buildability": 8,
@@ -63888,7 +63888,7 @@
    "description": "iPhone app by Champs Tea Shop Inc. Category: Lifestyle, Food & Drink. Now #90 in US top free apps.",
    "published": "2026-12-31T09:29:19.311Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 86
    },
    "tags": [
     "Lifestyle",
@@ -63921,7 +63921,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -63981,6 +63981,595 @@
     },
     "total": 1.3
    }
+  },
+  "hackernews:51143447": {
+   "id": "hackernews:51143447",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "PhotoBomb3D",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "description": "PhotoBomb3D – Print any image and fold it into a 3D cube. Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a wh",
+   "published": "2027-01-01T06:00:27.000Z",
+   "signals": {
+    "points": 31,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "PhotoBomb3D",
+    "summary": "AI tool that converts images into 3D printable origami cubes.",
+    "customer": "Hobbyists and 3D printing enthusiasts",
+    "businessModel": "One-time purchase or ads",
+    "category": "3D Printing",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 9,
+     "buildability": 8,
+     "local": 4,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche hobbyist audience.",
+     "competition": "Very few direct competitors.",
+     "buildability": "Simple web tool using AI APIs.",
+     "local": "Low local demand for 3D printing services.",
+     "monetization": "Hard to monetize a simple fun utility."
+    },
+    "localIdea": "Adapt as a fun web game or custom souvenir ordering tool using local delivery services."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 4,
+     "competition": 9,
+     "buildability": 8,
+     "local": 4,
+     "monetization": 4
+    },
+    "total": 5.9
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51141609": {
+   "id": "hackernews:51141609",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Convert raster images to editable SVGs in the browser",
+   "url": "https://off-by-some.github.io/VectorRabbit/",
+   "description": "Convert raster images to editable SVGs in the browser – VectorRabbit.",
+   "published": "2027-01-01T01:48:44.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "VectorRabbit",
+    "summary": "Browser tool to convert raster images into editable SVG files.",
+    "customer": "Designers and developers",
+    "businessModel": "Freemium and paid exports",
+    "category": "Design Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Steady demand among web and graphic designers.",
+     "competition": "Some existing vectorization tools.",
+     "buildability": "Can be built using browser-based libraries and AI.",
+     "local": "Useful for local design agencies and freelancers.",
+     "monetization": "Subscription or pay-per-conversion."
+    },
+    "localIdea": "Offer a web tool for local designers with easy payment via Uzcard and Humo."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.8,
+     "market": 7,
+     "competition": 5,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51129845": {
+   "id": "hackernews:51129845",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Picgrep",
+   "url": "https://github.com/sunmodza/picgrep",
+   "description": "Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP.",
+   "published": "2026-12-31T07:55:34.000Z",
+   "signals": {
+    "points": 213,
+    "comments": 41
+   },
+   "tags": [],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Picgrep",
+    "summary": "Command-line tool for searching images using text queries and OCR.",
+    "customer": "Developers and data scientists",
+    "businessModel": "Open source or paid enterprise tier",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche developer audience.",
+     "competition": "Few tools combine ripgrep with CLIP and OCR.",
+     "buildability": "Can be built by a solo developer quickly.",
+     "local": "Small local market of advanced developers.",
+     "monetization": "Hard to monetize open-source developer utilities."
+    },
+    "localIdea": "Build a localized version for searching through Cyrillic and Uzbek scanned documents using OCR."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9.7,
+     "market": 5,
+     "competition": 8,
+     "buildability": 7,
+     "local": 6,
+     "monetization": 5
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51127639": {
+   "id": "hackernews:51127639",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "16MB speech recognition in web assembly",
+   "url": "https://chuanqisun.github.io/warp-stt/",
+   "description": "16MB speech recognition in web assembly.",
+   "published": "2026-12-31T02:09:50.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "WebAssembly Speech Recognition",
+    "summary": "Lightweight speech-to-text recognition running locally in the browser.",
+    "customer": "Web developers and app creators",
+    "businessModel": "API usage fees or licensing",
+    "category": "AI / Speech",
+    "geography": "Global",
+    "scores": {
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "High demand for fast speech-to-text.",
+     "competition": "Few ultra-lightweight client-side options.",
+     "buildability": "Requires compiling models to WebAssembly.",
+     "local": "Great potential for Uzbek speech-to-text applications.",
+     "monetization": "Pay-per-use API or paid SDK."
+    },
+    "localIdea": "Build an offline Uzbek speech recognition widget for local call centers and customer support apps."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 8,
+     "competition": 7,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 6.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51126393": {
+   "id": "hackernews:51126393",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "A colorful QR-like code w/ 10x text capacity and high distortion resist",
+   "url": "https://github.com/minimaxir/qoolr",
+   "description": "A colorful QR-like code w/ 10x text capacity and high distortion resist.",
+   "published": "2026-12-30T23:52:55.000Z",
+   "signals": {
+    "points": 15,
+    "comments": 9
+   },
+   "tags": [],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "High-Capacity QR Codes",
+    "summary": "Colorful visual codes with high text capacity and distortion resistance.",
+    "customer": "Marketers and brand owners",
+    "businessModel": "SaaS subscription for code generation",
+    "category": "Marketing",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 8,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Widely used in marketing and packaging.",
+     "competition": "Few providers of artistic high-capacity codes.",
+     "buildability": "Algorithm-based generation.",
+     "local": "QR codes are extremely popular for payments and marketing in Uzbekistan.",
+     "monetization": "Monthly SaaS fee for dynamic codes."
+    },
+    "localIdea": "Offer branded, artistic QR codes for restaurants and billboards in Tashkent integrated with local payment apps."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4.9,
+     "market": 7,
+     "competition": 8,
+     "buildability": 7,
+     "local": 7,
+     "monetization": 7
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51119028": {
+   "id": "hackernews:51119028",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Raxis",
+   "url": "https://github.com/pgmesa/raxis",
+   "description": "Raxis – I rebuilt PyTorch's core to understand how it works. Hey there! For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into ",
+   "published": "2026-12-30T14:05:21.000Z",
+   "signals": {
+    "points": 51,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Raxis",
+    "summary": "A lightweight rebuild of PyTorch core for educational purposes",
+    "customer": "Machine learning engineers",
+    "businessModel": "Open source",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 5,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Niche audience of deep learning researchers.",
+     "competition": "Competing with massive established libraries like PyTorch.",
+     "buildability": "Requires extreme low-level expertise in CUDA and tensors.",
+     "local": "Can be used globally by developers anywhere.",
+     "monetization": "Hard to monetize a direct open-source core clone."
+    },
+    "localIdea": "Not a viable startup idea for Uzbekistan due to very small local market of core ML framework developers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.9,
+     "market": 3,
+     "competition": 5,
+     "buildability": 2,
+     "local": 5,
+     "monetization": 1
+    },
+    "total": 4.2
+   }
+  },
+  "ycombinator:loandock": {
+   "id": "ycombinator:loandock",
+   "source": "ycombinator",
+   "kind": "startup",
+   "name": "Loandock",
+   "url": "https://loandock.com/",
+   "description": "Loandock is an AI mortgage processor. Loandock builds Clara, an AI loan processor for mortgage brokers and lenders. Clara works on each loan from contract to close, 24/7, inside the systems the lender already uses.\r\n\r\nShe prepares the file, collects and verifies documents, submits the loan to the le",
+   "published": "2026-12-31T19:31:35.000Z",
+   "signals": {
+    "ycBatch": "Winter 2027",
+    "teamSize": 3
+   },
+   "tags": [
+    "Fintech",
+    "AIOps",
+    "Fintech",
+    "SaaS"
+   ],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Loandock",
+    "summary": "AI assistant for mortgage processors to handle paperwork and verification.",
+    "customer": "Mortgage lenders and brokers",
+    "businessModel": "B2B SaaS subscription",
+    "category": "Fintech",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 8,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "High value B2B financial sector.",
+     "competition": "Early stage in a specific niche.",
+     "buildability": "Requires complex banking integrations and security.",
+     "local": "Uzbek mortgage market is heavily state-controlled and rigid.",
+     "monetization": "High-ticket SaaS pricing."
+    },
+    "localIdea": "Adapt as an AI assistant for microfinance organizations in Uzbekistan to process consumer loans faster."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 8,
+     "competition": 8,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 9
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "ycombinator"
+   ]
+  },
+  "techcrunch:/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are": {
+   "id": "techcrunch:/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+   "source": "techcrunch",
+   "kind": "startup",
+   "name": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+   "published": "2026-12-31T16:00:00.000Z",
+   "signals": {
+    "fundingUsd": 0
+   },
+   "tags": [
+    "TC",
+    "Startups"
+   ],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Tech Crunch Unicorn Report",
+    "summary": "News article listing new unicorns minted in 2026.",
+    "customer": "None",
+    "businessModel": "None",
+    "category": "News",
+    "geography": "Global",
+    "scores": {
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "reasons": {
+     "market": "Not a product.",
+     "competition": "Not a product.",
+     "buildability": "Not a product.",
+     "local": "Not a product.",
+     "monetization": "Not a product."
+    },
+    "localIdea": "Not applicable."
+   },
+   "score": {
+    "parts": {
+     "momentum": 4,
+     "market": 0,
+     "competition": 0,
+     "buildability": 0,
+     "local": 0,
+     "monetization": 0
+    },
+    "total": 1
+   }
+  },
+  "appstore:1556928106": {
+   "id": "appstore:1556928106",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Posh – Create & Find Events",
+   "url": "https://apps.apple.com/us/app/posh-create-find-events/id1556928106",
+   "description": "iPhone app by Posh Group Inc.. Category: Entertainment, Social Networking. Now #58 in US top free apps.",
+   "published": "2027-01-01T09:50:00.352Z",
+   "signals": {
+    "chartRank": 58
+   },
+   "tags": [
+    "Entertainment",
+    "Social Networking"
+   ],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Posh",
+    "summary": "Mobile app to create, discover, and manage local events and parties.",
+    "customer": "Event organizers and attendees",
+    "businessModel": "Ticketing fees and paid event promotion",
+    "category": "Events",
+    "geography": "USA",
+    "scores": {
+     "market": 8,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Large market for concerts and social events.",
+     "competition": "Several existing ticketing platforms.",
+     "buildability": "Requires building maps, payment integrations, and social features.",
+     "local": "High demand for nightlife and local events in Tashkent.",
+     "monetization": "Charging a percentage on ticket sales."
+    },
+    "localIdea": "Build an event discovery app integrated with Click and Payme for concert and party tickets in Tashkent."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7.2,
+     "market": 8,
+     "competition": 6,
+     "buildability": 5,
+     "local": 7,
+     "monetization": 8
+    },
+    "total": 6.9
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6745781406": {
+   "id": "appstore:6745781406",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "ReelMe: AI Photo & Video",
+   "url": "https://apps.apple.com/us/app/reelme-ai-photo-video/id6745781406",
+   "description": "iPhone app by TPC INVEST PTE.LTD. Category: Photo & Video. Now #96 in US top free apps.",
+   "published": "2027-01-01T09:50:00.352Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "tags": [
+    "Photo & Video"
+   ],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "ReelMe",
+    "summary": "AI-powered mobile app for generating enhanced photos and videos.",
+    "customer": "Content creators and social media users",
+    "businessModel": "In-app purchases and subscription plans",
+    "category": "Photo & Video",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 4,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Massive global demand for AI photo tools.",
+     "competition": "Crowded market with many AI filters.",
+     "buildability": "Wrapper around existing open-source AI models.",
+     "local": "Very popular among youth in Uzbekistan for social media.",
+     "monetization": "Weekly subscriptions via app stores."
+    },
+    "localIdea": "Create a localized AI photo editor with traditional Uzbek styles and integration with local payment wallets."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 9,
+     "competition": 4,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 8
+    },
+    "total": 6.6
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:487922291": {
+   "id": "appstore:487922291",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Eventbrite",
+   "url": "https://apps.apple.com/us/app/eventbrite/id487922291",
+   "description": "iPhone app by Eventbrite. Category: Entertainment, Lifestyle. Now #97 in US top free apps.",
+   "published": "2027-01-01T09:50:00.352Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "tags": [
+    "Entertainment",
+    "Lifestyle"
+   ],
+   "firstSeen": "2027-01-01T09:50:00.386Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Eventbrite",
+    "summary": "Global platform for event ticketing and management.",
+    "customer": "Event organizers and attendees",
+    "businessModel": "Service fees per ticket sold",
+    "category": "Events",
+    "geography": "Global",
+    "scores": {
+     "market": 9,
+     "competition": 3,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Massive global ticketing market.",
+     "competition": "Established global giant.",
+     "buildability": "Complex platform requiring deep feature sets.",
+     "local": "Global brand lacks local payment and marketing fit.",
+     "monetization": "Commission per ticket."
+    },
+    "localIdea": "Launch a localized clone of Eventbrite focused on business conferences and workshops in Central Asia."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.2,
+     "market": 9,
+     "competition": 3,
+     "buildability": 4,
+     "local": 5,
+     "monetization": 9
+    },
+    "total": 5.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
   }
  }
 }
