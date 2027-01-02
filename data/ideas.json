@@ -44770,7 +44770,7 @@
    "description": "iPhone app by THE INTERNATIONAL SMART CARD CO. LLC. Category: Navigation, Travel. Now #44 in US top free apps.",
    "published": "2026-12-06T10:26:26.790Z",
    "signals": {
-    "chartRank": 44
+    "chartRank": 28
    },
    "tags": [
     "Navigation",
@@ -44803,14 +44803,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 8.7,
      "market": 7,
      "competition": 4,
      "buildability": 5,
      "local": 9,
      "monetization": 6
     },
-    "total": 6.7
+    "total": 6.9
    },
    "seenIn": [
     "appstore"
@@ -45564,7 +45564,7 @@
    "description": "iPhone app by Reface Lithuania UAB. Category: Health & Fitness. Now #77 in US top free apps.",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 91
    },
    "tags": [
     "Health & Fitness"
@@ -45596,7 +45596,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.6,
+     "momentum": 5.5,
      "market": 8,
      "competition": 4,
      "buildability": 6,
@@ -46723,7 +46723,7 @@
    "description": "iPhone app by ReciMe Pty Ltd. Category: Food & Drink, Social Networking. Now #94 in US top free apps.",
    "published": "2026-12-08T13:17:13.352Z",
    "signals": {
-    "chartRank": 94
+    "chartRank": 81
    },
    "tags": [
     "Food & Drink",
@@ -46756,14 +46756,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.4,
+     "momentum": 6,
      "market": 7,
      "competition": 8,
      "buildability": 8,
      "local": 9,
      "monetization": 6
     },
-    "total": 7.1
+    "total": 7.3
    },
    "seenIn": [
     "appstore"
@@ -50487,7 +50487,7 @@
    "description": "iPhone app by XUAN TUNG NGO. Category: Entertainment, Games. Now #91 in US top free apps.",
    "published": "2026-12-13T16:02:26.863Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 44
    },
    "tags": [
     "Entertainment",
@@ -50520,14 +50520,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 7.9,
      "market": 8,
      "competition": 6,
      "buildability": 7,
      "local": 8,
      "monetization": 7
     },
-    "total": 6.7
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -61229,7 +61229,7 @@
    "description": "iPhone app by SINGAPORE NEW READING TECHNOLOGY PTE. LTD.. Category: Entertainment, Photo & Video. Now #99 in US top free apps.",
    "published": "2026-12-27T08:52:44.702Z",
    "signals": {
-    "chartRank": 99
+    "chartRank": 97
    },
    "tags": [
     "Entertainment",
@@ -61262,14 +61262,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.1,
+     "momentum": 5.2,
      "market": 8,
      "competition": 8,
      "buildability": 8,
      "local": 9,
      "monetization": 7
     },
-    "total": 7.3
+    "total": 7.4
    },
    "seenIn": [
     "appstore"
@@ -61551,7 +61551,7 @@
    "description": "iPhone app by Next Vision Limited. Category: Reference, Utilities. Now #86 in US top free apps.",
    "published": "2026-12-28T09:51:48.301Z",
    "signals": {
-    "chartRank": 86
+    "chartRank": 96
    },
    "tags": [
     "Reference",
@@ -61584,14 +61584,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.8,
+     "momentum": 5.3,
      "market": 5,
      "competition": 8,
      "buildability": 6,
      "local": 9,
      "monetization": 7
     },
-    "total": 6.6
+    "total": 6.5
    },
    "seenIn": [
     "appstore"
@@ -61661,7 +61661,7 @@
    "description": "Stem Fission, a new music source separation model. Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation ",
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
-    "points": 158,
+    "points": 159,
     "comments": 52
    },
    "tags": [],
@@ -61926,8 +61926,8 @@
    "description": "gpucc – An experimental fully GPU-based C compiler.",
    "published": "2026-12-27T22:56:12.000Z",
    "signals": {
-    "points": 140,
-    "comments": 71
+    "points": 143,
+    "comments": 72
    },
    "tags": [],
    "firstSeen": "2026-12-29T09:39:53.947Z",
@@ -61957,7 +61957,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.3,
+     "momentum": 9.4,
      "market": 2,
      "competition": 4,
      "buildability": 2,
@@ -62358,7 +62358,7 @@
    "description": "iPhone app by Transportation Security Administration. Category: Travel. Now #13 in US top free apps.",
    "published": "2026-12-29T09:39:53.869Z",
    "signals": {
-    "chartRank": 6
+    "chartRank": 7
    },
    "tags": [
     "Travel"
@@ -62390,7 +62390,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.8,
+     "momentum": 9.7,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -62566,7 +62566,7 @@
    "description": "Windows 3.1 ported to WebAssembly, no emulator or VM. This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's",
    "published": "2026-12-29T15:16:26.000Z",
    "signals": {
-    "points": 287,
+    "points": 289,
     "comments": 127
    },
    "tags": [],
@@ -62616,8 +62616,8 @@
    "description": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model. Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878",
    "published": "2026-12-29T14:34:56.000Z",
    "signals": {
-    "points": 254,
-    "comments": 91
+    "points": 257,
+    "comments": 92
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62669,7 +62669,7 @@
    "description": "A word folding puzzle featuring a daily fox cartoon.",
    "published": "2026-12-29T14:11:20.000Z",
    "signals": {
-    "points": 45,
+    "points": 46,
     "comments": 17
    },
    "tags": [],
@@ -62700,7 +62700,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 6.8,
+     "momentum": 6.9,
      "market": 6,
      "competition": 6,
      "buildability": 9,
@@ -62772,8 +62772,8 @@
    "description": "Trapman – Endless honeypot maze for AI attack agents like ARTEX. So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a ",
    "published": "2026-12-29T11:30:35.000Z",
    "signals": {
-    "points": 202,
-    "comments": 60
+    "points": 206,
+    "comments": 63
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -62803,7 +62803,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.8,
+     "momentum": 9.9,
      "market": 7,
      "competition": 9,
      "buildability": 5,
@@ -62878,7 +62878,7 @@
    "description": "Melbourne in 3D, with its real trams, trains and buses moving live.",
    "published": "2026-12-29T05:12:17.000Z",
    "signals": {
-    "points": 144,
+    "points": 146,
     "comments": 61
    },
    "tags": [],
@@ -62931,7 +62931,7 @@
    "description": "Chorus Review – multimodal review to solve the code review bottleneck. Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. W",
    "published": "2026-12-29T03:15:26.000Z",
    "signals": {
-    "points": 80,
+    "points": 82,
     "comments": 1
    },
    "tags": [],
@@ -62962,7 +62962,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.6,
+     "momentum": 7.7,
      "market": 7,
      "competition": 7,
      "buildability": 4,
@@ -62984,8 +62984,8 @@
    "description": "Uncraq – Put Humpty Dumpty back together with AI in the browser. I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperf",
    "published": "2026-12-29T00:28:19.000Z",
    "signals": {
-    "points": 19,
-    "comments": 2
+    "points": 36,
+    "comments": 6
    },
    "tags": [],
    "firstSeen": "2026-12-30T09:23:09.972Z",
@@ -63015,14 +63015,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 5.2,
+     "momentum": 6.3,
      "market": 4,
      "competition": 8,
      "buildability": 6,
      "local": 5,
      "monetization": 6
     },
-    "total": 5.6
+    "total": 5.8
    },
    "seenIn": [
     "hackernews"
@@ -63416,7 +63416,7 @@
    "description": "I indexed 200k UI components so Claude stops building its own.",
    "published": "2026-12-30T20:18:17.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 2
    },
    "tags": [],
@@ -63469,7 +63469,7 @@
    "description": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale. got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh ge",
    "published": "2026-12-30T19:16:35.000Z",
    "signals": {
-    "points": 77,
+    "points": 79,
     "comments": 34
    },
    "tags": [],
@@ -63500,7 +63500,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 7.9,
+     "momentum": 8,
      "market": 0,
      "competition": 0,
      "buildability": 0,
@@ -63991,8 +63991,8 @@
    "description": "PhotoBomb3D – Print any image and fold it into a 3D cube. Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a wh",
    "published": "2027-01-01T06:00:27.000Z",
    "signals": {
-    "points": 31,
-    "comments": 1
+    "points": 54,
+    "comments": 5
    },
    "tags": [],
    "firstSeen": "2027-01-01T09:50:00.386Z",
@@ -64022,14 +64022,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 6,
+     "momentum": 7,
      "market": 4,
      "competition": 9,
      "buildability": 8,
      "local": 4,
      "monetization": 4
     },
-    "total": 5.9
+    "total": 6.1
    },
    "seenIn": [
     "hackernews"
@@ -64044,8 +64044,8 @@
    "description": "Convert raster images to editable SVGs in the browser – VectorRabbit.",
    "published": "2027-01-01T01:48:44.000Z",
    "signals": {
-    "points": 15,
-    "comments": 1
+    "points": 28,
+    "comments": 3
    },
    "tags": [],
    "firstSeen": "2027-01-01T09:50:00.386Z",
@@ -64075,14 +64075,14 @@
    },
    "score": {
     "parts": {
-     "momentum": 4.8,
+     "momentum": 5.9,
      "market": 7,
      "competition": 5,
      "buildability": 7,
      "local": 7,
      "monetization": 7
     },
-    "total": 6.2
+    "total": 6.4
    },
    "seenIn": [
     "hackernews"
@@ -64097,8 +64097,8 @@
    "description": "Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP.",
    "published": "2026-12-31T07:55:34.000Z",
    "signals": {
-    "points": 213,
-    "comments": 41
+    "points": 227,
+    "comments": 43
    },
    "tags": [],
    "firstSeen": "2027-01-01T09:50:00.386Z",
@@ -64128,7 +64128,7 @@
    },
    "score": {
     "parts": {
-     "momentum": 9.7,
+     "momentum": 9.9,
      "market": 5,
      "competition": 8,
      "buildability": 7,
@@ -64256,7 +64256,7 @@
    "description": "Raxis – I rebuilt PyTorch's core to understand how it works. Hey there! For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into ",
    "published": "2026-12-30T14:05:21.000Z",
    "signals": {
-    "points": 51,
+    "points": 53,
     "comments": 2
    },
    "tags": [],
@@ -64566,6 +64566,848 @@
      "monetization": 9
     },
     "total": 5.8
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "hackernews:51152027": {
+   "id": "hackernews:51152027",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Math Skill Trees",
+   "url": "https://mathy.game/skill-trees",
+   "description": "Math Skill Trees.",
+   "published": "2027-01-01T20:53:05.000Z",
+   "signals": {
+    "points": 38,
+    "comments": 5
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "MathTree Uzbekistan",
+    "summary": "Interactive math skill tree and gamified learning platform.",
+    "customer": "School students and parents.",
+    "businessModel": "Subscription per student or school license.",
+    "category": "EdTech",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 8,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Huge population of school-aged children.",
+     "competition": "Few gamified math platforms in local languages.",
+     "buildability": "Web app with progressive skill nodes.",
+     "local": "Aligned with the national school curriculum.",
+     "monetization": "Direct B2C subscriptions and school sales."
+    },
+    "localIdea": "Align the math skill tree with the official Uzbek school curriculum and support local exam preparation."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.4,
+     "market": 9,
+     "competition": 8,
+     "buildability": 7,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.8
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51148930": {
+   "id": "hackernews:51148930",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Yonder",
+   "url": "https://github.com/calebj0seph/yonder",
+   "description": "Yonder – Fast, real-time code sync over SSH for remote dev boxes. I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents offload these tasks to my dev boxes,",
+   "published": "2027-01-01T17:07:50.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 3
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Yonder",
+    "summary": "Fast, real-time code sync over SSH for remote dev boxes.",
+    "customer": "",
+    "businessModel": "",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 4,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Niche developer tool.",
+     "competition": "Competing with established remote dev tools.",
+     "buildability": "Complex systems programming.",
+     "local": "Small local market of advanced systems developers.",
+     "monetization": "Open source or enterprise licenses."
+    },
+    "localIdea": "Not suitable as a primary startup focus for local founders due to a small enterprise market."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.9,
+     "market": 4,
+     "competition": 4,
+     "buildability": 4,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 4.4
+   }
+  },
+  "hackernews:51148773": {
+   "id": "hackernews:51148773",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "mi1gba",
+   "url": "https://github.com/iamjackg/mi1gba",
+   "description": "mi1gba – Run Monkey Island 1 on a GBA. As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic's 2x token limits, I decided to have some fun and give in to full vibe coding. This is a SCUMM interpreter built specifically to run The Se",
+   "published": "2027-01-01T16:56:17.000Z",
+   "signals": {
+    "points": 27,
+    "comments": 2
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "mi1gba",
+    "summary": "Run Monkey Island 1 on a GBA using AI.",
+    "customer": "",
+    "businessModel": "",
+    "category": "Gaming",
+    "geography": "Global",
+    "scores": {
+     "market": 1,
+     "competition": 9,
+     "buildability": 5,
+     "local": 2,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Purely a hobby project.",
+     "competition": "No direct commercial market.",
+     "buildability": "Requires niche low-level programming skills.",
+     "local": "No local relevance.",
+     "monetization": "None."
+    },
+    "localIdea": "Just a fun coding experiment, not a viable commercial product."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.8,
+     "market": 1,
+     "competition": 9,
+     "buildability": 5,
+     "local": 2,
+     "monetization": 1
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:51148106": {
+   "id": "hackernews:51148106",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Big Dill",
+   "url": "https://playbigdill.com/",
+   "description": "Big Dill – Pickleball in the browser. Hey HN! I'm an avid pickleball fan and wanted a way to play with friends when we were away. I spent the last couple of months building Big Dill, a 3D multiplayer pickleball game that runs entirely in the browser. I first tried building the multiplayer infrastruc",
+   "published": "2027-01-01T16:00:33.000Z",
+   "signals": {
+    "points": 50,
+    "comments": 18
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Central Asia Pickleball Web",
+    "summary": "Multiplayer browser-based sports game.",
+    "customer": "Casual gamers and sports fans.",
+    "businessModel": "In-game cosmetics and ads.",
+    "category": "Gaming",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 4,
+     "competition": 9,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Pickleball is not popular in Central Asia yet.",
+     "competition": "Low local competition.",
+     "buildability": "Browser game using WebGL and Cloudflare.",
+     "local": "Sport has very low awareness locally.",
+     "monetization": "Ad revenue and cosmetic items."
+    },
+    "localIdea": "Adapt the game to popular local sports like football or street basketball to attract regional users."
+   },
+   "score": {
+    "parts": {
+     "momentum": 7,
+     "market": 4,
+     "competition": 9,
+     "buildability": 6,
+     "local": 4,
+     "monetization": 3
+    },
+    "total": 5.7
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51147606": {
+   "id": "hackernews:51147606",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I typeset 27,000 books to make a new literature archive",
+   "url": "https://whimsy.fm/archive",
+   "description": "I typeset 27,000 books to make a new literature archive. I'm Michael, the typesetter behind a new book archive, Whimsy.FM. There was an attack on books this year. I felt sick reading about books being sourced, chopped, scanned, and then hoarded by labs. I felt defenseless hearing about last editions",
+   "published": "2027-01-01T15:11:35.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 20
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Whimsy.FM",
+    "summary": "Human-archived and beautifully formatted public domain books with accessibility formats like braille and dyslexia-friendly PDFs.",
+    "customer": "Students, book lovers, schools, and accessibility centers",
+    "businessModel": "Donations, premium print-on-demand sales, or grants",
+    "category": "EdTech",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 7,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Niche market for specialized book formats.",
+     "competition": "Few direct competitors offering these specific accessible formats.",
+     "buildability": "Can be built quickly with standard publishing and web tools.",
+     "local": "Can be localized for Uzbek literature and school textbooks.",
+     "monetization": "Hard to monetize free public domain books directly."
+    },
+    "localIdea": "Create an accessible digital library of Uzbek classic literature with audiobooks and dyslexia-friendly fonts for local schools."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 4,
+     "competition": 7,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 3
+    },
+    "total": 5.2
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51146566": {
+   "id": "hackernews:51146566",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "OoOpsie",
+   "url": "https://ooopsie.dev/",
+   "description": "OoOpsie – Out-of-order pipeline simulator and interactive explorer. A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was w",
+   "published": "2027-01-01T13:29:19.000Z",
+   "signals": {
+    "points": 237,
+    "comments": 103
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "OoOpsie",
+    "summary": "Out-of-order pipeline simulator and interactive explorer for CPUs.",
+    "customer": "Computer science students and hardware hobbyists",
+    "businessModel": "Free open-source educational tool",
+    "category": "Developer Tools",
+    "geography": "Global",
+    "scores": {
+     "market": 2,
+     "competition": 8,
+     "buildability": 7,
+     "local": 4,
+     "monetization": 1
+    },
+    "reasons": {
+     "market": "Very niche audience of hardware enthusiasts.",
+     "competition": "Few interactive CPU pipeline visualizers exist.",
+     "buildability": "Can be built as a web app in a few weeks.",
+     "local": "Useful for university CS students in Uzbekistan.",
+     "monetization": "Almost zero direct monetization potential."
+    },
+    "localIdea": "Use it as an interactive teaching tool in Tashkent university computer science courses."
+   },
+   "score": {
+    "parts": {
+     "momentum": 10,
+     "market": 2,
+     "competition": 8,
+     "buildability": 7,
+     "local": 4,
+     "monetization": 1
+    },
+    "total": 5.9
+   }
+  },
+  "hackernews:51145721": {
+   "id": "hackernews:51145721",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "I built a local-first typesetting studio, Manicule",
+   "url": "https://vnymay.github.io/Manicule/",
+   "description": "I built a local-first typesetting studio, Manicule. Hello HN, FREE & OPEN-SOURCE DOCUMENT EDITOR I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school. In October 2026, whil",
+   "published": "2027-01-01T11:50:41.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 15
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Manicule",
+    "summary": "Local-first typesetting studio and document editor solving complex formatting and equations.",
+    "customer": "Students, researchers, and academics",
+    "businessModel": "Freemium subscription for advanced cloud features",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 6
+    },
+    "reasons": {
+     "market": "Large student and researcher market globally.",
+     "competition": "Competes with LaTeX, Word, and Google Docs.",
+     "buildability": "Requires building custom document parsing engines.",
+     "local": "Great for local university students writing research papers.",
+     "monetization": "Paid tiers for cloud sync and collaboration."
+    },
+    "localIdea": "Build a simple academic paper formatter tailored to Uzbek university graduation thesis formatting rules."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.3,
+     "market": 6,
+     "competition": 7,
+     "buildability": 6,
+     "local": 7,
+     "monetization": 6
+    },
+    "total": 6.4
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51145206": {
+   "id": "hackernews:51145206",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "url": "https://github.com/ianchitdas/Cadence",
+   "description": "Plan all 12 months on one screen like a wall calendar, no scrolling.",
+   "published": "2027-01-01T10:46:35.000Z",
+   "signals": {
+    "points": 114,
+    "comments": 34
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Single-Screen Wall Calendar Planner",
+    "summary": "A productivity app that displays all 12 months on a single screen like a wall calendar without scrolling.",
+    "customer": "Busy professionals, project managers, and planners",
+    "businessModel": "One-time purchase or monthly subscription",
+    "category": "Productivity",
+    "geography": "Global",
+    "scores": {
+     "market": 7,
+     "competition": 5,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Massive market of productivity app users.",
+     "competition": "Many calendar apps exist, but few do single-screen yearly views well.",
+     "buildability": "Very simple frontend web or mobile app to build.",
+     "local": "Highly visual, easily localized into Uzbek and Russian.",
+     "monetization": "Simple freemium or paid mobile app model."
+    },
+    "localIdea": "Launch a yearly planner app integrated with local Uzbek holidays and work schedules."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8.6,
+     "market": 7,
+     "competition": 5,
+     "buildability": 9,
+     "local": 8,
+     "monetization": 7
+    },
+    "total": 7.5
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "hackernews:51141439": {
+   "id": "hackernews:51141439",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Creating lean proofs for more minor theories with public agents",
+   "url": "https://github.com/rubberduckmaths/octonary-cubic",
+   "description": "Creating lean proofs for more minor theories with public agents. The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's sti",
+   "published": "2027-01-01T01:32:26.000Z",
+   "signals": {
+    "points": 17,
+    "comments": 1
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Lean Proof Agent",
+    "summary": "Creating lean proofs for minor mathematical theories using public AI agents.",
+    "customer": "Mathematicians and researchers",
+    "businessModel": "SaaS subscription for automated theorem proving",
+    "category": "Artificial Intelligence",
+    "geography": "Global",
+    "scores": {
+     "market": 3,
+     "competition": 6,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 5
+    },
+    "reasons": {
+     "market": "Extremely niche academic market.",
+     "competition": "Emerging field with high technical barriers.",
+     "buildability": "Requires advanced AI and mathematical expertise.",
+     "local": "Very few local mathematicians use Lean provers.",
+     "monetization": "Hard to sell to academic researchers with low budgets."
+    },
+    "localIdea": "Not recommended for Uzbekistan due to the lack of a local market for automated theorem proving."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5,
+     "market": 3,
+     "competition": 6,
+     "buildability": 3,
+     "local": 3,
+     "monetization": 5
+    },
+    "total": 4.2
+   }
+  },
+  "hackernews:51135410": {
+   "id": "hackernews:51135410",
+   "source": "hackernews",
+   "kind": "startup",
+   "name": "Big Wide",
+   "url": "https://bigwide.net/",
+   "description": "Big Wide – A social network built on RSS. I'm Tim, creator of the Big Wide network project (bigwide.net). This summer I came across rss.chat, a project by Dave Winer that showed how to make comments available via RSS. No RSS reader supported it at the time, but I liked the idea. One thing was missin",
+   "published": "2026-12-31T16:57:51.000Z",
+   "signals": {
+    "points": 138,
+    "comments": 41
+   },
+   "tags": [],
+   "firstSeen": "2027-01-02T09:12:58.481Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Big Wide",
+    "summary": "A decentralized social network built on RSS and Webmention standards.",
+    "customer": "Bloggers, writers, and indie web enthusiasts",
+    "businessModel": "Open-source donations or hosted vanity domains",
+    "category": "Social Media",
+    "geography": "Global",
+    "scores": {
+     "market": 4,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 2
+    },
+    "reasons": {
+     "market": "Niche audience interested in decentralized web.",
+     "competition": "Low competition in RSS-native social networks.",
+     "buildability": "Relies on existing open web standards, fast to prototype.",
+     "local": "RSS is not popular in Central Asia.",
+     "monetization": "Very difficult to monetize decentralized open protocols."
+    },
+    "localIdea": "Adapt the concept for Telegram channels, creating an open discussion layer for Uzbek bloggers."
+   },
+   "score": {
+    "parts": {
+     "momentum": 9,
+     "market": 4,
+     "competition": 8,
+     "buildability": 6,
+     "local": 5,
+     "monetization": 2
+    },
+    "total": 6.1
+   },
+   "seenIn": [
+    "hackernews"
+   ]
+  },
+  "appstore:393328150": {
+   "id": "appstore:393328150",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Sephora US: Makeup & Skincare",
+   "url": "https://apps.apple.com/us/app/sephora-us-makeup-skincare/id393328150",
+   "description": "iPhone app by Sephora USA, Inc. Category: Shopping, Lifestyle. Now #42 in US top free apps.",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 42
+   },
+   "tags": [
+    "Shopping",
+    "Lifestyle"
+   ],
+   "firstSeen": "2027-01-02T09:12:58.482Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzBeauty",
+    "summary": "Online marketplace for branded cosmetics and skincare products.",
+    "customer": "Urban women aged 18-35.",
+    "businessModel": "Retail markup and brand commission fees.",
+    "category": "E-commerce",
+    "geography": "Tashkent, Uzbekistan",
+    "scores": {
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "reasons": {
+     "market": "Growing beauty market in Uzbekistan with rising disposable incomes.",
+     "competition": "Few dominant online players, mostly Instagram shops.",
+     "buildability": "Standard e-commerce platform, easy to set up.",
+     "local": "High demand for authentic cosmetics, local payment integration.",
+     "monetization": "Direct product sales and delivery fees."
+    },
+    "localIdea": "Partner with official international brands and integrate Click and Payme for instant local payments."
+   },
+   "score": {
+    "parts": {
+     "momentum": 8,
+     "market": 8,
+     "competition": 4,
+     "buildability": 6,
+     "local": 9,
+     "monetization": 8
+    },
+    "total": 7.2
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:355833469": {
+   "id": "appstore:355833469",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Goodreads: Book Tracker & More",
+   "url": "https://apps.apple.com/us/app/goodreads-book-tracker-more/id355833469",
+   "description": "iPhone app by Goodreads. Category: Books, Social Networking. Now #68 in US top free apps.",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 68
+   },
+   "tags": [
+    "Books",
+    "Social Networking"
+   ],
+   "firstSeen": "2027-01-02T09:12:58.482Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "BookUz",
+    "summary": "Social book tracking and review app for local readers.",
+    "customer": "Book readers and students.",
+    "businessModel": "In-app purchases and bookstore affiliate commissions.",
+    "category": "Social Media",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 5,
+     "competition": 8,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 4
+    },
+    "reasons": {
+     "market": "Niche but growing reading community in urban areas.",
+     "competition": "Almost no local digital book tracking apps.",
+     "buildability": "Simple app with user profiles and book database.",
+     "local": "Localized in Uzbek and Russian with local literature.",
+     "monetization": "Affiliate sales with local bookstores and ads."
+    },
+    "localIdea": "Create a community-driven app featuring classic and modern Uzbek literature alongside global bestsellers translated into Uzbek."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6.7,
+     "market": 5,
+     "competition": 8,
+     "buildability": 7,
+     "local": 8,
+     "monetization": 4
+    },
+    "total": 6.5
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6745089450": {
+   "id": "appstore:6745089450",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Bible Widgets: Verses & Prayer",
+   "url": "https://apps.apple.com/us/app/bible-widgets-verses-prayer/id6745089450",
+   "description": "iPhone app by Monkey Taps. Category: Reference, Lifestyle. Now #82 in US top free apps.",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 82
+   },
+   "tags": [
+    "Reference",
+    "Lifestyle"
+   ],
+   "firstSeen": "2027-01-02T09:12:58.482Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Bible Widgets: Verses & Prayer",
+    "summary": "iPhone app by Monkey Taps.",
+    "customer": "",
+    "businessModel": "",
+    "category": "Reference",
+    "geography": "US",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Very small target market in Central Asia.",
+     "competition": "Niche category.",
+     "buildability": "Easy to build.",
+     "local": "Not relevant for Muslim-majority Uzbekistan.",
+     "monetization": "In-app subscriptions."
+    },
+    "localIdea": "Not applicable for the local market due to religious differences."
+   },
+   "score": {
+    "parts": {
+     "momentum": 6,
+     "market": 2,
+     "competition": 5,
+     "buildability": 8,
+     "local": 1,
+     "monetization": 3
+    },
+    "total": 4.3
+   }
+  },
+  "appstore:874656917": {
+   "id": "appstore:874656917",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "I am - Daily Affirmations",
+   "url": "https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917",
+   "description": "iPhone app by Monkey Taps. Category: Health & Fitness, Lifestyle. Now #89 in US top free apps.",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 89
+   },
+   "tags": [
+    "Health & Fitness",
+    "Lifestyle"
+   ],
+   "firstSeen": "2027-01-02T09:12:58.482Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "Ruxsat",
+    "summary": "Daily positive affirmations and mental wellness app.",
+    "customer": "Young professionals and students.",
+    "businessModel": "Freemium with monthly subscriptions.",
+    "category": "Health & Fitness",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 7,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 7
+    },
+    "reasons": {
+     "market": "Increasing stress and mental health awareness in cities.",
+     "competition": "Very few localized mental wellness apps.",
+     "buildability": "Simple text and push notification app.",
+     "local": "High resonance with local cultural values and languages.",
+     "monetization": "Monthly premium subscription via Payme."
+    },
+    "localIdea": "Translate affirmations into Uzbek and Russian, focusing on local family and career motivations."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.6,
+     "market": 7,
+     "competition": 7,
+     "buildability": 8,
+     "local": 9,
+     "monetization": 7
+    },
+    "total": 7.1
+   },
+   "seenIn": [
+    "appstore"
+   ]
+  },
+  "appstore:6448849666": {
+   "id": "appstore:6448849666",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Bible Chat: Daily Devotional",
+   "url": "https://apps.apple.com/us/app/bible-chat-daily-devotional/id6448849666",
+   "description": "iPhone app by Book Vitals Inc.. Category: Reference, Education. Now #95 in US top free apps.",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 95
+   },
+   "tags": [
+    "Reference",
+    "Education"
+   ],
+   "firstSeen": "2027-01-02T09:12:58.482Z",
+   "ai": {
+    "isOpportunity": false,
+    "name": "Bible Chat: Daily Devotional",
+    "summary": "iPhone app by Book Vitals Inc.",
+    "customer": "",
+    "businessModel": "",
+    "category": "Reference",
+    "geography": "US",
+    "scores": {
+     "market": 2,
+     "competition": 5,
+     "buildability": 7,
+     "local": 1,
+     "monetization": 3
+    },
+    "reasons": {
+     "market": "Irrelevant market for Central Asia.",
+     "competition": "Low competition locally because of zero demand.",
+     "buildability": "Easy to build.",
+     "local": "Not culturally relevant.",
+     "monetization": "Subscriptions."
+    },
+    "localIdea": "Not suitable for Uzbekistan."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.3,
+     "market": 2,
+     "competition": 5,
+     "buildability": 7,
+     "local": 1,
+     "monetization": 3
+    },
+    "total": 4
+   }
+  },
+  "appstore:1437005085": {
+   "id": "appstore:1437005085",
+   "source": "appstore",
+   "kind": "startup",
+   "name": "Proton VPN: Fast & Secure",
+   "url": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085",
+   "description": "iPhone app by Proton AG. Category: Utilities, Productivity. Now #99 in US top free apps.",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "tags": [
+    "Utilities",
+    "Productivity"
+   ],
+   "firstSeen": "2027-01-02T09:12:58.482Z",
+   "ai": {
+    "isOpportunity": true,
+    "name": "UzVPN",
+    "summary": "Fast and secure VPN service for privacy and bypassing blocks.",
+    "customer": "Internet users in Uzbekistan.",
+    "businessModel": "Monthly subscription for premium servers.",
+    "category": "Utilities",
+    "geography": "Uzbekistan",
+    "scores": {
+     "market": 9,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 9
+    },
+    "reasons": {
+     "market": "Massive demand for reliable VPN services.",
+     "competition": "Many global players, but few localized ones.",
+     "buildability": "Requires protocol setup and server infrastructure.",
+     "local": "Easy payment integration using local cards.",
+     "monetization": "Direct subscriptions via Click and Uzcard."
+    },
+    "localIdea": "Offer local payment methods and fast servers optimized for Central Asian routing."
+   },
+   "score": {
+    "parts": {
+     "momentum": 5.1,
+     "market": 9,
+     "competition": 5,
+     "buildability": 6,
+     "local": 8,
+     "monetization": 9
+    },
+    "total": 6.8
    },
    "seenIn": [
     "appstore"

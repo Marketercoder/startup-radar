@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:50:18.185Z",
+ "updated": "2027-01-02T09:13:19.055Z",
  "weights": {
   "momentum": 25,
   "market": 20,
@@ -19,11 +19,11 @@
   },
   "techcrunch": {
    "ok": true,
-   "count": 16
+   "count": 15
   },
   "appstore": {
    "ok": true,
-   "count": 12
+   "count": 15
   },
   "producthunt": {
    "ok": true,
@@ -47,8 +47,8 @@
    "url": "https://kantiai.com/",
    "published": "2026-12-29T14:34:56.000Z",
    "signals": {
-    "points": 254,
-    "comments": 91
+    "points": 257,
+    "comments": 92
    },
    "isOpportunity": true,
    "name": "UzTTS",
@@ -905,6 +905,52 @@
    "total": 7.8
   },
   {
+   "id": "hackernews:51152027",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Math Skill Trees",
+   "url": "https://mathy.game/skill-trees",
+   "published": "2027-01-01T20:53:05.000Z",
+   "signals": {
+    "points": 38,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "MathTree Uzbekistan",
+   "summary": "Interactive math skill tree and gamified learning platform.",
+   "customer": "School students and parents.",
+   "businessModel": "Subscription per student or school license.",
+   "category": "EdTech",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 8,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Huge population of school-aged children.",
+    "competition": "Few gamified math platforms in local languages.",
+    "buildability": "Web app with progressive skill nodes.",
+    "local": "Aligned with the national school curriculum.",
+    "monetization": "Direct B2C subscriptions and school sales."
+   },
+   "localIdea": "Align the math skill tree with the official Uzbek school curriculum and support local exam preparation.",
+   "parts": {
+    "momentum": 6.4,
+    "market": 9,
+    "competition": 8,
+    "buildability": 7,
+    "local": 9,
+    "monetization": 8
+   },
+   "total": 7.8
+  },
+  {
    "id": "hackernews:50414117",
    "source": "hackernews",
    "seenIn": [
@@ -1649,7 +1695,7 @@
    "url": "https://melb.now/",
    "published": "2026-12-29T05:12:17.000Z",
    "signals": {
-    "points": 144,
+    "points": 146,
     "comments": 61
    },
    "isOpportunity": true,
@@ -2136,6 +2182,52 @@
     "competition": 7,
     "buildability": 6,
     "local": 6,
+    "monetization": 7
+   },
+   "total": 7.5
+  },
+  {
+   "id": "hackernews:51145206",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "url": "https://github.com/ianchitdas/Cadence",
+   "published": "2027-01-01T10:46:35.000Z",
+   "signals": {
+    "points": 114,
+    "comments": 34
+   },
+   "isOpportunity": true,
+   "name": "Single-Screen Wall Calendar Planner",
+   "summary": "A productivity app that displays all 12 months on a single screen like a wall calendar without scrolling.",
+   "customer": "Busy professionals, project managers, and planners",
+   "businessModel": "One-time purchase or monthly subscription",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 9,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Massive market of productivity app users.",
+    "competition": "Many calendar apps exist, but few do single-screen yearly views well.",
+    "buildability": "Very simple frontend web or mobile app to build.",
+    "local": "Highly visual, easily localized into Uzbek and Russian.",
+    "monetization": "Simple freemium or paid mobile app model."
+   },
+   "localIdea": "Launch a yearly planner app integrated with local Uzbek holidays and work schedules.",
+   "parts": {
+    "momentum": 8.6,
+    "market": 7,
+    "competition": 5,
+    "buildability": 9,
+    "local": 8,
     "monetization": 7
    },
    "total": 7.5
@@ -2689,6 +2781,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:6817187484",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Untraced: Find the Suspect",
+   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
+   "published": "2026-12-13T16:02:26.863Z",
+   "signals": {
+    "chartRank": 44
+   },
+   "isOpportunity": true,
+   "name": "Mobile Detective Puzzle Game",
+   "summary": "Casual puzzle game about finding suspects.",
+   "customer": "Mobile gamers",
+   "businessModel": "Ad revenue and in-app purchases",
+   "category": "Games",
+   "geography": "Global",
+   "scores": {
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Millions of casual mobile gamers.",
+    "competition": "Many puzzle games, but local themes stand out.",
+    "buildability": "Simple 2D mechanics easy to build.",
+    "local": "Local detective stories resonate well.",
+    "monetization": "Rewarded ads and hint purchases."
+   },
+   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
+   "parts": {
+    "momentum": 7.9,
+    "market": 8,
+    "competition": 6,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
    "id": "appstore:1060683933",
    "source": "appstore",
    "seenIn": [
@@ -2824,6 +2961,51 @@
    "total": 7.4
   },
   {
+   "id": "appstore:6448176203",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "GoodShort - Short Dramas Hub",
+   "url": "https://apps.apple.com/us/app/goodshort-short-dramas-hub/id6448176203",
+   "published": "2026-12-27T08:52:44.702Z",
+   "signals": {
+    "chartRank": 97
+   },
+   "isOpportunity": true,
+   "name": "Short Drama Uz",
+   "summary": "App for vertical short drama videos",
+   "customer": "Mobile entertainment seekers",
+   "businessModel": "In-app purchases and subscriptions",
+   "category": "Entertainment",
+   "geography": "Central Asia",
+   "scores": {
+    "market": 8,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "High smartphone penetration and short attention spans.",
+    "competition": "Very few local competitors in this niche.",
+    "buildability": "Simple video streaming app to build.",
+    "local": "Dub short dramas into Uzbek and Russian languages.",
+    "monetization": "Pay-per-episode and subscription model."
+   },
+   "localIdea": "Translate viral Chinese short dramas into Uzbek with local voice actors.",
+   "parts": {
+    "momentum": 5.2,
+    "market": 8,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "total": 7.4
+  },
+  {
    "id": "hackernews:51102137",
    "source": "hackernews",
    "seenIn": [
@@ -2834,8 +3016,8 @@
    "url": "https://github.com/colombo-77/trapman",
    "published": "2026-12-29T11:30:35.000Z",
    "signals": {
-    "points": 202,
-    "comments": 60
+    "points": 206,
+    "comments": 63
    },
    "isOpportunity": true,
    "name": "Trapman AI Defense",
@@ -2860,7 +3042,7 @@
    },
    "localIdea": "Adapt as a managed cybersecurity monitoring service for Uzbek banks and fintechs facing automated bot attacks.",
    "parts": {
-    "momentum": 9.8,
+    "momentum": 9.9,
     "market": 7,
     "competition": 9,
     "buildability": 5,
@@ -3919,6 +4101,51 @@
    "total": 7.3
   },
   {
+   "id": "appstore:1593779280",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "ReciMe: Recipes & Meal Planner",
+   "url": "https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280",
+   "published": "2026-12-08T13:17:13.352Z",
+   "signals": {
+    "chartRank": 81
+   },
+   "isOpportunity": true,
+   "name": "UzbekRecipes",
+   "summary": "Recipe sharing and meal planning mobile app.",
+   "customer": "Urban families and busy parents in Tashkent.",
+   "businessModel": "Subscriptions for premium diet plans and grocery store ads.",
+   "category": "Food & Drink",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large population with deep cooking traditions.",
+    "competition": "Few localized meal planning apps exist.",
+    "buildability": "Simple mobile app to build quickly.",
+    "local": "Fits local food culture and uses local payment methods.",
+    "monetization": "Easy to charge for premium recipes or partner with supermarkets."
+   },
+   "localIdea": "Focus on traditional Uzbek dishes like plov and manti, add local grocery delivery integration via Uzum Market.",
+   "parts": {
+    "momentum": 6,
+    "market": 7,
+    "competition": 8,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 6
+   },
+   "total": 7.3
+  },
+  {
    "id": "hackernews:50863119",
    "source": "hackernews",
    "seenIn": [
@@ -4007,51 +4234,6 @@
     "buildability": 7,
     "local": 6,
     "monetization": 5
-   },
-   "total": 7.3
-  },
-  {
-   "id": "appstore:6448176203",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "GoodShort - Short Dramas Hub",
-   "url": "https://apps.apple.com/us/app/goodshort-short-dramas-hub/id6448176203",
-   "published": "2026-12-27T08:52:44.702Z",
-   "signals": {
-    "chartRank": 99
-   },
-   "isOpportunity": true,
-   "name": "Short Drama Uz",
-   "summary": "App for vertical short drama videos",
-   "customer": "Mobile entertainment seekers",
-   "businessModel": "In-app purchases and subscriptions",
-   "category": "Entertainment",
-   "geography": "Central Asia",
-   "scores": {
-    "market": 8,
-    "competition": 8,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "High smartphone penetration and short attention spans.",
-    "competition": "Very few local competitors in this niche.",
-    "buildability": "Simple video streaming app to build.",
-    "local": "Dub short dramas into Uzbek and Russian languages.",
-    "monetization": "Pay-per-episode and subscription model."
-   },
-   "localIdea": "Translate viral Chinese short dramas into Uzbek with local voice actors.",
-   "parts": {
-    "momentum": 5.1,
-    "market": 8,
-    "competition": 8,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 7
    },
    "total": 7.3
   },
@@ -4828,6 +5010,51 @@
     "competition": 7,
     "buildability": 5,
     "local": 7,
+    "monetization": 8
+   },
+   "total": 7.2
+  },
+  {
+   "id": "appstore:393328150",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Sephora US: Makeup & Skincare",
+   "url": "https://apps.apple.com/us/app/sephora-us-makeup-skincare/id393328150",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 42
+   },
+   "isOpportunity": true,
+   "name": "UzBeauty",
+   "summary": "Online marketplace for branded cosmetics and skincare products.",
+   "customer": "Urban women aged 18-35.",
+   "businessModel": "Retail markup and brand commission fees.",
+   "category": "E-commerce",
+   "geography": "Tashkent, Uzbekistan",
+   "scores": {
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 8
+   },
+   "reasons": {
+    "market": "Growing beauty market in Uzbekistan with rising disposable incomes.",
+    "competition": "Few dominant online players, mostly Instagram shops.",
+    "buildability": "Standard e-commerce platform, easy to set up.",
+    "local": "High demand for authentic cosmetics, local payment integration.",
+    "monetization": "Direct product sales and delivery fees."
+   },
+   "localIdea": "Partner with official international brands and integrate Click and Payme for instant local payments.",
+   "parts": {
+    "momentum": 8,
+    "market": 8,
+    "competition": 4,
+    "buildability": 6,
+    "local": 9,
     "monetization": 8
    },
    "total": 7.2
@@ -5657,51 +5884,6 @@
    "total": 7.1
   },
   {
-   "id": "appstore:1593779280",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "ReciMe: Recipes & Meal Planner",
-   "url": "https://apps.apple.com/us/app/recime-recipes-meal-planner/id1593779280",
-   "published": "2026-12-08T13:17:13.352Z",
-   "signals": {
-    "chartRank": 94
-   },
-   "isOpportunity": true,
-   "name": "UzbekRecipes",
-   "summary": "Recipe sharing and meal planning mobile app.",
-   "customer": "Urban families and busy parents in Tashkent.",
-   "businessModel": "Subscriptions for premium diet plans and grocery store ads.",
-   "category": "Food & Drink",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 8,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Large population with deep cooking traditions.",
-    "competition": "Few localized meal planning apps exist.",
-    "buildability": "Simple mobile app to build quickly.",
-    "local": "Fits local food culture and uses local payment methods.",
-    "monetization": "Easy to charge for premium recipes or partner with supermarkets."
-   },
-   "localIdea": "Focus on traditional Uzbek dishes like plov and manti, add local grocery delivery integration via Uzum Market.",
-   "parts": {
-    "momentum": 5.4,
-    "market": 7,
-    "competition": 8,
-    "buildability": 8,
-    "local": 9,
-    "monetization": 6
-   },
-   "total": 7.1
-  },
-  {
    "id": "hackernews:50837739",
    "source": "hackernews",
    "seenIn": [
@@ -6077,8 +6259,8 @@
    "url": "https://github.com/sunmodza/picgrep",
    "published": "2026-12-31T07:55:34.000Z",
    "signals": {
-    "points": 213,
-    "comments": 41
+    "points": 227,
+    "comments": 43
    },
    "isOpportunity": true,
    "name": "Picgrep",
@@ -6103,12 +6285,57 @@
    },
    "localIdea": "Build a localized version for searching through Cyrillic and Uzbek scanned documents using OCR.",
    "parts": {
-    "momentum": 9.7,
+    "momentum": 9.9,
     "market": 5,
     "competition": 8,
     "buildability": 7,
     "local": 6,
     "monetization": 5
+   },
+   "total": 7.1
+  },
+  {
+   "id": "appstore:874656917",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "I am - Daily Affirmations",
+   "url": "https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 89
+   },
+   "isOpportunity": true,
+   "name": "Ruxsat",
+   "summary": "Daily positive affirmations and mental wellness app.",
+   "customer": "Young professionals and students.",
+   "businessModel": "Freemium with monthly subscriptions.",
+   "category": "Health & Fitness",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Increasing stress and mental health awareness in cities.",
+    "competition": "Very few localized mental wellness apps.",
+    "buildability": "Simple text and push notification app.",
+    "local": "High resonance with local cultural values and languages.",
+    "monetization": "Monthly premium subscription via Payme."
+   },
+   "localIdea": "Translate affirmations into Uzbek and Russian, focusing on local family and career motivations.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 7,
+    "competition": 7,
+    "buildability": 8,
+    "local": 9,
+    "monetization": 7
    },
    "total": 7.1
   },
@@ -8586,6 +8813,51 @@
    "total": 6.9
   },
   {
+   "id": "appstore:6827515025",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "QiMAP: Iraq Maps & Navigation",
+   "url": "https://apps.apple.com/us/app/qimap-iraq-maps-navigation/id6827515025",
+   "published": "2026-12-06T10:26:26.790Z",
+   "signals": {
+    "chartRank": 28
+   },
+   "isOpportunity": true,
+   "name": "Uzbekistan Local Map",
+   "summary": "Custom maps and navigation for Uzbekistan cities.",
+   "customer": "Drivers and tourists",
+   "businessModel": "B2B ads and delivery integration",
+   "category": "Navigation",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Growing car ownership in Tashkent.",
+    "competition": "Yandex is strong, but niche local delivery maps have space.",
+    "buildability": "Maps take time to map and update.",
+    "local": "High demand for local delivery routes in Uzbek.",
+    "monetization": "Ads from local cafes and shops."
+   },
+   "localIdea": "Focus on mapping small mahallas and bazaars where global maps fail, integrating with local Click payments.",
+   "parts": {
+    "momentum": 8.7,
+    "market": 7,
+    "competition": 4,
+    "buildability": 5,
+    "local": 9,
+    "monetization": 6
+   },
+   "total": 6.9
+  },
+  {
    "id": "hackernews:50785564",
    "source": "hackernews",
    "seenIn": [
@@ -11057,6 +11329,51 @@
    "total": 6.8
   },
   {
+   "id": "appstore:1437005085",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Proton VPN: Fast & Secure",
+   "url": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 99
+   },
+   "isOpportunity": true,
+   "name": "UzVPN",
+   "summary": "Fast and secure VPN service for privacy and bypassing blocks.",
+   "customer": "Internet users in Uzbekistan.",
+   "businessModel": "Monthly subscription for premium servers.",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 9,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 9
+   },
+   "reasons": {
+    "market": "Massive demand for reliable VPN services.",
+    "competition": "Many global players, but few localized ones.",
+    "buildability": "Requires protocol setup and server infrastructure.",
+    "local": "Easy payment integration using local cards.",
+    "monetization": "Direct subscriptions via Click and Uzcard."
+   },
+   "localIdea": "Offer local payment methods and fast servers optimized for Central Asian routing.",
+   "parts": {
+    "momentum": 5.1,
+    "market": 9,
+    "competition": 5,
+    "buildability": 6,
+    "local": 8,
+    "monetization": 9
+   },
+   "total": 6.8
+  },
+  {
    "id": "hackernews:50471281",
    "source": "hackernews",
    "seenIn": [
@@ -12157,51 +12474,6 @@
    "total": 6.7
   },
   {
-   "id": "appstore:6827515025",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "QiMAP: Iraq Maps & Navigation",
-   "url": "https://apps.apple.com/us/app/qimap-iraq-maps-navigation/id6827515025",
-   "published": "2026-12-06T10:26:26.790Z",
-   "signals": {
-    "chartRank": 44
-   },
-   "isOpportunity": true,
-   "name": "Uzbekistan Local Map",
-   "summary": "Custom maps and navigation for Uzbekistan cities.",
-   "customer": "Drivers and tourists",
-   "businessModel": "B2B ads and delivery integration",
-   "category": "Navigation",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 7,
-    "competition": 4,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Growing car ownership in Tashkent.",
-    "competition": "Yandex is strong, but niche local delivery maps have space.",
-    "buildability": "Maps take time to map and update.",
-    "local": "High demand for local delivery routes in Uzbek.",
-    "monetization": "Ads from local cafes and shops."
-   },
-   "localIdea": "Focus on mapping small mahallas and bazaars where global maps fail, integrating with local Click payments.",
-   "parts": {
-    "momentum": 7.9,
-    "market": 7,
-    "competition": 4,
-    "buildability": 5,
-    "local": 9,
-    "monetization": 6
-   },
-   "total": 6.7
-  },
-  {
    "id": "hackernews:50795896",
    "source": "hackernews",
    "seenIn": [
@@ -12335,51 +12607,6 @@
     "buildability": 6,
     "local": 7,
     "monetization": 5
-   },
-   "total": 6.7
-  },
-  {
-   "id": "appstore:6817187484",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "Untraced: Find the Suspect",
-   "url": "https://apps.apple.com/us/app/untraced-find-the-suspect/id6817187484",
-   "published": "2026-12-13T16:02:26.863Z",
-   "signals": {
-    "chartRank": 99
-   },
-   "isOpportunity": true,
-   "name": "Mobile Detective Puzzle Game",
-   "summary": "Casual puzzle game about finding suspects.",
-   "customer": "Mobile gamers",
-   "businessModel": "Ad revenue and in-app purchases",
-   "category": "Games",
-   "geography": "Global",
-   "scores": {
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Millions of casual mobile gamers.",
-    "competition": "Many puzzle games, but local themes stand out.",
-    "buildability": "Simple 2D mechanics easy to build.",
-    "local": "Local detective stories resonate well.",
-    "monetization": "Rewarded ads and hint purchases."
-   },
-   "localIdea": "Create a detective game featuring local cultural references and riddles in Uzbek language.",
-   "parts": {
-    "momentum": 5.1,
-    "market": 8,
-    "competition": 6,
-    "buildability": 7,
-    "local": 8,
-    "monetization": 7
    },
    "total": 6.7
   },
@@ -12758,7 +12985,7 @@
    "url": "https://github.com/facebookresearch/stem-fission",
    "published": "2026-12-28T21:28:47.000Z",
    "signals": {
-    "points": 158,
+    "points": 159,
     "comments": 52
    },
    "isOpportunity": true,
@@ -12804,7 +13031,7 @@
    "url": "https://foxmot.com/",
    "published": "2026-12-29T14:11:20.000Z",
    "signals": {
-    "points": 45,
+    "points": 46,
     "comments": 17
    },
    "isOpportunity": true,
@@ -12830,7 +13057,7 @@
    },
    "localIdea": "Create a localized word puzzle game in Uzbek using traditional local folklore characters and fairy tales.",
    "parts": {
-    "momentum": 6.8,
+    "momentum": 6.9,
     "market": 6,
     "competition": 6,
     "buildability": 9,
@@ -12850,7 +13077,7 @@
    "url": "https://buildwithchorus.com/review",
    "published": "2026-12-29T03:15:26.000Z",
    "signals": {
-    "points": 80,
+    "points": 82,
     "comments": 1
    },
    "isOpportunity": true,
@@ -12876,7 +13103,7 @@
    },
    "localIdea": "Offer a streamlined code review helper tailored for local IT outsourcing agencies managing fast-paced developer teams.",
    "parts": {
-    "momentum": 7.6,
+    "momentum": 7.7,
     "market": 7,
     "competition": 7,
     "buildability": 4,
@@ -14260,51 +14487,6 @@
     "competition": 7,
     "buildability": 5,
     "local": 5,
-    "monetization": 7
-   },
-   "total": 6.6
-  },
-  {
-   "id": "appstore:6752929120",
-   "source": "appstore",
-   "seenIn": [
-    "appstore"
-   ],
-   "kind": "startup",
-   "title": "AntiqSnap: Antique Identifier",
-   "url": "https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120",
-   "published": "2026-12-28T09:51:48.301Z",
-   "signals": {
-    "chartRank": 86
-   },
-   "isOpportunity": true,
-   "name": "AntiqSnap Uzbek",
-   "summary": "AI-powered antique and artifact identifier app.",
-   "customer": "Collectors, tourists, and local antique sellers.",
-   "businessModel": "In-app subscriptions and premium valuation reports.",
-   "category": "Utilities",
-   "geography": "Uzbekistan",
-   "scores": {
-    "market": 5,
-    "competition": 8,
-    "buildability": 6,
-    "local": 9,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Niche but growing market of heritage and antique collectors.",
-    "competition": "No local apps exist for identifying Central Asian antiques.",
-    "buildability": "Can use existing computer vision APIs with a custom dataset.",
-    "local": "Great fit for identifying Uzbek carpets, ceramics, and coins.",
-    "monetization": "Freemium model with paid weekly or monthly passes."
-   },
-   "localIdea": "Focus on identifying traditional Uzbek suzani, ceramics, and Soviet-era memorabilia with localized pricing via Click and Payme.",
-   "parts": {
-    "momentum": 5.8,
-    "market": 5,
-    "competition": 8,
-    "buildability": 6,
-    "local": 9,
     "monetization": 7
    },
    "total": 6.6
@@ -16055,6 +16237,51 @@
    "total": 6.5
   },
   {
+   "id": "appstore:6752929120",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "AntiqSnap: Antique Identifier",
+   "url": "https://apps.apple.com/us/app/antiqsnap-antique-identifier/id6752929120",
+   "published": "2026-12-28T09:51:48.301Z",
+   "signals": {
+    "chartRank": 96
+   },
+   "isOpportunity": true,
+   "name": "AntiqSnap Uzbek",
+   "summary": "AI-powered antique and artifact identifier app.",
+   "customer": "Collectors, tourists, and local antique sellers.",
+   "businessModel": "In-app subscriptions and premium valuation reports.",
+   "category": "Utilities",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Niche but growing market of heritage and antique collectors.",
+    "competition": "No local apps exist for identifying Central Asian antiques.",
+    "buildability": "Can use existing computer vision APIs with a custom dataset.",
+    "local": "Great fit for identifying Uzbek carpets, ceramics, and coins.",
+    "monetization": "Freemium model with paid weekly or monthly passes."
+   },
+   "localIdea": "Focus on identifying traditional Uzbek suzani, ceramics, and Soviet-era memorabilia with localized pricing via Click and Payme.",
+   "parts": {
+    "momentum": 5.3,
+    "market": 5,
+    "competition": 8,
+    "buildability": 6,
+    "local": 9,
+    "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
    "id": "hackernews:51093831",
    "source": "hackernews",
    "seenIn": [
@@ -16097,6 +16324,51 @@
     "buildability": 6,
     "local": 8,
     "monetization": 7
+   },
+   "total": 6.5
+  },
+  {
+   "id": "appstore:355833469",
+   "source": "appstore",
+   "seenIn": [
+    "appstore"
+   ],
+   "kind": "startup",
+   "title": "Goodreads: Book Tracker & More",
+   "url": "https://apps.apple.com/us/app/goodreads-book-tracker-more/id355833469",
+   "published": "2027-01-02T09:12:58.373Z",
+   "signals": {
+    "chartRank": 68
+   },
+   "isOpportunity": true,
+   "name": "BookUz",
+   "summary": "Social book tracking and review app for local readers.",
+   "customer": "Book readers and students.",
+   "businessModel": "In-app purchases and bookstore affiliate commissions.",
+   "category": "Social Media",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 5,
+    "competition": 8,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche but growing reading community in urban areas.",
+    "competition": "Almost no local digital book tracking apps.",
+    "buildability": "Simple app with user profiles and book database.",
+    "local": "Localized in Uzbek and Russian with local literature.",
+    "monetization": "Affiliate sales with local bookstores and ads."
+   },
+   "localIdea": "Create a community-driven app featuring classic and modern Uzbek literature alongside global bestsellers translated into Uzbek.",
+   "parts": {
+    "momentum": 6.7,
+    "market": 5,
+    "competition": 8,
+    "buildability": 7,
+    "local": 8,
+    "monetization": 4
    },
    "total": 6.5
   },
@@ -17622,7 +17894,7 @@
    "url": "https://github.com/mishafyi/OpenDesign-MCP",
    "published": "2026-12-30T20:18:17.000Z",
    "signals": {
-    "points": 22,
+    "points": 23,
     "comments": 2
    },
    "isOpportunity": true,
@@ -17654,6 +17926,98 @@
     "buildability": 8,
     "local": 6,
     "monetization": 7
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:51141609",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Convert raster images to editable SVGs in the browser",
+   "url": "https://off-by-some.github.io/VectorRabbit/",
+   "published": "2027-01-01T01:48:44.000Z",
+   "signals": {
+    "points": 28,
+    "comments": 3
+   },
+   "isOpportunity": true,
+   "name": "VectorRabbit",
+   "summary": "Browser tool to convert raster images into editable SVG files.",
+   "customer": "Designers and developers",
+   "businessModel": "Freemium and paid exports",
+   "category": "Design Tools",
+   "geography": "Global",
+   "scores": {
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 7
+   },
+   "reasons": {
+    "market": "Steady demand among web and graphic designers.",
+    "competition": "Some existing vectorization tools.",
+    "buildability": "Can be built using browser-based libraries and AI.",
+    "local": "Useful for local design agencies and freelancers.",
+    "monetization": "Subscription or pay-per-conversion."
+   },
+   "localIdea": "Offer a web tool for local designers with easy payment via Uzcard and Humo.",
+   "parts": {
+    "momentum": 5.9,
+    "market": 7,
+    "competition": 5,
+    "buildability": 7,
+    "local": 7,
+    "monetization": 7
+   },
+   "total": 6.4
+  },
+  {
+   "id": "hackernews:51145721",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I built a local-first typesetting studio, Manicule",
+   "url": "https://vnymay.github.io/Manicule/",
+   "published": "2027-01-01T11:50:41.000Z",
+   "signals": {
+    "points": 33,
+    "comments": 15
+   },
+   "isOpportunity": true,
+   "name": "Manicule",
+   "summary": "Local-first typesetting studio and document editor solving complex formatting and equations.",
+   "customer": "Students, researchers, and academics",
+   "businessModel": "Freemium subscription for advanced cloud features",
+   "category": "Productivity",
+   "geography": "Global",
+   "scores": {
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Large student and researcher market globally.",
+    "competition": "Competes with LaTeX, Word, and Google Docs.",
+    "buildability": "Requires building custom document parsing engines.",
+    "local": "Great for local university students writing research papers.",
+    "monetization": "Paid tiers for cloud sync and collaboration."
+   },
+   "localIdea": "Build a simple academic paper formatter tailored to Uzbek university graduation thesis formatting rules.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 6,
+    "competition": 7,
+    "buildability": 6,
+    "local": 7,
+    "monetization": 6
    },
    "total": 6.4
   },
@@ -19825,7 +20189,7 @@
    "url": "https://apps.apple.com/us/app/bitepal-food-calorie-tracker/id6479529917",
    "published": "2026-12-07T11:37:56.614Z",
    "signals": {
-    "chartRank": 90
+    "chartRank": 91
    },
    "isOpportunity": true,
    "name": "BitePal",
@@ -19850,7 +20214,7 @@
    },
    "localIdea": "Train the AI model to recognize traditional Central Asian dishes like Plov, Manti, and Samsa for accurate calorie counting.",
    "parts": {
-    "momentum": 5.6,
+    "momentum": 5.5,
     "market": 8,
     "competition": 4,
     "buildability": 6,
@@ -20175,52 +20539,6 @@
     "competition": 3,
     "buildability": 6,
     "local": 8,
-    "monetization": 7
-   },
-   "total": 6.2
-  },
-  {
-   "id": "hackernews:51141609",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Convert raster images to editable SVGs in the browser",
-   "url": "https://off-by-some.github.io/VectorRabbit/",
-   "published": "2027-01-01T01:48:44.000Z",
-   "signals": {
-    "points": 15,
-    "comments": 1
-   },
-   "isOpportunity": true,
-   "name": "VectorRabbit",
-   "summary": "Browser tool to convert raster images into editable SVG files.",
-   "customer": "Designers and developers",
-   "businessModel": "Freemium and paid exports",
-   "category": "Design Tools",
-   "geography": "Global",
-   "scores": {
-    "market": 7,
-    "competition": 5,
-    "buildability": 7,
-    "local": 7,
-    "monetization": 7
-   },
-   "reasons": {
-    "market": "Steady demand among web and graphic designers.",
-    "competition": "Some existing vectorization tools.",
-    "buildability": "Can be built using browser-based libraries and AI.",
-    "local": "Useful for local design agencies and freelancers.",
-    "monetization": "Subscription or pay-per-conversion."
-   },
-   "localIdea": "Offer a web tool for local designers with easy payment via Uzcard and Humo.",
-   "parts": {
-    "momentum": 4.8,
-    "market": 7,
-    "competition": 5,
-    "buildability": 7,
-    "local": 7,
     "monetization": 7
    },
    "total": 6.2
@@ -21235,6 +21553,52 @@
    "total": 6.1
   },
   {
+   "id": "hackernews:51143447",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "PhotoBomb3D",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "published": "2027-01-01T06:00:27.000Z",
+   "signals": {
+    "points": 54,
+    "comments": 5
+   },
+   "isOpportunity": true,
+   "name": "PhotoBomb3D",
+   "summary": "AI tool that converts images into 3D printable origami cubes.",
+   "customer": "Hobbyists and 3D printing enthusiasts",
+   "businessModel": "One-time purchase or ads",
+   "category": "3D Printing",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 9,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 4
+   },
+   "reasons": {
+    "market": "Niche hobbyist audience.",
+    "competition": "Very few direct competitors.",
+    "buildability": "Simple web tool using AI APIs.",
+    "local": "Low local demand for 3D printing services.",
+    "monetization": "Hard to monetize a simple fun utility."
+   },
+   "localIdea": "Adapt as a fun web game or custom souvenir ordering tool using local delivery services.",
+   "parts": {
+    "momentum": 7,
+    "market": 4,
+    "competition": 9,
+    "buildability": 8,
+    "local": 4,
+    "monetization": 4
+   },
+   "total": 6.1
+  },
+  {
    "id": "ycombinator:loandock",
    "source": "ycombinator",
    "seenIn": [
@@ -21277,6 +21641,52 @@
     "buildability": 3,
     "local": 3,
     "monetization": 9
+   },
+   "total": 6.1
+  },
+  {
+   "id": "hackernews:51135410",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Big Wide",
+   "url": "https://bigwide.net/",
+   "published": "2026-12-31T16:57:51.000Z",
+   "signals": {
+    "points": 138,
+    "comments": 41
+   },
+   "isOpportunity": true,
+   "name": "Big Wide",
+   "summary": "A decentralized social network built on RSS and Webmention standards.",
+   "customer": "Bloggers, writers, and indie web enthusiasts",
+   "businessModel": "Open-source donations or hosted vanity domains",
+   "category": "Social Media",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 2
+   },
+   "reasons": {
+    "market": "Niche audience interested in decentralized web.",
+    "competition": "Low competition in RSS-native social networks.",
+    "buildability": "Relies on existing open web standards, fast to prototype.",
+    "local": "RSS is not popular in Central Asia.",
+    "monetization": "Very difficult to monetize decentralized open protocols."
+   },
+   "localIdea": "Adapt the concept for Telegram channels, creating an open discussion layer for Uzbek bloggers.",
+   "parts": {
+    "momentum": 9,
+    "market": 4,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 2
    },
    "total": 6.1
   },
@@ -23804,52 +24214,6 @@
    "total": 5.9
   },
   {
-   "id": "hackernews:51143447",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "PhotoBomb3D",
-   "url": "https://henrygetz.github.io/PhotoBomb3D/",
-   "published": "2027-01-01T06:00:27.000Z",
-   "signals": {
-    "points": 31,
-    "comments": 1
-   },
-   "isOpportunity": true,
-   "name": "PhotoBomb3D",
-   "summary": "AI tool that converts images into 3D printable origami cubes.",
-   "customer": "Hobbyists and 3D printing enthusiasts",
-   "businessModel": "One-time purchase or ads",
-   "category": "3D Printing",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 9,
-    "buildability": 8,
-    "local": 4,
-    "monetization": 4
-   },
-   "reasons": {
-    "market": "Niche hobbyist audience.",
-    "competition": "Very few direct competitors.",
-    "buildability": "Simple web tool using AI APIs.",
-    "local": "Low local demand for 3D printing services.",
-    "monetization": "Hard to monetize a simple fun utility."
-   },
-   "localIdea": "Adapt as a fun web game or custom souvenir ordering tool using local delivery services.",
-   "parts": {
-    "momentum": 6,
-    "market": 4,
-    "competition": 9,
-    "buildability": 8,
-    "local": 4,
-    "monetization": 4
-   },
-   "total": 5.9
-  },
-  {
    "id": "ycombinator:asterline",
    "source": "ycombinator",
    "seenIn": [
@@ -24444,6 +24808,52 @@
     "buildability": 4,
     "local": 5,
     "monetization": 5
+   },
+   "total": 5.8
+  },
+  {
+   "id": "hackernews:51096951",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Uncraq",
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "published": "2026-12-29T00:28:19.000Z",
+   "signals": {
+    "points": 36,
+    "comments": 6
+   },
+   "isOpportunity": true,
+   "name": "Uncraq Art Restorer",
+   "summary": "Browser-based AI tool to remove cracks from old paintings.",
+   "customer": "Art galleries and museums",
+   "businessModel": "Pay-per-image or enterprise license",
+   "category": "AI Imaging",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 6
+   },
+   "reasons": {
+    "market": "Very niche art preservation market.",
+    "competition": "Few tools focus specifically on craquelure removal.",
+    "buildability": "Requires browser-based AI model training (WebGPU).",
+    "local": "Local museums have historical artifacts needing digital restoration.",
+    "monetization": "Per-image processing fee."
+   },
+   "localIdea": "Partner with Uzbek museums to digitally restore and clean historical manuscripts and paintings using browser-based AI.",
+   "parts": {
+    "momentum": 6.3,
+    "market": 4,
+    "competition": 8,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 6
    },
    "total": 5.8
   },
@@ -25044,6 +25454,52 @@
    "total": 5.7
   },
   {
+   "id": "hackernews:51148106",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "Big Dill",
+   "url": "https://playbigdill.com/",
+   "published": "2027-01-01T16:00:33.000Z",
+   "signals": {
+    "points": 50,
+    "comments": 18
+   },
+   "isOpportunity": true,
+   "name": "Central Asia Pickleball Web",
+   "summary": "Multiplayer browser-based sports game.",
+   "customer": "Casual gamers and sports fans.",
+   "businessModel": "In-game cosmetics and ads.",
+   "category": "Gaming",
+   "geography": "Uzbekistan",
+   "scores": {
+    "market": 4,
+    "competition": 9,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Pickleball is not popular in Central Asia yet.",
+    "competition": "Low local competition.",
+    "buildability": "Browser game using WebGL and Cloudflare.",
+    "local": "Sport has very low awareness locally.",
+    "monetization": "Ad revenue and cosmetic items."
+   },
+   "localIdea": "Adapt the game to popular local sports like football or street basketball to attract regional users.",
+   "parts": {
+    "momentum": 7,
+    "market": 4,
+    "competition": 9,
+    "buildability": 6,
+    "local": 4,
+    "monetization": 3
+   },
+   "total": 5.7
+  },
+  {
    "id": "hackernews:50064840",
    "source": "hackernews",
    "seenIn": [
@@ -25541,52 +25997,6 @@
     "competition": 3,
     "buildability": 4,
     "local": 7,
-    "monetization": 6
-   },
-   "total": 5.6
-  },
-  {
-   "id": "hackernews:51096951",
-   "source": "hackernews",
-   "seenIn": [
-    "hackernews"
-   ],
-   "kind": "startup",
-   "title": "Uncraq",
-   "url": "https://omalled.com/projects/apps/uncraq/",
-   "published": "2026-12-29T00:28:19.000Z",
-   "signals": {
-    "points": 19,
-    "comments": 2
-   },
-   "isOpportunity": true,
-   "name": "Uncraq Art Restorer",
-   "summary": "Browser-based AI tool to remove cracks from old paintings.",
-   "customer": "Art galleries and museums",
-   "businessModel": "Pay-per-image or enterprise license",
-   "category": "AI Imaging",
-   "geography": "Global",
-   "scores": {
-    "market": 4,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
-    "monetization": 6
-   },
-   "reasons": {
-    "market": "Very niche art preservation market.",
-    "competition": "Few tools focus specifically on craquelure removal.",
-    "buildability": "Requires browser-based AI model training (WebGPU).",
-    "local": "Local museums have historical artifacts needing digital restoration.",
-    "monetization": "Per-image processing fee."
-   },
-   "localIdea": "Partner with Uzbek museums to digitally restore and clean historical manuscripts and paintings using browser-based AI.",
-   "parts": {
-    "momentum": 5.2,
-    "market": 4,
-    "competition": 8,
-    "buildability": 6,
-    "local": 5,
     "monetization": 6
    },
    "total": 5.6
@@ -26918,6 +27328,52 @@
     "buildability": 4,
     "local": 2,
     "monetization": 5
+   },
+   "total": 5.2
+  },
+  {
+   "id": "hackernews:51147606",
+   "source": "hackernews",
+   "seenIn": [
+    "hackernews"
+   ],
+   "kind": "startup",
+   "title": "I typeset 27,000 books to make a new literature archive",
+   "url": "https://whimsy.fm/archive",
+   "published": "2027-01-01T15:11:35.000Z",
+   "signals": {
+    "points": 21,
+    "comments": 20
+   },
+   "isOpportunity": true,
+   "name": "Whimsy.FM",
+   "summary": "Human-archived and beautifully formatted public domain books with accessibility formats like braille and dyslexia-friendly PDFs.",
+   "customer": "Students, book lovers, schools, and accessibility centers",
+   "businessModel": "Donations, premium print-on-demand sales, or grants",
+   "category": "EdTech",
+   "geography": "Global",
+   "scores": {
+    "market": 4,
+    "competition": 7,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 3
+   },
+   "reasons": {
+    "market": "Niche market for specialized book formats.",
+    "competition": "Few direct competitors offering these specific accessible formats.",
+    "buildability": "Can be built quickly with standard publishing and web tools.",
+    "local": "Can be localized for Uzbek literature and school textbooks.",
+    "monetization": "Hard to monetize free public domain books directly."
+   },
+   "localIdea": "Create an accessible digital library of Uzbek classic literature with audiobooks and dyslexia-friendly fonts for local schools.",
+   "parts": {
+    "momentum": 5.6,
+    "market": 4,
+    "competition": 7,
+    "buildability": 6,
+    "local": 5,
+    "monetization": 3
    },
    "total": 5.2
   },
